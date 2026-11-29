@@ -45,7 +45,8 @@
 // v44: 16 more China city regions (regions.js) for the China research.
 // v60: Delete your account page (delete-account.html) joins the precached static pages; Privacy and Terms rewritten.
 // v65: high-five, rest-day and pin-drop deer poses (me, log, add pages; page.css, i18n).
-const CACHE_VERSION = 'v66';
+// v67: gym page sticky action bar clears the START disc on phones (page.css).
+const CACHE_VERSION = 'v67';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
