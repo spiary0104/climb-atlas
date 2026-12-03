@@ -25,7 +25,6 @@ const $ = id => document.getElementById(id);
 const byId = new Map();
 let indexedSpots = null;      // the spots array the search index and id map were built from
 let urlApplied = false;
-let freshSearch = false;      // mobile: the first four results after a search render as photo cards
 let movedSinceScope = false;
 let indexedLocale = null;       // the language the search index was built in
 let focusSearchOnRender = false;  // first-run (sec. 7.10): focus the search once its index exists
@@ -246,7 +245,7 @@ function onPlace(place){
   setTextFilter('');
   flyToPlace(place);
   filtersChanged({push: true});
-  if(isSheetMode()){ freshSearch = true; setSnap('half'); }
+  if(isSheetMode()) setSnap('half');
 }
 
 function onGym(id){
@@ -271,7 +270,7 @@ function onText(text){
     if(e - w < 180) map.fitBounds([[w, Math.min(...lats)], [e, Math.max(...lats)]], {padding: 48, maxZoom: 13, duration: motion(1200)});
   }
   filtersChanged({push: true});
-  if(isSheetMode()){ freshSearch = true; setSnap('half'); }
+  if(isSheetMode()) setSnap('half');
 }
 
 function onMarksChanged(id){
@@ -332,7 +331,6 @@ export function initExplore(){
     onGymAction: gymAction, onListAction: listAction, onHover: setHover,
     onSortChange: refreshList, onCarouselSelect: id => select(id, {details: false}),
     onFlyTo: t => map.flyTo({center: t.center, zoom: t.zoom, duration: motion(1500)}),
-    cardsFirst: () => (isSheetMode() && freshSearch && appState.listView === 'rows') ? 4 : 0,
   });
   initFilters({onChange: filtersChanged});
   initSearch({onPlace, onGym, onText});
@@ -358,7 +356,6 @@ export function initExplore(){
   });
   map.on('moveend', onMoveEnd);
   document.addEventListener('visibilitychange', () => { if(!document.hidden) tickHours(); });   // a tab left open catches up on return
-  map.on('dragstart', ()=>{ freshSearch = false; });
   $('peek').addEventListener('click', (e)=>{
     const act = e.target.closest('[data-gym-action]');
     if(act) gymAction(act.dataset.gymAction, act.dataset.spotId);
