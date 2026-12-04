@@ -53,8 +53,8 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - One-time welcome after a new account's first sign-in: built 2026-11-23 (welcome.js). Account deletion built (Me page + Edge Function);
   deployed 2026-11-22 (docs/migrations.md).
 - Phase 4: publish-then-review for edits, photos and confirm points are not built.
-### Map performance
-- Lazy map live (PR #77). Next if needed: Fraunces (118 KB) competes with the list on slow phones.
+### Map performance: lazy map live (PR #77). Next if needed: Fraunces (118 KB) competes with the list on slow phones.
+### Website rework with the promo videos and new mascot art (owner request 2026-12-04; scope/brief to agree first)
+- V1 hero video set `design/store/promo-video/final/web/` + art `design/mascot/generated-2026-11-30/` (badges, empty states, shots, stamps, tiles; SVG per DESIGN.md sec. 12). Both untracked, not backed up: commit/host first.
 
-## Blocked
-- _(none)_
+## Blocked: none
