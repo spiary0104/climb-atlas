@@ -11,6 +11,7 @@ Made 2026-11-28 from the live site and the site's own tokens, fonts and artwork.
 | `phone-03-regions.png` | 1080 x 1920 | Regions: 3,644 gyms in 84 countries |
 | `phone-04-search.png` | 1080 x 1920 | Search in local script: 東京 finds Tokyo and its gyms |
 | `phone-05-dark-map.png` | 1080 x 1920 | The optional dark map, Sydney |
+| `listing-en.md` | | English title, short and full description (draft, 2026-12-06) |
 
 The 512 x 512 store icon is `icons/icon-512.png`. Check the current size and format rules in Play Console when uploading.
 
