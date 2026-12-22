@@ -343,6 +343,12 @@ export default {
   'auth.enterEmail': 'Enter your email first.',
   'auth.checkEmail': 'Check your email for a sign-in link.',
   'auth.sendFailed': 'Could not send the link — try again.',
+  'auth.password': 'Password',
+  'auth.usePassword': 'Use a password instead',
+  'auth.useLink': 'Email me a link instead',
+  'auth.enterPassword': 'Enter your password.',
+  'auth.wrongPassword': 'Wrong email or password. If you never set a password, use the emailed link.',
+  'auth.passwordFailed': 'Could not sign in — try again.',
   'auth.avatarAria': 'Me: your gyms and account',
   'auth.signInToStart': 'Sign in to start',
 

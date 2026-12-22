@@ -364,13 +364,18 @@
     <div class="auth-divider"><span data-i18n="auth.or">or</span></div>
     <div class="field">
       <label for="authEmail" data-i18n="auth.email">Email</label>
-      <input id="authEmail" type="email" placeholder="you@example.com" data-i18n-attr="placeholder:auth.emailPlaceholder">
+      <input id="authEmail" type="email" placeholder="you@example.com" data-i18n-attr="placeholder:auth.emailPlaceholder" autocomplete="username">
     </div>
-    <div id="authStatus" class="auth-status"></div>
+    <div class="field" id="authPasswordField" hidden>
+      <label for="authPassword" data-i18n="auth.password">Password</label>
+      <input id="authPassword" type="password" autocomplete="current-password">
+    </div>
+    <div id="authStatus" class="auth-status" role="status"></div>
     <div class="modal-actions">
       <button class="btn btn-secondary" id="authCancelBtn" data-modal-close data-i18n="common.cancel">Cancel</button>
-      <button class="btn btn-primary" id="sendMagicLinkBtn" data-i18n="auth.sendLink">Send magic link</button>
+      <button class="btn btn-primary" id="authSubmitBtn" data-i18n="auth.sendLink">Send magic link</button>
     </div>
+    <button type="button" class="btn btn-tertiary btn-block" id="authModeBtn" data-i18n="auth.usePassword">Use a password instead</button>
   </div>
 </div>
 

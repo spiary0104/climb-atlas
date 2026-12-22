@@ -344,6 +344,12 @@ export default {
   'auth.enterEmail': '먼저 이메일을 입력해 주세요.',
   'auth.checkEmail': '이메일에서 로그인 링크를 확인해 주세요.',
   'auth.sendFailed': '링크를 보내지 못했어요. 다시 시도해 주세요.',
+  'auth.password': '비밀번호',
+  'auth.usePassword': '비밀번호로 로그인',
+  'auth.useLink': '이메일 링크로 로그인',
+  'auth.enterPassword': '비밀번호를 입력해 주세요.',
+  'auth.wrongPassword': '이메일 또는 비밀번호가 올바르지 않아요. 비밀번호를 설정한 적이 없다면 이메일 링크를 이용해 주세요.',
+  'auth.passwordFailed': '로그인하지 못했어요. 다시 시도해 주세요.',
   'auth.avatarAria': '내 정보: 내 클라이밍장과 계정',
   'auth.signInToStart': '로그인하고 시작하기',
 

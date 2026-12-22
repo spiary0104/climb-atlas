@@ -343,6 +343,12 @@ export default {
   'auth.enterEmail': '請先輸入電子郵件。',
   'auth.checkEmail': '請到電子郵件信箱收取登入連結。',
   'auth.sendFailed': '無法傳送連結，請再試一次。',
+  'auth.password': '密碼',
+  'auth.usePassword': '改用密碼登入',
+  'auth.useLink': '改用電子郵件連結登入',
+  'auth.enterPassword': '請輸入密碼。',
+  'auth.wrongPassword': '電子郵件或密碼錯誤。如果你從未設定密碼，請使用電子郵件連結登入。',
+  'auth.passwordFailed': '無法登入，請再試一次。',
   'auth.avatarAria': '我的：攀岩館與帳戶',
   'auth.signInToStart': '登入後開始',
 

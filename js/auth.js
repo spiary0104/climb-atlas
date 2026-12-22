@@ -1,5 +1,5 @@
 /*
- * auth.js — thin wrapper around Supabase Auth (magic link + Google).
+ * auth.js — thin wrapper around Supabase Auth (magic link, Google, password).
  * ------------------------------------------------------------
  * Exposes window.auth with the current user and a subscribe/notify pattern so
  * the app (js/main.js) can re-render whenever sign-in state changes, without the app needing
@@ -43,6 +43,13 @@ window.auth = (function () {
     if (error) throw error;
   }
 
+  // For accounts that were given a password in the Supabase dashboard (the app-store reviewer account); the site never sets one.
+  async function signInWithPassword(email, password) {
+    if (!window.sb) throw new Error('Supabase is not configured');
+    const { error } = await window.sb.auth.signInWithPassword({ email, password });
+    if (error) throw error;
+  }
+
   async function signInWithGoogle() {
     if (!window.sb) throw new Error('Supabase is not configured');
     const { error } = await window.sb.auth.signInWithOAuth({
@@ -62,6 +69,7 @@ window.auth = (function () {
     onChange,
     init,
     signInWithEmail,
+    signInWithPassword,
     signInWithGoogle,
     signOut
   };
