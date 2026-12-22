@@ -1,0 +1,110 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-ireland",
+ "inputs": {
+  "section_sha256": "0e325253d9f4562c6275cfde391c5dddcd833b8f85314471452921434d2fa29e",
+  "sources_sha256": "24318e57f456297a9eb3c811ee858c4e27d2ea0c5762e591e854050e20f8e361",
+  "candidates_sha256": "b5a23f4a998dc350fa60dd6216c5ed99390454fdf67f9494879f546a6aa9d8d6",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-romania",
+   "2026-12-22-south-africa",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 3,
+  "ready": 0,
+  "review": 0,
+  "blocked": 3,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ie-galway-coop",
+   "line": 2,
+   "name": "Galway Climbing Co-Op",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-c7d9ca6c52"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "members-only venue: not open to the general public, never listed"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "ie-mardyke",
+   "line": 3,
+   "name": "Mardyke Arena Climbing Wall",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-e7e6368d96"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "ie-the-wall",
+   "line": 1,
+   "name": "The Wall Climbing Gym",
+   "class": "blocked",
+   "suggested": "reject closed",
+   "importer": {
+    "class": "new",
+    "id": "g-5a77e327b8"
+   },
+   "blockers": [
+    {
+     "code": "closed",
+     "detail": "status_claim is closed"
+    },
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "959f5bd2928defdada227b074ebff6957cec3e0150265ab7339676a88381130b"
+}

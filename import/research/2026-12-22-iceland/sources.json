@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "KV": {
+   "kind": "official-site",
+   "title": "Westfjords Climbing Club: indoor climbing",
+   "url": "https://klifra.is/forsida/inniklifur/",
+   "language": "is",
+   "accessed": "2026-12-22"
+  },
+  "KVE": {
+   "kind": "official-site",
+   "title": "Westfjords Climbing Club: opening hours (English)",
+   "url": "https://klifra.is/in-english/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "KH": {
+   "kind": "official-site",
+   "title": "Klifurhúsið: English page",
+   "url": "https://klifurhusid.is/forsida/klifurfelag-reykjavikur-english/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "CC": {
+   "kind": "directory",
+   "title": "Cliff Culture gym list: Iceland",
+   "url": "https://cliffculture.com/climbing-gyms/iceland/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  }
+ }
+}

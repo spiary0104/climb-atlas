@@ -1,0 +1,817 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-norway",
+ "inputs": {
+  "section_sha256": "d562d48ae416a67219d4d91d99758256be04b344ccda199925e0a68eff1cb4c8",
+  "sources_sha256": "d00cfe6714c521a0f4ee40cf8280c0f4643657e6c2c07b7426228d06292d50ee",
+  "candidates_sha256": "a7282ec25c11b34c2b79d9eb3eb5fb5946152ba2512a6490e73b316f3263b373",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-denmark"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 46,
+  "ready": 25,
+  "review": 14,
+  "blocked": 7,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "no-68-nord-buldrehall",
+   "line": 41,
+   "name": "68° Nord Buldrehall",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-84ff608582"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "no-bouldering-evidence",
+     "detail": "bouldering is \"yes\" but no primary source (or 2+ recent visitor notes by different authors) confirms it"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-arendal-buldresenter",
+   "line": 18,
+   "name": "Arendal Buldresenter",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-9fc4784fa8"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-brak-buldring",
+   "line": 7,
+   "name": "Brak Buldring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ca973c1677"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-bryggeriet",
+   "line": 24,
+   "name": "Bergen Klatreklubb - Bryggeriet",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-719c88e13e"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate no-vestveggen \"Bergen Klatreklubb - Vestveggen\": related names \"Bergen Klatreklubb - Bryggeriet\" / \"Bergen Klatreklubb - Vestveggen\" 9557 m apart",
+     "ids": [
+      "no-vestveggen"
+     ]
+    }
+   ],
+   "review_ids": [
+    "no-vestveggen"
+   ]
+  },
+  {
+   "cid": "no-buldrehallen-alesund",
+   "line": 28,
+   "name": "Buldrehallen Ålesund",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-7c0a77d8de"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-buldreterminalen",
+   "line": 38,
+   "name": "Buldreterminalen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-92b8d2a7e9"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-flekkefjord",
+   "line": 20,
+   "name": "Flekkefjord Sparebank Arena Klatring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ea7119f3b1"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-forde",
+   "line": 27,
+   "name": "Førde Klatresenter",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-49235a35ae"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-fredrikstad-buldresenter",
+   "line": 16,
+   "name": "Fredrikstad Buldresenter",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-6c5ffa3a05"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-fredrikstad-klatresenter",
+   "line": 17,
+   "name": "Fredrikstad Klatresenter",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-2e660c793a"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-gjovik-fjellhall",
+   "line": 46,
+   "name": "Grad 9 Gjøvik Fjellhall",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-9863612924"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "members-only venue: not open to the general public, never listed"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-gneis",
+   "line": 39,
+   "name": "Gneis Lilleaker",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c7fcd59441"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-grip-leangen",
+   "line": 31,
+   "name": "Grip Klatring - Leangen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-59f07b4ed1"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate no-grip-sluppen \"Grip Klatring - Sluppen\": related names \"Grip Klatring - Leangen\" / \"Grip Klatring - Sluppen\" 5259 m apart",
+     "ids": [
+      "no-grip-sluppen"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate no-grip-sluppen has the same website",
+     "ids": [
+      "no-grip-sluppen"
+     ]
+    }
+   ],
+   "review_ids": [
+    "no-grip-sluppen"
+   ]
+  },
+  {
+   "cid": "no-grip-sluppen",
+   "line": 30,
+   "name": "Grip Klatring - Sluppen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b780d2c1fc"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate no-grip-leangen \"Grip Klatring - Leangen\": related names \"Grip Klatring - Sluppen\" / \"Grip Klatring - Leangen\" 5259 m apart",
+     "ids": [
+      "no-grip-leangen"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate no-grip-leangen has the same website",
+     "ids": [
+      "no-grip-leangen"
+     ]
+    }
+   ],
+   "review_ids": [
+    "no-grip-leangen"
+   ]
+  },
+  {
+   "cid": "no-hamna",
+   "line": 43,
+   "name": "Hamna Aktivitet og Helse - Buldring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d01064d16d"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-holmen",
+   "line": 40,
+   "name": "Holmen Klatresenter",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-715ee6f155"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-hut-letohallen",
+   "line": 11,
+   "name": "Høyt Under Taket - Letohallen",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-02b01caee1"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-hut-moss",
+   "line": 12,
+   "name": "Høyt Under Taket - Moss",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-faff9af64c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-hut-skien",
+   "line": 13,
+   "name": "Høyt Under Taket - Skien",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-0a96b7077a"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-hut-tonsberg",
+   "line": 14,
+   "name": "Høyt Under Taket - Tønsberg",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5c385bb633"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-klatrekontoret",
+   "line": 26,
+   "name": "Klatrekontoret",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-456ad25d11"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-klatreverket-bryn",
+   "line": 2,
+   "name": "Klatreverket - Bryn",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-8dcca0222d"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1369 \"Klatreverket\": related names \"Klatreverket - Bryn\" / \"Klatreverket\" 3792 m apart",
+     "ids": [
+      "seed-1369"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1369"
+   ]
+  },
+  {
+   "cid": "no-klatreverket-drammen-assiden",
+   "line": 6,
+   "name": "Klatreverket Drammen - Åssiden",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d322186ae4"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-klatreverket-drammen-stromso",
+   "line": 5,
+   "name": "Klatreverket Drammen - Strømsø",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-9cec38fb7c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-klatreverket-lokka",
+   "line": 1,
+   "name": "Klatreverket - Løkka",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-90cff50492"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate no-klatreverket-loren \"Klatreverket - Løren\": related names \"Klatreverket - Løkka\" / \"Klatreverket - Løren\" 1938 m apart",
+     "ids": [
+      "no-klatreverket-loren"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1369 \"Klatreverket\": related names \"Klatreverket - Løkka\" / \"Klatreverket\" 1097 m apart",
+     "ids": [
+      "seed-1369"
+     ]
+    }
+   ],
+   "review_ids": [
+    "no-klatreverket-loren",
+    "seed-1369"
+   ]
+  },
+  {
+   "cid": "no-klatreverket-loren",
+   "line": 3,
+   "name": "Klatreverket - Løren",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-5748cb9f9e"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate no-klatreverket-lokka \"Klatreverket - Løkka\": related names \"Klatreverket - Løren\" / \"Klatreverket - Løkka\" 1938 m apart",
+     "ids": [
+      "no-klatreverket-lokka"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1369 \"Klatreverket\": related names \"Klatreverket - Løren\" / \"Klatreverket\" 2781 m apart",
+     "ids": [
+      "seed-1369"
+     ]
+    }
+   ],
+   "review_ids": [
+    "no-klatreverket-lokka",
+    "seed-1369"
+   ]
+  },
+  {
+   "cid": "no-klatreverket-torshov",
+   "line": 4,
+   "name": "Klatreverket - Torshov",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-e0c7167e95"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1369 \"Klatreverket\": related names \"Klatreverket - Torshov\" / \"Klatreverket\" 1661 m apart",
+     "ids": [
+      "seed-1369"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1369"
+   ]
+  },
+  {
+   "cid": "no-kraft-narvik",
+   "line": 35,
+   "name": "Kraft Narvik Klatring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-3ac2ee7f0f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-krux",
+   "line": 32,
+   "name": "Krux Klatring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f36f99de0e"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-levanger",
+   "line": 33,
+   "name": "Levanger Arena Klatring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f3da90e7be"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-mjosa",
+   "line": 15,
+   "name": "Mjøsa Klatresenter",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-73c94af2d5"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-molde",
+   "line": 29,
+   "name": "Molde Klatresenter",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-7a6b83b7d6"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-nes-arena",
+   "line": 10,
+   "name": "Nes Arena Klatring",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-760ba18c93"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-oslofjord-arena",
+   "line": 44,
+   "name": "Oslofjord Arena Klatring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fb3ac0f39f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-playground-forus",
+   "line": 21,
+   "name": "Playground Forus",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-e6334e85bb"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-roykenbadet",
+   "line": 9,
+   "name": "Røykenbadet Klatresenter",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-8c38b24999"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-skk-volda",
+   "line": 45,
+   "name": "SKK Klatrehallen i Volda",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-51e417a727"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-sor-amfi",
+   "line": 19,
+   "name": "Sør Amfi Klatrevegg",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-912cf4f01f"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-sorlandet",
+   "line": 42,
+   "name": "Sørlandet Klatresenter",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-393c6a8f8c"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-sormarka",
+   "line": 22,
+   "name": "Vår Energi Arena Sørmarka - Klatring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-8d8de3d38c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-steinkjer",
+   "line": 34,
+   "name": "Steinkjerhallen Klatring",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ca62dfa83d"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-studio-vertikal",
+   "line": 25,
+   "name": "Studio Vertikal",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a26d8b03c0"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-triaden",
+   "line": 8,
+   "name": "Triaden Klatresenter",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a76bbf0343"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-trollfjordveggen",
+   "line": 36,
+   "name": "Trollfjordveggen",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b7430b414c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-tromso-klatresenter",
+   "line": 37,
+   "name": "Tromsø Klatresenter",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-344af92570"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "no-vestveggen",
+   "line": 23,
+   "name": "Bergen Klatreklubb - Vestveggen",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-e645197482"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate no-bryggeriet \"Bergen Klatreklubb - Bryggeriet\": related names \"Bergen Klatreklubb - Vestveggen\" / \"Bergen Klatreklubb - Bryggeriet\" 9557 m apart",
+     "ids": [
+      "no-bryggeriet"
+     ]
+    }
+   ],
+   "review_ids": [
+    "no-bryggeriet"
+   ]
+  }
+ ],
+ "reconcile_sha256": "2f01862abe30306a444c21690df972b21fbfe9f59c88ea9cf8de79a165a2a708"
+}

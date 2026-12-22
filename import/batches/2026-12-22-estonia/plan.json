@@ -1,0 +1,67 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-estonia",
+ "index": {
+  "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+  "count": 3644,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-argentina",
+  "2026-12-22-bulgaria",
+  "2026-12-22-chile",
+  "2026-12-22-colombia",
+  "2026-12-22-denmark",
+  "2026-12-22-finland",
+  "2026-12-22-hungary",
+  "2026-12-22-mexico",
+  "2026-12-22-norway",
+  "2026-12-22-philippines",
+  "2026-12-22-taiwan"
+ ],
+ "counts": {
+  "records": 3,
+  "new": 3,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "9697cf146ec3c3035f42eb3c34171120245695aaab829c98a693102c73c92499",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-8252c5c5a9",
+   "id_frozen": true,
+   "name": "Ronimisministeerium - Mustika",
+   "country": "EE"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-ae4a586e52",
+   "id_frozen": true,
+   "name": "Ronimisministeerium - T1",
+   "country": "EE"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-080a123d4b",
+   "id_frozen": true,
+   "name": "Ronimaa",
+   "country": "EE"
+  }
+ ]
+}

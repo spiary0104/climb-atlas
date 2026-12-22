@@ -1,0 +1,73 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-sweden",
+ "inputs": {
+  "section_sha256": "2586ee310a64bb3091945712f0dae401f6208b71b157d9544d24fa95e55201c7",
+  "sources_sha256": "8b2120334ff69b75d2d72856aeaa5beb7a5ab0d706236aacfc6aa609ce99ab4e",
+  "candidates_sha256": "01019dcb15b95fa3377c6e6708ceee39d50e44087c00a4b9b7ad66a8a14f4c41",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-austria",
+   "2026-12-22-belgium",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-czechia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-iceland",
+   "2026-12-22-latvia",
+   "2026-12-22-mexico",
+   "2026-12-22-new-zealand",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-poland",
+   "2026-12-22-romania",
+   "2026-12-22-south-africa",
+   "2026-12-22-taiwan",
+   "2026-12-22-vietnam"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-sweden",
+    "candidates_sha256": "dbfbdc3f2ec12537495c350fc1a478ebdd943251ddc114a77308ebc677d4c3ed"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 1,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "se-sundsvall",
+   "line": 1,
+   "name": "Sundsvalls Klätterhall",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f480b08b19"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "c68c78765746fde16f3944e0296685a519ad95e2706f3f5315cb9684fcc84a4c"
+}

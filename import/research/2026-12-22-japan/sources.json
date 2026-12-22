@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "EVE": {
+   "kind": "official-site",
+   "title": "Everfree Climbing Gym",
+   "url": "https://everfree-climbing.com/",
+   "language": "ja",
+   "accessed": "2026-12-22"
+  },
+  "BET": {
+   "kind": "official-site",
+   "title": "BETA Climbing: hours and access",
+   "url": "https://beta-climbing.com/hours",
+   "language": "ja",
+   "accessed": "2026-12-22"
+  },
+  "MON": {
+   "kind": "official-site",
+   "title": "Monolithe Bouldering Gym, Sakado",
+   "url": "https://www.boulderinggym.jp/sakado",
+   "language": "ja",
+   "accessed": "2026-12-22"
+  },
+  "GSI": {
+   "kind": "map-data",
+   "title": "GSI AddressSearch",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "language": "ja",
+   "accessed": "2026-12-22"
+  },
+  "CC": {
+   "kind": "directory",
+   "title": "Cliff Culture gym list: Japan",
+   "url": "https://cliffculture.com/climbing-gyms/japan/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "MAN": {
+   "kind": "official-site",
+   "title": "Mantiqueira Escalada, Taubaté",
+   "url": "https://mantiqueiraescalada.com/",
+   "language": "pt",
+   "accessed": "2026-12-22"
+  },
+  "APU": {
+   "kind": "official-site",
+   "title": "Apus, Maringá: prices",
+   "url": "https://apusescalada.com.br/valores",
+   "language": "pt",
+   "accessed": "2026-12-22"
+  },
+  "BER": {
+   "kind": "official-site",
+   "title": "Berg Boulder: link page",
+   "url": "https://bio.site/bergboulder",
+   "language": "pt",
+   "accessed": "2026-12-22"
+  },
+  "CC": {
+   "kind": "directory",
+   "title": "Cliff Culture gym list: Brazil",
+   "url": "https://cliffculture.com/climbing-gyms/brazil/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  }
+ }
+}

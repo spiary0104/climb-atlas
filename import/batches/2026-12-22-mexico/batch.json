@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-22-mexico",
+  "description": "Regional research \"Mexico: coverage gap\": 18 new gym(s) accepted of 25 candidate(s)",
+  "created": "2026-12-22",
+  "source": {
+    "kind": "regional-research",
+    "section": "import/research/2026-12-22-mexico",
+    "section_sha256": "59882a0b8006a7d36bbc9a57e1bfd8d5014a6c3a974601c822879f331d21e142",
+    "sources_sha256": "794511ce68dd38c25be2a35746f86cf12ebbf98d3402704a6574a0f1eac42c78",
+    "candidates_sha256": "87c2b0727e3aaffbedf4ce33de4a650e9bd6eeceb96622931dd1b65f0aac3891",
+    "reconcile_sha256": "2035d7d18c66927c7a8e7d4951153dfb68cdf63685425a98c324b198eedab7a8",
+    "review_sha256": "e48a0e36ebe51f872a21396d316e2f22af7216a2aac67a9b0bf0ca78220fb0f0",
+    "candidates": 25,
+    "staged": 18,
+    "decisions": {
+      "accept": 18,
+      "defer": 7
+    }
+  },
+  "index_at_staging": {
+    "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+    "count": 3644
+  }
+}

@@ -1,0 +1,574 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-philippines",
+ "inputs": {
+  "section_sha256": "ae5c8b0079776cd05f5a04b6cd67d1f74499a6fe8ae72a8aa2ad33960afff426",
+  "sources_sha256": "b55319912fff03123fc3e826918083da74abc57841c92392d9dfb9d912075c6b",
+  "candidates_sha256": "f0cb1e0a93d2621bc3a2a41e97f3e0cab1bfc4b9827b242d8847ed52d7657af6",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-denmark",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 15,
+  "ready": 6,
+  "review": 1,
+  "blocked": 8,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ph-ape",
+   "line": 12,
+   "name": "Ape Bouldering Gym",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-cbc9dce4a1"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate ph-barnyard has the same website",
+     "ids": [
+      "ph-barnyard"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-climb-anytime has the same website",
+     "ids": [
+      "ph-climb-anytime"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-guru has the same website",
+     "ids": [
+      "ph-guru"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-hangar8 has the same website",
+     "ids": [
+      "ph-hangar8"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "ph-barnyard",
+    "ph-climb-anytime",
+    "ph-guru",
+    "ph-hangar8"
+   ]
+  },
+  {
+   "cid": "ph-barnyard",
+   "line": 14,
+   "name": "Barnyard Boulders",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-7f44608ab3"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    },
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate ph-ape has the same website",
+     "ids": [
+      "ph-ape"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-climb-anytime has the same website",
+     "ids": [
+      "ph-climb-anytime"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-guru has the same website",
+     "ids": [
+      "ph-guru"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-hangar8 has the same website",
+     "ids": [
+      "ph-hangar8"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "ph-ape",
+    "ph-climb-anytime",
+    "ph-guru",
+    "ph-hangar8"
+   ]
+  },
+  {
+   "cid": "ph-boulder-world",
+   "line": 6,
+   "name": "Boulder World Philippines - Mall of Asia",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d77c0785fc"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ph-boulder24",
+   "line": 5,
+   "name": "Boulder24",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d8620dc1c7"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ph-climb-anytime",
+   "line": 13,
+   "name": "Climb Anytime",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-68f235e14d"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate ph-ape has the same website",
+     "ids": [
+      "ph-ape"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-barnyard has the same website",
+     "ids": [
+      "ph-barnyard"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-guru has the same website",
+     "ids": [
+      "ph-guru"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-hangar8 has the same website",
+     "ids": [
+      "ph-hangar8"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "ph-ape",
+    "ph-barnyard",
+    "ph-guru",
+    "ph-hangar8"
+   ]
+  },
+  {
+   "cid": "ph-climb-shack",
+   "line": 4,
+   "name": "Climb Shack",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-70a2ac2b72"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "ph-guru",
+   "line": 15,
+   "name": "Guru Rock Climbing Gym",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-604943c2e0"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate ph-ape has the same website",
+     "ids": [
+      "ph-ape"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-barnyard has the same website",
+     "ids": [
+      "ph-barnyard"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-climb-anytime has the same website",
+     "ids": [
+      "ph-climb-anytime"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-hangar8 has the same website",
+     "ids": [
+      "ph-hangar8"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "ph-ape",
+    "ph-barnyard",
+    "ph-climb-anytime",
+    "ph-hangar8"
+   ]
+  },
+  {
+   "cid": "ph-hangar8",
+   "line": 11,
+   "name": "Hangar 8",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-6282f370d0"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate ph-ape has the same website",
+     "ids": [
+      "ph-ape"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-barnyard has the same website",
+     "ids": [
+      "ph-barnyard"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-climb-anytime has the same website",
+     "ids": [
+      "ph-climb-anytime"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-guru has the same website",
+     "ids": [
+      "ph-guru"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "ph-ape",
+    "ph-barnyard",
+    "ph-climb-anytime",
+    "ph-guru"
+   ]
+  },
+  {
+   "cid": "ph-powerup-alabang",
+   "line": 8,
+   "name": "Power Up Alabang",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-dfba152bd1"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate ph-powerup-tandang-sora has the same website",
+     "ids": [
+      "ph-powerup-tandang-sora"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-urban-peak has the same website",
+     "ids": [
+      "ph-urban-peak"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "ph-powerup-tandang-sora",
+    "ph-urban-peak"
+   ]
+  },
+  {
+   "cid": "ph-powerup-tandang-sora",
+   "line": 9,
+   "name": "Power Up Tandang Sora",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-2572968097"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate ph-powerup-alabang has the same website",
+     "ids": [
+      "ph-powerup-alabang"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-urban-peak has the same website",
+     "ids": [
+      "ph-urban-peak"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "ph-powerup-alabang",
+    "ph-urban-peak"
+   ]
+  },
+  {
+   "cid": "ph-pump-factory",
+   "line": 2,
+   "name": "The Pump Factory",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a12070addf"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ph-rock-on",
+   "line": 1,
+   "name": "Rock On Boulder Gym",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d6280078c0"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ph-tropeak",
+   "line": 3,
+   "name": "Tropeak Siargao",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-3d51e536ea"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ph-urban-peak",
+   "line": 10,
+   "name": "Urban Peak Climbing Gym",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-4ce9510554"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate ph-powerup-alabang has the same website",
+     "ids": [
+      "ph-powerup-alabang"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ph-powerup-tandang-sora has the same website",
+     "ids": [
+      "ph-powerup-tandang-sora"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "ph-powerup-alabang",
+    "ph-powerup-tandang-sora"
+   ]
+  },
+  {
+   "cid": "ph-vertex",
+   "line": 7,
+   "name": "Vertex Bouldering",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-354793c1f8"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "8570d117229c6cca4b7202a01f4d4dd7c43ae55f00d9a639a2a01276bfa9dc34"
+}

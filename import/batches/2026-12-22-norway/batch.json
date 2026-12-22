@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-22-norway",
+  "description": "Regional research \"Norway: coverage gap\": 36 new gym(s) accepted of 46 candidate(s)",
+  "created": "2026-12-22",
+  "source": {
+    "kind": "regional-research",
+    "section": "import/research/2026-12-22-norway",
+    "section_sha256": "d562d48ae416a67219d4d91d99758256be04b344ccda199925e0a68eff1cb4c8",
+    "sources_sha256": "d00cfe6714c521a0f4ee40cf8280c0f4643657e6c2c07b7426228d06292d50ee",
+    "candidates_sha256": "a7282ec25c11b34c2b79d9eb3eb5fb5946152ba2512a6490e73b316f3263b373",
+    "reconcile_sha256": "9293cd19aa960bb5803ba889f56d6f2e702586382cbe2a381df897706eb4107f",
+    "review_sha256": "1c1de41b3e33efd47d1fe7e0077e7d5185270311a2f855bd006f52847a7b1cf9",
+    "candidates": 46,
+    "staged": 36,
+    "decisions": {
+      "accept": 36,
+      "defer": 8,
+      "reject": 1,
+      "same-as": 1
+    }
+  },
+  "index_at_staging": {
+    "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+    "count": 3644
+  }
+}

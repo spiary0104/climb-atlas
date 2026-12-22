@@ -1,0 +1,61 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-latvia",
+ "inputs": {
+  "section_sha256": "fa0a9426dd313d80174c1ba9b566cca077ba56030eb829921a8da31043200a5a",
+  "sources_sha256": "a2520bdfb86e944b4c1959a840c6fd1efd7db6bc130247479b20d5e45b754cdd",
+  "candidates_sha256": "2a897c3fe95fc46f6fe36e2c6684a24b30002551a28f6460cfe8c505f0dbf739",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-romania",
+   "2026-12-22-south-africa",
+   "2026-12-22-taiwan",
+   "2026-12-22-vietnam"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 1,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "lv-vagonu-wall",
+   "line": 1,
+   "name": "Vagonu Wall",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-754526231b"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "f96235dbf1f8fbc6c2317fb90df743d3687efe1e99a531a837983ee9bb28415c"
+}

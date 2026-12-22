@@ -1,0 +1,143 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-bulgaria",
+ "inputs": {
+  "section_sha256": "bad55437443dd6bc6d87d3236b6c16a9eb418478fe9281be8c53a478a3c8b613",
+  "sources_sha256": "f99e41ec2ea7adeff2c983ec5b23839b9861518fc6121a2f16403e8129faaef3",
+  "candidates_sha256": "ff0ead65cd0e255e1d35c8cfa481361d3fe5da6c961ec8bf5dd0b8364a6e5051",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 5,
+  "ready": 2,
+  "review": 0,
+  "blocked": 3,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "bg-athletic",
+   "line": 5,
+   "name": "Athletic Climbing Fit",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-bf9535d016"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "bg-chudnite-skali",
+   "line": 2,
+   "name": "Chudnite Skali Climbing Hall",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b353d53ee6"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "bg-europe-lyulin",
+   "line": 4,
+   "name": "Climbing Center Europe - Lyulin",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-eb83827d2c"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1498 \"Climbing center Europe\": related names \"Climbing Center Europe - Lyulin\" / \"Climbing center Europe\" 12544 m apart",
+     "ids": [
+      "seed-1498"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "seed-1498"
+   ]
+  },
+  {
+   "cid": "bg-momentum-plovdiv",
+   "line": 1,
+   "name": "Momentum Climbing Plovdiv",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-2eef5cae00"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "bg-stiska",
+   "line": 3,
+   "name": "Stiska li ti",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-a16e00cd27"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "92366f47f1fe09e6596e7e62c1808d6bc275bd03634c3cddee3f4317e6266723"
+}
