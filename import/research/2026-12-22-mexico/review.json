@@ -1,0 +1,104 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-mexico",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "mx-adamanta-satelite": {
+   "decision": "accept",
+   "reason": "Own branch page: boulder and rope, day pass 320 MXN, daily hours, December 2026 event; OSM node."
+  },
+  "mx-adamanta-puebla": {
+   "decision": "accept",
+   "reason": "Own branch page: boulder, day pass 290 MXN, daily hours, December 2026 event; OSM node."
+  },
+  "mx-adamanta-del-valle": {
+   "decision": "accept",
+   "reason": "Own branch page: boulder, day pass and daily hours; OSM node."
+  },
+  "mx-adamanta-gonzalitos": {
+   "decision": "defer",
+   "reason": "Chain page exists for a Monterrey Gonzalitos branch, but no street address or pin was found."
+  },
+  "mx-moonrock": {
+   "decision": "accept",
+   "reason": "Own site: bouldering gym with day pass, daily hours, address and coordinates."
+  },
+  "mx-arena-boulder": {
+   "decision": "accept",
+   "reason": "Own site: about 70 problems with 2026 reset dates, day pass 140 MXN, daily hours, address and coordinates."
+  },
+  "mx-ameyalli-chapalita": {
+   "decision": "accept",
+   "reason": "Own site: boulder and rope walls, visit 200 MXN without booking; pin from the map link on that page. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "mx-ameyalli-chapultepec"
+   ]
+  },
+  "mx-ameyalli-chapultepec": {
+   "decision": "accept",
+   "reason": "Own site: second centre, bouldering only (rope is stated for Chapalita only); pin from the map link on that page. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "mx-ameyalli-chapalita"
+   ]
+  },
+  "mx-summit-duo24": {
+   "decision": "accept",
+   "reason": "Own site: bouldering community with two gyms, address and daily hours; pin from the Exa place record for the same address. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "mx-summit-la-perla"
+   ]
+  },
+  "mx-summit-la-perla": {
+   "decision": "accept",
+   "reason": "Own site: second bouldering gym, in the La Perla mall, address and daily hours; pin from its directions link. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "mx-summit-duo24"
+   ]
+  },
+  "mx-rocksolid-merida": {
+   "decision": "accept",
+   "reason": "Own site: more than 570 m2 of boulder, address and daily hours; OSM way."
+  },
+  "mx-bloc-e": {
+   "decision": "accept",
+   "reason": "Own site: boulder centre, day pass 150 MXN, hours and address in Pachuca (the gap report had placed it in Mexico City)."
+  },
+  "mx-cima-morelia": {
+   "decision": "accept",
+   "reason": "Own site: more than 330 m2 of boulder and 80 problems, daily hours; pin from the map link on the site."
+  },
+  "mx-altius-tijuana": {
+   "decision": "accept",
+   "reason": "Own site: boulder and roped climbing, day pass 250 MXN without booking, hours, address and coordinates."
+  },
+  "mx-boulder-grid": {
+   "decision": "accept",
+   "reason": "Own site: climbing wall day pass without booking, Monday to Saturday hours, address; pin from the Exa place record."
+  },
+  "mx-cubo-pxm": {
+   "decision": "defer",
+   "reason": "Own Instagram profile exists and names bouldering, but nothing dated was readable, so it is not confirmed open."
+  },
+  "mx-ika": {
+   "decision": "defer",
+   "reason": "Own site sells climbing plans; bouldering and visitor entry are not stated."
+  },
+  "mx-casa-boulder": {
+   "decision": "defer",
+   "reason": "Only directories found; no working site or readable official page."
+  },
+  "mx-levita": {
+   "decision": "defer",
+   "reason": "Only directories and OSM found; no official page yet."
+  },
+  "mx-kaya": {
+   "decision": "defer",
+   "reason": "The Instagram handle on OSM now belongs to someone else; only directories remain."
+  },
+  "mx-santuario": {
+   "decision": "defer",
+   "reason": "Its domain shows only a locked, unopened shop; no official confirmation that the gym is open."
+  }
+ }
+}
