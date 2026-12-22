@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-romania",
+ "inputs": {
+  "section_sha256": "8066c81eedcf2217b18dfde3bbf193a9fe4ad4102e070592ae11f6734fbfe238",
+  "sources_sha256": "c6d849d95e65d138f1e76e76177e674c308f418fe452358e80214c9222bf7e53",
+  "candidates_sha256": "fcdc55a5c73f2ba566d46d3c047d4ba02ee65bbf58e8cdb72df5f2665d7131e8",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 6,
+  "ready": 0,
+  "review": 4,
+  "blocked": 1,
+  "existing": 1,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ro-arka",
+   "line": 5,
+   "name": "Arka Park Indoor Climbing",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-c035b15c81"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "ro-blokx-baneasa",
+   "line": 3,
+   "name": "Blokx Băneasa",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-299aa2d60e"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1461 \"BLOKX Climbing Gym\": related names \"Blokx Băneasa\" / \"BLOKX Climbing Gym\" 2402 m apart",
+     "ids": [
+      "seed-1461"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1461"
+   ]
+  },
+  {
+   "cid": "ro-climb-again-arad",
+   "line": 1,
+   "name": "Climb Again Arad",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-153a8b5dcd"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "ro-climb-again-iasi",
+   "line": 2,
+   "name": "Climb Again Iași - Chișinăului",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-4674316e82"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "ro-hangout",
+   "line": 6,
+   "name": "HangOut Climbing Gym",
+   "class": "existing",
+   "suggested": "same-as seed-1471",
+   "importer": {
+    "class": "existing",
+    "id": "seed-1471",
+    "match": {
+     "id": "seed-1471",
+     "name": "HangOut Climbing Gym",
+     "reason": "same-name",
+     "dist_m": 197
+    }
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "importer-warning",
+     "detail": "content-differs: matches existing seed-1471 but content differs (lat, lng, address, types); NOT applied. Use an explicit update record if this change is intended."
+    },
+    {
+     "code": "name-match",
+     "detail": "seed-1471 \"HangOut Climbing Gym\": same-name (\"HangOut Climbing Gym\" / \"HangOut Climbing Gym\", 197 m)",
+     "ids": [
+      "seed-1471"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1471"
+   ]
+  },
+  {
+   "cid": "ro-one-move-nord",
+   "line": 4,
+   "name": "One Move Nord",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-e1108aefd8"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1472 \"One Move climbing Gym\": related names \"One Move Nord\" / \"One Move climbing Gym\" 5412 m apart",
+     "ids": [
+      "seed-1472"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "seed-1472"
+   ]
+  }
+ ],
+ "reconcile_sha256": "251b6de855aeb9269708cbbd5fec526a4709028a1caebf34f52a1e08f86dc1a3"
+}

@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-romania",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "ro-climb-again-arad": {
+   "decision": "accept",
+   "reason": "Own page: climbing and bouldering hall, entry from 50 lei, holiday closure and reopening on 4 January 2027, coordinates."
+  },
+  "ro-climb-again-iasi": {
+   "decision": "accept",
+   "reason": "Own page: 500 m2 climbing and bouldering, entry from 60 lei, address and coordinates. It is the main hall now that the Bucium hall is closed for good."
+  },
+  "ro-blokx-baneasa": {
+   "decision": "accept",
+   "reason": "Own page: bouldering gym, open since spring 2026, hours and address; pin is the OSM house number. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "seed-1461"
+   ]
+  },
+  "ro-one-move-nord": {
+   "decision": "accept",
+   "reason": "Own page: open since February 2025, 350 m2 of bouldering plus rope walls, single entry, address and coordinates. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "seed-1472"
+   ]
+  },
+  "ro-arka": {
+   "decision": "defer",
+   "reason": "Own site names indoor climbing in Sibiu, but bouldering is not stated."
+  },
+  "ro-hangout": {
+   "decision": "same-as",
+   "same_as": "seed-1471",
+   "followup": "location-update",
+   "reason": "Existing row: own site gives Strada Livezeni 69; the row still has Strada Sfântul Ioan, about 200 m away."
+  }
+ }
+}
