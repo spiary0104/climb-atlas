@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-estonia",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "ee-rm-t1": {
+   "decision": "accept",
+   "reason": "Own page: bouldering hall with walls up to 4.5 m over mats, open day and night; OSM node. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "ee-rm-mustika",
+    "ee-rm-suur-paala",
+    "seed-1685"
+   ]
+  },
+  "ee-rm-mustika": {
+   "decision": "accept",
+   "reason": "Own page: bouldering hall in the Mustika centre, entry day and night; pin is the OSM house number. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "ee-rm-suur-paala",
+    "ee-rm-t1",
+    "seed-1685"
+   ]
+  },
+  "ee-ronimaa": {
+   "decision": "accept",
+   "reason": "Own page: boulder wall, over 150 m2, day ticket valid 6:00-22:00, address; OSM node."
+  },
+  "ee-rm-suur-paala": {
+   "decision": "reject",
+   "reason_code": "no-bouldering",
+   "reason": "Own page: rope hall with 11 m walls; no bouldering there."
+  },
+  "ee-net": {
+   "decision": "same-as",
+   "same_as": "seed-1688",
+   "followup": "location-update",
+   "reason": "Existing row: the hall now gives Ihaste tee 9; the row still has Ujula 4, about 2.8 km away. Its site describes a 15 m climbing wall."
+  }
+ }
+}
