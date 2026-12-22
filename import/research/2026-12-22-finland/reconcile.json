@@ -1,0 +1,336 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-finland",
+ "inputs": {
+  "section_sha256": "b9495f42d7c6a15178be5ad509ec4ae3fe66e6b3ad6fcd40755eef75567983bb",
+  "sources_sha256": "a434c63adfe1e5cc71a93944f5c70bead3a5d0c4b9e4bf42ffd466bd51c51183",
+  "candidates_sha256": "9ad71a5f8a47dae50d763d36c3f33ebc4c234bd49185d61abb3ed36c193edfbc",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-denmark",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 20,
+  "ready": 16,
+  "review": 1,
+  "blocked": 3,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "fi-bk-espoo",
+   "line": 1,
+   "name": "Boulderkeskus Espoo",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "probable-duplicate",
+    "id": "g-19d9589efb"
+   },
+   "flags": [
+    {
+     "code": "importer-probable-duplicate",
+     "detail": "g-8ed7d57587 same-address-different-name 0 m",
+     "ids": [
+      "fi-bk-flash"
+     ]
+    },
+    {
+     "code": "name-match",
+     "detail": "candidate fi-bk-flash \"Boulderkeskus Flash\": same-address-different-name (\"Boulderkeskus Espoo\" / \"Boulderkeskus Flash\", 0 m)",
+     "ids": [
+      "fi-bk-flash"
+     ]
+    }
+   ],
+   "review_ids": [
+    "fi-bk-flash"
+   ]
+  },
+  {
+   "cid": "fi-bk-flash",
+   "line": 19,
+   "name": "Boulderkeskus Flash",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "probable-duplicate",
+    "id": "g-8ed7d57587"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "kids-only venue: not open to the general public, never listed"
+    }
+   ],
+   "flags": [
+    {
+     "code": "importer-probable-duplicate",
+     "detail": "g-19d9589efb same-address-different-name 0 m",
+     "ids": [
+      "fi-bk-espoo"
+     ]
+    },
+    {
+     "code": "name-match",
+     "detail": "candidate fi-bk-espoo \"Boulderkeskus Espoo\": same-address-different-name (\"Boulderkeskus Flash\" / \"Boulderkeskus Espoo\", 0 m)",
+     "ids": [
+      "fi-bk-espoo"
+     ]
+    }
+   ],
+   "review_ids": [
+    "fi-bk-espoo"
+   ]
+  },
+  {
+   "cid": "fi-bk-turku",
+   "line": 2,
+   "name": "Boulderkeskus Turku",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-0419809ce4"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-boulder-lakeus",
+   "line": 14,
+   "name": "Boulder Lakeus",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-1ab13ac945"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-boulder-porvoo",
+   "line": 13,
+   "name": "Boulder Porvoo",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-89d3e2330e"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-bouldersaimaa",
+   "line": 11,
+   "name": "BoulderSaimaa",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-e9223f399f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-bouldertehdas",
+   "line": 3,
+   "name": "Bouldertehdas",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c3e5ad756c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-boulderverstas",
+   "line": 20,
+   "name": "Boulderverstas",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-9f92b139f6"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "members-only venue: not open to the general public, never listed"
+    },
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fi-hutunki",
+   "line": 18,
+   "name": "Hutunki",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-35d6a09cc4"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-jyvaskyla",
+   "line": 9,
+   "name": "Jyväskylän Kiipeilykeskus",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-24587c1e14"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-k2",
+   "line": 4,
+   "name": "Kiipeilykeskus K2",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-eafc8f6909"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-kauppi",
+   "line": 16,
+   "name": "Kauppi Sports Center",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b57e27b6f7"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-kiipeilypalatsi",
+   "line": 5,
+   "name": "Kiipeilypalatsi",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-5194b38161"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fi-ote",
+   "line": 8,
+   "name": "Ote Kiipeilykeskus",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5d860992a3"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-rocklands",
+   "line": 15,
+   "name": "Rocklands - Riihimäen Kiipeilykeskus",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-1bffb9c117"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-saimaa-stadiumi",
+   "line": 12,
+   "name": "Saimaa Stadiumi (climbing)",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-e4183151e6"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-slouppi",
+   "line": 6,
+   "name": "Kiipeilykeskus Slouppi",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-deb0e08e9d"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-vanaja",
+   "line": 7,
+   "name": "Vanaja Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-efb962eb09"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-voema",
+   "line": 10,
+   "name": "Voema",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-7858a26e45"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fi-wasaup",
+   "line": 17,
+   "name": "Wasa Up",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ebe0bf5883"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "ff438636fca09cf794a91c5024905941695e141ee97c10a4529943c19da3fa49"
+}

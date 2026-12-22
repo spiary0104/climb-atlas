@@ -1,0 +1,37 @@
+# Import dry-run: 2026-12-22-finland
+
+**Result: READY for review/import** — this report is a dry-run; nothing was written anywhere except this batch directory.
+
+| What would happen | Records |
+|---|---:|
+| Insert as NEW gyms | 17 |
+| Update existing gyms (explicit update records) | 0 |
+| Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
+| Probable duplicates — need a human decision | 0 |
+| Invalid — rejected | 0 |
+| Rejected by a human decision | 0 |
+| **Total records in batch** | 17 |
+
+Index: 3644 known gyms (sha256 70d04dc6ff0f…). Plan: 121afaf5d3c8… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-22-denmark, 2026-12-22-hungary, 2026-12-22-mexico, 2026-12-22-norway, 2026-12-22-taiwan.
+
+## New gyms (17)
+
+By country: FI 17
+
+- line 1 `g-19d9589efb` "Boulderkeskus Espoo" (FI)
+- line 2 `g-0419809ce4` "Boulderkeskus Turku" (FI)
+- line 3 `g-1ab13ac945` "Boulder Lakeus" (FI)
+- line 4 `g-89d3e2330e` "Boulder Porvoo" (FI)
+- line 5 `g-e9223f399f` "BoulderSaimaa" (FI)
+- line 6 `g-c3e5ad756c` "Bouldertehdas" (FI)
+- line 7 `g-35d6a09cc4` "Hutunki" (FI)
+- line 8 `g-24587c1e14` "Jyväskylän Kiipeilykeskus" (FI)
+- line 9 `g-eafc8f6909` "Kiipeilykeskus K2" (FI)
+- line 10 `g-b57e27b6f7` "Kauppi Sports Center" (FI)
+- line 11 `g-5d860992a3` "Ote Kiipeilykeskus" (FI)
+- line 12 `g-1bffb9c117` "Rocklands - Riihimäen Kiipeilykeskus" (FI)
+- line 13 `g-e4183151e6` "Saimaa Stadiumi (climbing)" (FI)
+- line 14 `g-deb0e08e9d` "Kiipeilykeskus Slouppi" (FI)
+- line 15 `g-efb962eb09` "Vanaja Boulder" (FI)
+- … and 2 more (see plan.json)
+
