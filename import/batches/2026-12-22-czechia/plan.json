@@ -1,0 +1,99 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-czechia",
+ "index": {
+  "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+  "count": 3644,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-argentina",
+  "2026-12-22-belgium",
+  "2026-12-22-bulgaria",
+  "2026-12-22-chile",
+  "2026-12-22-colombia",
+  "2026-12-22-denmark",
+  "2026-12-22-estonia",
+  "2026-12-22-finland",
+  "2026-12-22-hungary",
+  "2026-12-22-iceland",
+  "2026-12-22-latvia",
+  "2026-12-22-mexico",
+  "2026-12-22-norway",
+  "2026-12-22-philippines",
+  "2026-12-22-poland",
+  "2026-12-22-romania",
+  "2026-12-22-south-africa",
+  "2026-12-22-taiwan",
+  "2026-12-22-vietnam"
+ ],
+ "counts": {
+  "records": 6,
+  "new": 6,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "aa7a2af1db51d57f580d215e199d62fa4dde200fecb02d7d3ed6f4216225cae9",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-2ff08493e4",
+   "id_frozen": true,
+   "name": "Boulder Point",
+   "country": "CZ"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-d64054f3dc",
+   "id_frozen": true,
+   "name": "HUDY Boulder Liberec",
+   "country": "CZ"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-5203c248c3",
+   "id_frozen": true,
+   "name": "Lezecká stěna Kladno",
+   "country": "CZ"
+  },
+  {
+   "line": 4,
+   "class": "new",
+   "id": "g-53bb4509d9",
+   "id_frozen": true,
+   "name": "Lezecká stěna Praha Ruzyně",
+   "country": "CZ"
+  },
+  {
+   "line": 5,
+   "class": "new",
+   "id": "g-ff8a2aa0e1",
+   "id_frozen": true,
+   "name": "Sokolovna Pardubice",
+   "country": "CZ"
+  },
+  {
+   "line": 6,
+   "class": "new",
+   "id": "g-94d17b9bcc",
+   "id_frozen": true,
+   "name": "Vertikon",
+   "country": "CZ"
+  }
+ ]
+}

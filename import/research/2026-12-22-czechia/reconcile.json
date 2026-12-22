@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-czechia",
+ "inputs": {
+  "section_sha256": "b4035de8dc1d39739bdd0f480b584e19890a0b68cc03ac65484cc2217fc524c7",
+  "sources_sha256": "79b013969bc57d7f73ababa81e5ba674fdd5a56d0bd17c9c7e9f34d783690808",
+  "candidates_sha256": "9e70ee32a8806496efd5caf2d06bd9b898ccd53449ce8a85396b68a7f6ea41e6",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-belgium",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-iceland",
+   "2026-12-22-latvia",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-poland",
+   "2026-12-22-romania",
+   "2026-12-22-south-africa",
+   "2026-12-22-taiwan",
+   "2026-12-22-vietnam"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-czechia",
+    "candidates_sha256": "9bfec783adb9ac357a6204c800f1ff85ef58403c903faa82ce575eb7fb9c81f0"
+   },
+   {
+    "id": "2026-10-03-czechia-pins",
+    "candidates_sha256": "89114bea79fadd19d23294fa6001f79922084787e00e0cd738438493d9ad836f"
+   },
+   {
+    "id": "2026-10-06-czechia-gap",
+    "candidates_sha256": "b94f7bf15bad612280c93aebecf568f9abea1a8004ae8a4988684214153531e4"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 10,
+  "ready": 4,
+  "review": 3,
+  "blocked": 3,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "cz-boulder-point",
+   "line": 2,
+   "name": "Boulder Point",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-2ff08493e4"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cz-hlubina",
+   "line": 9,
+   "name": "Tendon Hlubina",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-9018a1a2b0"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "cz-hudy-liberec",
+   "line": 3,
+   "name": "HUDY Boulder Liberec",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-d64054f3dc"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-czechia-gap#cz-sutr-liberec \"Šutr\": name-match co-located (\"HUDY Boulder Liberec\" / \"Šutr\", 11 m)",
+     "ids": [
+      "2026-10-06-czechia-gap#cz-sutr-liberec"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-czechia-gap#cz-sutr-liberec"
+   ]
+  },
+  {
+   "cid": "cz-jungle-holesovice",
+   "line": 7,
+   "name": "Jungle Holešovice",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "probable-duplicate",
+    "id": "g-34f8e48560"
+   },
+   "flags": [
+    {
+     "code": "importer-probable-duplicate",
+     "detail": "seed-1451 co-located 6 m",
+     "ids": [
+      "seed-1451"
+     ]
+    },
+    {
+     "code": "name-match",
+     "detail": "seed-1451 \"Boulder Bar\": co-located (\"Jungle Holešovice\" / \"Boulder Bar\", 6 m)",
+     "ids": [
+      "seed-1451"
+     ]
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-czechia-gap#cz-jungle-holesovice \"Jungle Holešovice\": name-match same-name (\"Jungle Holešovice\" / \"Jungle Holešovice\", 0 m)",
+     "ids": [
+      "2026-10-06-czechia-gap#cz-jungle-holesovice"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-czechia-gap#cz-jungle-holesovice",
+    "seed-1451"
+   ]
+  },
+  {
+   "cid": "cz-jungle-vystaviste",
+   "line": 8,
+   "name": "Jungle Výstaviště",
+   "class": "blocked",
+   "suggested": "reject temporary",
+   "importer": {
+    "class": "new",
+    "id": "g-5dfc13da09"
+   },
+   "blockers": [
+    {
+     "code": "temporary",
+     "detail": "status_claim is temporary"
+    },
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "cz-kladno",
+   "line": 1,
+   "name": "Lezecká stěna Kladno",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5203c248c3"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cz-klajda",
+   "line": 10,
+   "name": "Klajda",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-ca6a8d6e1f"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "cz-ruzyne",
+   "line": 5,
+   "name": "Lezecká stěna Praha Ruzyně",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-53bb4509d9"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-01-czechia#cz-008 \"Lezecké centrum Ruzyně\": alias-match same-name (\"Lezecká stěna Praha Ruzyně\" / \"Lezecká stěna Praha Ruzyně\", 96 m)",
+     "ids": [
+      "2026-10-01-czechia#cz-008"
+     ]
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-czechia-gap#cz-stena-ruzyne \"Lezecká stěna Praha Ruzyně\": name-match same-name (\"Lezecká stěna Praha Ruzyně\" / \"Lezecká stěna Praha Ruzyně\", 6 m)",
+     "ids": [
+      "2026-10-06-czechia-gap#cz-stena-ruzyne"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-01-czechia#cz-008",
+    "2026-10-06-czechia-gap#cz-stena-ruzyne"
+   ]
+  },
+  {
+   "cid": "cz-sokolovna",
+   "line": 4,
+   "name": "Sokolovna Pardubice",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ff8a2aa0e1"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cz-vertikon",
+   "line": 6,
+   "name": "Vertikon",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-94d17b9bcc"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "a3749e6e261d7b5e42cf611f5ea8c0df7a9d82942c23af58fb2a47c4d33165fc"
+}
