@@ -4,19 +4,19 @@
 
 | What would happen | Records |
 |---|---:|
-| Insert as NEW gyms | 17 |
+| Insert as NEW gyms | 18 |
 | Update existing gyms (explicit update records) | 0 |
 | Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
 | Probable duplicates — need a human decision | 0 |
 | Invalid — rejected | 0 |
 | Rejected by a human decision | 0 |
-| **Total records in batch** | 17 |
+| **Total records in batch** | 18 |
 
-Index: 3644 known gyms (sha256 70d04dc6ff0f…). Plan: 121afaf5d3c8… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-22-denmark, 2026-12-22-hungary, 2026-12-22-mexico, 2026-12-22-norway, 2026-12-22-taiwan.
+Index: 3644 known gyms (sha256 70d04dc6ff0f…). Plan: a40a69cda628… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-22-argentina, 2026-12-22-chile, 2026-12-22-colombia, 2026-12-22-denmark, 2026-12-22-hungary, 2026-12-22-mexico, 2026-12-22-norway, 2026-12-22-philippines, 2026-12-22-taiwan.
 
-## New gyms (17)
+## New gyms (18)
 
-By country: FI 17
+By country: FI 18
 
 - line 1 `g-19d9589efb` "Boulderkeskus Espoo" (FI)
 - line 2 `g-0419809ce4` "Boulderkeskus Turku" (FI)
@@ -28,10 +28,10 @@ By country: FI 17
 - line 8 `g-24587c1e14` "Jyväskylän Kiipeilykeskus" (FI)
 - line 9 `g-eafc8f6909` "Kiipeilykeskus K2" (FI)
 - line 10 `g-b57e27b6f7` "Kauppi Sports Center" (FI)
-- line 11 `g-5d860992a3` "Ote Kiipeilykeskus" (FI)
-- line 12 `g-1bffb9c117` "Rocklands - Riihimäen Kiipeilykeskus" (FI)
-- line 13 `g-e4183151e6` "Saimaa Stadiumi (climbing)" (FI)
-- line 14 `g-deb0e08e9d` "Kiipeilykeskus Slouppi" (FI)
-- line 15 `g-efb962eb09` "Vanaja Boulder" (FI)
-- … and 2 more (see plan.json)
+- line 11 `g-f739336b9f` "Project Konepaja" (FI)
+- line 12 `g-5d860992a3` "Ote Kiipeilykeskus" (FI)
+- line 13 `g-1bffb9c117` "Rocklands - Riihimäen Kiipeilykeskus" (FI)
+- line 14 `g-e4183151e6` "Saimaa Stadiumi (climbing)" (FI)
+- line 15 `g-deb0e08e9d` "Kiipeilykeskus Slouppi" (FI)
+- … and 3 more (see plan.json)
 

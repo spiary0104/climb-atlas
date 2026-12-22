@@ -3,8 +3,8 @@
  "section_id": "2026-12-22-finland",
  "inputs": {
   "section_sha256": "b9495f42d7c6a15178be5ad509ec4ae3fe66e6b3ad6fcd40755eef75567983bb",
-  "sources_sha256": "a434c63adfe1e5cc71a93944f5c70bead3a5d0c4b9e4bf42ffd466bd51c51183",
-  "candidates_sha256": "9ad71a5f8a47dae50d763d36c3f33ebc4c234bd49185d61abb3ed36c193edfbc",
+  "sources_sha256": "40162d3b5348cf8b82912e3d5f42afa540975cb4fbe3fbafa6099391e59d320d",
+  "candidates_sha256": "70611939a2aa82457f32142adf69fe0ffef6ff4e0f5172943f0e0d0321f1794d",
   "index": {
    "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
    "count": 3644
@@ -12,9 +12,14 @@
   "staged_batches_compared": [
    "2026-10-12-cn-beijing-chengdu",
    "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
    "2026-12-22-denmark",
+   "2026-12-22-hungary",
    "2026-12-22-mexico",
    "2026-12-22-norway",
+   "2026-12-22-philippines",
    "2026-12-22-taiwan"
   ],
   "other_sections_compared": []
@@ -25,8 +30,8 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 20,
-  "ready": 16,
+  "candidates": 21,
+  "ready": 17,
   "review": 1,
   "blocked": 3,
   "existing": 0,
@@ -248,6 +253,18 @@
    "review_ids": []
   },
   {
+   "cid": "fi-konepaja",
+   "line": 21,
+   "name": "Project Konepaja",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f739336b9f"
+   },
+   "review_ids": []
+  },
+  {
    "cid": "fi-ote",
    "line": 8,
    "name": "Ote Kiipeilykeskus",
@@ -332,5 +349,5 @@
    "review_ids": []
   }
  ],
- "reconcile_sha256": "ff438636fca09cf794a91c5024905941695e141ee97c10a4529943c19da3fa49"
+ "reconcile_sha256": "6e402ecd10d09469a5a67e94239677a36294df8cd1a76921b631fbf48e851e34"
 }
