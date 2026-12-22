@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-vietnam",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "vn-sclimb-song-hanh": {
+   "decision": "accept",
+   "reason": "Own site: more than 100 boulder and top rope climbs, day pass 180,000 VND, daily hours and address; pin is OSM house 86E on that street. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "vn-sclimb-da-nang"
+   ]
+  },
+  "vn-sclimb-da-nang": {
+   "decision": "accept",
+   "reason": "Own contact page: second gym with address and hours (closed Mondays); the site offers bouldering and top rope for the gyms and has a Da Nang price list. OSM node. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "vn-sclimb-song-hanh"
+   ]
+  },
+  "vn-boulder-box": {
+   "decision": "accept",
+   "reason": "Own site: bouldering gym reset every week, daily hours and address; pin from its map link."
+  },
+  "vn-skywalk": {
+   "decision": "accept",
+   "reason": "Own site: bouldering on low walls with mats plus top rope and lead, daily hours and address; OSM building."
+  },
+  "vn-danang-climbing-gym": {
+   "decision": "accept",
+   "reason": "Own site: open daily 8:00-22:00, climbing without ropes or harnesses over 30 cm mats, which is bouldering although the site does not use the word; OSM building."
+  },
+  "vn-vertical-district": {
+   "decision": "defer",
+   "reason": "Own Instagram exists and OSM has the gym; bouldering and hours not stated in readable text."
+  }
+ }
+}
