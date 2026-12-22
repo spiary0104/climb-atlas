@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-22-hungary",
+  "description": "Regional research \"Hungary: coverage gap\": 13 new gym(s) accepted of 22 candidate(s)",
+  "created": "2026-12-22",
+  "source": {
+    "kind": "regional-research",
+    "section": "import/research/2026-12-22-hungary",
+    "section_sha256": "81b139d3765b78a16eb65a898ad1ec5850d86056863de1bfcb5403d8ab0bbdc4",
+    "sources_sha256": "acc631154aaab370f85b7e50dfe0f57c8b14f9c66ecd1b7c459388892c42b1e3",
+    "candidates_sha256": "c418fbce4261212924a30acf9d7bdb6bb653dadb0f6d5550e2fb256193611447",
+    "reconcile_sha256": "6bd0e720088799d82c2dada4cbce54af129e3b410193235af73a66615adf46af",
+    "review_sha256": "e9811b515fce982710c48a14a47cf22f9989d196cb338c5111a53b2545a5767e",
+    "candidates": 22,
+    "staged": 13,
+    "decisions": {
+      "accept": 13,
+      "defer": 5,
+      "reject": 2,
+      "same-as": 2
+    }
+  },
+  "index_at_staging": {
+    "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+    "count": 3644
+  }
+}
