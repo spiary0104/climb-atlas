@@ -1,0 +1,95 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-germany",
+ "inputs": {
+  "section_sha256": "3e45a8e36cd313239549ef78fce0b8378bbd0e16df52274a9c9afcea850b9d4f",
+  "sources_sha256": "5940c39a125a527f3478895a9821f398613891ae2c12c2588d7db19fa872a32a",
+  "candidates_sha256": "bf3ed092871796d80f3d08628ef6c058bd2fdfcec13af3a312312c3c5ea64e09",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-austria",
+   "2026-12-22-belgium",
+   "2026-12-22-bulgaria",
+   "2026-12-22-canada",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-czechia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-iceland",
+   "2026-12-22-japan",
+   "2026-12-22-latvia",
+   "2026-12-22-malaysia",
+   "2026-12-22-mexico",
+   "2026-12-22-netherlands",
+   "2026-12-22-new-zealand",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-poland",
+   "2026-12-22-romania",
+   "2026-12-22-south-africa",
+   "2026-12-22-spain",
+   "2026-12-22-sweden",
+   "2026-12-22-taiwan",
+   "2026-12-22-vietnam"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-germany-east-saar-berlin",
+    "candidates_sha256": "3d8ce4141e610ea206427a1828236611ca36c185fbdf09d67ae4878e05b099b6"
+   },
+   {
+    "id": "2026-10-05-germany-owner-checks",
+    "candidates_sha256": "64ec8550f0e70ea5f5165fbaa2d626aa9ab3a022e8af3416a618824d327bc522"
+   },
+   {
+    "id": "2026-10-06-de-south",
+    "candidates_sha256": "00dffa715cef4952b43dce13db790509b311b25d70752fdf02ad79944dfae6f9"
+   },
+   {
+    "id": "2026-10-06-de-west-north",
+    "candidates_sha256": "3dd2b35f5041c3ffcececf7fb4b5db8c4c4df09c57eac3401b9356b58cc023ae"
+   },
+   {
+    "id": "2026-10-06-germany-holds",
+    "candidates_sha256": "dbe14541976f26079126560fb8204597917ffe13fc44f8c3eac59718529ef314"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 1,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "de-berta-block",
+   "line": 1,
+   "name": "Berta Block",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-00481b1b0c"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "0ccde0fe5b129e060291bef3cee0a64b6581dfbf08046e8242bab9e071d0e499"
+}
