@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-south-africa",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "za-cityrock-pretoria": {
+   "decision": "accept",
+   "reason": "Own page: 400 m2 of bouldering and 70 top rope anchors, daily hours; pin from its map link."
+  },
+  "za-bloc11-fourways": {
+   "decision": "accept",
+   "reason": "Own site: bouldering gym with its own Fourways day price and address; pin is the OSM mall building."
+  },
+  "za-friends-allies": {
+   "decision": "same-as",
+   "same_as": "seed-1637",
+   "followup": "location-update",
+   "reason": "Existing row: the gym now gives 304 Tungsten Road; the row still has 10 Naaf Street. Pin here is only the street, and the coordinates in the site code fall about 1.4 km away, so the pin needs a check."
+  }
+ }
+}
