@@ -344,6 +344,12 @@ export default {
   'auth.enterEmail': 'Saisissez d’abord votre e-mail.',
   'auth.checkEmail': 'Consultez votre boîte mail\u00a0: un lien de connexion vous attend.',
   'auth.sendFailed': 'Impossible d’envoyer le lien — réessayez.',
+  'auth.password': 'Mot de passe',
+  'auth.usePassword': 'Utiliser un mot de passe',
+  'auth.useLink': 'Recevoir un lien par e-mail',
+  'auth.enterPassword': 'Saisissez votre mot de passe.',
+  'auth.wrongPassword': 'E-mail ou mot de passe incorrect. Si vous n’avez jamais défini de mot de passe, utilisez le lien par e-mail.',
+  'auth.passwordFailed': 'Connexion impossible — réessayez.',
   'auth.avatarAria': 'Moi\u00a0: vos salles et votre compte',
   'auth.signInToStart': 'Connectez-vous pour commencer',
 

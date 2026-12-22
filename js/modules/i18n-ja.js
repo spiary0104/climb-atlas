@@ -341,6 +341,12 @@ export default {
   'auth.enterEmail': '先にメールアドレスを入力してください。',
   'auth.checkEmail': 'ログイン用のリンクをメールで送信しました。ご確認ください。',
   'auth.sendFailed': 'リンクを送信できませんでした。もう一度お試しください。',
+  'auth.password': 'パスワード',
+  'auth.usePassword': 'パスワードでログイン',
+  'auth.useLink': 'メールのリンクでログイン',
+  'auth.enterPassword': 'パスワードを入力してください。',
+  'auth.wrongPassword': 'メールアドレスまたはパスワードが違います。パスワードを設定していない場合は、メールのリンクをご利用ください。',
+  'auth.passwordFailed': 'ログインできませんでした。もう一度お試しください。',
   'auth.avatarAria': 'マイページ: あなたのジムとアカウント',
   'auth.signInToStart': 'ログインして始める',
 

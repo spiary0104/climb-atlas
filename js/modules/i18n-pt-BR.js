@@ -347,6 +347,12 @@ export default {
   'auth.enterEmail': 'Digite seu e-mail primeiro.',
   'auth.checkEmail': 'Confira seu e-mail: enviamos um link para entrar.',
   'auth.sendFailed': 'Não foi possível enviar o link — tente de novo.',
+  'auth.password': 'Senha',
+  'auth.usePassword': 'Usar uma senha',
+  'auth.useLink': 'Receber um link por e-mail',
+  'auth.enterPassword': 'Digite sua senha.',
+  'auth.wrongPassword': 'E-mail ou senha incorretos. Se você nunca criou uma senha, use o link por e-mail.',
+  'auth.passwordFailed': 'Não foi possível entrar — tente de novo.',
   'auth.avatarAria': 'Eu: suas academias e sua conta',
   'auth.signInToStart': 'Entre para começar',
 
