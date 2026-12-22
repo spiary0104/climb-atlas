@@ -4,7 +4,7 @@
  "inputs": {
   "section_sha256": "59882a0b8006a7d36bbc9a57e1bfd8d5014a6c3a974601c822879f331d21e142",
   "sources_sha256": "cf84d1b4d7b04b2a7818a4242a9265fff52798ac42b3e03d8e3494151aa73be2",
-  "candidates_sha256": "43bd89118fad18f5495939b479f07ec02e8280bb8289d49d651663a0990fb7fb",
+  "candidates_sha256": "a3ece6dfc5ab27422db8fc3ec83b7c112e39ddb08765866cf6d40fe1742bf34e",
   "index": {
    "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
    "count": 3644
@@ -25,9 +25,9 @@
  },
  "counts": {
   "candidates": 21,
-  "ready": 6,
+  "ready": 7,
   "review": 8,
-  "blocked": 7,
+  "blocked": 6,
   "existing": 0,
   "invalid": 0
  },
@@ -48,32 +48,12 @@
    "cid": "mx-adamanta-gonzalitos",
    "line": 4,
    "name": "Adamanta Gonzalitos",
-   "class": "blocked",
-   "suggested": "defer",
+   "class": "ready",
+   "suggested": "accept",
    "importer": {
     "class": "new",
-    "id": "g-8fb9804c32"
+    "id": "g-c2cfeba78f"
    },
-   "blockers": [
-    {
-     "code": "insufficient-evidence",
-     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
-    },
-    {
-     "code": "bouldering-unknown",
-     "detail": "bouldering offering not established (never assumed)"
-    },
-    {
-     "code": "coarse-coordinates",
-     "detail": "coordinates only locate the area, not the gym"
-    }
-   ],
-   "flags": [
-    {
-     "code": "single-source",
-     "detail": "all evidence comes from one source"
-    }
-   ],
    "review_ids": []
   },
   {
@@ -463,5 +443,5 @@
    ]
   }
  ],
- "reconcile_sha256": "32130df59092857d083f893bb523b087296206c30cc6975838e7629cb8dffb70"
+ "reconcile_sha256": "75749233593ac12105ea128ff685cd8b78772557cdb653256dfeef9bdea73fa1"
 }

@@ -5,7 +5,7 @@ Index: 3644 gyms, sha256 70d04dc6ff0f… | staged batches compared: 2026-10-12-c
 Review radii (stricter than the importer): any gym 150 m, related name 15 km, other country 2 km
 
 ## Summary
-21 candidate(s): ready 6 | review 8 | blocked 7 | already in Bouldeer 0 | invalid 0
+21 candidate(s): ready 7 | review 8 | blocked 6 | already in Bouldeer 0 | invalid 0
 
 ## Needs review (accept needs a reason and reviewed_against covering every listed id) (8)
 - mx-altius-tijuana "Altius Boulder Gym" [g-948e804f68]
@@ -29,8 +29,7 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
   - same-website: candidate mx-summit-duo24 has the same website
   - single-source: all evidence comes from one source
 
-## Blocked: cannot be accepted (7)
-- mx-adamanta-gonzalitos "Adamanta Gonzalitos": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)); coarse-coordinates (coordinates only locate the area, not the gym) -> suggested: defer
+## Blocked: cannot be accepted (6)
 - mx-casa-boulder "Casa Boulder": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); no-bouldering-evidence (bouldering is "yes" but no primary source (or 2+ recent visitor notes by different authors) confirms it) -> suggested: defer
 - mx-cubo-pxm "Cubo Bouldering": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough) -> suggested: defer
 - mx-ika "Iká Climbing Gym": bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
@@ -38,8 +37,9 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
 - mx-levita "Levita Centro de Escalada": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); no-bouldering-evidence (bouldering is "yes" but no primary source (or 2+ recent visitor notes by different authors) confirms it) -> suggested: defer
 - mx-santuario "Santuario Boulder": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); no-bouldering-evidence (bouldering is "yes" but no primary source (or 2+ recent visitor notes by different authors) confirms it) -> suggested: defer
 
-## Ready (no flags; still needs an explicit accept) (6)
+## Ready (no flags; still needs an explicit accept) (7)
 - mx-adamanta-del-valle "Adamanta Del Valle" [g-f1e099a69e]
+- mx-adamanta-gonzalitos "Adamanta Gonzalitos" [g-c2cfeba78f]
 - mx-adamanta-puebla "Adamanta Puebla" [g-7bdd97f1a1]
 - mx-adamanta-satelite "Adamanta Satélite" [g-fa4267c344]
 - mx-bloc-e "Bloc E Centro de Escalada" [g-11faa44fd6]
