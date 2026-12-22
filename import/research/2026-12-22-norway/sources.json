@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "KLATREVERKET": {
+   "kind": "official-site",
+   "title": "Klatreverket (four Oslo centres)",
+   "url": "https://klatreverket.no/lokka-klatresenter/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "KV_DRAMMEN": {
+   "kind": "official-site",
+   "title": "Klatreverket Drammen",
+   "url": "https://klatreverketdrammen.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "BRAK_BULDRING": {
+   "kind": "official-site",
+   "title": "Brak Buldring",
+   "url": "https://brakbuldring.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "TRIADEN": {
+   "kind": "official-site",
+   "title": "Triaden Klatresenter",
+   "url": "https://triadenklatresenter.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "ROYKENBADET": {
+   "kind": "official-site",
+   "title": "Røykenbadet Klatresenter",
+   "url": "https://www.roykenbadet.no/klatring",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "NES_ARENA": {
+   "kind": "official-site",
+   "title": "Nes Arena Klatring",
+   "url": "https://hvamil.no/klatring",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "HUT": {
+   "kind": "official-site",
+   "title": "Hoyt Under Taket: centres and addresses",
+   "url": "https://hoytundertaket.no/letohallen/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "MJOSA": {
+   "kind": "official-site",
+   "title": "Mjøsa Klatresenter",
+   "url": "https://www.mjosaklatresenter.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "FKK": {
+   "kind": "official-site",
+   "title": "Fredrikstad Klatreklubb: both centres",
+   "url": "https://www.fkk.no/fredrikstad-buldresenter/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "ARENDAL_BULDRESENTER": {
+   "kind": "official-site",
+   "title": "Arendal Buldresenter",
+   "url": "https://arendalbuldring.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "SOR_AMFI": {
+   "kind": "official-site",
+   "title": "Sør Amfi Klatrevegg",
+   "url": "https://www.gakk.no/klatring-inne",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "FLEKKEFJORD": {
+   "kind": "official-site",
+   "title": "Flekkefjord Sparebank Arena Klatring",
+   "url": "https://flekkefjordsparebankarena.no/idrettshaller/klatring/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "PLAYGROUND_FORUS": {
+   "kind": "official-site",
+   "title": "Playground Forus",
+   "url": "https://playground.no/aktiviteter/klatring",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "SORMARKA": {
+   "kind": "official-site",
+   "title": "Vår Energi Arena Sørmarka - Klatring",
+   "url": "https://varenergiarenasormarka.no/aktiviteter/klatring/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "BKK": {
+   "kind": "official-site",
+   "title": "Bergen Klatreklubb: halls and prices",
+   "url": "https://bergenklatreklubb.no/klatrehall/vestveggen/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "STUDIO_VERTIKAL": {
+   "kind": "official-site",
+   "title": "Studio Vertikal",
+   "url": "https://studiovertikal.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "KLATREKONTORET": {
+   "kind": "official-site",
+   "title": "Klatrekontoret",
+   "url": "https://www.klatrekontoret.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "FORDE": {
+   "kind": "official-site",
+   "title": "Førde Klatresenter",
+   "url": "https://www.fordeklatresenter.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "BULDREHALLEN_ALESUND": {
+   "kind": "official-site",
+   "title": "Buldrehallen Ålesund",
+   "url": "https://www.buldrehallen.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "MOLDE": {
+   "kind": "official-site",
+   "title": "Molde Klatresenter",
+   "url": "https://moldeklatresenter.no/moldeveggen",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "GRIP": {
+   "kind": "official-site",
+   "title": "Grip Klatring: both centres",
+   "url": "https://gripklatring.no/vaare-sentre/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "KRUX": {
+   "kind": "official-site",
+   "title": "Krux Klatring",
+   "url": "https://www.kruxklatring.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "LEVANGER": {
+   "kind": "official-site",
+   "title": "Levanger Arena Klatring",
+   "url": "https://www.levangerarena.no/aktiviteter/klatring/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "STEINKJER": {
+   "kind": "official-site",
+   "title": "Steinkjerhallen Klatring",
+   "url": "https://steinkjerhallen.no/idretter/klatring/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "KRAFT_NARVIK": {
+   "kind": "official-site",
+   "title": "Kraft Narvik Klatring",
+   "url": "https://narvik.kraftsportssenter.no/klatring",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "TROLLFJORDVEGGEN": {
+   "kind": "official-site",
+   "title": "Trollfjordveggen",
+   "url": "https://hadselhallpark.no/klatrehallen/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "TROMSO_KLATRESENTER": {
+   "kind": "official-site",
+   "title": "Tromsø Klatresenter",
+   "url": "https://www.tromsoklatresenter.no/information-in-english",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "BULDRETERMINALEN": {
+   "kind": "official-site",
+   "title": "Buldreterminalen",
+   "url": "https://www.buldreterminalen.no/finne-frem/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "GNEIS": {
+   "kind": "official-site",
+   "title": "Gneis Lilleaker",
+   "url": "https://www.gneislilleaker.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "HOLMEN": {
+   "kind": "official-site",
+   "title": "Holmen Klatresenter",
+   "url": "https://www.holmenklatresenter.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "68_NORD_BULDREHALL": {
+   "kind": "directory",
+   "title": "Visit Narvik partner page: indoor bouldering",
+   "url": "https://www.visitnarvik.com/nb/partner/innendors-buldring",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "SORLANDET": {
+   "kind": "official-site",
+   "title": "Sørlandet Klatresenter",
+   "url": "https://www.sorlandetklatresenter.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "HAMNA": {
+   "kind": "official-site",
+   "title": "Hamna Aktivitet og Helse - Buldring",
+   "url": "https://hamnatrening.no/vi-tilbyr/klatring",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "OSLOFJORD_ARENA": {
+   "kind": "official-site",
+   "title": "Oslofjord Arena Klatring",
+   "url": "https://oslofjord.com/oslofjord-arena/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "SKK_VOLDA": {
+   "kind": "official-site",
+   "title": "SKK Klatrehallen i Volda",
+   "url": "https://www.sunnmorsk-klatreklubb.no/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "GJOVIK_FJELLHALL": {
+   "kind": "official-site",
+   "title": "Grad 9 Gjøvik Fjellhall",
+   "url": "https://www.ntnuigjovik.no/groups/klatring/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  },
+  "KA": {
+   "kind": "directory",
+   "title": "klatre.app list of Norwegian climbing centres (addresses and pins)",
+   "url": "https://klatre.app/senter/",
+   "language": "no",
+   "accessed": "2026-12-22"
+  }
+ }
+}
