@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-argentina",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "ar-caba-bucarelli": {
+   "decision": "accept",
+   "reason": "Own page: boulder hall of the mountain club with public passes and daily hours; OSM gym node."
+  },
+  "ar-caba-centro": {
+   "decision": "same-as",
+   "same_as": "seed-1757",
+   "followup": "location-update",
+   "reason": "Existing row: the club gives Rivadavia 1255 in the centre, but the existing pin is about 4 km west in Almagro. Pin here is OSM house 1233 on the same block, a few doors from 1255."
+  },
+  "ar-estacion-vertical": {
+   "decision": "same-as",
+   "same_as": "seed-1756",
+   "followup": "location-update",
+   "reason": "Existing row at the same address; its pin is about 1.2 km off the OSM house number."
+  },
+  "ar-campus": {
+   "decision": "accept",
+   "reason": "Own site: 250 m2 covered boulder plus roped wall, daily hours and address; OSM way."
+  },
+  "ar-roca-norte": {
+   "decision": "accept",
+   "reason": "Own site: boulder gym in Córdoba, open climbing sessions sold singly (12,000 ARS) or monthly, slots booked online. Address from a directory; pin is the street segment for that number."
+  },
+  "ar-pachamama": {
+   "decision": "accept",
+   "reason": "Own site: boulder courses and open wall sessions. Address from a directory; pin is the OSM house number."
+  },
+  "ar-nahuel": {
+   "decision": "defer",
+   "reason": "Club site: indoor bouldering and top rope, but open sessions are described for club members; visitor access not established."
+  },
+  "ar-realization": {
+   "decision": "defer",
+   "reason": "Own Instagram exists; bouldering and hours only from directories."
+  },
+  "ar-rustik": {
+   "decision": "defer",
+   "reason": "Own Instagram exists; bouldering only from directories."
+  },
+  "ar-atope": {
+   "decision": "defer",
+   "reason": "Own site sells a day pass but does not say whether there is bouldering."
+  },
+  "ar-golem": {
+   "decision": "defer",
+   "reason": "Directories only."
+  },
+  "ar-avista-cerro": {
+   "decision": "defer",
+   "reason": "News report describes a new gym with 150 m2 of boulder; no readable own page found."
+  },
+  "ar-avista": {
+   "decision": "defer",
+   "reason": "Directories and OSM only; no readable own page found."
+  },
+  "ar-siurana": {
+   "decision": "defer",
+   "reason": "Directory only; no own page found."
+  },
+  "ar-la-luna": {
+   "decision": "defer",
+   "reason": "Own Instagram names a climbing wall; bouldering and opening not stated."
+  }
+ }
+}
