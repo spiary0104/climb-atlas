@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-colombia",
+ "inputs": {
+  "section_sha256": "d9205a71fed0b2238688c06f1178e9a56a8c155bfd12810fc194cd02825131b1",
+  "sources_sha256": "1febf6a68b5779453204adfc057aaa0c30fe8c040a8251b911c8b74504bfdc63",
+  "candidates_sha256": "a8f6601c5aa81547fb5f49123658b6c40f2ddfcc02fb7a48d3a19ec0ba49d08b",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-chile",
+   "2026-12-22-denmark",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 8,
+  "ready": 1,
+  "review": 4,
+  "blocked": 3,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "co-altitud",
+   "line": 1,
+   "name": "Altitud Escuela de Escalada",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-9e94896eb5"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "co-beta-19",
+   "line": 3,
+   "name": "Betaclimb 19",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-e2df02c264"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate co-beta-72 has the same website",
+     "ids": [
+      "co-beta-72"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "co-beta-72"
+   ]
+  },
+  {
+   "cid": "co-beta-72",
+   "line": 4,
+   "name": "Betaclimb 72",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-0b1d6e0c90"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate co-beta-19 has the same website",
+     "ids": [
+      "co-beta-19"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "co-beta-19"
+   ]
+  },
+  {
+   "cid": "co-cueva-lola",
+   "line": 8,
+   "name": "La Cueva de Lola",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-a239a0a755"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    },
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "co-desnivel",
+   "line": 5,
+   "name": "Desnivel Centro de Entrenamiento",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-7783e6222f"
+   },
+   "flags": [
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "co-el-muro",
+   "line": 7,
+   "name": "El Muro Escalada Deportiva",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-82403bfc6f"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "co-trepa",
+   "line": 2,
+   "name": "Trepa - La Casa de la Escalada",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-7ecd5e41de"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "co-weya",
+   "line": 6,
+   "name": "Weya Escuela y Centro de Escalada",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-9baa085ce2"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "00b3095d80c3201fbe51d02f937ba56d52884f3dfb92f2813178672433f66c69"
+}

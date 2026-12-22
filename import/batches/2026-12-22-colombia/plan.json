@@ -1,0 +1,81 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-colombia",
+ "index": {
+  "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+  "count": 3644,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-argentina",
+  "2026-12-22-chile",
+  "2026-12-22-denmark",
+  "2026-12-22-finland",
+  "2026-12-22-hungary",
+  "2026-12-22-mexico",
+  "2026-12-22-norway",
+  "2026-12-22-philippines",
+  "2026-12-22-taiwan"
+ ],
+ "counts": {
+  "records": 5,
+  "new": 5,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "ade03c846dba9632c5e8e953760d5a8fed85ce92673c7e8ea021c92a30484f2f",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-9e94896eb5",
+   "id_frozen": true,
+   "name": "Altitud Escuela de Escalada",
+   "country": "CO"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-e2df02c264",
+   "id_frozen": true,
+   "name": "Betaclimb 19",
+   "country": "CO"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-0b1d6e0c90",
+   "id_frozen": true,
+   "name": "Betaclimb 72",
+   "country": "CO"
+  },
+  {
+   "line": 4,
+   "class": "new",
+   "id": "g-7783e6222f",
+   "id_frozen": true,
+   "name": "Desnivel Centro de Entrenamiento",
+   "country": "CO"
+  },
+  {
+   "line": 5,
+   "class": "new",
+   "id": "g-7ecd5e41de",
+   "id_frozen": true,
+   "name": "Trepa - La Casa de la Escalada",
+   "country": "CO"
+  }
+ ]
+}
