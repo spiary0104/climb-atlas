@@ -4,19 +4,19 @@
 
 | What would happen | Records |
 |---|---:|
-| Insert as NEW gyms | 15 |
+| Insert as NEW gyms | 18 |
 | Update existing gyms (explicit update records) | 0 |
 | Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
 | Probable duplicates — need a human decision | 0 |
 | Invalid — rejected | 0 |
 | Rejected by a human decision | 0 |
-| **Total records in batch** | 15 |
+| **Total records in batch** | 18 |
 
-Index: 3644 known gyms (sha256 70d04dc6ff0f…). Plan: 06cdbe8d22d3… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-22-denmark, 2026-12-22-norway, 2026-12-22-taiwan.
+Index: 3644 known gyms (sha256 70d04dc6ff0f…). Plan: 00063089ceb8… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-22-argentina, 2026-12-22-chile, 2026-12-22-colombia, 2026-12-22-denmark, 2026-12-22-finland, 2026-12-22-hungary, 2026-12-22-norway, 2026-12-22-philippines, 2026-12-22-taiwan.
 
-## New gyms (15)
+## New gyms (18)
 
-By country: MX 15
+By country: MX 18
 
 - line 1 `g-f1e099a69e` "Adamanta Del Valle" (MX)
 - line 2 `g-c2cfeba78f` "Adamanta Gonzalitos" (MX)
@@ -29,12 +29,13 @@ By country: MX 15
 - line 9 `g-11faa44fd6` "Bloc E Centro de Escalada" (MX)
 - line 10 `g-a50c151674` "Boulder Grid" (MX)
 - line 11 `g-76bf93ee63` "CIMA Centro de Escalada" (MX)
-- line 12 `g-45c84cda24` "Moonrock Boulder" (MX)
-- line 13 `g-e048e602ee` "RockSolid Mérida" (MX)
-- line 14 `g-1b65d81639` "Summit Escalada - Duo24" (MX)
-- line 15 `g-9af71636bf` "Summit Escalada - La Perla" (MX)
+- line 12 `g-37252499e3` "Rocódromo Fusión" (MX)
+- line 13 `g-99a970ba05` "GRIP Bouldering" (MX)
+- line 14 `g-45c84cda24` "Moonrock Boulder" (MX)
+- line 15 `g-86ba9e5c03` "Pico Norte - San Pedro" (MX)
+- … and 3 more (see plan.json)
 
 ## Warnings
 
-- `far-from-country` × 1: lines 5
+- `far-from-country` × 2: lines 5, 13
 

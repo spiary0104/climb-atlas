@@ -9,13 +9,19 @@
  "staged_batches_compared": [
   "2026-10-12-cn-beijing-chengdu",
   "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-argentina",
+  "2026-12-22-chile",
+  "2026-12-22-colombia",
   "2026-12-22-denmark",
+  "2026-12-22-finland",
+  "2026-12-22-hungary",
   "2026-12-22-norway",
+  "2026-12-22-philippines",
   "2026-12-22-taiwan"
  ],
  "counts": {
-  "records": 15,
-  "new": 15,
+  "records": 18,
+  "new": 18,
   "existing": 0,
   "update": 0,
   "probable-duplicate": 0,
@@ -24,12 +30,12 @@
   "existing_identical": 0,
   "existing_content_differs": 0,
   "new_id_not_frozen": 0,
-  "warnings": 1
+  "warnings": 2
  },
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "06cdbe8d22d33ad2a5faf658c895bee07c972b5fcf429299cbef9b746b43de84",
+ "plan_sha256": "00063089ceb8b6b34e76f3975edd445b1f32cb69c3316d30a4551b6178798464",
  "records": [
   {
    "line": 1,
@@ -129,13 +135,44 @@
   {
    "line": 12,
    "class": "new",
+   "id": "g-37252499e3",
+   "id_frozen": true,
+   "name": "Rocódromo Fusión",
+   "country": "MX"
+  },
+  {
+   "line": 13,
+   "class": "new",
+   "id": "g-99a970ba05",
+   "id_frozen": true,
+   "name": "GRIP Bouldering",
+   "country": "MX",
+   "warnings": [
+    {
+     "code": "far-from-country",
+     "field": "lat",
+     "message": "nearest known MX gym is 1779 km away -- check coordinates/country"
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "class": "new",
    "id": "g-45c84cda24",
    "id_frozen": true,
    "name": "Moonrock Boulder",
    "country": "MX"
   },
   {
-   "line": 13,
+   "line": 15,
+   "class": "new",
+   "id": "g-86ba9e5c03",
+   "id_frozen": true,
+   "name": "Pico Norte - San Pedro",
+   "country": "MX"
+  },
+  {
+   "line": 16,
    "class": "new",
    "id": "g-e048e602ee",
    "id_frozen": true,
@@ -143,7 +180,7 @@
    "country": "MX"
   },
   {
-   "line": 14,
+   "line": 17,
    "class": "new",
    "id": "g-1b65d81639",
    "id_frozen": true,
@@ -151,7 +188,7 @@
    "country": "MX"
   },
   {
-   "line": 15,
+   "line": 18,
    "class": "new",
    "id": "g-9af71636bf",
    "id_frozen": true,

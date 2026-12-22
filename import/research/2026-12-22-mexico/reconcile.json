@@ -3,8 +3,8 @@
  "section_id": "2026-12-22-mexico",
  "inputs": {
   "section_sha256": "59882a0b8006a7d36bbc9a57e1bfd8d5014a6c3a974601c822879f331d21e142",
-  "sources_sha256": "cf84d1b4d7b04b2a7818a4242a9265fff52798ac42b3e03d8e3494151aa73be2",
-  "candidates_sha256": "a3ece6dfc5ab27422db8fc3ec83b7c112e39ddb08765866cf6d40fe1742bf34e",
+  "sources_sha256": "794511ce68dd38c25be2a35746f86cf12ebbf98d3402704a6574a0f1eac42c78",
+  "candidates_sha256": "87c2b0727e3aaffbedf4ce33de4a650e9bd6eeceb96622931dd1b65f0aac3891",
   "index": {
    "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
    "count": 3644
@@ -12,8 +12,14 @@
   "staged_batches_compared": [
    "2026-10-12-cn-beijing-chengdu",
    "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
    "2026-12-22-denmark",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
    "2026-12-22-norway",
+   "2026-12-22-philippines",
    "2026-12-22-taiwan"
   ],
   "other_sections_compared": []
@@ -24,10 +30,10 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 21,
+  "candidates": 25,
   "ready": 7,
-  "review": 8,
-  "blocked": 6,
+  "review": 11,
+  "blocked": 7,
   "existing": 0,
   "invalid": 0
  },
@@ -257,6 +263,46 @@
    "review_ids": []
   },
   {
+   "cid": "mx-fusion",
+   "line": 23,
+   "name": "Rocódromo Fusión",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-37252499e3"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-grip-tijuana",
+   "line": 24,
+   "name": "GRIP Bouldering",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-99a970ba05"
+   },
+   "flags": [
+    {
+     "code": "importer-warning",
+     "detail": "far-from-country: nearest known MX gym is 1779 km away -- check coordinates/country"
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
    "cid": "mx-ika",
    "line": 17,
    "name": "Iká Climbing Gym",
@@ -359,6 +405,57 @@
    "review_ids": []
   },
   {
+   "cid": "mx-motion-bugambilias",
+   "line": 25,
+   "name": "Motion Boulder Bugambilias",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-c566ce78d7"
+   },
+   "blockers": [
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1402 \"Motion Boulder\": related names \"Motion Boulder Bugambilias\" / \"Motion Boulder\" 13435 m apart",
+     "ids": [
+      "seed-1402"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "seed-1402"
+   ]
+  },
+  {
+   "cid": "mx-pico-norte-san-pedro",
+   "line": 22,
+   "name": "Pico Norte - San Pedro",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-86ba9e5c03"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
    "cid": "mx-rocksolid-merida",
    "line": 11,
    "name": "RockSolid Mérida",
@@ -443,5 +540,5 @@
    ]
   }
  ],
- "reconcile_sha256": "75749233593ac12105ea128ff685cd8b78772557cdb653256dfeef9bdea73fa1"
+ "reconcile_sha256": "464b19c4ca45eeea9befee1e3a0ce59abbf1a377870c7b818620a09773719d8a"
 }
