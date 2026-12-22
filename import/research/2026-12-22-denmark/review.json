@@ -1,0 +1,131 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-denmark",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "dk-boulders-aarhus-syd": {
+   "decision": "accept",
+   "reason": "Boulders chain list (boulders.dk/gyms) names it with address and hours, open now; bouldering-only chain; OSM node matches the address. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "dk-boulders-aalborg",
+    "dk-boulders-aarhus-aaby",
+    "dk-boulders-hvidovre",
+    "dk-boulders-vanlose"
+   ]
+  },
+  "dk-boulders-aarhus-aaby": {
+   "decision": "accept",
+   "reason": "Boulders chain list (boulders.dk/gyms) names it with address and hours, open now; bouldering-only chain; OSM node matches the address. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "dk-boulders-aalborg",
+    "dk-boulders-aarhus-syd",
+    "dk-boulders-hvidovre",
+    "dk-boulders-vanlose"
+   ]
+  },
+  "dk-boulders-aalborg": {
+   "decision": "accept",
+   "reason": "Boulders chain list (boulders.dk/gyms) names it with address and hours, open now; bouldering-only chain; OSM node matches the address. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "dk-aalborg-klatreklub-eternitten",
+    "dk-boulders-aarhus-aaby",
+    "dk-boulders-aarhus-syd",
+    "dk-boulders-hvidovre",
+    "dk-boulders-vanlose",
+    "dk-game-streetmekka-aalborg",
+    "seed-1344"
+   ]
+  },
+  "dk-boulders-hvidovre": {
+   "decision": "accept",
+   "reason": "Boulders chain list (boulders.dk/gyms) names it with address and hours, open now; bouldering-only chain; OSM node matches the address. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "dk-boulders-aalborg",
+    "dk-boulders-aarhus-aaby",
+    "dk-boulders-aarhus-syd",
+    "dk-boulders-vanlose"
+   ]
+  },
+  "dk-boulders-vanlose": {
+   "decision": "accept",
+   "reason": "Boulders chain list (boulders.dk/gyms) names it with address and hours, open now; bouldering-only chain; OSM node matches the address. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "dk-boulders-aalborg",
+    "dk-boulders-aarhus-aaby",
+    "dk-boulders-aarhus-syd",
+    "dk-boulders-hvidovre",
+    "seed-1333"
+   ]
+  },
+  "dk-bison-tobaksbyen": {
+   "decision": "accept",
+   "reason": "Own site: bouldering gym, current hours, Christmas 2026 hours and single-entry price (145 DKK); OSM node at the address."
+  },
+  "dk-bison-kodbyen": {
+   "decision": "accept",
+   "reason": "Own site: second Bison gym, own hours incl. January 2027 change and single-entry price; OSM node at the address."
+  },
+  "dk-blocs-walls": {
+   "decision": "accept",
+   "reason": "Own site: 2,000 m2 hall with bouldering and rope climbing, daily hours, December 2026 notices, public shoe and rope hire; OSM node on Refshaleoen. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "dk-dbkk-sundholm"
+   ]
+  },
+  "dk-esbjerg-boulderklub": {
+   "decision": "accept",
+   "reason": "Own site: volunteer boulder hall open daily with a posted guest price per visit (90 DKK adults), so visitors can climb; address and pin from the BetaBuddy listing."
+  },
+  "dk-aarhus-klatreklub": {
+   "decision": "accept",
+   "reason": "Own site: 13.5 m walls and three floors of bouldering; non-members welcome every Friday 16-19; OSM node."
+  },
+  "dk-kolding-klatreklub": {
+   "decision": "accept",
+   "reason": "Own site: guest-climbing page says non-members can climb; facilities page lists several hundred m2 of bouldering and 12.5 m walls; OSM node."
+  },
+  "dk-aalborg-klatreklub-eternitten": {
+   "decision": "accept",
+   "reason": "Own site: new bouldering facility of the club opened 1 April 2026, separate from the listed Annebergvej hall; the club has a guest-climbing page; OSM node. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "dk-boulders-aalborg",
+    "seed-1344"
+   ]
+  },
+  "dk-roskilde-klatreklub": {
+   "decision": "accept",
+   "reason": "Own site (updated 14 Nov 2026): boulder hall at Mollehusene 16 with weekly opening hours, everyone welcome to turn up; OSM node."
+  },
+  "dk-ostjysk-klatreklub": {
+   "decision": "defer",
+   "reason": "Own site: guests pay 60 DKK but need a member as host unless they belong to a partner club; bouldering not confirmed on the pages read."
+  },
+  "dk-ploks": {
+   "decision": "defer",
+   "reason": "Own site sells a 50 DKK day card, but the facilities page read does not confirm an indoor boulder area."
+  },
+  "dk-lillebaelt-bouldering": {
+   "decision": "defer",
+   "reason": "Own page: member club opened January 2026 with staffed hours; no day ticket or guest rule found, so visitor access is unknown."
+  },
+  "dk-game-streetmekka-aalborg": {
+   "decision": "defer",
+   "reason": "Street-sport centre with day tickets and climbing-shoe loan; own page does not state a bouldering wall (only OSM does)."
+  },
+  "dk-vejle-bouldering": {
+   "decision": "defer",
+   "reason": "Own site: still crowdfunding and looking for premises; not open."
+  },
+  "dk-viborg-klatreklub": {
+   "decision": "reject",
+   "reason_code": "not-public",
+   "reason": "Own site: members only apart from a monthly trial session."
+  },
+  "dk-dbkk-sundholm": {
+   "decision": "reject",
+   "reason_code": "not-public",
+   "reason": "Own site: opened by members only; guests need a member host and another UIAA club membership."
+  }
+ }
+}
