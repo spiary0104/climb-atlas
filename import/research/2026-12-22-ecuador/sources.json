@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "CAP": {
+   "kind": "official-site",
+   "title": "El Cap, Quito",
+   "url": "https://elcapquito.wixsite.com/el-cap",
+   "language": "es",
+   "accessed": "2026-12-22"
+  },
+  "RAV": {
+   "kind": "official-site",
+   "title": "Ravenrock, Quito",
+   "url": "https://ravenrockec.com/",
+   "language": "es",
+   "accessed": "2026-12-22"
+  },
+  "CC": {
+   "kind": "directory",
+   "title": "Cliff Culture gym list: Ecuador",
+   "url": "https://cliffculture.com/climbing-gyms/ecuador/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  }
+ }
+}
