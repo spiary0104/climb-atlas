@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
   "batch_id": "2026-12-23-united-kingdom",
-  "description": "Regional research \"United Kingdom: map sweep\": 7 new gym(s) accepted of 8 candidate(s)",
+  "description": "Regional research \"United Kingdom: map sweep\": 8 new gym(s) accepted of 10 candidate(s)",
   "created": "2026-12-23",
   "source": {
     "kind": "regional-research",
     "section": "import/research/2026-12-23-united-kingdom",
     "section_sha256": "aab6d5f9ca753591aacbd6e63cc3a11ff7ae07f3b9dffedfd9fd5b0c558ff499",
-    "sources_sha256": "4933db5c8cd48d391ed2309ad51fa9143cb20c179d7a7e6b0e9a89a7e269d8ff",
-    "candidates_sha256": "a304aa82425c7dc493e0528d0f8fcae9a8d3e918fa1e67c963a1684b8fe2c14e",
-    "reconcile_sha256": "3006bda304d864ca0de5c5d91ea0c3f9c8808ecfb768c46ca5d85859ddd0f6fd",
-    "review_sha256": "16b67418b9578443a11717087348f4348cd121b0e39a0252fb9111146d50a633",
-    "candidates": 8,
-    "staged": 7,
+    "sources_sha256": "f3fb8b20a3cd2316b72ed27f715b3329d6ef9216d4ca5bea5e8f029cf21f9ce8",
+    "candidates_sha256": "98a947e4e4b2d14b7c38a7b473f79180bec704a33fc37b1cc1ab8aee2f662919",
+    "reconcile_sha256": "db68d8db98102461d0c26df781e7d3739d67b3499f58a27948aee7fb694ffba2",
+    "review_sha256": "ff1d16795a50fb63d69fd9c9f640c88c2645f406cc67cca7e2cb955e1182cbb1",
+    "candidates": 10,
+    "staged": 8,
     "decisions": {
-      "accept": 7,
+      "accept": 8,
+      "defer": 1,
       "reject": 1
     }
   },

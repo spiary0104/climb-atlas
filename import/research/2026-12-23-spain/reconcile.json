@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-spain",
  "inputs": {
   "section_sha256": "baddf76fa4e68b442af6e06703aad5a27b6fa50c3e61424ed60b4f4c799411fc",
-  "sources_sha256": "b2de81cc999a32b697c12f66c0d9697178c103d95acc51445c789474db6eef6f",
-  "candidates_sha256": "2a67c1c5f095d455d4bd44f2a6d73ace14bb452719563da7740dcf1e3e3496ca",
+  "sources_sha256": "512179e601966ae6917b32cd5db7ad94117f2ccd8bfce0e4c3bef33eef5cf7fa",
+  "candidates_sha256": "33f6f3a4f162f3a6d0322fcb264cded2fea5a8cd9d4d9cb9fd346872c72e08c2",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -13,12 +13,15 @@
    "2026-10-12-cn-beijing-chengdu",
    "2026-10-12-cn-kunming-changsha",
    "2026-12-23-austria",
+   "2026-12-23-belgium",
    "2026-12-23-canada",
    "2026-12-23-czechia",
    "2026-12-23-france",
    "2026-12-23-germany",
    "2026-12-23-italy",
+   "2026-12-23-netherlands",
    "2026-12-23-poland",
+   "2026-12-23-romania",
    "2026-12-23-switzerland",
    "2026-12-23-united-states"
   ],
@@ -51,8 +54,8 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 11,
-  "ready": 7,
+  "candidates": 12,
+  "ready": 8,
   "review": 0,
   "blocked": 4,
   "existing": 0,
@@ -190,6 +193,18 @@
    "review_ids": []
   },
   {
+   "cid": "es-quality-climbing-center-torrelavega",
+   "line": 12,
+   "name": "Quality Climbing Center Torrelavega",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5d9252dd69"
+   },
+   "review_ids": []
+  },
+  {
    "cid": "es-rock-and-climb",
    "line": 4,
    "name": "Rock and Climb",
@@ -262,5 +277,5 @@
    "review_ids": []
   }
  ],
- "reconcile_sha256": "daa3683b60c3f66ca11ee719ca5ef338d3683a769ab47b7b6a473d45fe24c6f1"
+ "reconcile_sha256": "c59a5550f93f633fe63e046fe4c7035ce2d6356ee575ba35ba57b03380499625"
 }

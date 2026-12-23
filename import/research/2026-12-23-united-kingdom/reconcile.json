@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-united-kingdom",
  "inputs": {
   "section_sha256": "aab6d5f9ca753591aacbd6e63cc3a11ff7ae07f3b9dffedfd9fd5b0c558ff499",
-  "sources_sha256": "4933db5c8cd48d391ed2309ad51fa9143cb20c179d7a7e6b0e9a89a7e269d8ff",
-  "candidates_sha256": "a304aa82425c7dc493e0528d0f8fcae9a8d3e918fa1e67c963a1684b8fe2c14e",
+  "sources_sha256": "f3fb8b20a3cd2316b72ed27f715b3329d6ef9216d4ca5bea5e8f029cf21f9ce8",
+  "candidates_sha256": "98a947e4e4b2d14b7c38a7b473f79180bec704a33fc37b1cc1ab8aee2f662919",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -13,12 +13,15 @@
    "2026-10-12-cn-beijing-chengdu",
    "2026-10-12-cn-kunming-changsha",
    "2026-12-23-austria",
+   "2026-12-23-belgium",
    "2026-12-23-canada",
    "2026-12-23-czechia",
    "2026-12-23-france",
    "2026-12-23-germany",
    "2026-12-23-italy",
+   "2026-12-23-netherlands",
    "2026-12-23-poland",
+   "2026-12-23-romania",
    "2026-12-23-spain",
    "2026-12-23-switzerland",
    "2026-12-23-united-states"
@@ -56,10 +59,10 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 8,
+  "candidates": 10,
   "ready": 4,
-  "review": 3,
-  "blocked": 1,
+  "review": 4,
+  "blocked": 2,
   "existing": 0,
   "invalid": 0
  },
@@ -161,6 +164,51 @@
    "review_ids": []
   },
   {
+   "cid": "gb-oswestry-climbing-den",
+   "line": 10,
+   "name": "Oswestry Climbing Den",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-b4b9d62568"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "gb-quay-climbing-centre",
+   "line": 9,
+   "name": "Quay Climbing Centre",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-6947c326af"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-13-uk-cities#quay-climbing-centre-exeter \"Quay Climbing Centre\": name-match same-name (\"Quay Climbing Centre\" / \"Quay Climbing Centre\", 0 m)",
+     "ids": [
+      "2026-10-13-uk-cities#quay-climbing-centre-exeter"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-13-uk-cities#quay-climbing-centre-exeter"
+   ]
+  },
+  {
    "cid": "gb-rgu-sport-climbing-wall",
    "line": 6,
    "name": "RGU SPORT Climbing Wall",
@@ -214,5 +262,5 @@
    "review_ids": []
   }
  ],
- "reconcile_sha256": "8619d95adbc92d4dd4fd2d239a9321de766eedbb6592e60ec7a9d9c9d4c82ee1"
+ "reconcile_sha256": "1a38dbb773b30a93c3b6bb43ae37d7554c2b140d506a874656272d01b38fad50"
 }

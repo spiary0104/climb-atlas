@@ -5,7 +5,7 @@ Index: 3840 gyms, sha256 9e9defd0484f… | staged batches compared: 2026-10-12-c
 Review radii (stricter than the importer): any gym 150 m, related name 15 km, other country 2 km
 
 ## Summary
-63 candidate(s): ready 19 | review 25 | blocked 19 | already in Bouldeer 0 | invalid 0
+64 candidate(s): ready 19 | review 25 | blocked 20 | already in Bouldeer 0 | invalid 0
 
 ## Needs review (accept needs a reason and reviewed_against covering every listed id) (25)
 - de-active-garden-korb "Active Garden Korb" [g-be6bd448f0] reviewed_against must include: 2026-10-06-de-south#active-garden-korb, 2026-10-06-de-south#active-garden-waiblingen, g-56f82b06bd
@@ -66,7 +66,7 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
 - de-sportpoint-meckenheim "SportPoint Meckenheim" [g-188b9c2195] reviewed_against must include: 2026-10-06-de-west-north#dewn-sportpoint-meckenheim
   - other-section: 2026-10-06-de-west-north#dewn-sportpoint-meckenheim "SportPoint Meckenheim": name-match same-name ("SportPoint Meckenheim" / "SportPoint Meckenheim", 10 m)
 
-## Blocked: cannot be accepted (19)
+## Blocked: cannot be accepted (20)
 - de-aloha-sport-club-kletterhalle "Aloha Sport Club Kletterhalle": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-blocbuster-bielefeld "BlocBuster Bielefeld": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-boulderbar-essen-neoliet-easy-climb "Boulderbar Essen (Neoliet Easy-Climb)": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
@@ -85,6 +85,7 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
 - de-kletterhalle-bensheim "Kletterhalle Bensheim": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-rocktown-kaiserslautern "RockTown Kaiserslautern": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-sportpark-eppingen "Sportpark Eppingen": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
+- de-squash-inn "Squash Inn": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-xxl-dresden "XXL Dresden": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 
 ## Ready (no flags; still needs an explicit accept) (19)

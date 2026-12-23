@@ -17,14 +17,15 @@
   "2026-12-23-germany",
   "2026-12-23-netherlands",
   "2026-12-23-poland",
+  "2026-12-23-romania",
   "2026-12-23-spain",
   "2026-12-23-switzerland",
   "2026-12-23-united-kingdom",
   "2026-12-23-united-states"
  ],
  "counts": {
-  "records": 8,
-  "new": 8,
+  "records": 10,
+  "new": 10,
   "existing": 0,
   "update": 0,
   "probable-duplicate": 0,
@@ -38,7 +39,7 @@
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "fc8caa6687ecbf60b819360507a61d9c3a188f8aeac6bcf4ccaa42a92c487c3a",
+ "plan_sha256": "6c3d13b438ff27a8523de6d5bf9f7ab83cc06ca04ce47f240d681398857b54f5",
  "records": [
   {
    "line": 1,
@@ -91,13 +92,29 @@
   {
    "line": 7,
    "class": "new",
+   "id": "g-224ad5d5a7",
+   "id_frozen": true,
+   "name": "Palestra di arrampicata CAI San Vito al Tagliamento",
+   "country": "IT"
+  },
+  {
+   "line": 8,
+   "class": "new",
    "id": "g-dda1daef71",
    "id_frozen": true,
    "name": "Tacche & Svasi",
    "country": "IT"
   },
   {
-   "line": 8,
+   "line": 9,
+   "class": "new",
+   "id": "g-4a282d6e45",
+   "id_frozen": true,
+   "name": "Urban Climb Savona",
+   "country": "IT"
+  },
+  {
+   "line": 10,
    "class": "new",
    "id": "g-62225a775a",
    "id_frozen": true,

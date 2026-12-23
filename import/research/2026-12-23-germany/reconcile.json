@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-germany",
  "inputs": {
   "section_sha256": "cd648642b0bff1d153cef81c171f6ca1ec0c21911c3689b63014504a1ccba698",
-  "sources_sha256": "4a725a6df51472c25e90b35cf8945bbe44b684f15cdf8b82f98bd8309d7d5d75",
-  "candidates_sha256": "49fcfe2b8d24e4c73bc78ac21391eac63a6f32cf4fc0d699a3ae620373d81254",
+  "sources_sha256": "d827651bfe3bc256d44fc4cb349e57b5226a160e2ab34973af65c8d1bfbe8b1e",
+  "candidates_sha256": "4831336b8532182bd521261e9ccc89f0713d2d7380ecd69f8c7c06a14558890e",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -58,10 +58,10 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 63,
+  "candidates": 64,
   "ready": 19,
   "review": 25,
-  "blocked": 19,
+  "blocked": 20,
   "existing": 0,
   "invalid": 0
  },
@@ -1287,6 +1287,28 @@
    ]
   },
   {
+   "cid": "de-squash-inn",
+   "line": 64,
+   "name": "Squash Inn",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-8daa69e411"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
    "cid": "de-stuntwerk-rosenheim",
    "line": 41,
    "name": "Stuntwerk Rosenheim",
@@ -1357,5 +1379,5 @@
    "review_ids": []
   }
  ],
- "reconcile_sha256": "8f1649ac78fb9b1e4d6b06d52c1c5b76d1d2e9794555f23f69bd1138f9b4e9a0"
+ "reconcile_sha256": "2c6368fbbc8505dce666e9d0e447cf915b6bd4278f312f2375bb1b709a7d98fe"
 }

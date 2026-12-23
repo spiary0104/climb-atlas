@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-france",
  "inputs": {
   "section_sha256": "0965d304653c9e7c4a9c6f177a0813feaa63ec2ee1c9fb06a2c337d81fb8bee2",
-  "sources_sha256": "86afd103a25857bc060bddf6291cfa3cc21804f2edcfebac47a6ff61b9839c9c",
-  "candidates_sha256": "63172e78e0c4fba0b973c547cb8403150554e882ec814427cc9c99cc85356006",
+  "sources_sha256": "cd1689183ebfcead3f34bd7b0b5117baac91a3b6cfdd5ff0ae948c2994637f1f",
+  "candidates_sha256": "02d129092dec8c39e3a4b4b889781adc4f88b87fb401e06b0145487377492db5",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -17,12 +17,10 @@
    "2026-12-23-canada",
    "2026-12-23-czechia",
    "2026-12-23-germany",
-   "2026-12-23-italy",
    "2026-12-23-netherlands",
    "2026-12-23-poland",
-   "2026-12-23-spain",
+   "2026-12-23-romania",
    "2026-12-23-switzerland",
-   "2026-12-23-united-kingdom",
    "2026-12-23-united-states"
   ],
   "other_sections_compared": [
@@ -46,10 +44,10 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 36,
-  "ready": 22,
+  "candidates": 38,
+  "ready": 23,
   "review": 7,
-  "blocked": 7,
+  "blocked": 8,
   "existing": 0,
   "invalid": 0
  },
@@ -158,6 +156,18 @@
    "importer": {
     "class": "new",
     "id": "g-a83bd19471"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-boulder-factory",
+   "line": 37,
+   "name": "Boulder Factory",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-6d6f876702"
    },
    "review_ids": []
   },
@@ -549,6 +559,28 @@
    "review_ids": []
   },
   {
+   "cid": "fr-reve-de-blocs",
+   "line": 38,
+   "name": "Rêve de blocs",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-f40ac892c3"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
    "cid": "fr-sensabloc",
    "line": 16,
    "name": "Sensabloc",
@@ -686,5 +718,5 @@
    "review_ids": []
   }
  ],
- "reconcile_sha256": "48478c0aa74016675d19e2210a463eae46d9421b6463bfdff4661df2f838ce65"
+ "reconcile_sha256": "8a977aff54f9dd37a8277d6df64903a4fb9c2ca5e30342c498c2885c8b7f22e1"
 }

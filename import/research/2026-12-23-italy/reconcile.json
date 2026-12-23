@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-italy",
  "inputs": {
   "section_sha256": "eff37adecbcfce701d855c517b7d54526184e3c7acc4db059f92e1ed8c77797e",
-  "sources_sha256": "09df18158a22b04eb2be6472d251e52715352e854feea06e160351a917f56266",
-  "candidates_sha256": "3b8dd8b8ea16875eb1f550015a95712c14817b9361dd39a72d88b68dff898cd3",
+  "sources_sha256": "6a87719efffdc537be22fa41b6e37a8535a3b68fbc5ba6312c62ce5b10548300",
+  "candidates_sha256": "292dff9b8c405a703f45e3d480ce54afc8bc1f5d257df33a5cbcb7ef9c93f630",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -20,9 +20,8 @@
    "2026-12-23-germany",
    "2026-12-23-netherlands",
    "2026-12-23-poland",
-   "2026-12-23-spain",
+   "2026-12-23-romania",
    "2026-12-23-switzerland",
-   "2026-12-23-united-kingdom",
    "2026-12-23-united-states"
   ],
   "other_sections_compared": [
@@ -50,8 +49,8 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 12,
-  "ready": 5,
+  "candidates": 14,
+  "ready": 7,
   "review": 3,
   "blocked": 4,
   "existing": 0,
@@ -192,6 +191,18 @@
    "review_ids": []
   },
   {
+   "cid": "it-palestra-di-arrampicata-cai-san-vito-al-taglia",
+   "line": 13,
+   "name": "Palestra di arrampicata CAI San Vito al Tagliamento",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-224ad5d5a7"
+   },
+   "review_ids": []
+  },
+  {
    "cid": "it-palestra-di-roccia-sanbapolis",
    "line": 9,
    "name": "Palestra di roccia Sanbàpolis",
@@ -228,6 +239,18 @@
    "importer": {
     "class": "new",
     "id": "g-dda1daef71"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "it-urban-climb-savona",
+   "line": 14,
+   "name": "Urban Climb Savona",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-4a282d6e45"
    },
    "review_ids": []
   },
@@ -277,5 +300,5 @@
    ]
   }
  ],
- "reconcile_sha256": "74f1dd8baeef84b0c35f6c2378cf2e9ee41beb6b236546ff962f8b18cd55e798"
+ "reconcile_sha256": "638e98a1385be0dc76eee342ed98f79e715e23beab1e7c0840b55d37eb59a8e7"
 }

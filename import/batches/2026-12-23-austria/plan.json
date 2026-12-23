@@ -17,14 +17,15 @@
   "2026-12-23-italy",
   "2026-12-23-netherlands",
   "2026-12-23-poland",
+  "2026-12-23-romania",
   "2026-12-23-spain",
   "2026-12-23-switzerland",
   "2026-12-23-united-kingdom",
   "2026-12-23-united-states"
  ],
  "counts": {
-  "records": 16,
-  "new": 16,
+  "records": 18,
+  "new": 18,
   "existing": 0,
   "update": 0,
   "probable-duplicate": 0,
@@ -38,7 +39,7 @@
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "fd2951d8e1c746872f89f0d977bf1a28583a27b1f521093625d79b4845c65d4e",
+ "plan_sha256": "442e7b5022f5d2e5fba7fa7a64c6d25711756270688379e9756341b1a0226f3e",
  "records": [
   {
    "line": 1,
@@ -123,13 +124,21 @@
   {
    "line": 11,
    "class": "new",
+   "id": "g-f8bbb794e0",
+   "id_frozen": true,
+   "name": "Kletterhalle Ried im Innkreis",
+   "country": "AT"
+  },
+  {
+   "line": 12,
+   "class": "new",
    "id": "g-71c64e4c84",
    "id_frozen": true,
    "name": "Kletterhalle Steyr",
    "country": "AT"
   },
   {
-   "line": 12,
+   "line": 13,
    "class": "new",
    "id": "g-4255114cb0",
    "id_frozen": true,
@@ -137,7 +146,7 @@
    "country": "AT"
   },
   {
-   "line": 13,
+   "line": 14,
    "class": "new",
    "id": "g-1f71e911d6",
    "id_frozen": true,
@@ -145,7 +154,15 @@
    "country": "AT"
   },
   {
-   "line": 14,
+   "line": 15,
+   "class": "new",
+   "id": "g-7ae333e999",
+   "id_frozen": true,
+   "name": "Koasa Boulder - Boulderhalle St. Johann in Tirol",
+   "country": "AT"
+  },
+  {
+   "line": 16,
    "class": "new",
    "id": "g-7fc31abd8f",
    "id_frozen": true,
@@ -153,7 +170,7 @@
    "country": "AT"
   },
   {
-   "line": 15,
+   "line": 17,
    "class": "new",
    "id": "g-293da8b9f2",
    "id_frozen": true,
@@ -161,7 +178,7 @@
    "country": "AT"
   },
   {
-   "line": 16,
+   "line": 18,
    "class": "new",
    "id": "g-5e9a621416",
    "id_frozen": true,

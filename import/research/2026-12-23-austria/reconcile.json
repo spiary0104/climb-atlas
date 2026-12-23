@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-austria",
  "inputs": {
   "section_sha256": "3da0607bd68301a1ef037b02270e09140fa35f4d8b1ec6a9473a281a78f0edce",
-  "sources_sha256": "d7fe5ef0fe222f0908ffc0f387e82df17da0e97e085521954d4e250a239e7c58",
-  "candidates_sha256": "36a3ac5494eec8ede4c2dabd0184b729b1cd56d683e877d981fd4dbe1e5f0a97",
+  "sources_sha256": "0599e2d321945affeb231aa7a7884b854eee36b3e32252c3a972cc8aade40134",
+  "candidates_sha256": "5b32fe190c6f4fa8f2b3b5694aa59ba1be213b94c2493dce1f75166fea9c0f56",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -15,14 +15,11 @@
    "2026-12-23-belgium",
    "2026-12-23-canada",
    "2026-12-23-czechia",
-   "2026-12-23-france",
    "2026-12-23-germany",
-   "2026-12-23-italy",
    "2026-12-23-netherlands",
    "2026-12-23-poland",
-   "2026-12-23-spain",
+   "2026-12-23-romania",
    "2026-12-23-switzerland",
-   "2026-12-23-united-kingdom",
    "2026-12-23-united-states"
   ],
   "other_sections_compared": [
@@ -42,8 +39,8 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 21,
-  "ready": 7,
+  "candidates": 23,
+  "ready": 9,
   "review": 9,
   "blocked": 5,
   "existing": 0,
@@ -281,6 +278,18 @@
    "review_ids": []
   },
   {
+   "cid": "at-kletterhalle-ried-im-innkreis",
+   "line": 22,
+   "name": "Kletterhalle Ried im Innkreis",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f8bbb794e0"
+   },
+   "review_ids": []
+  },
+  {
    "cid": "at-kletterhalle-steyr",
    "line": 8,
    "name": "Kletterhalle Steyr",
@@ -371,6 +380,18 @@
    "importer": {
     "class": "new",
     "id": "g-1f71e911d6"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-koasa-boulder-boulderhalle-st-johann-in-tirol",
+   "line": 23,
+   "name": "Koasa Boulder - Boulderhalle St. Johann in Tirol",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-7ae333e999"
    },
    "review_ids": []
   },
@@ -500,5 +521,5 @@
    "review_ids": []
   }
  ],
- "reconcile_sha256": "6b1eae81bae8e05d7028ef0b656c0a496e3d179941cd39947413d91168ca2e08"
+ "reconcile_sha256": "7f2683e229554208af1e9ad091d9c7eb5745d703677a8859c54ff68383b6e4de"
 }

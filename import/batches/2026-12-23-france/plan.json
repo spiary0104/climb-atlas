@@ -17,14 +17,15 @@
   "2026-12-23-italy",
   "2026-12-23-netherlands",
   "2026-12-23-poland",
+  "2026-12-23-romania",
   "2026-12-23-spain",
   "2026-12-23-switzerland",
   "2026-12-23-united-kingdom",
   "2026-12-23-united-states"
  ],
  "counts": {
-  "records": 29,
-  "new": 29,
+  "records": 30,
+  "new": 30,
   "existing": 0,
   "update": 0,
   "probable-duplicate": 0,
@@ -38,7 +39,7 @@
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "eef9e7d5a43def2fb7570e177f90f41f93e4b87d601fadbbf7f2b97cb3dba425",
+ "plan_sha256": "ef93f377d9452e7df7d8a74889c615a41e3095e81ebb171ba0ecd9b0070f08a7",
  "records": [
   {
    "line": 1,
@@ -99,13 +100,21 @@
   {
    "line": 8,
    "class": "new",
+   "id": "g-6d6f876702",
+   "id_frozen": true,
+   "name": "Boulder Factory",
+   "country": "FR"
+  },
+  {
+   "line": 9,
+   "class": "new",
    "id": "g-f3055d747d",
    "id_frozen": true,
    "name": "Boulder Zone La Garde",
    "country": "FR"
   },
   {
-   "line": 9,
+   "line": 10,
    "class": "new",
    "id": "g-d42cbabd6e",
    "id_frozen": true,
@@ -113,7 +122,7 @@
    "country": "FR"
   },
   {
-   "line": 10,
+   "line": 11,
    "class": "new",
    "id": "g-28dc256615",
    "id_frozen": true,
@@ -121,7 +130,7 @@
    "country": "FR"
   },
   {
-   "line": 11,
+   "line": 12,
    "class": "new",
    "id": "g-4021c8cdf5",
    "id_frozen": true,
@@ -129,7 +138,7 @@
    "country": "FR"
   },
   {
-   "line": 12,
+   "line": 13,
    "class": "new",
    "id": "g-5d96a38240",
    "id_frozen": true,
@@ -137,7 +146,7 @@
    "country": "FR"
   },
   {
-   "line": 13,
+   "line": 14,
    "class": "new",
    "id": "g-d4b9b94953",
    "id_frozen": true,
@@ -145,7 +154,7 @@
    "country": "FR"
   },
   {
-   "line": 14,
+   "line": 15,
    "class": "new",
    "id": "g-9366c90d94",
    "id_frozen": true,
@@ -153,7 +162,7 @@
    "country": "FR"
   },
   {
-   "line": 15,
+   "line": 16,
    "class": "new",
    "id": "g-ea49c89199",
    "id_frozen": true,
@@ -161,7 +170,7 @@
    "country": "FR"
   },
   {
-   "line": 16,
+   "line": 17,
    "class": "new",
    "id": "g-ad7c2c6348",
    "id_frozen": true,
@@ -169,7 +178,7 @@
    "country": "FR"
   },
   {
-   "line": 17,
+   "line": 18,
    "class": "new",
    "id": "g-500f676d19",
    "id_frozen": true,
@@ -177,7 +186,7 @@
    "country": "FR"
   },
   {
-   "line": 18,
+   "line": 19,
    "class": "new",
    "id": "g-c08d7c89d8",
    "id_frozen": true,
@@ -185,7 +194,7 @@
    "country": "FR"
   },
   {
-   "line": 19,
+   "line": 20,
    "class": "new",
    "id": "g-fc9ffbc401",
    "id_frozen": true,
@@ -193,7 +202,7 @@
    "country": "FR"
   },
   {
-   "line": 20,
+   "line": 21,
    "class": "new",
    "id": "g-35e2f4ae08",
    "id_frozen": true,
@@ -201,7 +210,7 @@
    "country": "FR"
   },
   {
-   "line": 21,
+   "line": 22,
    "class": "new",
    "id": "g-2e3c443c5b",
    "id_frozen": true,
@@ -209,7 +218,7 @@
    "country": "FR"
   },
   {
-   "line": 22,
+   "line": 23,
    "class": "new",
    "id": "g-33b4cefe14",
    "id_frozen": true,
@@ -217,7 +226,7 @@
    "country": "FR"
   },
   {
-   "line": 23,
+   "line": 24,
    "class": "new",
    "id": "g-72c80187b0",
    "id_frozen": true,
@@ -225,7 +234,7 @@
    "country": "FR"
   },
   {
-   "line": 24,
+   "line": 25,
    "class": "new",
    "id": "g-183e0846eb",
    "id_frozen": true,
@@ -233,7 +242,7 @@
    "country": "FR"
   },
   {
-   "line": 25,
+   "line": 26,
    "class": "new",
    "id": "g-fdfcd85222",
    "id_frozen": true,
@@ -241,7 +250,7 @@
    "country": "FR"
   },
   {
-   "line": 26,
+   "line": 27,
    "class": "new",
    "id": "g-de0cd3418c",
    "id_frozen": true,
@@ -249,7 +258,7 @@
    "country": "FR"
   },
   {
-   "line": 27,
+   "line": 28,
    "class": "new",
    "id": "g-685cde1066",
    "id_frozen": true,
@@ -257,7 +266,7 @@
    "country": "FR"
   },
   {
-   "line": 28,
+   "line": 29,
    "class": "new",
    "id": "g-548b344dfe",
    "id_frozen": true,
@@ -265,7 +274,7 @@
    "country": "FR"
   },
   {
-   "line": 29,
+   "line": 30,
    "class": "new",
    "id": "g-796d96a7d3",
    "id_frozen": true,

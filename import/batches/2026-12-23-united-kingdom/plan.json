@@ -18,13 +18,14 @@
   "2026-12-23-italy",
   "2026-12-23-netherlands",
   "2026-12-23-poland",
+  "2026-12-23-romania",
   "2026-12-23-spain",
   "2026-12-23-switzerland",
   "2026-12-23-united-states"
  ],
  "counts": {
-  "records": 7,
-  "new": 7,
+  "records": 8,
+  "new": 8,
   "existing": 0,
   "update": 0,
   "probable-duplicate": 0,
@@ -38,7 +39,7 @@
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "d50e06867f6fffeca65d504c999740ddd99d049fc86ac0dd86a2e546a69e492f",
+ "plan_sha256": "1161ddcec629b9f42e9d772e6bc4571099fe1b0297268715082d5abb08e1ec81",
  "records": [
   {
    "line": 1,
@@ -75,13 +76,21 @@
   {
    "line": 5,
    "class": "new",
+   "id": "g-6947c326af",
+   "id_frozen": true,
+   "name": "Quay Climbing Centre",
+   "country": "GB"
+  },
+  {
+   "line": 6,
+   "class": "new",
    "id": "g-496f0504a5",
    "id_frozen": true,
    "name": "RGU SPORT Climbing Wall",
    "country": "GB"
   },
   {
-   "line": 6,
+   "line": 7,
    "class": "new",
    "id": "g-3e3d1cbdd0",
    "id_frozen": true,
@@ -89,7 +98,7 @@
    "country": "GB"
   },
   {
-   "line": 7,
+   "line": 8,
    "class": "new",
    "id": "g-86d24b05c6",
    "id_frozen": true,

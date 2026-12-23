@@ -18,13 +18,14 @@
   "2026-12-23-italy",
   "2026-12-23-netherlands",
   "2026-12-23-poland",
+  "2026-12-23-romania",
   "2026-12-23-switzerland",
   "2026-12-23-united-kingdom",
   "2026-12-23-united-states"
  ],
  "counts": {
-  "records": 7,
-  "new": 7,
+  "records": 8,
+  "new": 8,
   "existing": 0,
   "update": 0,
   "probable-duplicate": 0,
@@ -38,7 +39,7 @@
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "a3c488728045c261ff96afcf56aa82f3774abc35440b67b94b9a3f0ded2b98d5",
+ "plan_sha256": "8a54dda9d70bcbfc434b8517ce1cacdd7102ffc6afd4a1c8d7c06282d7b558b2",
  "records": [
   {
    "line": 1,
@@ -51,13 +52,21 @@
   {
    "line": 2,
    "class": "new",
+   "id": "g-5d9252dd69",
+   "id_frozen": true,
+   "name": "Quality Climbing Center Torrelavega",
+   "country": "ES"
+  },
+  {
+   "line": 3,
+   "class": "new",
    "id": "g-66641c4888",
    "id_frozen": true,
    "name": "Rock and Climb",
    "country": "ES"
   },
   {
-   "line": 3,
+   "line": 4,
    "class": "new",
    "id": "g-8bc6b351f1",
    "id_frozen": true,
@@ -65,7 +74,7 @@
    "country": "ES"
   },
   {
-   "line": 4,
+   "line": 5,
    "class": "new",
    "id": "g-3ffdaea15c",
    "id_frozen": true,
@@ -73,7 +82,7 @@
    "country": "ES"
   },
   {
-   "line": 5,
+   "line": 6,
    "class": "new",
    "id": "g-07145e8121",
    "id_frozen": true,
@@ -81,7 +90,7 @@
    "country": "ES"
   },
   {
-   "line": 6,
+   "line": 7,
    "class": "new",
    "id": "g-eeebf7179c",
    "id_frozen": true,
@@ -89,7 +98,7 @@
    "country": "ES"
   },
   {
-   "line": 7,
+   "line": 8,
    "class": "new",
    "id": "g-2413de68e9",
    "id_frozen": true,
