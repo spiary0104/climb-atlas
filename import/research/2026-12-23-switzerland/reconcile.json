@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-switzerland",
  "inputs": {
   "section_sha256": "566dd87a64c796bc7bc1d0dbdd0f41ead58f0698d8da23595ebb378307ff7a96",
-  "sources_sha256": "9916d26e82b3ff131a0b91cbfaebbbad48937007896ecec713d6ba24da35702d",
-  "candidates_sha256": "ebd9537f576f26b7a6e8c2f6ec99183657079bc91d08f6ee3ce6fff262ab0406",
+  "sources_sha256": "a6d8dc2f48cf61b6d5a0c6a95618019bb3ac88f5d2f8c096c5744b7c864da5db",
+  "candidates_sha256": "5080ae8c9a5bf0e8279dd1b84214dbdc0e87d39914f64764e1132ca0c1b1b0a4",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -13,7 +13,17 @@
    "2026-10-12-cn-beijing-chengdu",
    "2026-10-12-cn-kunming-changsha",
    "2026-12-23-austria",
-   "2026-12-23-italy"
+   "2026-12-23-belgium",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-france",
+   "2026-12-23-germany",
+   "2026-12-23-italy",
+   "2026-12-23-netherlands",
+   "2026-12-23-poland",
+   "2026-12-23-spain",
+   "2026-12-23-united-kingdom",
+   "2026-12-23-united-states"
   ],
   "other_sections_compared": [
    {
@@ -28,14 +38,42 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 3,
+  "candidates": 5,
   "ready": 2,
   "review": 0,
-  "blocked": 1,
+  "blocked": 3,
   "existing": 0,
   "invalid": 0
  },
  "candidates": [
+  {
+   "cid": "ch-boulder-egga",
+   "line": 4,
+   "name": "Boulder-Eggä",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-b12bbce39d"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
   {
    "cid": "ch-mito-bouldering",
    "line": 1,
@@ -92,7 +130,40 @@
     "id": "g-fabc794688"
    },
    "review_ids": []
+  },
+  {
+   "cid": "ch-structure-pan-d-escalade",
+   "line": 5,
+   "name": "Structure Pan d'Escalade",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-4b38ee73ee"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-01-switzerland#ch-082 \"Structure Pan d'Escalade\": name-match same-name (\"Structure Pan d'Escalade\" / \"Structure Pan d'Escalade\", 0 m)",
+     "ids": [
+      "2026-10-01-switzerland#ch-082"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-01-switzerland#ch-082"
+   ]
   }
  ],
- "reconcile_sha256": "57ca9a313c8ab4abf17027dcb4bff3c93bee38a80c3f3f23e34f96f2a5c0f40f"
+ "reconcile_sha256": "208ecbf572187484b44f8476cc651cf8a72dafdc8bac53311bc6e7ecf73002f2"
 }

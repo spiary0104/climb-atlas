@@ -23,8 +23,8 @@
   "2026-12-23-united-states"
  ],
  "counts": {
-  "records": 13,
-  "new": 13,
+  "records": 16,
+  "new": 16,
   "existing": 0,
   "update": 0,
   "probable-duplicate": 0,
@@ -38,7 +38,7 @@
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "fbf9316ad65d1a3306c4ceff4ec1c96616610d0fff2b1cd0013691b077692927",
+ "plan_sha256": "fd2951d8e1c746872f89f0d977bf1a28583a27b1f521093625d79b4845c65d4e",
  "records": [
   {
    "line": 1,
@@ -91,13 +91,29 @@
   {
    "line": 7,
    "class": "new",
+   "id": "g-70d7d4f6d3",
+   "id_frozen": true,
+   "name": "Kletterhalle Arnoldstein",
+   "country": "AT"
+  },
+  {
+   "line": 8,
+   "class": "new",
    "id": "g-f083ab1c34",
    "id_frozen": true,
    "name": "Kletterhalle Ehrwald",
    "country": "AT"
   },
   {
-   "line": 8,
+   "line": 9,
+   "class": "new",
+   "id": "g-4bc903b223",
+   "id_frozen": true,
+   "name": "Kletterhalle Gramastetten",
+   "country": "AT"
+  },
+  {
+   "line": 10,
    "class": "new",
    "id": "g-d4c21c9c9c",
    "id_frozen": true,
@@ -105,7 +121,7 @@
    "country": "AT"
   },
   {
-   "line": 9,
+   "line": 11,
    "class": "new",
    "id": "g-71c64e4c84",
    "id_frozen": true,
@@ -113,7 +129,7 @@
    "country": "AT"
   },
   {
-   "line": 10,
+   "line": 12,
    "class": "new",
    "id": "g-4255114cb0",
    "id_frozen": true,
@@ -121,7 +137,7 @@
    "country": "AT"
   },
   {
-   "line": 11,
+   "line": 13,
    "class": "new",
    "id": "g-1f71e911d6",
    "id_frozen": true,
@@ -129,7 +145,7 @@
    "country": "AT"
   },
   {
-   "line": 12,
+   "line": 14,
    "class": "new",
    "id": "g-7fc31abd8f",
    "id_frozen": true,
@@ -137,11 +153,19 @@
    "country": "AT"
   },
   {
-   "line": 13,
+   "line": 15,
    "class": "new",
    "id": "g-293da8b9f2",
    "id_frozen": true,
    "name": "Salzkammergut Kletterhalle Bad Ischl",
+   "country": "AT"
+  },
+  {
+   "line": 16,
+   "class": "new",
+   "id": "g-5e9a621416",
+   "id_frozen": true,
+   "name": "STEINBLOCK Boulderhalle Innsbruck",
    "country": "AT"
   }
  ]

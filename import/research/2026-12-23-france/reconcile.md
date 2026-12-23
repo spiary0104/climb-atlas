@@ -1,11 +1,11 @@
 # Regional research: France: map sweep (2026-12-23-france)
 
 Scope: FR (whole country)
-Index: 3840 gyms, sha256 9e9defd0484f… | staged batches compared: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-germany, 2026-12-23-italy, 2026-12-23-poland, 2026-12-23-spain, 2026-12-23-switzerland, 2026-12-23-united-kingdom, 2026-12-23-united-states | other sections compared: 2026-10-05-france-chains, 2026-10-06-france-cities, 2026-10-06-france-holds
+Index: 3840 gyms, sha256 9e9defd0484f… | staged batches compared: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-belgium, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-germany, 2026-12-23-italy, 2026-12-23-netherlands, 2026-12-23-poland, 2026-12-23-spain, 2026-12-23-switzerland, 2026-12-23-united-kingdom, 2026-12-23-united-states | other sections compared: 2026-10-05-france-chains, 2026-10-06-france-cities, 2026-10-06-france-holds
 Review radii (stricter than the importer): any gym 150 m, related name 15 km, other country 2 km
 
 ## Summary
-35 candidate(s): ready 21 | review 7 | blocked 7 | already in Bouldeer 0 | invalid 0
+36 candidate(s): ready 22 | review 7 | blocked 7 | already in Bouldeer 0 | invalid 0
 
 ## Needs review (accept needs a reason and reviewed_against covering every listed id) (7)
 - fr-art-bloc "Art Bloc" [g-765bf9edbd]
@@ -33,7 +33,7 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
 - fr-upzone-360 "UPZONE 360": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - fr-vertical-art-lille "Vertical'Art Lille": temporary (status_claim is temporary); insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: reject temporary
 
-## Ready (no flags; still needs an explicit accept) (21)
+## Ready (no flags; still needs an explicit accept) (22)
 - fr-antipode-perigueux "Antipode Périgueux" [g-fffc15cfb9]
 - fr-bloc-027 "Bloc 027" [g-ca52535852]
 - fr-blocoast "Blocoast" [g-225516a369]
@@ -41,6 +41,7 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
 - fr-boulder-zone-la-garde "Boulder Zone La Garde" [g-f3055d747d]
 - fr-chartres-a-bloc "Chartres à bloc" [g-d42cbabd6e]
 - fr-complexe-sportif-alice-milliat "Complexe sportif Alice Milliat" [g-4021c8cdf5]
+- fr-corsica-roc "Corsica Roc" [g-5d96a38240]
 - fr-cortigrimpe "Cortigrimpe" [g-d4b9b94953]
 - fr-dolomie "Dolomie" [g-9366c90d94]
 - fr-goat-rocks "Goat Rocks" [g-500f676d19]

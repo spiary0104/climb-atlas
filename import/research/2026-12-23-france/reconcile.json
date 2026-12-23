@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-france",
  "inputs": {
   "section_sha256": "0965d304653c9e7c4a9c6f177a0813feaa63ec2ee1c9fb06a2c337d81fb8bee2",
-  "sources_sha256": "6fb0da5698f081aa72b46f6e0358295db34396aa93374c9e2e382b3d249105a5",
-  "candidates_sha256": "821e5dd0cfcc5892e341566496030470be671156fa19dac69acee891ec75fb9b",
+  "sources_sha256": "86afd103a25857bc060bddf6291cfa3cc21804f2edcfebac47a6ff61b9839c9c",
+  "candidates_sha256": "63172e78e0c4fba0b973c547cb8403150554e882ec814427cc9c99cc85356006",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -13,10 +13,12 @@
    "2026-10-12-cn-beijing-chengdu",
    "2026-10-12-cn-kunming-changsha",
    "2026-12-23-austria",
+   "2026-12-23-belgium",
    "2026-12-23-canada",
    "2026-12-23-czechia",
    "2026-12-23-germany",
    "2026-12-23-italy",
+   "2026-12-23-netherlands",
    "2026-12-23-poland",
    "2026-12-23-spain",
    "2026-12-23-switzerland",
@@ -44,8 +46,8 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 35,
-  "ready": 21,
+  "candidates": 36,
+  "ready": 22,
   "review": 7,
   "blocked": 7,
   "existing": 0,
@@ -308,6 +310,18 @@
    "importer": {
     "class": "new",
     "id": "g-4021c8cdf5"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-corsica-roc",
+   "line": 36,
+   "name": "Corsica Roc",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5d96a38240"
    },
    "review_ids": []
   },
@@ -672,5 +686,5 @@
    "review_ids": []
   }
  ],
- "reconcile_sha256": "5f035495b9e4cbca4f2fc0f9d7591f646377587a39a0037cf403e5bafcc4679c"
+ "reconcile_sha256": "48478c0aa74016675d19e2210a463eae46d9421b6463bfdff4661df2f838ce65"
 }

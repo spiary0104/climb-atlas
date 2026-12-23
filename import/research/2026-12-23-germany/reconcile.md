@@ -1,11 +1,11 @@
 # Regional research: Germany: map sweep (2026-12-23-germany)
 
 Scope: DE (whole country)
-Index: 3840 gyms, sha256 9e9defd0484f… | staged batches compared: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-italy, 2026-12-23-poland, 2026-12-23-switzerland | other sections compared: 2026-10-05-germany-east-saar-berlin, 2026-10-05-germany-owner-checks, 2026-10-06-de-south, 2026-10-06-de-west-north, 2026-10-06-germany-holds, 2026-12-22-germany
+Index: 3840 gyms, sha256 9e9defd0484f… | staged batches compared: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-belgium, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-france, 2026-12-23-italy, 2026-12-23-netherlands, 2026-12-23-poland, 2026-12-23-spain, 2026-12-23-switzerland, 2026-12-23-united-kingdom, 2026-12-23-united-states | other sections compared: 2026-10-05-germany-east-saar-berlin, 2026-10-05-germany-owner-checks, 2026-10-06-de-south, 2026-10-06-de-west-north, 2026-10-06-germany-holds, 2026-12-22-germany
 Review radii (stricter than the importer): any gym 150 m, related name 15 km, other country 2 km
 
 ## Summary
-61 candidate(s): ready 18 | review 25 | blocked 18 | already in Bouldeer 0 | invalid 0
+63 candidate(s): ready 19 | review 25 | blocked 19 | already in Bouldeer 0 | invalid 0
 
 ## Needs review (accept needs a reason and reviewed_against covering every listed id) (25)
 - de-active-garden-korb "Active Garden Korb" [g-be6bd448f0] reviewed_against must include: 2026-10-06-de-south#active-garden-korb, 2026-10-06-de-south#active-garden-waiblingen, g-56f82b06bd
@@ -66,7 +66,7 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
 - de-sportpoint-meckenheim "SportPoint Meckenheim" [g-188b9c2195] reviewed_against must include: 2026-10-06-de-west-north#dewn-sportpoint-meckenheim
   - other-section: 2026-10-06-de-west-north#dewn-sportpoint-meckenheim "SportPoint Meckenheim": name-match same-name ("SportPoint Meckenheim" / "SportPoint Meckenheim", 10 m)
 
-## Blocked: cannot be accepted (18)
+## Blocked: cannot be accepted (19)
 - de-aloha-sport-club-kletterhalle "Aloha Sport Club Kletterhalle": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-blocbuster-bielefeld "BlocBuster Bielefeld": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-boulderbar-essen-neoliet-easy-climb "Boulderbar Essen (Neoliet Easy-Climb)": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
@@ -82,11 +82,12 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
 - de-element-boulders-berlin-moabit "Element Boulders Berlin Moabit": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-ht16-kletterhalle "HT16 Kletterhalle": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-k11-boulderhalle "K11 Boulderhalle": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
+- de-kletterhalle-bensheim "Kletterhalle Bensheim": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-rocktown-kaiserslautern "RockTown Kaiserslautern": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-sportpark-eppingen "Sportpark Eppingen": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 - de-xxl-dresden "XXL Dresden": insufficient-evidence (needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough); bouldering-unknown (bouldering offering not established (never assumed)) -> suggested: defer
 
-## Ready (no flags; still needs an explicit accept) (18)
+## Ready (no flags; still needs an explicit accept) (19)
 - de-baltic-rocks "Baltic Rocks" [g-93f76d457b]
 - de-boulderlabor "BoulderLabor" [g-fe7c05cc9f]
 - de-cliffhanger-berlin "Cliffhanger Berlin" [g-bd2aedc820]
@@ -96,6 +97,7 @@ Review radii (stricter than the importer): any gym 150 m, related name 15 km, ot
 - de-inform-kletterhalle-oberstdorf "Inform Kletterhalle Oberstdorf" [g-864f515d6f]
 - de-kletter-und-boulderhalle-knopffabrik "Kletter- und Boulderhalle Knopffabrik" [g-ada7dcd754]
 - de-kletterhalle-dellbruck "Kletterhalle Dellbrück" [g-9ad81dfeef]
+- de-kletterhalle-kunstgriff "Kletterhalle KunstGriff" [g-7bad3d1afa]
 - de-klunker-cottbus "Klunker Cottbus" [g-067d4a8675]
 - de-kraftwerk-erz-block "Kraftwerk Erz Block" [g-ec40e40936]
 - de-mega-bouldering "MEGA Bouldering" [g-38a200d304]

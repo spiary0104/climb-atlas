@@ -4,19 +4,19 @@
 
 | What would happen | Records |
 |---|---:|
-| Insert as NEW gyms | 43 |
+| Insert as NEW gyms | 44 |
 | Update existing gyms (explicit update records) | 0 |
 | Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
 | Probable duplicates — need a human decision | 0 |
 | Invalid — rejected | 0 |
 | Rejected by a human decision | 0 |
-| **Total records in batch** | 43 |
+| **Total records in batch** | 44 |
 
-Index: 3840 known gyms (sha256 9e9defd0484f…). Plan: e9b67babb11b… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-belgium, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-france, 2026-12-23-italy, 2026-12-23-netherlands, 2026-12-23-poland, 2026-12-23-spain, 2026-12-23-switzerland, 2026-12-23-united-kingdom, 2026-12-23-united-states.
+Index: 3840 known gyms (sha256 9e9defd0484f…). Plan: 0eb2f6e598cd… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-belgium, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-france, 2026-12-23-italy, 2026-12-23-netherlands, 2026-12-23-poland, 2026-12-23-spain, 2026-12-23-switzerland, 2026-12-23-united-kingdom, 2026-12-23-united-states.
 
-## New gyms (43)
+## New gyms (44)
 
-By country: DE 43
+By country: DE 44
 
 - line 1 `g-be6bd448f0` "Active Garden Korb" (DE)
 - line 2 `g-93f76d457b` "Baltic Rocks" (DE)
@@ -33,5 +33,5 @@ By country: DE 43
 - line 13 `g-7816aadc0d` "DAV Kletterzentrum Pfalz Rock" (DE)
 - line 14 `g-b37745294c` "DAV Kletterzentrum Sonthofen" (DE)
 - line 15 `g-ca1cef698b` "DAV Kletterzentrum Tirschenreuth" (DE)
-- … and 28 more (see plan.json)
+- … and 29 more (see plan.json)
 

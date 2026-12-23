@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-italy",
  "inputs": {
   "section_sha256": "eff37adecbcfce701d855c517b7d54526184e3c7acc4db059f92e1ed8c77797e",
-  "sources_sha256": "5bc7d9cb88933be4956d44a1c4f0c8f75666699c950df8ba6c21cd64d79655aa",
-  "candidates_sha256": "bc9b3c556987b5cac3ab2ed2634e453d6448dd8f56aa987b0ad6ada692b8807f",
+  "sources_sha256": "09df18158a22b04eb2be6472d251e52715352e854feea06e160351a917f56266",
+  "candidates_sha256": "3b8dd8b8ea16875eb1f550015a95712c14817b9361dd39a72d88b68dff898cd3",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -12,7 +12,18 @@
   "staged_batches_compared": [
    "2026-10-12-cn-beijing-chengdu",
    "2026-10-12-cn-kunming-changsha",
-   "2026-12-23-austria"
+   "2026-12-23-austria",
+   "2026-12-23-belgium",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-france",
+   "2026-12-23-germany",
+   "2026-12-23-netherlands",
+   "2026-12-23-poland",
+   "2026-12-23-spain",
+   "2026-12-23-switzerland",
+   "2026-12-23-united-kingdom",
+   "2026-12-23-united-states"
   ],
   "other_sections_compared": [
    {
@@ -39,10 +50,10 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 9,
+  "candidates": 12,
   "ready": 5,
-  "review": 2,
-  "blocked": 2,
+  "review": 3,
+  "blocked": 4,
   "existing": 0,
   "invalid": 0
  },
@@ -72,6 +83,29 @@
    "review_ids": []
   },
   {
+   "cid": "it-blockbusters",
+   "line": 10,
+   "name": "BlockBusters",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-c75770acd5"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-13-italy-cities#ic-033 \"BlockBusters Mondovì\": name-match renamed-or-related-name-nearby (\"BlockBusters\" / \"BlockBusters Mondovì\", 0 m)",
+     "ids": [
+      "2026-10-13-italy-cities#ic-033"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-13-italy-cities#ic-033"
+   ]
+  },
+  {
    "cid": "it-blockhaus-climbing",
    "line": 5,
    "name": "Blockhaus Climbing",
@@ -92,6 +126,28 @@
    "importer": {
     "class": "new",
     "id": "g-4e459d5b14"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "it-inout-climbing-le-vele",
+   "line": 11,
+   "name": "InOut Climbing Le Vele",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-3d39347cf8"
    },
    "blockers": [
     {
@@ -176,6 +232,28 @@
    "review_ids": []
   },
   {
+   "cid": "it-vertical-climbing-center",
+   "line": 12,
+   "name": "Vertical Climbing Center",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-71ef6496b0"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
    "cid": "it-vertigo-climbing-village",
    "line": 8,
    "name": "Vertigo Climbing Village",
@@ -199,5 +277,5 @@
    ]
   }
  ],
- "reconcile_sha256": "d70007440e49ddc984c51f19889494d0615cd89c81b23d20a07dc81a18db22df"
+ "reconcile_sha256": "74f1dd8baeef84b0c35f6c2378cf2e9ee41beb6b236546ff962f8b18cd55e798"
 }

@@ -3,15 +3,27 @@
  "section_id": "2026-12-23-austria",
  "inputs": {
   "section_sha256": "3da0607bd68301a1ef037b02270e09140fa35f4d8b1ec6a9473a281a78f0edce",
-  "sources_sha256": "f443bfdcf64e3ee1be8404af13a96de177dc2aaf2ef4d83188bbc44db0ba76fe",
-  "candidates_sha256": "7bf8f729def37e7d1814b79dc8871415486243c82ebbcc66955f46057a791836",
+  "sources_sha256": "d7fe5ef0fe222f0908ffc0f387e82df17da0e97e085521954d4e250a239e7c58",
+  "candidates_sha256": "36a3ac5494eec8ede4c2dabd0184b729b1cd56d683e877d981fd4dbe1e5f0a97",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
   },
   "staged_batches_compared": [
    "2026-10-12-cn-beijing-chengdu",
-   "2026-10-12-cn-kunming-changsha"
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-belgium",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-france",
+   "2026-12-23-germany",
+   "2026-12-23-italy",
+   "2026-12-23-netherlands",
+   "2026-12-23-poland",
+   "2026-12-23-spain",
+   "2026-12-23-switzerland",
+   "2026-12-23-united-kingdom",
+   "2026-12-23-united-states"
   ],
   "other_sections_compared": [
    {
@@ -30,10 +42,10 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 16,
-  "ready": 5,
-  "review": 8,
-  "blocked": 3,
+  "candidates": 21,
+  "ready": 7,
+  "review": 9,
+  "blocked": 5,
   "existing": 0,
   "invalid": 0
  },
@@ -96,6 +108,56 @@
    ]
   },
   {
+   "cid": "at-boulderhalle-neuwaldegg-kraxlerei",
+   "line": 21,
+   "name": "Boulderhalle Neuwaldegg (Kraxlerei)",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-268c80714d"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "at-boulderhalle-voitsberg",
+   "line": 20,
+   "name": "Boulderhalle Voitsberg",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-dc23022204"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
    "cid": "at-k1-kletterhalle-dornbirn",
    "line": 2,
    "name": "K1 Kletterhalle Dornbirn",
@@ -154,6 +216,18 @@
    ]
   },
   {
+   "cid": "at-kletterhalle-arnoldstein",
+   "line": 19,
+   "name": "Kletterhalle Arnoldstein",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-70d7d4f6d3"
+   },
+   "review_ids": []
+  },
+  {
    "cid": "at-kletterhalle-ehrwald",
    "line": 4,
    "name": "Kletterhalle Ehrwald",
@@ -164,6 +238,29 @@
     "id": "g-f083ab1c34"
    },
    "review_ids": []
+  },
+  {
+   "cid": "at-kletterhalle-gramastetten",
+   "line": 18,
+   "name": "Kletterhalle Gramastetten",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-4bc903b223"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-kletterhalle-gramastetten \"Alpenverein Kletterhalle Gramastetten\": name-match renamed-or-related-name-nearby (\"Kletterhalle Gramastetten\" / \"Alpenverein Kletterhalle Gramastetten\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-kletterhalle-gramastetten"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-kletterhalle-gramastetten"
+   ]
   },
   {
    "cid": "at-kletterhalle-leogang",
@@ -389,7 +486,19 @@
    "review_ids": [
     "2026-10-06-austria#at-kletterhalle-bad-ischl"
    ]
+  },
+  {
+   "cid": "at-steinblock-boulderhalle-innsbruck",
+   "line": 17,
+   "name": "STEINBLOCK Boulderhalle Innsbruck",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5e9a621416"
+   },
+   "review_ids": []
   }
  ],
- "reconcile_sha256": "45e5639564263e4068f7619e682eb12bf32156092e1a9dc818c93cf8224d5548"
+ "reconcile_sha256": "6b1eae81bae8e05d7028ef0b656c0a496e3d179941cd39947413d91168ca2e08"
 }
