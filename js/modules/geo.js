@@ -63,6 +63,19 @@ export function stackOffsets(spots, radiusPx = 12){
   return out;
 }
 
+// ----- keeping the visitor's position out of the page address ----------------------------------------------------
+// The address (?c=) reaches the web host on a reload, and the Privacy Policy says a located position is never sent to us.
+// So after "Find my location" the camera stays out of the address while the map still shows that area. What is remembered
+// (on the device, with the last camera) is only the position rounded to 0.1 degrees, about 11 km: [lng, lat].
+const NEAR_DEG = 0.1;                            // more than the 0.05 rounding error, so the real position is always inside
+export function coarsePosition(p){ return [wrapLng(Number(p.lng.toFixed(1))), Number(p.lat.toFixed(1))]; }
+export function isCoarsePosition(v){ return Array.isArray(v) && v.length === 2 && v.every(Number.isFinite); }
+export function viewShowsPosition(bounds, near){
+  if(!near) return false;
+  const width = bounds.east - bounds.west + (bounds.east < bounds.west ? 360 : 0);
+  return inBounds({ lng: near[0], lat: near[1] }, boundsOf(bounds.west - NEAR_DEG, bounds.south - NEAR_DEG, bounds.west + width + NEAR_DEG, bounds.north + NEAR_DEG));
+}
+
 // ----- query state ----------------------------------------------------------------------------------------------
 export const TYPE_CODES = { 'indoor-bouldering': 'boulder', 'top-rope': 'toprope', 'lead-climbing': 'lead' };
 export const ALL_TYPES = Object.keys(TYPE_CODES);
