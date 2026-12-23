@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-italy",
+ "inputs": {
+  "section_sha256": "eff37adecbcfce701d855c517b7d54526184e3c7acc4db059f92e1ed8c77797e",
+  "sources_sha256": "5bc7d9cb88933be4956d44a1c4f0c8f75666699c950df8ba6c21cd64d79655aa",
+  "candidates_sha256": "bc9b3c556987b5cac3ab2ed2634e453d6448dd8f56aa987b0ad6ada692b8807f",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-italy-city-gaps",
+    "candidates_sha256": "8af9380b03f755505790d7bb22c1805a59dde1db03ab7bca637128c4bb3c357e"
+   },
+   {
+    "id": "2026-10-05-italy-owner-checks",
+    "candidates_sha256": "6782170b772a351ded1cd54ba9fc3ad95c0e2ac87358412064cef881c5b15b8c"
+   },
+   {
+    "id": "2026-10-06-italy-holds-napoli",
+    "candidates_sha256": "479a19d4cb2f1eaca9733043e7030d22a93d7a485db8758b4b0ac5ad29590449"
+   },
+   {
+    "id": "2026-10-13-italy-cities",
+    "candidates_sha256": "36d47b3c8731e6ab6af4354f141cace733984eb77f35ab3208d78991a69282a8"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 9,
+  "ready": 5,
+  "review": 2,
+  "blocked": 2,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "it-arco-climbing",
+   "line": 1,
+   "name": "Arco Climbing",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-bf51295f08"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "it-arterisko-climbing-factory",
+   "line": 6,
+   "name": "Arterisko Climbing Factory",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-352041f95f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "it-blockhaus-climbing",
+   "line": 5,
+   "name": "Blockhaus Climbing",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-28cff97aa8"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "it-ikigai-climbing",
+   "line": 7,
+   "name": "Ikigai Climbing",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-4e459d5b14"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "it-kletterhalle-kubus-schluderns",
+   "line": 4,
+   "name": "Kletterhalle Kubus Schluderns",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-dd727e9cda"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "it-palaenrosadira",
+   "line": 3,
+   "name": "PalaEnrosadira",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-17b68fd040"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "it-palestra-di-roccia-sanbapolis",
+   "line": 9,
+   "name": "Palestra di roccia Sanbàpolis",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-c7c95037f3"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "university wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "it-tacche-svasi",
+   "line": 2,
+   "name": "Tacche & Svasi",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-dda1daef71"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "it-vertigo-climbing-village",
+   "line": 8,
+   "name": "Vertigo Climbing Village",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-62225a775a"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-13-italy-cities#ic-034 \"Vertigo Climbing Village\": name-match same-name (\"Vertigo Climbing Village\" / \"Vertigo Climbing Village\", 0 m)",
+     "ids": [
+      "2026-10-13-italy-cities#ic-034"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-13-italy-cities#ic-034"
+   ]
+  }
+ ],
+ "reconcile_sha256": "d70007440e49ddc984c51f19889494d0615cd89c81b23d20a07dc81a18db22df"
+}
