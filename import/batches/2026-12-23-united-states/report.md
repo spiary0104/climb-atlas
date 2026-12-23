@@ -4,19 +4,19 @@
 
 | What would happen | Records |
 |---|---:|
-| Insert as NEW gyms | 15 |
+| Insert as NEW gyms | 17 |
 | Update existing gyms (explicit update records) | 0 |
 | Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
 | Probable duplicates — need a human decision | 0 |
 | Invalid — rejected | 0 |
 | Rejected by a human decision | 0 |
-| **Total records in batch** | 15 |
+| **Total records in batch** | 17 |
 
-Index: 3840 known gyms (sha256 9e9defd0484f…). Plan: 2dadde2f4004… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-france, 2026-12-23-germany, 2026-12-23-italy, 2026-12-23-poland, 2026-12-23-spain, 2026-12-23-switzerland.
+Index: 3840 known gyms (sha256 9e9defd0484f…). Plan: 06b41f15ce3e… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-belgium, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-france, 2026-12-23-germany, 2026-12-23-italy, 2026-12-23-netherlands, 2026-12-23-poland, 2026-12-23-spain, 2026-12-23-switzerland, 2026-12-23-united-kingdom.
 
-## New gyms (15)
+## New gyms (17)
 
-By country: US 15
+By country: US 17
 
 - line 1 `g-0eaaa874ac` "beargrass" (US)
 - line 2 `g-8a8c89f6c5` "Boulders and Bubbles" (US)
@@ -33,4 +33,5 @@ By country: US 15
 - line 13 `g-52d678e706` "Sequence Climb" (US)
 - line 14 `g-c648b94b08` "Shaker Rocks" (US)
 - line 15 `g-5207b03222` "Thrashin Climb and Skate" (US)
+- … and 2 more (see plan.json)
 

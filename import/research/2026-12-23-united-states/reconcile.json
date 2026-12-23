@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-united-states",
  "inputs": {
   "section_sha256": "38619fa57d9ca041975a7c7f8dfac3ff5b2135fb1d36a1388806cf9a3cec8789",
-  "sources_sha256": "3b8692b3e40c8e6f50009e2981f890c99449f0ca6d90891d6c9e19eae6af1444",
-  "candidates_sha256": "52d0f9e050bad3ec1b4e2d7561195ca57a634da00fe92d51c43405a5c30fcc03",
+  "sources_sha256": "cc3d9efaff32a35de3d08e47b5ff77f3fece9784269f007b99dec14806f75f84",
+  "candidates_sha256": "97ea17246b2f8ab4785a7b2088979c59e823927ae9d6c619a498ef53c96d2652",
   "index": {
    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
    "count": 3840
@@ -13,13 +13,17 @@
    "2026-10-12-cn-beijing-chengdu",
    "2026-10-12-cn-kunming-changsha",
    "2026-12-23-austria",
+   "2026-12-23-belgium",
    "2026-12-23-canada",
    "2026-12-23-czechia",
    "2026-12-23-france",
    "2026-12-23-germany",
    "2026-12-23-italy",
+   "2026-12-23-netherlands",
    "2026-12-23-poland",
-   "2026-12-23-switzerland"
+   "2026-12-23-spain",
+   "2026-12-23-switzerland",
+   "2026-12-23-united-kingdom"
   ],
   "other_sections_compared": [
    {
@@ -58,9 +62,9 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 15,
-  "ready": 10,
-  "review": 5,
+  "candidates": 17,
+  "ready": 11,
+  "review": 6,
   "blocked": 0,
   "existing": 0,
   "invalid": 0
@@ -300,7 +304,42 @@
     "id": "g-5207b03222"
    },
    "review_ids": []
+  },
+  {
+   "cid": "us-ubergrippen-indoor-climbing-crag-denver",
+   "line": 16,
+   "name": "Übergrippen Indoor Climbing Crag - Denver",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-f408c4a9e7"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-13-us-central-metros#us-co-d01 \"Denver Bouldering Club\": related-name-nearby related names \"Übergrippen Indoor Climbing Crag - Denver\" / \"Denver Bouldering Club\" 11473 m apart",
+     "ids": [
+      "2026-10-13-us-central-metros#us-co-d01"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-13-us-central-metros#us-co-d01"
+   ]
+  },
+  {
+   "cid": "us-vertical-adventures",
+   "line": 17,
+   "name": "Vertical Adventures",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a88811fc75"
+   },
+   "review_ids": []
   }
  ],
- "reconcile_sha256": "afb7e952fe6516939ead5b71dfd44c8c02469dff41e8437cb18e8584b083265c"
+ "reconcile_sha256": "3b7cd4b9aec42636985c0db43e2a109863762c1ed728dd2f288c12a561e82093"
 }
