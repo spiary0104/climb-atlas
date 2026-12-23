@@ -1,0 +1,98 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-switzerland",
+ "inputs": {
+  "section_sha256": "566dd87a64c796bc7bc1d0dbdd0f41ead58f0698d8da23595ebb378307ff7a96",
+  "sources_sha256": "9916d26e82b3ff131a0b91cbfaebbbad48937007896ecec713d6ba24da35702d",
+  "candidates_sha256": "ebd9537f576f26b7a6e8c2f6ec99183657079bc91d08f6ee3ce6fff262ab0406",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria",
+   "2026-12-23-italy"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-switzerland",
+    "candidates_sha256": "f2b903c802faf5c4e8dbaa312bd3e6e4990617a47d2cd488ccef53530f1c2e16"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 3,
+  "ready": 2,
+  "review": 0,
+  "blocked": 1,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ch-mito-bouldering",
+   "line": 1,
+   "name": "Mito Bouldering",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-096abf145e"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-01-switzerland#ch-003 \"Mitō Bouldering Zürich\": name-match renamed-or-related-name-nearby (\"Mito Bouldering\" / \"Mitō Bouldering Zürich\", 0 m)",
+     "ids": [
+      "2026-10-01-switzerland#ch-003"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-01-switzerland#ch-003"
+   ]
+  },
+  {
+   "cid": "ch-poub-bloc",
+   "line": 3,
+   "name": "Poub'bloc",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-0679d0f739"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ch-sportzentrum-hirslen-kletter-und-boulderhalle",
+   "line": 2,
+   "name": "Sportzentrum Hirslen Kletter- und Boulderhalle",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fabc794688"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "57ca9a313c8ab4abf17027dcb4bff3c93bee38a80c3f3f23e34f96f2a5c0f40f"
+}
