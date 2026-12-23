@@ -1,0 +1,306 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-united-states",
+ "inputs": {
+  "section_sha256": "38619fa57d9ca041975a7c7f8dfac3ff5b2135fb1d36a1388806cf9a3cec8789",
+  "sources_sha256": "3b8692b3e40c8e6f50009e2981f890c99449f0ca6d90891d6c9e19eae6af1444",
+  "candidates_sha256": "52d0f9e050bad3ec1b4e2d7561195ca57a634da00fe92d51c43405a5c30fcc03",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-france",
+   "2026-12-23-germany",
+   "2026-12-23-italy",
+   "2026-12-23-poland",
+   "2026-12-23-switzerland"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-06-us-midwest",
+    "candidates_sha256": "e43833ce065b3c6eab440916abdded116a7656160d40061c3110c4736ed1abbf"
+   },
+   {
+    "id": "2026-10-06-us-northeast",
+    "candidates_sha256": "4c9a7e2c3dccd4177279b92e7aacd810837a5ba728388f5b6df8bb9d0fcea38c"
+   },
+   {
+    "id": "2026-10-06-us-south",
+    "candidates_sha256": "0970aae878d6abc42a0634c5964cde388688d391639dac2685d81fb40a687327"
+   },
+   {
+    "id": "2026-10-06-us-west",
+    "candidates_sha256": "522eadce51697d6499a8baf1c9eac33ee14d5acca57eece19b232854bdcb76b3"
+   },
+   {
+    "id": "2026-10-13-us-california-metros",
+    "candidates_sha256": "c4929c606b5ceffdf7e09975e5dd8a4df7f20856188867bc85df72ec39b19703"
+   },
+   {
+    "id": "2026-10-13-us-central-metros",
+    "candidates_sha256": "b1730695104c91975d9fafb0be964eacfb427ab9c1fc40188283ce18b591a9e7"
+   },
+   {
+    "id": "2026-10-13-us-ny-boston-metros",
+    "candidates_sha256": "ff8f8fdaf2dc02d06d8a0d9ee9d2357fd88bff5a36924f5dc5e2edede27ce13b"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 15,
+  "ready": 10,
+  "review": 5,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "us-beargrass",
+   "line": 13,
+   "name": "beargrass",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-0eaaa874ac"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-boulders-and-bubbles",
+   "line": 14,
+   "name": "Boulders and Bubbles",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-8a8c89f6c5"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-climb-nittany",
+   "line": 6,
+   "name": "Climb Nittany",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-58f1686351"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-crimper-s-climbing-gym",
+   "line": 12,
+   "name": "Crimper's Climbing Gym",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-cc63a18f4d"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-elev8",
+   "line": 11,
+   "name": "ELEV8",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-cc12e6f551"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-gemstone-climbing-center",
+   "line": 15,
+   "name": "Gemstone Climbing Center",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-29959b6e93"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-us-west#us-id-gemstone-climbing \"Gemstone Climbing\": name-match renamed-or-related-name-nearby (\"Gemstone Climbing Center\" / \"Gemstone Climbing\", 0 m)",
+     "ids": [
+      "2026-10-06-us-west#us-id-gemstone-climbing"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-us-west#us-id-gemstone-climbing"
+   ]
+  },
+  {
+   "cid": "us-grotto-climbing-yoga-miramar",
+   "line": 4,
+   "name": "Grotto Climbing & Yoga - Miramar",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-c95d93899f"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-338 \"Grotto Climbing & Yoga\": related names \"Grotto Climbing & Yoga - Miramar\" / \"Grotto Climbing & Yoga\" 13040 m apart",
+     "ids": [
+      "seed-338"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-338"
+   ]
+  },
+  {
+   "cid": "us-high-altitude-fitness-incline-village",
+   "line": 10,
+   "name": "High Altitude Fitness Incline Village",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-8413b2db08"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-kinetic-climbing",
+   "line": 2,
+   "name": "Kinetic Climbing",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-338703d90f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-klimb-rock-gym",
+   "line": 1,
+   "name": "Klimb Rock Gym",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-cebc822510"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-us-west#us-or-klimb-rock-gym \"Klimb Rock Gym\": name-match same-name (\"Klimb Rock Gym\" / \"Klimb Rock Gym\", 0 m)",
+     "ids": [
+      "2026-10-06-us-west#us-or-klimb-rock-gym"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-us-west#us-or-klimb-rock-gym"
+   ]
+  },
+  {
+   "cid": "us-momentum-indoor-climbing-trolley-square",
+   "line": 7,
+   "name": "Momentum Indoor Climbing Trolley Square",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c6d2c327fc"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-on-the-edge-rock-climbing-gym",
+   "line": 8,
+   "name": "On The Edge Rock Climbing Gym",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-c2cacb5509"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-us-south#fl-on-the-edge-melbourne \"On The Edge Rock Climbing Gym\": name-match same-name (\"On The Edge Rock Climbing Gym\" / \"On The Edge Rock Climbing Gym\", 0 m)",
+     "ids": [
+      "2026-10-06-us-south#fl-on-the-edge-melbourne"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-us-south#fl-on-the-edge-melbourne"
+   ]
+  },
+  {
+   "cid": "us-sequence-climb",
+   "line": 5,
+   "name": "Sequence Climb",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-52d678e706"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "us-shaker-rocks",
+   "line": 9,
+   "name": "Shaker Rocks",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-c648b94b08"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-us-midwest#us-oh-d01 \"Shaker Rocks\": name-match same-name (\"Shaker Rocks\" / \"Shaker Rocks\", 2 m)",
+     "ids": [
+      "2026-10-06-us-midwest#us-oh-d01"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-us-midwest#us-oh-d01"
+   ]
+  },
+  {
+   "cid": "us-thrashin-climb-and-skate",
+   "line": 3,
+   "name": "Thrashin Climb and Skate",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5207b03222"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "afb7e952fe6516939ead5b71dfd44c8c02469dff41e8437cb18e8584b083265c"
+}
