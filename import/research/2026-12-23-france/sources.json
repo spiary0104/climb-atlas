@@ -1,0 +1,264 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "The Roof Le Havre: official website",
+   "url": "https://lehavre.theroof.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S2": {
+   "kind": "official-site",
+   "title": "Blocparty Urban Climbing: official website",
+   "url": "https://blocpartyclimbing.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S3": {
+   "kind": "official-site",
+   "title": "Art Bloc: official website",
+   "url": "https://www.art-bloc.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S4": {
+   "kind": "official-site",
+   "title": "Touraine Escalade: official website",
+   "url": "https://www.touraineescalade.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S5": {
+   "kind": "official-site",
+   "title": "Climb Up Lille Lesquin: official website",
+   "url": "https://lille-lesquin.climb-up.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S6": {
+   "kind": "official-site",
+   "title": "Climb Up Épinay: official website",
+   "url": "https://epinay.climb-up.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S7": {
+   "kind": "official-site",
+   "title": "Mad Monkey Montpellier: official website",
+   "url": "https://madmonkey.fr/montpellier/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S8": {
+   "kind": "official-site",
+   "title": "Vertical'Art Lille: official website",
+   "url": "https://lille.vertical-art.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S9": {
+   "kind": "official-site",
+   "title": "Cortigrimpe: official website",
+   "url": "https://www.corti-grimpe.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S10": {
+   "kind": "official-site",
+   "title": "Blocoast: official website",
+   "url": "https://www.blocoast.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S11": {
+   "kind": "official-site",
+   "title": "Cité de l'escalade - Minéral Spirit: official website",
+   "url": "https://www.mineral-spirit.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S12": {
+   "kind": "official-site",
+   "title": "Val de Grimpe: official website",
+   "url": "https://valdegrimpe.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S13": {
+   "kind": "official-site",
+   "title": "Antipode Périgueux: official website",
+   "url": "https://antipode24.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S14": {
+   "kind": "official-site",
+   "title": "Le Rempart: official website",
+   "url": "https://www.le-rempart.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S15": {
+   "kind": "official-site",
+   "title": "O'Spart: official website",
+   "url": "https://o-spart.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S16": {
+   "kind": "official-site",
+   "title": "Sensabloc: official website",
+   "url": "https://www.sensabloc.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S17": {
+   "kind": "official-site",
+   "title": "Les chats perchés: official website",
+   "url": "https://leschatsperches66.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S18": {
+   "kind": "official-site",
+   "title": "Espace Vertical 4: official website",
+   "url": "https://www.espacevertical.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S19": {
+   "kind": "official-site",
+   "title": "Bloc à Bloc: official website",
+   "url": "https://blocabloc.net/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S20": {
+   "kind": "official-site",
+   "title": "Bloc 027: official website",
+   "url": "https://bloc27.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S21": {
+   "kind": "official-site",
+   "title": "Goat Rocks: official website",
+   "url": "https://www.goatrocks.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S22": {
+   "kind": "official-site",
+   "title": "Bloc'n Roll: official website",
+   "url": "https://www.blocnroll.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S23": {
+   "kind": "official-site",
+   "title": "Dolomie: official website",
+   "url": "https://dolomie.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S24": {
+   "kind": "official-site",
+   "title": "Boulder Zone La Garde: official website",
+   "url": "https://boulderzone.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S25": {
+   "kind": "official-site",
+   "title": "Ventoux Bloc: official website",
+   "url": "https://ventouxbloc.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S26": {
+   "kind": "official-site",
+   "title": "Les Cabanes Urbaines: official website",
+   "url": "https://www.lescabanesurbaines.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S27": {
+   "kind": "official-site",
+   "title": "Le Nautil: official website",
+   "url": "https://le-nautil.fr/escalade/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S28": {
+   "kind": "official-site",
+   "title": "Entre-Temps Escalade: official website",
+   "url": "https://www.entre-temps-escalade.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S29": {
+   "kind": "official-site",
+   "title": "Pekabloc: official website",
+   "url": "https://www.pekabloc.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S30": {
+   "kind": "official-site",
+   "title": "Complexe sportif Alice Milliat: official website",
+   "url": "https://www.complexesportifalicemilliat.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S31": {
+   "kind": "official-site",
+   "title": "Chartres à bloc: official website",
+   "url": "https://chartresabloc.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S32": {
+   "kind": "official-site",
+   "title": "Wallness: official website",
+   "url": "https://wallness-pontivy.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S33": {
+   "kind": "official-site",
+   "title": "Digne A Bloc: official website",
+   "url": "https://digneabloc.fr/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S34": {
+   "kind": "official-site",
+   "title": "UPZONE 360: official website",
+   "url": "https://upzone360.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  },
+  "S35": {
+   "kind": "official-site",
+   "title": "Padel N Block: official website",
+   "url": "https://www.padelnblock.com/",
+   "language": "fr",
+   "accessed": "2026-12-23"
+  }
+ }
+}

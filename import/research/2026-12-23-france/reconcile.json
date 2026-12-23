@@ -1,0 +1,676 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-france",
+ "inputs": {
+  "section_sha256": "0965d304653c9e7c4a9c6f177a0813feaa63ec2ee1c9fb06a2c337d81fb8bee2",
+  "sources_sha256": "6fb0da5698f081aa72b46f6e0358295db34396aa93374c9e2e382b3d249105a5",
+  "candidates_sha256": "821e5dd0cfcc5892e341566496030470be671156fa19dac69acee891ec75fb9b",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-germany",
+   "2026-12-23-italy",
+   "2026-12-23-poland",
+   "2026-12-23-spain",
+   "2026-12-23-switzerland",
+   "2026-12-23-united-kingdom",
+   "2026-12-23-united-states"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-france-chains",
+    "candidates_sha256": "4f69658a1eff5a5c61b387894c1fbf1d95a91c9b20d6585c7a0ef3e762379fcd"
+   },
+   {
+    "id": "2026-10-06-france-cities",
+    "candidates_sha256": "f9beece7486ebc3cb31cc16bd39559e0c3f4c9fe208d54305ad6b21a1747d48a"
+   },
+   {
+    "id": "2026-10-06-france-holds",
+    "candidates_sha256": "53e389b78dd116efa617b95d7c752d3c28f19353efd2d0a82b4697cbb925cace"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 35,
+  "ready": 21,
+  "review": 7,
+  "blocked": 7,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "fr-antipode-perigueux",
+   "line": 13,
+   "name": "Antipode Périgueux",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fffc15cfb9"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-art-bloc",
+   "line": 3,
+   "name": "Art Bloc",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-765bf9edbd"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-bloc-027",
+   "line": 20,
+   "name": "Bloc 027",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ca52535852"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-bloc-a-bloc",
+   "line": 19,
+   "name": "Bloc à Bloc",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-40c27b7ad8"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-bloc-n-roll",
+   "line": 22,
+   "name": "Bloc'n Roll",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b4563f186e"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-france-cities#frc-046 \"Bloc'n Roll\": name-match same-name (\"Bloc'n Roll\" / \"Bloc'n Roll\", 0 m)",
+     "ids": [
+      "2026-10-06-france-cities#frc-046"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-france-cities#frc-046"
+   ]
+  },
+  {
+   "cid": "fr-blocoast",
+   "line": 10,
+   "name": "Blocoast",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-225516a369"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-blocparty-urban-climbing",
+   "line": 2,
+   "name": "Blocparty Urban Climbing",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a83bd19471"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-boulder-zone-la-garde",
+   "line": 24,
+   "name": "Boulder Zone La Garde",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f3055d747d"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-chartres-a-bloc",
+   "line": 31,
+   "name": "Chartres à bloc",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d42cbabd6e"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-cite-de-l-escalade-mineral-spirit",
+   "line": 11,
+   "name": "Cité de l'escalade - Minéral Spirit",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-28dc256615"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-climb-up-epinay",
+   "line": 6,
+   "name": "Climb Up Épinay",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-849dbba264"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-05-france-chains#fr-012 \"Climb Up Epinay\": name-match same-name (\"Climb Up Épinay\" / \"Climb Up Epinay\", 0 m)",
+     "ids": [
+      "2026-10-05-france-chains#fr-012"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-05-france-chains#fr-012"
+   ]
+  },
+  {
+   "cid": "fr-climb-up-lille-lesquin",
+   "line": 5,
+   "name": "Climb Up Lille Lesquin",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-51d30a3311"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-05-france-chains#fr-016 \"Climb Up Lille Lesquin\": name-match same-name (\"Climb Up Lille Lesquin\" / \"Climb Up Lille Lesquin\", 0 m)",
+     "ids": [
+      "2026-10-05-france-chains#fr-016"
+     ]
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-05-france-chains#fr-017 \"Climb Up Lille - Wambrechies\": related-name-nearby related names \"Climb Up Lille Lesquin\" / \"Climb Up Lille - Wambrechies\" 11375 m apart",
+     "ids": [
+      "2026-10-05-france-chains#fr-017"
+     ]
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-05-france-chains#fr-023 \"Climb Up Lille Centre\": related-name-nearby related names \"Climb Up Lille Lesquin\" / \"Climb Up Lille Centre\" 6138 m apart",
+     "ids": [
+      "2026-10-05-france-chains#fr-023"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "g-2309c9eeb7 \"Climb Up - Lille Centre\": related names \"Climb Up Lille Lesquin\" / \"Climb Up - Lille Centre\" 6138 m apart",
+     "ids": [
+      "g-2309c9eeb7"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "g-8067294135 \"Climb Up Lille - Wambrechies\": related names \"Climb Up Lille Lesquin\" / \"Climb Up Lille - Wambrechies\" 11375 m apart",
+     "ids": [
+      "g-8067294135"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-05-france-chains#fr-016",
+    "2026-10-05-france-chains#fr-017",
+    "2026-10-05-france-chains#fr-023",
+    "g-2309c9eeb7",
+    "g-8067294135"
+   ]
+  },
+  {
+   "cid": "fr-complexe-sportif-alice-milliat",
+   "line": 30,
+   "name": "Complexe sportif Alice Milliat",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-4021c8cdf5"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-cortigrimpe",
+   "line": 9,
+   "name": "Cortigrimpe",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d4b9b94953"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-digne-a-bloc",
+   "line": 33,
+   "name": "Digne A Bloc",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-a275831ca3"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-dolomie",
+   "line": 23,
+   "name": "Dolomie",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-9366c90d94"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-entre-temps-escalade",
+   "line": 28,
+   "name": "Entre-Temps Escalade",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-ea49c89199"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-espace-vertical-4",
+   "line": 18,
+   "name": "Espace Vertical 4",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-ad7c2c6348"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-france-cities#frc-009 \"Espace Vertical 3\": related-name-nearby related names \"Espace Vertical 4\" / \"Espace Vertical 3\" 4145 m apart",
+     "ids": [
+      "2026-10-06-france-cities#frc-009"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "g-7c3105fa67 \"Espace Vertical 3\": related names \"Espace Vertical 4\" / \"Espace Vertical 3\" 4145 m apart",
+     "ids": [
+      "g-7c3105fa67"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-france-cities#frc-009",
+    "g-7c3105fa67"
+   ]
+  },
+  {
+   "cid": "fr-goat-rocks",
+   "line": 21,
+   "name": "Goat Rocks",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-500f676d19"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-le-nautil",
+   "line": 27,
+   "name": "Le Nautil",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c08d7c89d8"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-le-rempart",
+   "line": 14,
+   "name": "Le Rempart",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fc9ffbc401"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-les-cabanes-urbaines",
+   "line": 26,
+   "name": "Les Cabanes Urbaines",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-35e2f4ae08"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-les-chats-perches",
+   "line": 17,
+   "name": "Les chats perchés",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-2e3c443c5b"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-mad-monkey-montpellier",
+   "line": 7,
+   "name": "Mad Monkey Montpellier",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-27d8f6f1b2"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-o-spart",
+   "line": 15,
+   "name": "O'Spart",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-33b4cefe14"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-padel-n-block",
+   "line": 35,
+   "name": "Padel N Block",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-738b486f19"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-pekabloc",
+   "line": 29,
+   "name": "Pekabloc",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-72c80187b0"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-sensabloc",
+   "line": 16,
+   "name": "Sensabloc",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-183e0846eb"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-the-roof-le-havre",
+   "line": 1,
+   "name": "The Roof Le Havre",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fdfcd85222"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-touraine-escalade",
+   "line": 4,
+   "name": "Touraine Escalade",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-de0cd3418c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-upzone-360",
+   "line": 34,
+   "name": "UPZONE 360",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-170b9a666f"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-val-de-grimpe",
+   "line": 12,
+   "name": "Val de Grimpe",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-685cde1066"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-ventoux-bloc",
+   "line": 25,
+   "name": "Ventoux Bloc",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-548b344dfe"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-vertical-art-lille",
+   "line": 8,
+   "name": "Vertical'Art Lille",
+   "class": "blocked",
+   "suggested": "reject temporary",
+   "importer": {
+    "class": "new",
+    "id": "g-6e988bb7ca"
+   },
+   "blockers": [
+    {
+     "code": "temporary",
+     "detail": "status_claim is temporary"
+    },
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-france-cities#frc-025 \"Vertical'Art - Lille\": name-match same-name (\"Vertical'Art Lille\" / \"Vertical'Art - Lille\", 0 m)",
+     "ids": [
+      "2026-10-06-france-cities#frc-025"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-france-cities#frc-025"
+   ]
+  },
+  {
+   "cid": "fr-wallness",
+   "line": 32,
+   "name": "Wallness",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-796d96a7d3"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "5f035495b9e4cbca4f2fc0f9d7591f646377587a39a0037cf403e5bafcc4679c"
+}
