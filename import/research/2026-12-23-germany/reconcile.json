@@ -1,0 +1,1321 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-germany",
+ "inputs": {
+  "section_sha256": "cd648642b0bff1d153cef81c171f6ca1ec0c21911c3689b63014504a1ccba698",
+  "sources_sha256": "20763ddb23cd9347d9955eec7e58172181fe02cbab7d632060688bf76b252100",
+  "candidates_sha256": "205f66de852f543f9bcc4f6efabaeda6dbad067e6b6bf319c2c386f40e748968",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-italy",
+   "2026-12-23-poland",
+   "2026-12-23-switzerland"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-germany-east-saar-berlin",
+    "candidates_sha256": "3d8ce4141e610ea206427a1828236611ca36c185fbdf09d67ae4878e05b099b6"
+   },
+   {
+    "id": "2026-10-05-germany-owner-checks",
+    "candidates_sha256": "64ec8550f0e70ea5f5165fbaa2d626aa9ab3a022e8af3416a618824d327bc522"
+   },
+   {
+    "id": "2026-10-06-de-south",
+    "candidates_sha256": "00dffa715cef4952b43dce13db790509b311b25d70752fdf02ad79944dfae6f9"
+   },
+   {
+    "id": "2026-10-06-de-west-north",
+    "candidates_sha256": "3dd2b35f5041c3ffcececf7fb4b5db8c4c4df09c57eac3401b9356b58cc023ae"
+   },
+   {
+    "id": "2026-10-06-germany-holds",
+    "candidates_sha256": "dbe14541976f26079126560fb8204597917ffe13fc44f8c3eac59718529ef314"
+   },
+   {
+    "id": "2026-12-22-germany",
+    "candidates_sha256": "bf3ed092871796d80f3d08628ef6c058bd2fdfcec13af3a312312c3c5ea64e09"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 61,
+  "ready": 18,
+  "review": 25,
+  "blocked": 18,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "de-active-garden-korb",
+   "line": 12,
+   "name": "Active Garden Korb",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-be6bd448f0"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#active-garden-korb \"Active Garden Korb\": name-match same-name (\"Active Garden Korb\" / \"Active Garden Korb\", 0 m)",
+     "ids": [
+      "2026-10-06-de-south#active-garden-korb"
+     ]
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#active-garden-waiblingen \"Active Garden Waiblingen\": related-name-nearby related names \"Active Garden Korb\" / \"Active Garden Waiblingen\" 5227 m apart",
+     "ids": [
+      "2026-10-06-de-south#active-garden-waiblingen"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "g-56f82b06bd \"Active Garden Waiblingen\": related names \"Active Garden Korb\" / \"Active Garden Waiblingen\" 5227 m apart",
+     "ids": [
+      "g-56f82b06bd"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-south#active-garden-korb",
+    "2026-10-06-de-south#active-garden-waiblingen",
+    "g-56f82b06bd"
+   ]
+  },
+  {
+   "cid": "de-aloha-sport-club-kletterhalle",
+   "line": 46,
+   "name": "Aloha Sport Club Kletterhalle",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-2a81bc72e2"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-baltic-rocks",
+   "line": 9,
+   "name": "Baltic Rocks",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-93f76d457b"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-blocbuster-bielefeld",
+   "line": 56,
+   "name": "BlocBuster Bielefeld",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-489f266710"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-boulder-island",
+   "line": 27,
+   "name": "Boulder Island",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-6e6f793394"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#boulder-island-mannheim \"Boulder Island Mannheim\": name-match renamed-or-related-name-nearby (\"Boulder Island\" / \"Boulder Island Mannheim\", 46 m)",
+     "ids": [
+      "2026-10-06-de-south#boulder-island-mannheim"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-south#boulder-island-mannheim"
+   ]
+  },
+  {
+   "cid": "de-boulderbar-essen-neoliet-easy-climb",
+   "line": 25,
+   "name": "Boulderbar Essen (Neoliet Easy-Climb)",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-723e57c9e7"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "g-91ffa7b866 \"Neoliet Boulderbar Essen\": related names \"Boulderbar Essen (Neoliet Easy-Climb)\" / \"Neoliet Boulderbar Essen\" 3554 m apart",
+     "ids": [
+      "g-91ffa7b866"
+     ]
+    }
+   ],
+   "review_ids": [
+    "g-91ffa7b866"
+   ]
+  },
+  {
+   "cid": "de-bouldereck-erftstadt",
+   "line": 14,
+   "name": "BoulderEck Erftstadt",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-bc60086241"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-west-north#dewn-bouldereck-erftstadt \"BoulderEck Erftstadt\": name-match same-name (\"BoulderEck Erftstadt\" / \"BoulderEck Erftstadt\", 4 m)",
+     "ids": [
+      "2026-10-06-de-west-north#dewn-bouldereck-erftstadt"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-west-north#dewn-bouldereck-erftstadt"
+   ]
+  },
+  {
+   "cid": "de-boulderhalle-ammerrock",
+   "line": 47,
+   "name": "Boulderhalle Ammerrock",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-140b97fa69"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-boulderhalle-projekt-eins",
+   "line": 54,
+   "name": "Boulderhalle Projekt Eins",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-a561de7073"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-boulderlabor",
+   "line": 18,
+   "name": "BoulderLabor",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fe7c05cc9f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-boulderwerft",
+   "line": 61,
+   "name": "Boulderwerft",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-ade1cc4e8e"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-cliffhanger-berlin",
+   "line": 4,
+   "name": "Cliffhanger Berlin",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-bd2aedc820"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-alpinzentrum-schorndorf",
+   "line": 58,
+   "name": "DAV Alpinzentrum Schorndorf",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-0e2314c7a5"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#dav-alpinzentrum-schorndorf \"DAV Alpinzentrum Schorndorf\": name-match same-name (\"DAV Alpinzentrum Schorndorf\" / \"DAV Alpinzentrum Schorndorf\", 5 m)",
+     "ids": [
+      "2026-10-06-de-south#dav-alpinzentrum-schorndorf"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-south#dav-alpinzentrum-schorndorf"
+   ]
+  },
+  {
+   "cid": "de-dav-boulderhalle-ebersberg-grafing",
+   "line": 7,
+   "name": "DAV Boulderhalle Ebersberg-Grafing",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-df9168b142"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-boulderhalle-straubing",
+   "line": 60,
+   "name": "DAV Boulderhalle Straubing",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-6edd57bc46"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletteranlage-aichach",
+   "line": 24,
+   "name": "DAV Kletteranlage Aichach",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b1a36f3dd6"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletterhalle-gangkofen",
+   "line": 49,
+   "name": "DAV Kletterhalle Gangkofen",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-696e09b56a"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletterhalle-simbach-biwak-2",
+   "line": 55,
+   "name": "DAV Kletterhalle Simbach Biwak 2",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-dd4854ac6c"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletterzentrum-buchen",
+   "line": 11,
+   "name": "DAV Kletterzentrum Buchen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b841523447"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletterzentrum-burghausen",
+   "line": 36,
+   "name": "DAV Kletterzentrum Burghausen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-1ab64c9d7e"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletterzentrum-friedrichshafen",
+   "line": 31,
+   "name": "DAV Kletterzentrum Friedrichshafen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-54248666d0"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletterzentrum-neu-anspach",
+   "line": 17,
+   "name": "DAV Kletterzentrum Neu-Anspach",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-7dcf47f9c8"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletterzentrum-pfalz-rock",
+   "line": 26,
+   "name": "DAV Kletterzentrum Pfalz Rock",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-7816aadc0d"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-west-north#dewn-pfalz-rock-frankenthal \"DAV Kletterzentrum Pfalz Rock\": name-match same-name (\"DAV Kletterzentrum Pfalz Rock\" / \"DAV Kletterzentrum Pfalz Rock\", 1 m)",
+     "ids": [
+      "2026-10-06-de-west-north#dewn-pfalz-rock-frankenthal"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-west-north#dewn-pfalz-rock-frankenthal"
+   ]
+  },
+  {
+   "cid": "de-dav-kletterzentrum-reutlingen",
+   "line": 51,
+   "name": "DAV Kletterzentrum Reutlingen",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-a5dca78cb1"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#dav-kletterzentrum-reutlingen \"DAV Kletterzentrum Reutlingen\": name-match same-name (\"DAV Kletterzentrum Reutlingen\" / \"DAV Kletterzentrum Reutlingen\", 1 m)",
+     "ids": [
+      "2026-10-06-de-south#dav-kletterzentrum-reutlingen"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-south#dav-kletterzentrum-reutlingen"
+   ]
+  },
+  {
+   "cid": "de-dav-kletterzentrum-sonthofen",
+   "line": 44,
+   "name": "DAV Kletterzentrum Sonthofen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b37745294c"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#dav-kletterzentrum-sonthofen \"DAV Kletterzentrum Sonthofen\": name-match same-name (\"DAV Kletterzentrum Sonthofen\" / \"DAV Kletterzentrum Sonthofen\", 0 m)",
+     "ids": [
+      "2026-10-06-de-south#dav-kletterzentrum-sonthofen"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-south#dav-kletterzentrum-sonthofen"
+   ]
+  },
+  {
+   "cid": "de-dav-kletterzentrum-tirschenreuth",
+   "line": 42,
+   "name": "DAV Kletterzentrum Tirschenreuth",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-ca1cef698b"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-dav-kletterzentrum-weinheim",
+   "line": 59,
+   "name": "DAV Kletterzentrum Weinheim",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-f0ff10f0fe"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-der-steinbock-erlangen",
+   "line": 2,
+   "name": "Der Steinbock Erlangen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-f0559d44bd"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1002 \"Der Steinbock Nürnberg\": related names \"Der Steinbock Erlangen\" / \"Der Steinbock Nürnberg\" 13904 m apart",
+     "ids": [
+      "seed-1002"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1003 \"Der Steinbock Zirndorf\": related names \"Der Steinbock Erlangen\" / \"Der Steinbock Zirndorf\" 14883 m apart",
+     "ids": [
+      "seed-1003"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1002",
+    "seed-1003"
+   ]
+  },
+  {
+   "cid": "de-elektra-boulderhalle",
+   "line": 16,
+   "name": "Elektra Boulderhalle",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-bca4c390b1"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-element-boulders-berlin-moabit",
+   "line": 50,
+   "name": "Element Boulders Berlin Moabit",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-b600a0a590"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-familyrocks-boulderhalle",
+   "line": 39,
+   "name": "FamilyRocks Boulderhalle",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-e994b04fbd"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-gamsblock",
+   "line": 21,
+   "name": "Gamsblock",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-79b75801ae"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-h3-kletteranlage-metzingen",
+   "line": 30,
+   "name": "H3 Kletteranlage Metzingen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b96138f3e9"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-ht16-kletterhalle",
+   "line": 57,
+   "name": "HT16 Kletterhalle",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-a971b2364a"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-impulsiv-kletterhalle",
+   "line": 38,
+   "name": "imPULSIV Kletterhalle",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-5b9395ba46"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#impulsiv-emmendingen \"imPULSIV Freizeitcenter Emmendingen\": name-match co-located (\"imPULSIV Kletterhalle\" / \"imPULSIV Freizeitcenter Emmendingen\", 4 m)",
+     "ids": [
+      "2026-10-06-de-south#impulsiv-emmendingen"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-south#impulsiv-emmendingen"
+   ]
+  },
+  {
+   "cid": "de-inform-kletterhalle-oberstdorf",
+   "line": 43,
+   "name": "Inform Kletterhalle Oberstdorf",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-864f515d6f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-k11-boulderhalle",
+   "line": 48,
+   "name": "K11 Boulderhalle",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-a591c47fc6"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-west-north#dewn-k11-koeln \"K11 Boulderhalle\": name-match same-name (\"K11 Boulderhalle\" / \"K11 Boulderhalle\", 0 m)",
+     "ids": [
+      "2026-10-06-de-west-north#dewn-k11-koeln"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-west-north#dewn-k11-koeln"
+   ]
+  },
+  {
+   "cid": "de-k5-dav-kletterzentrum-rottweil",
+   "line": 28,
+   "name": "K5 DAV Kletterzentrum Rottweil",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-2ce2285dcf"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#k5-dav-kletterzentrum-rottweil \"K5 DAV Kletterzentrum Rottweil\": name-match same-name (\"K5 DAV Kletterzentrum Rottweil\" / \"K5 DAV Kletterzentrum Rottweil\", 5 m)",
+     "ids": [
+      "2026-10-06-de-south#k5-dav-kletterzentrum-rottweil"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-south#k5-dav-kletterzentrum-rottweil"
+   ]
+  },
+  {
+   "cid": "de-kielerkletterkeller",
+   "line": 35,
+   "name": "KielerKletterKeller",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b425cefcfc"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-kletter-und-boulderhalle-knopffabrik",
+   "line": 1,
+   "name": "Kletter- und Boulderhalle Knopffabrik",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ada7dcd754"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-kletterhalle-dellbruck",
+   "line": 3,
+   "name": "Kletterhalle Dellbrück",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-9ad81dfeef"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-kletterschmiede-schwabisch-gmund",
+   "line": 37,
+   "name": "Kletterschmiede Schwäbisch Gmünd",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-46beb5160a"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-south#kletterschmiede-schwaebisch-gmuend \"Kletterschmiede Schwäbisch Gmünd\": name-match same-name (\"Kletterschmiede Schwäbisch Gmünd\" / \"Kletterschmiede Schwäbisch Gmünd\", 0 m)",
+     "ids": [
+      "2026-10-06-de-south#kletterschmiede-schwaebisch-gmuend"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-south#kletterschmiede-schwaebisch-gmuend"
+   ]
+  },
+  {
+   "cid": "de-kletterzentrum-bayerwald",
+   "line": 32,
+   "name": "Kletterzentrum Bayerwald",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-6e92a29739"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-klunker-cottbus",
+   "line": 6,
+   "name": "Klunker Cottbus",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-067d4a8675"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-kraftwerk-erz-block",
+   "line": 29,
+   "name": "Kraftwerk Erz Block",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ec40e40936"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-kraxlstadl-donauworth",
+   "line": 13,
+   "name": "KraxlStadl Donauwörth",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-c473b532ca"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-leben-bewegt-boulderhalle-grafing",
+   "line": 8,
+   "name": "Leben bewegt Boulderhalle Grafing",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-3dab595a05"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-mandala-boulderhalle-dresden-postplatz",
+   "line": 5,
+   "name": "Mandala Boulderhalle Dresden Postplatz",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-32ad70e480"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1046 \"Mandala Boulderhalle Dresden Zeitenströmung\": related names \"Mandala Boulderhalle Dresden Postplatz\" / \"Mandala Boulderhalle Dresden Zeitenströmung\" 1420 m apart",
+     "ids": [
+      "seed-1046"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1046"
+   ]
+  },
+  {
+   "cid": "de-mega-bouldering",
+   "line": 20,
+   "name": "MEGA Bouldering",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-38a200d304"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-onyx-boulderspot-leipzig",
+   "line": 22,
+   "name": "ONYX Boulderspot Leipzig",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a4c45df61f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-raiffeisen-vertikal",
+   "line": 40,
+   "name": "Raiffeisen Vertikal",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-ea77f2de45"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-rainbow-rocket-boulders",
+   "line": 19,
+   "name": "Rainbow Rocket Boulders",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-51693033f4"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-rocktown-kaiserslautern",
+   "line": 53,
+   "name": "RockTown Kaiserslautern",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-33fd90d53f"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-west-north#dewn-rocktown-kaiserslautern \"RockTown\": name-match renamed-or-related-name-nearby (\"RockTown Kaiserslautern\" / \"RockTown\", 3 m)",
+     "ids": [
+      "2026-10-06-de-west-north#dewn-rocktown-kaiserslautern"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-west-north#dewn-rocktown-kaiserslautern"
+   ]
+  },
+  {
+   "cid": "de-sbb-kletterzentrum-dresden",
+   "line": 34,
+   "name": "SBB Kletterzentrum Dresden",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-73fc117215"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-sportpark-eppingen",
+   "line": 52,
+   "name": "Sportpark Eppingen",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-b1e06b214f"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-sportpoint-meckenheim",
+   "line": 33,
+   "name": "SportPoint Meckenheim",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-188b9c2195"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-west-north#dewn-sportpoint-meckenheim \"SportPoint Meckenheim\": name-match same-name (\"SportPoint Meckenheim\" / \"SportPoint Meckenheim\", 10 m)",
+     "ids": [
+      "2026-10-06-de-west-north#dewn-sportpoint-meckenheim"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-west-north#dewn-sportpoint-meckenheim"
+   ]
+  },
+  {
+   "cid": "de-stuntwerk-rosenheim",
+   "line": 41,
+   "name": "Stuntwerk Rosenheim",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-96e6b3d2d7"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-stuntwerk-senden",
+   "line": 10,
+   "name": "Stuntwerk Senden",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-736afe7dd8"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-trainspotting-amberg",
+   "line": 15,
+   "name": "TrainSpotting Amberg",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-59ee9b9ec2"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-wellundfit-kletterhalle",
+   "line": 23,
+   "name": "wellundfit Kletterhalle",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-bc5eab9a40"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-xxl-dresden",
+   "line": 45,
+   "name": "XXL Dresden",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-811810aa67"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "0f1f2b88bf8459ddb2ca4699722b890106d029054b4d4bf0eb4ceb1f6a5e22d8"
+}
