@@ -5,7 +5,7 @@
 //   Hover is mirrored both ways (row <-> pin). Explore stays mounted behind pages (router.js), so Back restores it.
 //   Landing (sec. 19 decision 5): URL camera -> last camera on this device -> densest gym area of the home country -> world.
 import { motion } from './constants.js';
-import { decodeExploreState, encodeExploreState } from './geo.js';
+import { coarsePosition, decodeExploreState, encodeExploreState, isCoarsePosition, viewShowsPosition } from './geo.js';
 import { applyFilters, applyUrlFilters, currentFilters, filterUrlState, initFilters, matches, renderFilterBar, resetFilters, setPlaceFilter, setTextFilter, updateHoursChip } from './filters.js';
 import { status, statusLine } from './hours.js';
 import { gymCtx, initList, markCarouselSelected, renderCarousel, renderList, scrollRowIntoView, setRowHover, setRowSelected, showSkeleton, updateRowMarks } from './list.js';
@@ -99,17 +99,23 @@ function filtersChanged({push = false, write = true} = {}){
 }
 
 // ----- URL + last camera ------------------------------------------------------------------------------------------
+// After "Find my location" the camera stays out of the URL while that area is on screen (geo.js, viewShowsPosition).
+let nearVisitor = savedNear();
+function savedNear(){
+  try{ const c = JSON.parse(localStorage.getItem(LAST_CAMERA_KEY) || 'null'); return c && isCoarsePosition(c.near) ? c.near : null; }catch(err){ return null; }
+}
 function writeUrl({push = false} = {}){
   if(!isExplore()) return;                      // a page owns the URL while it is showing
   const c = map.getCenter();
-  const qs = encodeExploreState({...filterUrlState(), camera: {lng: c.lng, lat: c.lat, zoom: map.getZoom()}});
+  const camera = viewShowsPosition(viewBounds(), nearVisitor) ? null : {lng: c.lng, lat: c.lat, zoom: map.getZoom()};
+  const qs = encodeExploreState({...filterUrlState(), camera});
   const url = location.pathname + (qs ? '?' + qs : '') + location.hash;
   if(url === location.pathname + location.search + location.hash) return;
   try{ history[push ? 'pushState' : 'replaceState'](null, '', url); }catch(err){ /* e.g. rate-limited replaceState */ }
 }
 function saveCamera(){
   const c = map.getCenter();
-  try{ localStorage.setItem(LAST_CAMERA_KEY, JSON.stringify({lng: +c.lng.toFixed(4), lat: +c.lat.toFixed(4), zoom: +map.getZoom().toFixed(2)})); }catch(err){ /* ignore */ }
+  try{ localStorage.setItem(LAST_CAMERA_KEY, JSON.stringify({lng: +c.lng.toFixed(4), lat: +c.lat.toFixed(4), zoom: +map.getZoom().toFixed(2), ...(nearVisitor && {near: nearVisitor})})); }catch(err){ /* ignore */ }
 }
 function onPopState(){
   if(!urlApplied) return;                       // before the first load the URL is applied by render()
@@ -351,6 +357,8 @@ export function initExplore(){
     },
     onLocate(loc){
       appState.userLocation = loc;                       // the default sort becomes distance (list.js effectiveSort)
+      nearVisitor = coarsePosition(loc);                 // before the map's own moveend writes the URL
+      if(urlApplied){ saveCamera(); writeUrl(); }
       refreshList();
       if(appState.selectedId) renderPeek();
     },

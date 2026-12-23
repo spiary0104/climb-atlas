@@ -47,7 +47,8 @@
 // v65: high-five, rest-day and pin-drop deer poses (me, log, add pages; page.css, i18n).
 // v67: gym page sticky action bar clears the START disc on phones (page.css).
 // v68: password sign-in for accounts that have one (auth.js, auth-ui.js, index.html, i18n).
-const CACHE_VERSION = 'v68';
+// v69: a located position stays out of the page address (geo.js, explore.js).
+const CACHE_VERSION = 'v69';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
