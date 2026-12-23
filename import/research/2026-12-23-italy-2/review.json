@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-italy-2",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-23",
+ "decisions": {
+  "it-vertigini-climbing-aprilia": {
+   "decision": "accept",
+   "reason": "Own site: bouldering wall, single entry 12 EUR with a weekly guest card for visitors at 10 EUR; prices for 2026-27."
+  },
+  "it-ancona-rock-climb": {
+   "decision": "accept",
+   "reason": "Own site: roped walls and a bouldering wall, single entry 15 EUR. The site names the street without the number. The street address comes from OpenStreetMap; the pages read do not print it in full."
+  },
+  "it-vertical-park": {
+   "decision": "accept",
+   "reason": "Own site: more than 150 routes and boulders set every week, single entry 13 EUR, come when you want and stay as long as you want. The listed gyms with a related name were compared by street address and are other venues.",
+   "reviewed_against": [
+    "seed-1133",
+    "seed-1136"
+   ]
+  },
+  "it-teste-di-pietra": {
+   "decision": "defer",
+   "reason": "Own site: entry is for members of the association, who can only register on site on two evenings a week, so day entry for visitors is not confirmed."
+  }
+ }
+}

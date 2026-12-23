@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-united-kingdom-2",
+ "inputs": {
+  "section_sha256": "218e1638dd00d83a15b91263a216f913f43b6eea3e09270150b8a51fdd1c7e8c",
+  "sources_sha256": "95ec816932c15ea385a1700c1ce6497be22b21e467db9815e1d9304bdfa2df5c",
+  "candidates_sha256": "b63e4f0c8482346d02c754138a50bcb2f60f9537d3628ed538a185e8c6ee4c8c",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria-2",
+   "2026-12-23-czechia-2",
+   "2026-12-23-finland-2",
+   "2026-12-23-india-2",
+   "2026-12-23-japan-2",
+   "2026-12-23-norway-2",
+   "2026-12-23-united-states-2"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-uk-holds-gaps",
+    "candidates_sha256": "f8f1f6cdb1f2fc74670363080b86d1650877358efe97fb50d5ca6a49b1567ec0"
+   },
+   {
+    "id": "2026-10-05-uk-owner-checks",
+    "candidates_sha256": "87986d5acd243b0b5c48856fbdedeaf2122ad770a1d98a7d9d21250b977d00db"
+   },
+   {
+    "id": "2026-10-05-uk-single-gym-towns",
+    "candidates_sha256": "9efd107c59669800da69a72115e752f13c332b8cd5c81efaf0d44908c5553033"
+   },
+   {
+    "id": "2026-10-06-london",
+    "candidates_sha256": "85cd3c455ade1b1bc25190dbfa33965342abe8d229082203e2d72d6bcbe6b299"
+   },
+   {
+    "id": "2026-10-13-uk-cities",
+    "candidates_sha256": "73819159739ee60b3086ed2de56863056009fd912b966b45d5e77ad40acd06cf"
+   },
+   {
+    "id": "2026-12-22-united-kingdom",
+    "candidates_sha256": "562989cd1ef1df59ecfa905a6239ad891a25e220919ab441cf2ba44ffcf1cd2e"
+   },
+   {
+    "id": "2026-12-23-united-kingdom",
+    "candidates_sha256": "98a947e4e4b2d14b7c38a7b473f79180bec704a33fc37b1cc1ab8aee2f662919"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 5,
+  "ready": 3,
+  "review": 1,
+  "blocked": 1,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "gb-the-font-wandsworth-2-0",
+   "line": 5,
+   "name": "The Font Wandsworth 2.0",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-ce7743710d"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-london#font-wandsworth \"The Font Wandsworth\": related-name-nearby related names \"The Font Wandsworth 2.0\" / \"The Font Wandsworth\" 860 m apart",
+     "ids": [
+      "2026-10-06-london#font-wandsworth"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "g-0aa33c91da \"The Font Wandsworth\": related names \"The Font Wandsworth 2.0\" / \"The Font Wandsworth\" 860 m apart",
+     "ids": [
+      "g-0aa33c91da"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-london#font-wandsworth",
+    "g-0aa33c91da"
+   ]
+  },
+  {
+   "cid": "gb-the-perse-sports-centre",
+   "line": 2,
+   "name": "The Perse Sports Centre",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-394cb06516"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "gb-university-of-warwick-climbing-centre",
+   "line": 1,
+   "name": "University of Warwick Climbing Centre",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-d52fede8e3"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "university wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "gb-west-mainland-leisure-centre",
+   "line": 4,
+   "name": "West Mainland Leisure Centre",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f5fc2b21d5"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "gb-west-view-leisure-centre",
+   "line": 3,
+   "name": "West View Leisure Centre",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fc65f7849a"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "99df4f0c56366951d876425eae4cd38fde7475e1ef93b7aaf14f2d572cb8eadd"
+}

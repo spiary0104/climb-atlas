@@ -1,0 +1,83 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-ireland-2",
+ "inputs": {
+  "section_sha256": "2e67b7e307abb2597d561460ef0ee159e3ed7e7a0d16f638d56532e0de1e6318",
+  "sources_sha256": "a7a64595fef761be33e1a3242889fa071c6e85f84e10bf53f247aab22fea6c63",
+  "candidates_sha256": "ce2e4d38d4110d95f5d4dc1c3c0dfc60b36ea76b56660bf93b4d88f8b8aa022f",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria-2",
+   "2026-12-23-canada-2",
+   "2026-12-23-czechia-2",
+   "2026-12-23-finland-2",
+   "2026-12-23-france-2",
+   "2026-12-23-germany-2",
+   "2026-12-23-india-2",
+   "2026-12-23-italy-2",
+   "2026-12-23-japan-2",
+   "2026-12-23-norway-2",
+   "2026-12-23-switzerland-2",
+   "2026-12-23-united-kingdom-2",
+   "2026-12-23-united-states-2"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-12-22-ireland",
+    "candidates_sha256": "b5a23f4a998dc350fa60dd6216c5ed99390454fdf67f9494879f546a6aa9d8d6"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 0,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ie-mardyke-arena-climbing-wall",
+   "line": 1,
+   "name": "Mardyke Arena Climbing Wall",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-9a8436d062"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "university wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-12-22-ireland#ie-mardyke \"Mardyke Arena Climbing Wall\": name-match same-name (\"Mardyke Arena Climbing Wall\" / \"Mardyke Arena Climbing Wall\", 0 m)",
+     "ids": [
+      "2026-12-22-ireland#ie-mardyke"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "2026-12-22-ireland#ie-mardyke"
+   ]
+  }
+ ],
+ "reconcile_sha256": "5a2ec899e0eb1fd392691c65a4f02b1a9b50596486c276e750c684e85c6c68e1"
+}

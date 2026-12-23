@@ -1,0 +1,71 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-czechia-2",
+ "inputs": {
+  "section_sha256": "26bb6e81a24b668ea15d305d12f008dfedce50e62e7ab4f6f4782ce91fb093e7",
+  "sources_sha256": "3bb86bc361fdb1021229535a53b50010b6e08ede31d18285918ce9d31be73a42",
+  "candidates_sha256": "a43b84dda2003229d6077e822a7e600e4ca6155ff3207b0ec85ae67d361c662e",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria-2",
+   "2026-12-23-finland-2",
+   "2026-12-23-india-2",
+   "2026-12-23-norway-2"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-czechia",
+    "candidates_sha256": "9bfec783adb9ac357a6204c800f1ff85ef58403c903faa82ce575eb7fb9c81f0"
+   },
+   {
+    "id": "2026-10-03-czechia-pins",
+    "candidates_sha256": "89114bea79fadd19d23294fa6001f79922084787e00e0cd738438493d9ad836f"
+   },
+   {
+    "id": "2026-10-06-czechia-gap",
+    "candidates_sha256": "b94f7bf15bad612280c93aebecf568f9abea1a8004ae8a4988684214153531e4"
+   },
+   {
+    "id": "2026-12-22-czechia",
+    "candidates_sha256": "9e70ee32a8806496efd5caf2d06bd9b898ccd53449ce8a85396b68a7f6ea41e6"
+   },
+   {
+    "id": "2026-12-23-czechia",
+    "candidates_sha256": "2b707be994107133aff699ca3a8601b7f4a5bbd3722723ec19035d70c61e9543"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 1,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "cz-squashpark-cibulka",
+   "line": 1,
+   "name": "SquashPark Cibulka",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-dfd7231d7a"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "a82983bec245f4058fe82b4c52d226e3a649c5b57ad74dfe44602f2b01981dc0"
+}

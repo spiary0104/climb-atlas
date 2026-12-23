@@ -1,0 +1,33 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "Moss Klatresenter: official website",
+   "url": "https://mossklatresenter.no/",
+   "language": "no",
+   "accessed": "2026-12-23"
+  },
+  "S2": {
+   "kind": "official-site",
+   "title": "Bulder og Brak: official website",
+   "url": "https://stavernklatreklubb.no/bulder-og-brak/",
+   "language": "no",
+   "accessed": "2026-12-23"
+  }
+ }
+}

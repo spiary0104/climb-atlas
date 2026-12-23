@@ -1,0 +1,143 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-italy-2",
+ "inputs": {
+  "section_sha256": "6380cc381f9091db3374e31430456990454e527f3961afb9b2dc7ba3c99642ab",
+  "sources_sha256": "48f4aa742cc43af8d8d0e200c63d5fb779d4a7507a6f6c77ab1f17b5fb621610",
+  "candidates_sha256": "c7d3ec220dc3c8bb0103dccc38ac5bb0e08185a642ad754a5caff8cbe595871b",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria-2",
+   "2026-12-23-czechia-2",
+   "2026-12-23-finland-2",
+   "2026-12-23-france-2",
+   "2026-12-23-germany-2",
+   "2026-12-23-india-2",
+   "2026-12-23-japan-2",
+   "2026-12-23-norway-2",
+   "2026-12-23-switzerland-2",
+   "2026-12-23-united-kingdom-2",
+   "2026-12-23-united-states-2"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-italy-city-gaps",
+    "candidates_sha256": "8af9380b03f755505790d7bb22c1805a59dde1db03ab7bca637128c4bb3c357e"
+   },
+   {
+    "id": "2026-10-05-italy-owner-checks",
+    "candidates_sha256": "6782170b772a351ded1cd54ba9fc3ad95c0e2ac87358412064cef881c5b15b8c"
+   },
+   {
+    "id": "2026-10-06-italy-holds-napoli",
+    "candidates_sha256": "479a19d4cb2f1eaca9733043e7030d22a93d7a485db8758b4b0ac5ad29590449"
+   },
+   {
+    "id": "2026-10-13-italy-cities",
+    "candidates_sha256": "36d47b3c8731e6ab6af4354f141cace733984eb77f35ab3208d78991a69282a8"
+   },
+   {
+    "id": "2026-12-23-italy",
+    "candidates_sha256": "292dff9b8c405a703f45e3d480ce54afc8bc1f5d257df33a5cbcb7ef9c93f630"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 4,
+  "ready": 2,
+  "review": 1,
+  "blocked": 1,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "it-ancona-rock-climb",
+   "line": 2,
+   "name": "Ancona Rock Climb",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-3f3a7933e0"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "it-teste-di-pietra",
+   "line": 4,
+   "name": "Teste di Pietra",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-9d10b057da"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "it-vertical-park",
+   "line": 3,
+   "name": "Vertical Park",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-7a563ca7bf"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1133 \"ASD Rambla Vertical\": related names \"Vertical Park\" / \"ASD Rambla Vertical\" 10281 m apart",
+     "ids": [
+      "seed-1133"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1136 \"Movimento Verticale Roma\": related names \"Vertical Park\" / \"Movimento Verticale Roma\" 9938 m apart",
+     "ids": [
+      "seed-1136"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1133",
+    "seed-1136"
+   ]
+  },
+  {
+   "cid": "it-vertigini-climbing-aprilia",
+   "line": 1,
+   "name": "Vertigini Climbing Aprilia",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-bdd4927606"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "61c0123614e0dead9814788b5053b001631aae5995afff0a6dedb66e4df1b5c7"
+}

@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-germany-2",
+ "inputs": {
+  "section_sha256": "b85444762d8c91a9025545c4a119451f32b6938b9256197f78a2aba430052db3",
+  "sources_sha256": "aee86be047d837cf389d8b5498c041e7e2e6d69faf4ee44f34ffd2d7b74443a4",
+  "candidates_sha256": "9f8f7f46e85c2b67bf0174d970c28510a32fefc5278d331e40b84e2a9cc66d3a",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria-2",
+   "2026-12-23-czechia-2",
+   "2026-12-23-finland-2",
+   "2026-12-23-india-2",
+   "2026-12-23-japan-2",
+   "2026-12-23-norway-2",
+   "2026-12-23-united-kingdom-2",
+   "2026-12-23-united-states-2"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-germany-east-saar-berlin",
+    "candidates_sha256": "3d8ce4141e610ea206427a1828236611ca36c185fbdf09d67ae4878e05b099b6"
+   },
+   {
+    "id": "2026-10-05-germany-owner-checks",
+    "candidates_sha256": "64ec8550f0e70ea5f5165fbaa2d626aa9ab3a022e8af3416a618824d327bc522"
+   },
+   {
+    "id": "2026-10-06-de-south",
+    "candidates_sha256": "00dffa715cef4952b43dce13db790509b311b25d70752fdf02ad79944dfae6f9"
+   },
+   {
+    "id": "2026-10-06-de-west-north",
+    "candidates_sha256": "3dd2b35f5041c3ffcececf7fb4b5db8c4c4df09c57eac3401b9356b58cc023ae"
+   },
+   {
+    "id": "2026-10-06-germany-holds",
+    "candidates_sha256": "dbe14541976f26079126560fb8204597917ffe13fc44f8c3eac59718529ef314"
+   },
+   {
+    "id": "2026-12-22-germany",
+    "candidates_sha256": "bf3ed092871796d80f3d08628ef6c058bd2fdfcec13af3a312312c3c5ea64e09"
+   },
+   {
+    "id": "2026-12-23-germany",
+    "candidates_sha256": "4831336b8532182bd521261e9ccc89f0713d2d7380ecd69f8c7c06a14558890e"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 5,
+  "ready": 3,
+  "review": 0,
+  "blocked": 2,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "de-bouldercity-dresden",
+   "line": 5,
+   "name": "Bouldercity Dresden",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-1b70aac578"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "de-boulderhalle-plauen",
+   "line": 1,
+   "name": "Boulderhalle Plauen",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-44151624e5"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-eastside-bouldern-im-p2",
+   "line": 2,
+   "name": "Eastside Bouldern im P2",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-656b7a1e81"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-ninja-bloc-ninja-hall-berlin",
+   "line": 3,
+   "name": "Ninja Bloc (Ninja Hall Berlin)",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-3eab5cdd8c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-stuntwerk-koln-mulheim",
+   "line": 4,
+   "name": "Stuntwerk Köln Mülheim",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "probable-duplicate",
+    "id": "g-34ddd80861"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "importer-probable-duplicate",
+     "detail": "seed-1060 same-name-but-pin-differs 4848 m",
+     "ids": [
+      "seed-1060"
+     ]
+    },
+    {
+     "code": "name-match",
+     "detail": "seed-1060 \"Stuntwerk Köln Mülheim\": same-name-but-pin-differs (\"Stuntwerk Köln Mülheim\" / \"Stuntwerk Köln Mülheim\", 4848 m)",
+     "ids": [
+      "seed-1060"
+     ]
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-west-north#dewn-stuntwerk-koeln-zollstock \"Stuntwerk Köln Zollstock\": related-name-nearby related names \"Stuntwerk Köln Mülheim\" / \"Stuntwerk Köln Zollstock\" 7354 m apart",
+     "ids": [
+      "2026-10-06-de-west-north#dewn-stuntwerk-koeln-zollstock"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "g-01e07290ea \"Stuntwerk Köln Zollstock\": related names \"Stuntwerk Köln Mülheim\" / \"Stuntwerk Köln Zollstock\" 7354 m apart",
+     "ids": [
+      "g-01e07290ea"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-west-north#dewn-stuntwerk-koeln-zollstock",
+    "g-01e07290ea",
+    "seed-1060"
+   ]
+  }
+ ],
+ "reconcile_sha256": "af44d4d08d4514a0c1183f9475c06301de64d7534b3a3ef844b7c3cda7be5981"
+}

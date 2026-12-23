@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "Vertigini Climbing Aprilia: official website",
+   "url": "https://www.vertiginiclimbing.it/aprilia",
+   "language": "it",
+   "accessed": "2026-12-23"
+  },
+  "S2": {
+   "kind": "official-site",
+   "title": "Ancona Rock Climb: official website",
+   "url": "https://www.anconarockclimb.it/",
+   "language": "it",
+   "accessed": "2026-12-23"
+  },
+  "S3": {
+   "kind": "official-site",
+   "title": "Vertical Park: official website",
+   "url": "https://www.verticalpark.it/",
+   "language": "it",
+   "accessed": "2026-12-23"
+  },
+  "S4": {
+   "kind": "official-site",
+   "title": "Teste di Pietra: official website",
+   "url": "https://www.testedipietra.it/",
+   "language": "it",
+   "accessed": "2026-12-23"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-23-canada-2",
+ "index": {
+  "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+  "count": 4004,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-23-austria-2",
+  "2026-12-23-czechia-2",
+  "2026-12-23-finland-2",
+  "2026-12-23-france-2",
+  "2026-12-23-germany-2",
+  "2026-12-23-india-2",
+  "2026-12-23-ireland-2",
+  "2026-12-23-italy-2",
+  "2026-12-23-japan-2",
+  "2026-12-23-norway-2",
+  "2026-12-23-spain-2",
+  "2026-12-23-switzerland-2",
+  "2026-12-23-united-kingdom-2",
+  "2026-12-23-united-states-2"
+ ],
+ "counts": {
+  "records": 3,
+  "new": 3,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "677784ca177e8aab1e18a46f1a226cfb38452fe31598ddfcfb8c37dac3c29446",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-6cee074e8e",
+   "id_frozen": true,
+   "name": "BirdCoop Bouldering Centre",
+   "country": "CA"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-5587e471db",
+   "id_frozen": true,
+   "name": "Bourgot Bloc",
+   "country": "CA"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-ee879b1791",
+   "id_frozen": true,
+   "name": "Quartzite Climbing Gym",
+   "country": "CA"
+  }
+ ]
+}
