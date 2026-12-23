@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "Kletter- und Boulderhalle Knopffabrik: official website",
+   "url": "https://www.knopffabrik-zwickau.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S2": {
+   "kind": "official-site",
+   "title": "Der Steinbock Erlangen: official website",
+   "url": "https://www.dersteinbock-erlangen.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S3": {
+   "kind": "official-site",
+   "title": "Kletterhalle Dellbrück: official website",
+   "url": "https://kletterhalle-dellbrueck.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S4": {
+   "kind": "official-site",
+   "title": "Cliffhanger Berlin: official website",
+   "url": "https://www.cliffhanger-berlin.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S5": {
+   "kind": "official-site",
+   "title": "Mandala Boulderhalle Dresden Postplatz: official website",
+   "url": "https://boulderhalle-dresden.de/start.html",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S6": {
+   "kind": "official-site",
+   "title": "Klunker Cottbus: official website",
+   "url": "https://www.klunkercottbus.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S7": {
+   "kind": "official-site",
+   "title": "DAV Boulderhalle Ebersberg-Grafing: official website",
+   "url": "https://www.alpenverein-grafing.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S8": {
+   "kind": "official-site",
+   "title": "Leben bewegt Boulderhalle Grafing: official website",
+   "url": "https://lebenbewegt-ev.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S9": {
+   "kind": "official-site",
+   "title": "Baltic Rocks: official website",
+   "url": "https://www.baltic-rocks.com/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S10": {
+   "kind": "official-site",
+   "title": "Stuntwerk Senden: official website",
+   "url": "https://stuntwerk-senden.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S11": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Buchen: official website",
+   "url": "https://www.dav-buchen.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S12": {
+   "kind": "official-site",
+   "title": "Active Garden Korb: official website",
+   "url": "https://active-garden.de/active-garden-kletterhalle-korb",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S13": {
+   "kind": "official-site",
+   "title": "KraxlStadl Donauwörth: official website",
+   "url": "https://www.kletterhalle-don.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S14": {
+   "kind": "official-site",
+   "title": "BoulderEck Erftstadt: official website",
+   "url": "https://bouldereck.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S15": {
+   "kind": "official-site",
+   "title": "TrainSpotting Amberg: official website",
+   "url": "https://boulderhalle-trainspotting.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S16": {
+   "kind": "official-site",
+   "title": "Elektra Boulderhalle: official website",
+   "url": "https://daselektra.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S17": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Neu-Anspach: official website",
+   "url": "https://kletterzentrum-neu-anspach.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S18": {
+   "kind": "official-site",
+   "title": "BoulderLabor: official website",
+   "url": "https://www.boulderlabor.com/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S19": {
+   "kind": "official-site",
+   "title": "Rainbow Rocket Boulders: official website",
+   "url": "https://rainbowrocket-boulders.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S20": {
+   "kind": "official-site",
+   "title": "MEGA Bouldering: official website",
+   "url": "https://www.megabouldering.com/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S21": {
+   "kind": "official-site",
+   "title": "Gamsblock: official website",
+   "url": "https://gamsblock.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S22": {
+   "kind": "official-site",
+   "title": "ONYX Boulderspot Leipzig: official website",
+   "url": "https://www.onyx-leipzig.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S23": {
+   "kind": "official-site",
+   "title": "wellundfit Kletterhalle: official website",
+   "url": "https://www.wellundfit-bayreuth.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S24": {
+   "kind": "official-site",
+   "title": "DAV Kletteranlage Aichach: official website",
+   "url": "https://www.dav-aichach.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S25": {
+   "kind": "official-site",
+   "title": "Boulderbar Essen (Neoliet Easy-Climb): official website",
+   "url": "https://www.neoliet.de/neoliet-easy-climb-essen/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S26": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Pfalz Rock: official website",
+   "url": "https://www.pfalz-rock.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S27": {
+   "kind": "official-site",
+   "title": "Boulder Island: official website",
+   "url": "https://www.boulder-island.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S28": {
+   "kind": "official-site",
+   "title": "K5 DAV Kletterzentrum Rottweil: official website",
+   "url": "https://www.dav-obererneckar.de/K5",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S29": {
+   "kind": "official-site",
+   "title": "Kraftwerk Erz Block: official website",
+   "url": "https://www.kraftwerkerzblock.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S30": {
+   "kind": "official-site",
+   "title": "H3 Kletteranlage Metzingen: official website",
+   "url": "https://www.h3metzingen.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S31": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Friedrichshafen: official website",
+   "url": "https://www.dav-fn.de/Kletterzentrum",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S32": {
+   "kind": "official-site",
+   "title": "Kletterzentrum Bayerwald: official website",
+   "url": "https://kletterzentrum-bayerwald.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S33": {
+   "kind": "official-site",
+   "title": "SportPoint Meckenheim: official website",
+   "url": "https://sportpoint-meckenheim.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S34": {
+   "kind": "official-site",
+   "title": "SBB Kletterzentrum Dresden: official website",
+   "url": "https://bergsteigerbund.de/kletterhalle/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S35": {
+   "kind": "official-site",
+   "title": "KielerKletterKeller: official website",
+   "url": "https://wordpress.kielerkletterkeller.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S36": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Burghausen: official website",
+   "url": "https://www.dav-burghausen.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S37": {
+   "kind": "official-site",
+   "title": "Kletterschmiede Schwäbisch Gmünd: official website",
+   "url": "https://www.kletterschmiede.com/aktuell/?no_cache=1",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S38": {
+   "kind": "official-site",
+   "title": "imPULSIV Kletterhalle: official website",
+   "url": "https://www.impulsiv-emmendingen.de/de/index.php",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S39": {
+   "kind": "official-site",
+   "title": "FamilyRocks Boulderhalle: official website",
+   "url": "https://familyrocks.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S40": {
+   "kind": "official-site",
+   "title": "Raiffeisen Vertikal: official website",
+   "url": "https://www.kletterzentrum-waldkraiburg.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S41": {
+   "kind": "official-site",
+   "title": "Stuntwerk Rosenheim: official website",
+   "url": "https://stuntwerk.de/rosenheim/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S42": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Tirschenreuth: official website",
+   "url": "https://kletterzentrum-tirschenreuth.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S43": {
+   "kind": "official-site",
+   "title": "Inform Kletterhalle Oberstdorf: official website",
+   "url": "https://inform-oberstdorf.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S44": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Sonthofen: official website",
+   "url": "https://www.kletterzentrum-sonthofen.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S45": {
+   "kind": "official-site",
+   "title": "XXL Dresden: official website",
+   "url": "https://xxl-dresden.info/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S46": {
+   "kind": "official-site",
+   "title": "Aloha Sport Club Kletterhalle: official website",
+   "url": "https://www.alohasport.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S47": {
+   "kind": "official-site",
+   "title": "Boulderhalle Ammerrock: official website",
+   "url": "https://www.ammerwork.de/boulderhalle-ammerrock/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S48": {
+   "kind": "official-site",
+   "title": "K11 Boulderhalle: official website",
+   "url": "https://k11-koeln.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S49": {
+   "kind": "official-site",
+   "title": "DAV Kletterhalle Gangkofen: official website",
+   "url": "https://www.alpenverein-gangkofen.de/Kletteranlagen/kletterhalle",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S50": {
+   "kind": "official-site",
+   "title": "Element Boulders Berlin Moabit: official website",
+   "url": "https://element-boulders.de/berlin-moabit/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S51": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Reutlingen: official website",
+   "url": "https://kletterzentrum-reutlingen.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S52": {
+   "kind": "official-site",
+   "title": "Sportpark Eppingen: official website",
+   "url": "https://sportpark-eppingen.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S53": {
+   "kind": "official-site",
+   "title": "RockTown Kaiserslautern: official website",
+   "url": "https://www.rocktown.eu/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S54": {
+   "kind": "official-site",
+   "title": "Boulderhalle Projekt Eins: official website",
+   "url": "https://www.boulderhalle-projekt-eins.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S55": {
+   "kind": "official-site",
+   "title": "DAV Kletterhalle Simbach Biwak 2: official website",
+   "url": "https://biwak2.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S56": {
+   "kind": "official-site",
+   "title": "BlocBuster Bielefeld: official website",
+   "url": "https://bb.blocbuster.net/bouldern-in-bielefeld/bi-impressum",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S57": {
+   "kind": "official-site",
+   "title": "HT16 Kletterhalle: official website",
+   "url": "https://www.ht16.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S58": {
+   "kind": "official-site",
+   "title": "DAV Alpinzentrum Schorndorf: official website",
+   "url": "https://www.dav-schorndorf.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S59": {
+   "kind": "official-site",
+   "title": "DAV Kletterzentrum Weinheim: official website",
+   "url": "https://dav-weinheim.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S60": {
+   "kind": "official-site",
+   "title": "DAV Boulderhalle Straubing: official website",
+   "url": "https://www.alpenverein-straubing.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S61": {
+   "kind": "official-site",
+   "title": "Boulderwerft: official website",
+   "url": "https://boulderwerft-ev.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S62": {
+   "kind": "official-site",
+   "title": "Kletterhalle KunstGriff: official website",
+   "url": "https://www.dav-altdorf.de/kletterhalle",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S63": {
+   "kind": "official-site",
+   "title": "Kletterhalle Bensheim: official website",
+   "url": "https://www.kletterhalle-bensheim.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S64": {
+   "kind": "official-site",
+   "title": "Squash Inn: official website",
+   "url": "https://www.squashinn.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  }
+ }
+}

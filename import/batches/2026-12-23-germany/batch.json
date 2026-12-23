@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-23-germany",
+  "description": "Regional research \"Germany: map sweep\": 44 new gym(s) accepted of 64 candidate(s)",
+  "created": "2026-12-23",
+  "source": {
+    "kind": "regional-research",
+    "section": "import/research/2026-12-23-germany",
+    "section_sha256": "cd648642b0bff1d153cef81c171f6ca1ec0c21911c3689b63014504a1ccba698",
+    "sources_sha256": "d827651bfe3bc256d44fc4cb349e57b5226a160e2ab34973af65c8d1bfbe8b1e",
+    "candidates_sha256": "4831336b8532182bd521261e9ccc89f0713d2d7380ecd69f8c7c06a14558890e",
+    "reconcile_sha256": "287ad27f6f676b9f359229bd8958a68fa4d95aeb1a44e129165d5d199fc14bba",
+    "review_sha256": "d07ca06d37feaa006e5a2bb072f3e106b254f4f5d494fdd46844d7ea86a2a90a",
+    "candidates": 64,
+    "staged": 44,
+    "decisions": {
+      "accept": 44,
+      "defer": 20
+    }
+  },
+  "index_at_staging": {
+    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+    "count": 3840
+  }
+}

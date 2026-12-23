@@ -1,0 +1,525 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-austria",
+ "inputs": {
+  "section_sha256": "3da0607bd68301a1ef037b02270e09140fa35f4d8b1ec6a9473a281a78f0edce",
+  "sources_sha256": "0599e2d321945affeb231aa7a7884b854eee36b3e32252c3a972cc8aade40134",
+  "candidates_sha256": "5b32fe190c6f4fa8f2b3b5694aa59ba1be213b94c2493dce1f75166fea9c0f56",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-belgium",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-germany",
+   "2026-12-23-netherlands",
+   "2026-12-23-poland",
+   "2026-12-23-romania",
+   "2026-12-23-switzerland",
+   "2026-12-23-united-states"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-06-austria",
+    "candidates_sha256": "33470e0114b3d7ced84929048f8189d47e14627dd7a16dca902e40a3e727e3f0"
+   },
+   {
+    "id": "2026-12-22-austria",
+    "candidates_sha256": "a3372f559ad38fb709720afc0a40731e7017aebcb0ca2f5e40c34ccc95d638fa"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 23,
+  "ready": 9,
+  "review": 9,
+  "blocked": 5,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "at-boulderhalle-alpenverein-leibnitz",
+   "line": 11,
+   "name": "Boulderhalle Alpenverein Leibnitz",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-7943c2c958"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "at-boulderhalle-gruabn",
+   "line": 12,
+   "name": "Boulderhalle Gruabn",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-1ab41eaa3c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-boulderhalle-klagenfurt",
+   "line": 7,
+   "name": "Boulderhalle Klagenfurt",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-d46e741a58"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-boulderhalle-klagenfurt-naturfreunde \"Boulderhalle Klagenfurt (Naturfreunde)\": name-match same-name (\"Boulderhalle Klagenfurt\" / \"Boulderhalle Klagenfurt (Naturfreunde)\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-boulderhalle-klagenfurt-naturfreunde"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-boulderhalle-klagenfurt-naturfreunde"
+   ]
+  },
+  {
+   "cid": "at-boulderhalle-neuwaldegg-kraxlerei",
+   "line": 21,
+   "name": "Boulderhalle Neuwaldegg (Kraxlerei)",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-268c80714d"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "at-boulderhalle-voitsberg",
+   "line": 20,
+   "name": "Boulderhalle Voitsberg",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-dc23022204"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "at-k1-kletterhalle-dornbirn",
+   "line": 2,
+   "name": "K1 Kletterhalle Dornbirn",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b029b53460"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-k1-dornbirn \"K1 Kletterhalle Dornbirn\": name-match same-name (\"K1 Kletterhalle Dornbirn\" / \"K1 Kletterhalle Dornbirn\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-k1-dornbirn"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-k1-dornbirn"
+   ]
+  },
+  {
+   "cid": "at-kletter-und-bouldertreff-tannheimer-tal",
+   "line": 3,
+   "name": "Kletter- und Bouldertreff Tannheimer Tal",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-8fde6041e4"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-kletterarena-wattens",
+   "line": 1,
+   "name": "Kletterarena Wattens",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b84571c07a"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-kletterarena-wattens \"Kletterarena Wattens\": name-match same-name (\"Kletterarena Wattens\" / \"Kletterarena Wattens\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-kletterarena-wattens"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-kletterarena-wattens"
+   ]
+  },
+  {
+   "cid": "at-kletterhalle-arnoldstein",
+   "line": 19,
+   "name": "Kletterhalle Arnoldstein",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-70d7d4f6d3"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-kletterhalle-ehrwald",
+   "line": 4,
+   "name": "Kletterhalle Ehrwald",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f083ab1c34"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-kletterhalle-gramastetten",
+   "line": 18,
+   "name": "Kletterhalle Gramastetten",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-4bc903b223"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-kletterhalle-gramastetten \"Alpenverein Kletterhalle Gramastetten\": name-match renamed-or-related-name-nearby (\"Kletterhalle Gramastetten\" / \"Alpenverein Kletterhalle Gramastetten\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-kletterhalle-gramastetten"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-kletterhalle-gramastetten"
+   ]
+  },
+  {
+   "cid": "at-kletterhalle-leogang",
+   "line": 6,
+   "name": "Kletterhalle Leogang",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-d4c21c9c9c"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "at-kletterhalle-ried-im-innkreis",
+   "line": 22,
+   "name": "Kletterhalle Ried im Innkreis",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f8bbb794e0"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-kletterhalle-steyr",
+   "line": 8,
+   "name": "Kletterhalle Steyr",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-71c64e4c84"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-kletterhalle-steyr \"Naturfreunde Kletterhalle Steyr\": name-match renamed-or-related-name-nearby (\"Kletterhalle Steyr\" / \"Naturfreunde Kletterhalle Steyr\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-kletterhalle-steyr"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-kletterhalle-steyr"
+   ]
+  },
+  {
+   "cid": "at-kletterhalle-wels",
+   "line": 15,
+   "name": "Kletterhalle Wels",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-0b492da356"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-kletterhalle-wels \"Kletterhalle Wels\": name-match same-name (\"Kletterhalle Wels\" / \"Kletterhalle Wels\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-kletterhalle-wels"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-kletterhalle-wels"
+   ]
+  },
+  {
+   "cid": "at-kletterwald-egg",
+   "line": 13,
+   "name": "KletterWald Egg",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-4255114cb0"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "at-kletterzentrum-weinburg",
+   "line": 14,
+   "name": "Kletterzentrum Weinburg",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-1f71e911d6"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-koasa-boulder-boulderhalle-st-johann-in-tirol",
+   "line": 23,
+   "name": "Koasa Boulder - Boulderhalle St. Johann in Tirol",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-7ae333e999"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-kraxlhalle-bad-leonfelden",
+   "line": 5,
+   "name": "Kraxlhalle Bad Leonfelden",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-7fc31abd8f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "at-oav-boulderhalle-hallein",
+   "line": 9,
+   "name": "ÖAV Boulderhalle Hallein",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-0f280d1ace"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-boulderhalle-hallein \"ÖAV Boulderhalle Hallein\": name-match same-name (\"ÖAV Boulderhalle Hallein\" / \"ÖAV Boulderhalle Hallein\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-boulderhalle-hallein"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-boulderhalle-hallein"
+   ]
+  },
+  {
+   "cid": "at-ogv-kletterzentrum-wien",
+   "line": 16,
+   "name": "ÖGV-Kletterzentrum Wien",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-a1cda7366c"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-ogv-kletterzentrum-wien \"Alpenverein-Gebirgsverein Kletterzentrum\": name-match co-located (\"ÖGV-Kletterzentrum Wien\" / \"Alpenverein-Gebirgsverein Kletterzentrum\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-ogv-kletterzentrum-wien"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-ogv-kletterzentrum-wien"
+   ]
+  },
+  {
+   "cid": "at-salzkammergut-kletterhalle-bad-ischl",
+   "line": 10,
+   "name": "Salzkammergut Kletterhalle Bad Ischl",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-293da8b9f2"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-austria#at-kletterhalle-bad-ischl \"Salzkammergut Kletterhalle Bad Ischl (K3)\": name-match same-name (\"Salzkammergut Kletterhalle Bad Ischl\" / \"Salzkammergut Kletterhalle Bad Ischl (K3)\", 0 m)",
+     "ids": [
+      "2026-10-06-austria#at-kletterhalle-bad-ischl"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-austria#at-kletterhalle-bad-ischl"
+   ]
+  },
+  {
+   "cid": "at-steinblock-boulderhalle-innsbruck",
+   "line": 17,
+   "name": "STEINBLOCK Boulderhalle Innsbruck",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5e9a621416"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "7f2683e229554208af1e9ad091d9c7eb5745d703677a8859c54ff68383b6e4de"
+}

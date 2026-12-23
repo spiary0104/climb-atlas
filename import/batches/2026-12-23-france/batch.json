@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-23-france",
+  "description": "Regional research \"France: map sweep\": 30 new gym(s) accepted of 38 candidate(s)",
+  "created": "2026-12-23",
+  "source": {
+    "kind": "regional-research",
+    "section": "import/research/2026-12-23-france",
+    "section_sha256": "0965d304653c9e7c4a9c6f177a0813feaa63ec2ee1c9fb06a2c337d81fb8bee2",
+    "sources_sha256": "cd1689183ebfcead3f34bd7b0b5117baac91a3b6cfdd5ff0ae948c2994637f1f",
+    "candidates_sha256": "02d129092dec8c39e3a4b4b889781adc4f88b87fb401e06b0145487377492db5",
+    "reconcile_sha256": "e536c697f87d08acfe989ceb8ee3ed3296ffbd78f565c8d61661841568b65f35",
+    "review_sha256": "e76f673756b64e2ee9a351d5d22d91959905d5f734a9c0dd2cbc58272d3ebaf0",
+    "candidates": 38,
+    "staged": 30,
+    "decisions": {
+      "accept": 30,
+      "defer": 7,
+      "reject": 1
+    }
+  },
+  "index_at_staging": {
+    "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+    "count": 3840
+  }
+}
