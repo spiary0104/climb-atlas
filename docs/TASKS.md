@@ -8,7 +8,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 ## In progress
 ### Apply queue — owner runs scriptsapply-batch.ps1
 - Applied 2026-11-11 (36 batches, verified): Korea 8 sections, cn-shanghai, 14 cn 2026-11-08 cities, 12 China info fills, retire seed-713/499;
-  production then 3,612 gyms. Applied 2026-12-22 and 2026-12-23 (new-gym rounds, verified; last one 46 gyms in 15 countries): production 4,050 gyms. Open leads: `import/research/FOLLOW-UPS-2026-12-23-round-2.md`. Still held: 2026-10-12-cn-kunming-changsha and cn-beijing-chengdu (re-review: 3 gyms already exist).
+  production then 3,612 gyms. Applied 2026-12-22 and 2026-12-23 (new-gym rounds, verified; last one 46 gyms in 15 countries): production 4,049 gyms (after the 2026-12-24 corrections). Open leads: `import/research/FOLLOW-UPS-2026-12-23-round-2.md`. Still held: 2026-10-12-cn-kunming-changsha and cn-beijing-chengdu (re-review: 3 gyms already exist).
 - apply-batch.ps1 rebuilds the index and re-plans each batch itself, so committed plan.json files going stale is expected.
 ### China data
 - Chinese names worklist (`import/research/2026-11-22-cn-names-worklist.md`, Results section): 54 names applied 2026-11-22 (`2026-11-22-cn-names-amap-3`, verified 61/61);
@@ -36,7 +36,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Camp5 MY (~6), Hive CA (~4), Boulderwelt DE (~4), B-PUMP JP (~3), 9 Degrees AU (~2), Boulder Co NZ (~1). Verify each branch.
 ### Gym information (website, hours, day pass, facilities)
 - ~1,418 live gyms still lack website/hours/day pass (KR 248, CN 440: Naver Place / RedNote/Amap/WeChat; rest: LatAm ~100 (mostly Instagram-only), JP ~77, US ~50, smaller countries). Applied: 2026-11-23 392 (hubs, FR, DE, CA, ES); 2026-11-24 330 (US, JP regions, NL/BE, DE towns, IT/AT); 2026-11-27 236 (US East/West 96, JP 58, LatAm 29, CA/GB/AU/NZ/IE 53). Dropped prices on a separate page from the cited one: listed in each 2026-11-27 report.md. Unfound gyms: each batch report.md.
-- Owner checks (open, re-checked 2026-12-03, `import/research/2026-12-03-owner-holds-recheck.md`): batch `2026-12-03-owner-holds` staged, not applied (retire Mahalo seed-1548; address fixes ClimbPro g-8cd75fe6cc, Arkose Canal seed-1159, pins unchecked). Still open: EVO Portland ME g-16ff5289b4 (not renamed yet, re-check later); SPOLE Tsukuba (kept); Ozark -> Stoneyard (brand decision); Elite NJ, Edge Miami, Aiguille FL, Ethos Toronto kept (open per own sites).
+- Owner checks (open, re-checked 2026-12-03, `import/research/2026-12-03-owner-holds-recheck.md`): batch `2026-12-03-owner-holds` applied 2026-12-24 (Mahalo seed-1548 retired; address fixes ClimbPro g-8cd75fe6cc, Arkose Canal seed-1159, pins unchecked). Still open: EVO Portland ME g-16ff5289b4 (not renamed yet, re-check later); SPOLE Tsukuba (kept); Ozark -> Stoneyard (brand decision); Elite NJ, Edge Miami, Aiguille FL, Ethos Toronto kept (open per own sites).
 ### Locations and addresses
 - Owner manual pin checks: 39 (`import/pin-check/2026-10-06/MANUAL-CHECK-{europe,rest-of-world}.md`). China: 138 gyms with unconfirmed pins
   or no address (Amap pins, GCJ-02 -> WGS-84; several pin batches already applied).
