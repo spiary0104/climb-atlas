@@ -1,6 +1,6 @@
 # Follow-ups: research round 2026-12-23, second round
 
-44 gyms staged in 14 countries (batches `2026-12-23-<country>-2`). Nothing here is in production.
+46 gyms staged in 15 countries (batches `2026-12-23-<country>-2`). Nothing here is in production.
 Sources: OpenStreetMap sweep, a climbing directory and trade-journal opening reports as leads only; every staged gym was read on its own site.
 
 ## Confirmed on their own site, held only for a pin
@@ -8,10 +8,9 @@ Sources: OpenStreetMap sweep, a climbing directory and trade-journal opening rep
 |---|---|---|
 | Third Space Boulders | 2220 Eldridge Rd Ste 800, Sugar Land, TX (day pass 26 USD) | geocoder position is interpolated along the road |
 | Shift Climbing | 12345 James St, Holland, MI (day pass 15 USD) | interpolated; the position in its own page data is about 3 km off |
-| Climbers Crush | 1580 20th St E Unit 11, Owen Sound, ON (day pass 19.99 CAD) | no position found |
+| Climbers Crush | 1580 20th St E Unit 11, Owen Sound, ON (day pass 19.99 CAD) | interpolated along the road |
 | Climb Yukon | 35 Goddard Way, Whitehorse, YT (day pass 23 CAD) | street only |
 | Tilted Climbing | North Vancouver, BC (day passes in staffed hours) | address not read |
-| Bourgot Bloc | Baie-Comeau, QC (opened 2026) | address not read |
 | Toko Bloc, Monk Climbing Gym, Rock Island | Bali | street only |
 | Bloco Bouldering | Guimarães, PT | street only |
 

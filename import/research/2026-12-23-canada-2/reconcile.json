@@ -3,8 +3,8 @@
  "section_id": "2026-12-23-canada-2",
  "inputs": {
   "section_sha256": "ca7f22eccc81ee19263b2d7858dc02d067da68f3fd7603df392c084326c353e6",
-  "sources_sha256": "7e4f8b17d37873fb0bc7cab29cdef7714ceff0a65add12b08ef4bf52d53e65bb",
-  "candidates_sha256": "ed1d38ac22a93a5f70f5ed46116983385bdbe3be6daca29d26b32ab3fd3ea86a",
+  "sources_sha256": "a9b0f032fdb53f99da059936d72412b3928710c7e7a25660528d3f0ffe1b512c",
+  "candidates_sha256": "2be5c1aed98e6567be391cdf8307bf7f940225cadeeada95f239f4293ab4d258",
   "index": {
    "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
    "count": 4004
@@ -18,6 +18,7 @@
    "2026-12-23-france-2",
    "2026-12-23-germany-2",
    "2026-12-23-india-2",
+   "2026-12-23-ireland-2",
    "2026-12-23-italy-2",
    "2026-12-23-japan-2",
    "2026-12-23-norway-2",
@@ -46,9 +47,9 @@
   "OTHER_COUNTRY_M": 2000
  },
  "counts": {
-  "candidates": 2,
+  "candidates": 3,
   "ready": 0,
-  "review": 2,
+  "review": 3,
   "blocked": 0,
   "existing": 0,
   "invalid": 0
@@ -77,6 +78,24 @@
    "review_ids": []
   },
   {
+   "cid": "ca-bourgot-bloc",
+   "line": 3,
+   "name": "Bourgot Bloc",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-5587e471db"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
    "cid": "ca-quartzite-climbing-gym",
    "line": 2,
    "name": "Quartzite Climbing Gym",
@@ -95,5 +114,5 @@
    "review_ids": []
   }
  ],
- "reconcile_sha256": "68991dfc03206b84c2187884c088dff5476772ed312b0e53030a80e08fc3d8fe"
+ "reconcile_sha256": "043b53c00d7771bafa4f83d42908a538611374948bebfc2ceeffe701c0de8728"
 }

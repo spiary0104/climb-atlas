@@ -19,13 +19,14 @@
   "2026-12-23-italy-2",
   "2026-12-23-japan-2",
   "2026-12-23-norway-2",
+  "2026-12-23-spain-2",
   "2026-12-23-switzerland-2",
   "2026-12-23-united-kingdom-2",
   "2026-12-23-united-states-2"
  ],
  "counts": {
-  "records": 2,
-  "new": 2,
+  "records": 3,
+  "new": 3,
   "existing": 0,
   "update": 0,
   "probable-duplicate": 0,
@@ -39,7 +40,7 @@
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "2ea8d75b435f70a1dcf3eed4f98df8f428fe26c3d1b21bc8c9f0dab821fb2cda",
+ "plan_sha256": "677784ca177e8aab1e18a46f1a226cfb38452fe31598ddfcfb8c37dac3c29446",
  "records": [
   {
    "line": 1,
@@ -51,6 +52,14 @@
   },
   {
    "line": 2,
+   "class": "new",
+   "id": "g-5587e471db",
+   "id_frozen": true,
+   "name": "Bourgot Bloc",
+   "country": "CA"
+  },
+  {
+   "line": 3,
    "class": "new",
    "id": "g-ee879b1791",
    "id_frozen": true,
