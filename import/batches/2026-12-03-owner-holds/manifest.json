@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-03-owner-holds",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "2b47b940299c9ff77c429b737b1b81603cbc993647d6331a568e51328b55518c",
+  "payload_sha256": "746b284a9405966d6d70dcc78d53de24dbeaec0072fa4a226265e8b2974fdd09",
+  "confirm_token": "66712b5a65c33992",
+  "live_state_sha256": "d8e7a2c90b5517d4e01c9efd15bd88864fda3c40e3554c37d20a9161a5927a90",
+  "rows_updated": 2,
+  "approved_before": 4050,
+  "approved_after": 4049,
+  "changes": [
+    {
+      "id": "g-8cd75fe6cc",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "8a0bfb97e232c927",
+      "after_h": "89dc41d88897d0e2"
+    },
+    {
+      "id": "seed-1159",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "d6b9d3fe309e85d0",
+      "after_h": "a61b617e605cf3f5"
+    }
+  ],
+  "rows_retired": 1,
+  "retired": [
+    "seed-1548"
+  ],
+  "retirements": [
+    {
+      "id": "seed-1548",
+      "reason_code": "insufficient-evidence",
+      "reason": "No current source confirms a public climbing wall at Mahalo Extreme Park; its own site shows only a cafe and park.",
+      "expect_h": "cedcaedbe308271b"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 3,
+    "problems": []
+  },
+  "started_at": "2026-12-23T13:43:08.278Z",
+  "finished_at": "2026-12-23T13:43:14.726Z",
+  "ids": [
+    "seed-1548",
+    "g-8cd75fe6cc",
+    "seed-1159"
+  ]
+}
