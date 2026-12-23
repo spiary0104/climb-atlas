@@ -18,7 +18,7 @@ subagents). Keep it accurate and short.
 
 ## Project overview
 
-Bouldeer: a map of climbing gyms for climbers who travel (~3,700 gyms, 80+ countries, 9 interface
+Bouldeer: a map of climbing gyms for climbers who travel (~3,800 gyms, 80+ countries, 9 interface
 languages). Live at www.bouldeer.com (formerly climbatlas.org; repo name climb-atlas). **UI work follows
 `docs/DESIGN.md`** (tokens only, no raw colours; see ARCHITECTURE "Design system").
 
