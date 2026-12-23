@@ -151,12 +151,11 @@ export function renderList({zoom = 0} = {}){
   }
   const shown = appState.inView.slice(0, LIST_CAP);
   const cards = appState.listView === 'cards';
-  const firstCards = cb.cardsFirst ? cb.cardsFirst() : 0;       // mobile: first four as cards after a fresh search
   // Keyboard users keep their place: a re-render (e.g. after a row click flies the map) restores focus to the same gym.
   const focused = list.contains(document.activeElement) ? document.activeElement : null;
   const focusId = focused && focused.dataset.spotId, focusAction = focused && focused.dataset.gymAction;
   list.classList.toggle('is-cards', cards);
-  list.innerHTML = shown.map((g, i) => (cards || i < firstCards ? cardHtml : rowHtml)(g, gymCtx(g))).join('')
+  list.innerHTML = shown.map(g => (cards ? cardHtml : rowHtml)(g, gymCtx(g))).join('')
     + (appState.inView.length > LIST_CAP ? capRowHtml(appState.inView.length) : '');
   if(focusId){
     const again = list.querySelector(`[data-spot-id="${CSS.escape(focusId)}"][data-gym-action="${CSS.escape(focusAction)}"]`);
