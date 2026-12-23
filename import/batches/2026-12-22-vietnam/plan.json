@@ -1,0 +1,72 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-vietnam",
+ "index": {
+  "sha256": "7f443fd7162f6f88bff4f098d72526d577be497224f6e7c6a57b1eb645120ac5",
+  "count": 3835,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha"
+ ],
+ "counts": {
+  "records": 5,
+  "new": 5,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "3ef5753ffb5230ab246da6923ae4d8d6a6371211464132611cf79df7c2eae735",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-e7dbaa75bb",
+   "id_frozen": true,
+   "name": "Boulder Box Saigon",
+   "country": "VN"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-8472fc49eb",
+   "id_frozen": true,
+   "name": "Danang Climbing Gym",
+   "country": "VN"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-b79ed2eacd",
+   "id_frozen": true,
+   "name": "SCLIMB - Đà Nẵng",
+   "country": "VN"
+  },
+  {
+   "line": 4,
+   "class": "new",
+   "id": "g-9c15999e32",
+   "id_frozen": true,
+   "name": "SCLIMB - Song Hành",
+   "country": "VN"
+  },
+  {
+   "line": 5,
+   "class": "new",
+   "id": "g-0a08316a9f",
+   "id_frozen": true,
+   "name": "Skywalk Climbing",
+   "country": "VN"
+  }
+ ]
+}

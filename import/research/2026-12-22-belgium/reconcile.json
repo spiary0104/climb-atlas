@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-belgium",
+ "inputs": {
+  "section_sha256": "4e4b3d1de66950533241f8a662328230082473ce5194dbd1932cbe121eadc4ff",
+  "sources_sha256": "75ca709f73fc851dd3e7ddc07f8b58efe0a4a1f429e4df0369f6a6d302cfdac6",
+  "candidates_sha256": "e57d6cd2f1f7f479f474e72ca67ce34b664f45c2a7b6f161dc11c5f08afe5531",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-iceland",
+   "2026-12-22-latvia",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-poland",
+   "2026-12-22-romania",
+   "2026-12-22-south-africa",
+   "2026-12-22-taiwan",
+   "2026-12-22-vietnam"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-06-belgium",
+    "candidates_sha256": "58634f23a4448ec4f73cedbb5cb540280ca46580c414e4e1c918b1a5f0eeb642"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 9,
+  "ready": 7,
+  "review": 1,
+  "blocked": 1,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "be-alpamayo",
+   "line": 1,
+   "name": "Klimzaal Alpamayo",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-4047da0b94"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-camp-approche",
+   "line": 7,
+   "name": "Le Camp d'Approche",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b24a46d7fe"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-camp-de-base",
+   "line": 6,
+   "name": "Le Camp de Base",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-e9fed8c947"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-belgium#be-028 \"Le Camp de Base Ixelles\": name-match renamed-or-related-name-nearby (\"Le Camp de Base\" / \"Le Camp de Base Ixelles\", 0 m)",
+     "ids": [
+      "2026-10-06-belgium#be-028"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-belgium#be-028"
+   ]
+  },
+  {
+   "cid": "be-isatis",
+   "line": 8,
+   "name": "Isatis",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a184b7a536"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-level-up",
+   "line": 5,
+   "name": "Level Up Bouldering",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-75ba03f985"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-maniak-charleroi",
+   "line": 2,
+   "name": "Maniak Charleroi",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c2a1267b69"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-maniak-nivelles",
+   "line": 4,
+   "name": "Maniak Nivelles",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-7d0ddd3318"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-maniak-padoue",
+   "line": 3,
+   "name": "Maniak Padoue",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c55e4068db"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-roc-evasion",
+   "line": 9,
+   "name": "Roc Evasion",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-de0a850177"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "d149850ddcfdbd93b29192db2740ee822c44224411573545b33b7527e1ff0226"
+}

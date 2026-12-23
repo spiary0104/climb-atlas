@@ -1,0 +1,61 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-23-poland",
+ "index": {
+  "sha256": "cef19b85a3e4d1bfe63b96bb2556bf5607d293c08165a9c8fedc079e29bc1c2a",
+  "count": 3965,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-23-romania",
+  "2026-12-23-spain",
+  "2026-12-23-switzerland",
+  "2026-12-23-united-kingdom",
+  "2026-12-23-united-states"
+ ],
+ "counts": {
+  "records": 3,
+  "new": 3,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "1c7cecf681f24e70e9edc79abda018ddeed7c16826aa621725bcbf8466f48108",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-ee6682470f",
+   "id_frozen": true,
+   "name": "Chwyciarnia",
+   "country": "PL"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-e34e8d9263",
+   "id_frozen": true,
+   "name": "Primaroca",
+   "country": "PL"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-06b59d4877",
+   "id_frozen": true,
+   "name": "REZON Centrum Wspinaczkowe",
+   "country": "PL"
+  }
+ ]
+}

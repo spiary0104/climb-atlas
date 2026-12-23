@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "GRO": {
+   "kind": "official-site",
+   "title": "GROPO Bouldergym",
+   "url": "https://gropo.nl/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "NCC": {
+   "kind": "official-site",
+   "title": "National Climbing Center Nieuwegein",
+   "url": "https://www.climbingnetwork.nl/en/indoor/locatie/national-climbingcenter-nieuwegein",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "CC": {
+   "kind": "directory",
+   "title": "Cliff Culture gym list: Netherlands",
+   "url": "https://cliffculture.com/climbing-gyms/netherlands/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  }
+ }
+}

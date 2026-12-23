@@ -1,0 +1,149 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-chile",
+ "inputs": {
+  "section_sha256": "e7c7c56325837dd88b90d1f9c167cdfc14462929472b406668033f34194b4844",
+  "sources_sha256": "89b0c2b5d2683bf689267240d7bfcc395eb8548d76a79bc5efdcdf2221088af8",
+  "candidates_sha256": "5f213aa907588a578c3eb94fee16addabe369518dbbf5ca6ac63629145f82407",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 7,
+  "ready": 4,
+  "review": 1,
+  "blocked": 2,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "cl-alma-boulder",
+   "line": 2,
+   "name": "Alma Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-15f1f314fa"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cl-bio-boulder",
+   "line": 7,
+   "name": "Bio-Boulder",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-4f85ef739f"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "cl-boulder-factory",
+   "line": 1,
+   "name": "Boulder Factory",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-4324c3ed1f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cl-boulder-plan",
+   "line": 3,
+   "name": "Boulder Plan",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c986316826"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cl-climbhouse",
+   "line": 6,
+   "name": "Climbhouse",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-07139a1c6e"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cl-ironwall",
+   "line": 5,
+   "name": "Ironwall Climbing Gym",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-82cbc62635"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "cl-treparoca",
+   "line": 4,
+   "name": "TrepaRoca",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-39b6c13b9f"
+   },
+   "flags": [
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "17fa8f4a14d8d7000d5bfc068449369f014e966b4331b6bae8c86af837575809"
+}

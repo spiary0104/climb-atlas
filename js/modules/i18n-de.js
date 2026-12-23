@@ -343,6 +343,12 @@ export default {
   'auth.enterEmail': 'Gib zuerst deine E-Mail-Adresse ein.',
   'auth.checkEmail': 'Schau in dein Postfach: Dein Anmeldelink ist unterwegs.',
   'auth.sendFailed': 'Der Link konnte nicht gesendet werden — versuch es nochmal.',
+  'auth.password': 'Passwort',
+  'auth.usePassword': 'Stattdessen Passwort verwenden',
+  'auth.useLink': 'Stattdessen Link per E-Mail erhalten',
+  'auth.enterPassword': 'Gib dein Passwort ein.',
+  'auth.wrongPassword': 'E-Mail oder Passwort ist falsch. Wenn du nie ein Passwort festgelegt hast, nutze den Link per E-Mail.',
+  'auth.passwordFailed': 'Anmeldung fehlgeschlagen – versuche es noch einmal.',
   'auth.avatarAria': 'Ich: deine Hallen und dein Konto',
   'auth.signInToStart': 'Zum Starten anmelden',
 

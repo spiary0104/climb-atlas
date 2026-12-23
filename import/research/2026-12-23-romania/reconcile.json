@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-romania",
+ "inputs": {
+  "section_sha256": "03485ba052010076648a167450fe3065955404b489e0d991a675237e097695ef",
+  "sources_sha256": "7dad274c18f5ba603644ebe2adfec4df9f5ffe1ffe604395f9995869e56c5eff",
+  "candidates_sha256": "cab3b3da75f85717f4c91a10c3393639f94eecb7a64cdb2e401cbaa59952541f",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria",
+   "2026-12-23-belgium",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-france",
+   "2026-12-23-germany",
+   "2026-12-23-italy",
+   "2026-12-23-netherlands",
+   "2026-12-23-poland",
+   "2026-12-23-spain",
+   "2026-12-23-switzerland",
+   "2026-12-23-united-kingdom",
+   "2026-12-23-united-states"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-12-22-romania",
+    "candidates_sha256": "fcdc55a5c73f2ba566d46d3c047d4ba02ee65bbf58e8cdb72df5f2665d7131e8"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 0,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ro-arka-park-indoor-climbing",
+   "line": 1,
+   "name": "Arka Park Indoor Climbing",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-e6a2eb4343"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-12-22-romania#ro-arka \"Arka Park Indoor Climbing\": name-match same-name (\"Arka Park Indoor Climbing\" / \"Arka Park Indoor Climbing\", 27 m)",
+     "ids": [
+      "2026-12-22-romania#ro-arka"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-12-22-romania#ro-arka"
+   ]
+  }
+ ],
+ "reconcile_sha256": "f825c9b6e5615a2f7709227836ea4f2d391584fd6fa80034f2ffbebac67b8b96"
+}

@@ -1,0 +1,70 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-romania",
+ "index": {
+  "sha256": "62c34a757961fde5e0f3275df080e4f13c8da5aedb28ebeb9a3bce5631d1b502",
+  "count": 3810,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-south-africa",
+  "2026-12-22-spain",
+  "2026-12-22-sweden",
+  "2026-12-22-taiwan",
+  "2026-12-22-united-kingdom",
+  "2026-12-22-vietnam"
+ ],
+ "counts": {
+  "records": 4,
+  "new": 4,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "79a5b2ced53598ce547a4a3008905fd214923c0916ca4cf090213f4fb50311d1",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-299aa2d60e",
+   "id_frozen": true,
+   "name": "Blokx Băneasa",
+   "country": "RO"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-153a8b5dcd",
+   "id_frozen": true,
+   "name": "Climb Again Arad",
+   "country": "RO"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-4674316e82",
+   "id_frozen": true,
+   "name": "Climb Again Iași - Chișinăului",
+   "country": "RO"
+  },
+  {
+   "line": 4,
+   "class": "new",
+   "id": "g-e1108aefd8",
+   "id_frozen": true,
+   "name": "One Move Nord",
+   "country": "RO"
+  }
+ ]
+}

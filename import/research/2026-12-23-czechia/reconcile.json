@@ -1,0 +1,92 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-czechia",
+ "inputs": {
+  "section_sha256": "bb023f2865a01ca8462f26c5e7bd45874bf50d6d45da6db1d525f53d833c94ee",
+  "sources_sha256": "cd2bc4c3c631b24bd68bbed68ef152bb96b575e598207c035859ffcc2bd11404",
+  "candidates_sha256": "2b707be994107133aff699ca3a8601b7f4a5bbd3722723ec19035d70c61e9543",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria",
+   "2026-12-23-canada",
+   "2026-12-23-italy",
+   "2026-12-23-poland",
+   "2026-12-23-switzerland"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-czechia",
+    "candidates_sha256": "9bfec783adb9ac357a6204c800f1ff85ef58403c903faa82ce575eb7fb9c81f0"
+   },
+   {
+    "id": "2026-10-03-czechia-pins",
+    "candidates_sha256": "89114bea79fadd19d23294fa6001f79922084787e00e0cd738438493d9ad836f"
+   },
+   {
+    "id": "2026-10-06-czechia-gap",
+    "candidates_sha256": "b94f7bf15bad612280c93aebecf568f9abea1a8004ae8a4988684214153531e4"
+   },
+   {
+    "id": "2026-12-22-czechia",
+    "candidates_sha256": "9e70ee32a8806496efd5caf2d06bd9b898ccd53449ce8a85396b68a7f6ea41e6"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 3,
+  "ready": 3,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "cz-lezecka-arena-jirkov",
+   "line": 2,
+   "name": "Lezecká aréna Jirkov",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-86a027b071"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cz-sport-centrum-palmovka",
+   "line": 3,
+   "name": "Sport Centrum Palmovka",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-508400f3c9"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "cz-wallclub",
+   "line": 1,
+   "name": "WallClub",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-dfb0d29e88"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "fce843a99aaf9b67abf32f39f43f40f4e357eb65b8ce5d149d470371849197c7"
+}

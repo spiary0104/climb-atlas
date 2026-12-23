@@ -1,0 +1,88 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-lithuania",
+ "inputs": {
+  "section_sha256": "f2303f52177e76e7213873567fa0a545db22691877a7cced2bfb0d40d74f49bc",
+  "sources_sha256": "e5a393ba1b1af9033b69c6517090de9b884667d95b72389ea886da40d2903f02",
+  "candidates_sha256": "d91d3909c64280d116014ace286bfdf565915f0856a05f00236b34a7aac17a4d",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-latvia",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-romania",
+   "2026-12-22-south-africa",
+   "2026-12-22-taiwan",
+   "2026-12-22-vietnam"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 0,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "lt-bonobo",
+   "line": 1,
+   "name": "BONOBO Climbing",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "probable-duplicate",
+    "id": "g-a769dd79da"
+   },
+   "flags": [
+    {
+     "code": "importer-probable-duplicate",
+     "detail": "seed-1664 same-name-but-pin-differs 4331 m",
+     "ids": [
+      "seed-1664"
+     ]
+    },
+    {
+     "code": "name-match",
+     "detail": "seed-1664 \"BONOBO Climbing\": same-name-but-pin-differs (\"BONOBO Climbing\" / \"BONOBO Climbing\", 4331 m)",
+     "ids": [
+      "seed-1664"
+     ]
+    },
+    {
+     "code": "nearby-gym",
+     "detail": "seed-1665 \"Montis Magia - LOFTAS\": 135 m apart",
+     "ids": [
+      "seed-1665"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1664",
+    "seed-1665"
+   ]
+  }
+ ],
+ "reconcile_sha256": "2bcb1d9bc34165c7a2b7276070092e96faeba85b4d0955dfdf1d1e4ce1e2891f"
+}

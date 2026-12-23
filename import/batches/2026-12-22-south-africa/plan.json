@@ -1,0 +1,53 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-south-africa",
+ "index": {
+  "sha256": "450d170fbc550bc5cd685721fd6eff7fe14b8239a17a025ba47d2ce2133ddf13",
+  "count": 3814,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-spain",
+  "2026-12-22-sweden",
+  "2026-12-22-taiwan",
+  "2026-12-22-united-kingdom",
+  "2026-12-22-vietnam"
+ ],
+ "counts": {
+  "records": 2,
+  "new": 2,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "6a5e8504949f819ef467f2fb07eb353d31e022d701fdc294d3cc60ae9a47908a",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-e28320dc86",
+   "id_frozen": true,
+   "name": "Bloc 11 - Fourways",
+   "country": "ZA"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-336a30f9e0",
+   "id_frozen": true,
+   "name": "CityROCK Pretoria",
+   "country": "ZA"
+  }
+ ]
+}

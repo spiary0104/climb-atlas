@@ -1,0 +1,49 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-united-kingdom",
+ "index": {
+  "sha256": "e8055c767cbf8fc918c331667663f05b2da6167dd1604295b37bae9cbe65f54e",
+  "count": 3833,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-vietnam"
+ ],
+ "counts": {
+  "records": 2,
+  "new": 2,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "b258899c6cfbaff5d7318a57c2b243a2ba3aba2a3d06034290851be80bd7104d",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-11d650505d",
+   "id_frozen": true,
+   "name": "Ozone Climbing Wall",
+   "country": "GB"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-209d599587",
+   "id_frozen": true,
+   "name": "Plas y Brenin Climbing Wall",
+   "country": "GB"
+  }
+ ]
+}

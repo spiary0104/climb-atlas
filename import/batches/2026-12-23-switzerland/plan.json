@@ -1,0 +1,50 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-23-switzerland",
+ "index": {
+  "sha256": "fb4a6158f16f8cc018a557609d90aa8cccfe852f5dd4cf3eac3d8e4aa5a49d75",
+  "count": 3977,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-23-united-kingdom",
+  "2026-12-23-united-states"
+ ],
+ "counts": {
+  "records": 2,
+  "new": 2,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "adf7f584cda7ad61ded8da7110df56af53bdf142bc209bea966501f8f34a63ce",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-0679d0f739",
+   "id_frozen": true,
+   "name": "Poub'bloc",
+   "country": "CH"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-fabc794688",
+   "id_frozen": true,
+   "name": "Sportzentrum Hirslen Kletter- und Boulderhalle",
+   "country": "CH"
+  }
+ ]
+}

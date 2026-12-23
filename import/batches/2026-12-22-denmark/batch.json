@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-22-denmark",
+  "description": "Regional research \"Denmark: coverage gap\": 13 new gym(s) accepted of 20 candidate(s)",
+  "created": "2026-12-22",
+  "source": {
+    "kind": "regional-research",
+    "section": "import/research/2026-12-22-denmark",
+    "section_sha256": "f7576556aa13f15ee61327dd2db6a839711ae29f0f50ec633c7c4368beae7548",
+    "sources_sha256": "e57905b8219b0a3933e1790557979463607c93ba95c864088aa87caa4e5773cd",
+    "candidates_sha256": "a3c9f074ef4afd39eb8a0e023fce0f8f107ec256dcde12ccde187e74a58b19f1",
+    "reconcile_sha256": "d3c2cbbbc413ac7351fe84a798f11b2919a5c1f0b3f103eb9fd578c089cfa73f",
+    "review_sha256": "3593a13513e6d22a80fd721beefa6e1954983ba003a4e4c577d3d872edd52ae4",
+    "candidates": 20,
+    "staged": 13,
+    "decisions": {
+      "accept": 13,
+      "defer": 5,
+      "reject": 2
+    }
+  },
+  "index_at_staging": {
+    "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+    "count": 3644
+  }
+}

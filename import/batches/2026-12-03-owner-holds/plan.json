@@ -1,0 +1,86 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-03-owner-holds",
+ "index": {
+  "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+  "count": 3644,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha"
+ ],
+ "counts": {
+  "records": 3,
+  "new": 0,
+  "existing": 0,
+  "update": 2,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "retire": 1,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "205607d2eb78d2bc8bc99a4fc15216142e237675f1de7c574c02f803adbce2be",
+ "records": [
+  {
+   "line": 1,
+   "class": "retire",
+   "id": "seed-1548",
+   "name": "Mahalo Extreme Park",
+   "country": "CO",
+   "expect_h": "cedcaedbe308271b",
+   "reason_code": "insufficient-evidence",
+   "retire_reason": "No current source confirms a public climbing wall at Mahalo Extreme Park; its own site shows only a cafe and park.",
+   "entry": {
+    "id": "seed-1548",
+    "name": "Mahalo Extreme Park",
+    "country": "CO",
+    "state": "ANTIOQUIA",
+    "suburb": "Envigado",
+    "lat": 6.1433836,
+    "lng": -75.524183,
+    "address": "Calle 36D Sur - Carrera 23, Loma del Escobero, Envigado, Colombia",
+    "types": [
+     "indoor-bouldering",
+     "top-rope"
+    ],
+    "h": "cedcaedbe308271b"
+   }
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "g-8cd75fe6cc",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Carrer de l'Ebenisteria 1, 03007 Alicante",
+     "after": "Calle Ebanisteria 1, nave 8, 03008 Alicante"
+    }
+   ],
+   "expect_h": "8a0bfb97e232c927",
+   "update_reason": "ClimbPro's own contact page gives the address as Calle Ebanisteria-1 nave 8, 03008 Alicante (Poligono Las Atalayas)."
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "seed-1159",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Allée Verte 52, Bruxelles, Belgium",
+     "after": "Rue Willy de Bruyn Straat 52, 1000 Bruxelles"
+    }
+   ],
+   "expect_h": "d6b9d3fe309e85d0",
+   "update_reason": "Arkose's own Canal page gives the address as Rue Willy de Bruyn Straat 52, 1000 Bruxelles."
+  }
+ ]
+}

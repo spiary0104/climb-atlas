@@ -1,0 +1,74 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-new-zealand",
+ "index": {
+  "sha256": "5492eb46c77d4308f6c529f6cd5a2b8f7ac3e411c4c9c3052d43fca3f8c88ecd",
+  "count": 3751,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-norway",
+  "2026-12-22-philippines",
+  "2026-12-22-poland",
+  "2026-12-22-romania",
+  "2026-12-22-south-africa",
+  "2026-12-22-spain",
+  "2026-12-22-sweden",
+  "2026-12-22-taiwan",
+  "2026-12-22-united-kingdom",
+  "2026-12-22-vietnam"
+ ],
+ "counts": {
+  "records": 4,
+  "new": 4,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "fac6ee1c6c1b10a0aed13fa5d803432fe2a97452c6f3654933b5807218bc9c0e",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-0775af37aa",
+   "id_frozen": true,
+   "name": "Basecamp Adventures Queenstown",
+   "country": "NZ"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-51c8e24618",
+   "id_frozen": true,
+   "name": "Basecamp Adventures Wānaka",
+   "country": "NZ"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-a5b72e8615",
+   "id_frozen": true,
+   "name": "Resistance Climbing",
+   "country": "NZ"
+  },
+  {
+   "line": 4,
+   "class": "new",
+   "id": "g-a8f9b72447",
+   "id_frozen": true,
+   "name": "The Y Southland Climbing and Bouldering",
+   "country": "NZ"
+  }
+ ]
+}

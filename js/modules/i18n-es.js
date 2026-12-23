@@ -346,6 +346,12 @@ export default {
   'auth.enterEmail': 'Primero escribe tu correo.',
   'auth.checkEmail': 'Revisa tu correo: te hemos enviado un enlace para iniciar sesión.',
   'auth.sendFailed': 'No se pudo enviar el enlace: inténtalo de nuevo.',
+  'auth.password': 'Contraseña',
+  'auth.usePassword': 'Usar una contraseña',
+  'auth.useLink': 'Recibir un enlace por correo',
+  'auth.enterPassword': 'Escribe tu contraseña.',
+  'auth.wrongPassword': 'Correo o contraseña incorrectos. Si nunca creaste una contraseña, usa el enlace por correo.',
+  'auth.passwordFailed': 'No se pudo iniciar sesión: inténtalo de nuevo.',
   'auth.avatarAria': 'Yo: tus rocódromos y tu cuenta',
   'auth.signInToStart': 'Inicia sesión para empezar',
 

@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-23"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "Boulderhalle Plauen: official website",
+   "url": "https://boulderhalle-plauen.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S2": {
+   "kind": "official-site",
+   "title": "Eastside Bouldern im P2: official website",
+   "url": "https://www.p2arnstadt.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S3": {
+   "kind": "official-site",
+   "title": "Ninja Bloc (Ninja Hall Berlin): official website",
+   "url": "https://www.ninjahall.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S4": {
+   "kind": "official-site",
+   "title": "Stuntwerk Köln Mülheim: official website",
+   "url": "https://stuntwerk.de/koeln-muelheim/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  },
+  "S5": {
+   "kind": "official-site",
+   "title": "Bouldercity Dresden: official website",
+   "url": "https://bouldercity-dresden.de/",
+   "language": "de",
+   "accessed": "2026-12-23"
+  }
+ }
+}

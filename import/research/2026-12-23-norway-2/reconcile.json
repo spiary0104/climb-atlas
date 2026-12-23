@@ -1,0 +1,63 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-norway-2",
+ "inputs": {
+  "section_sha256": "edb5e729e9fa19cd8cb6a173ab1d5463e948ceed6d5abd885f493c88c1b58936",
+  "sources_sha256": "2380ce2d8b3e79250b027e2c5c318d400316c7d9c7d1240d3d709d2b7467830d",
+  "candidates_sha256": "5a00badebbcf7f6d74ad1bb89c8cdf6cc92561976ea413d1525b56277d452ca7",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-12-22-norway",
+    "candidates_sha256": "a7282ec25c11b34c2b79d9eb3eb5fb5946152ba2512a6490e73b316f3263b373"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 2,
+  "ready": 2,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "no-bulder-og-brak",
+   "line": 2,
+   "name": "Bulder og Brak",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b3d7e1aa6d"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "no-moss-klatresenter",
+   "line": 1,
+   "name": "Moss Klatresenter",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-5a01e84169"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "ec1bb83c168b09748221cb2c505b0755d010b93a3dd30067acd52875fef56cb5"
+}

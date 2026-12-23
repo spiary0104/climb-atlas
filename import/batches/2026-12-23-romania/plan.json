@@ -1,0 +1,44 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-23-romania",
+ "index": {
+  "sha256": "2c1f56a727455aee72045822096691517e402cd4764274f0da395b62de5d4300",
+  "count": 3968,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-23-spain",
+  "2026-12-23-switzerland",
+  "2026-12-23-united-kingdom",
+  "2026-12-23-united-states"
+ ],
+ "counts": {
+  "records": 1,
+  "new": 1,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "47b5fe4d2d1dc204d12245d89f5a2d22abbfd0c2438d9d6ed68ff1547818bd6c",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-e6a2eb4343",
+   "id_frozen": true,
+   "name": "Arka Park Indoor Climbing",
+   "country": "RO"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-france-2",
+ "inputs": {
+  "section_sha256": "d1fe12589b6926824b60a3687bc7c6399b4b009d5b610b1cc2a0849d53d4ed6e",
+  "sources_sha256": "70a3b6a8c37d90a39c944c56df6da40eaf739de09e57859ef13bf1c6f9c6c962",
+  "candidates_sha256": "a50d5ff58cc5d9c504fcdf006c9cdd22304b167322c8505f9ccce7d4676669fb",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria-2",
+   "2026-12-23-canada-2",
+   "2026-12-23-czechia-2",
+   "2026-12-23-finland-2",
+   "2026-12-23-germany-2",
+   "2026-12-23-india-2",
+   "2026-12-23-ireland-2",
+   "2026-12-23-italy-2",
+   "2026-12-23-japan-2",
+   "2026-12-23-norway-2",
+   "2026-12-23-switzerland-2",
+   "2026-12-23-united-kingdom-2",
+   "2026-12-23-united-states-2"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-france-chains",
+    "candidates_sha256": "4f69658a1eff5a5c61b387894c1fbf1d95a91c9b20d6585c7a0ef3e762379fcd"
+   },
+   {
+    "id": "2026-10-06-france-cities",
+    "candidates_sha256": "f9beece7486ebc3cb31cc16bd39559e0c3f4c9fe208d54305ad6b21a1747d48a"
+   },
+   {
+    "id": "2026-10-06-france-holds",
+    "candidates_sha256": "53e389b78dd116efa617b95d7c752d3c28f19353efd2d0a82b4697cbb925cace"
+   },
+   {
+    "id": "2026-12-23-france",
+    "candidates_sha256": "02d129092dec8c39e3a4b4b889781adc4f88b87fb401e06b0145487377492db5"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 5,
+  "ready": 2,
+  "review": 3,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "fr-bilbalka",
+   "line": 2,
+   "name": "Bilbalka",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-3291e3cac2"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-bloc-up",
+   "line": 4,
+   "name": "Bloc'UP",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-ee5db2a0a1"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-climb-world",
+   "line": 3,
+   "name": "Climb World",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-e191564ae5"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "fr-le-krystal",
+   "line": 1,
+   "name": "Le Krystal",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-cb73166310"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "fr-south-block-park",
+   "line": 5,
+   "name": "South Block Park",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-d3846a825a"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "36078a618f9ded0b61684292c89089f97cedab82426f767cf495641e55966357"
+}

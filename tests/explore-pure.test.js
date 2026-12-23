@@ -315,3 +315,21 @@ test('publicNotes: research notes are hidden, real descriptions survive, mixed n
     assert.ok(mixed === '' || mixed === 'Nonprofit gym.' || mixed === 'Nonprofit gym. ' + h, 'never altered, only kept or dropped: ' + h + ' -> ' + mixed);
   }
 });
+
+test('geo: a located position stays out of the address while its area is on screen', async () => {
+  const { geo } = await mods;
+  const at = { lat: -33.8688, lng: 151.2093 }, near = geo.coarsePosition(at);
+  assert.deepEqual(near, [151.2, -33.9], 'only a position rounded to 0.1 degrees is kept');
+  const view = (lng, lat, zoom) => geo.viewBox({ lng, lat, zoom }, 375, 755);
+  assert.equal(geo.viewShowsPosition(view(at.lng, at.lat, 15), near), true, 'centred on the visitor');
+  assert.equal(geo.viewShowsPosition(view(at.lng, at.lat, 22), near), true, 'zoomed all the way in');
+  assert.equal(geo.viewShowsPosition(view(at.lng, at.lat, 1), near), true, 'zoomed out keeps the centre, so still hidden');
+  assert.equal(geo.viewShowsPosition(view(139.7, 35.7, 11), near), false, 'another city is shareable');
+  assert.equal(geo.viewShowsPosition(view(at.lng, at.lat, 15), null), false, 'never located');
+  // The rounded position must cover the real one everywhere, including across the antimeridian.
+  for(const p of [{ lat: -16.95, lng: 179.96 }, { lat: -16.95, lng: -179.96 }, { lat: 51.4499, lng: -0.0501 }, { lat: 0.05, lng: 0.05 }]){
+    assert.equal(geo.viewShowsPosition(view(p.lng, p.lat, 20), geo.coarsePosition(p)), true, JSON.stringify(p));
+  }
+  assert.equal(geo.isCoarsePosition([1, 2]), true);
+  for(const bad of [null, 'x', [1], [1, 'a'], {}]) assert.equal(geo.isCoarsePosition(bad), false);
+});

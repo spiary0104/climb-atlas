@@ -1,0 +1,68 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-spain",
+ "index": {
+  "sha256": "21d0fb0777ee5cb2908d5d313895a96d345f24b52940d974b73783f881f65c2f",
+  "count": 3816,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-sweden",
+  "2026-12-22-taiwan",
+  "2026-12-22-united-kingdom",
+  "2026-12-22-vietnam"
+ ],
+ "counts": {
+  "records": 4,
+  "new": 4,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "a815f8adb6342d59df312bd11ee8a44b582042c021ecc20c2ad71788abe375cd",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-c4c57356a1",
+   "id_frozen": true,
+   "name": "Climbing World Gran Canaria",
+   "country": "ES"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-fa1b865145",
+   "id_frozen": true,
+   "name": "Rocòdrom Es Cau",
+   "country": "ES"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-195a145b4e",
+   "id_frozen": true,
+   "name": "Hang On Lanzarote",
+   "country": "ES"
+  },
+  {
+   "line": 4,
+   "class": "new",
+   "id": "g-17c43c4f73",
+   "id_frozen": true,
+   "name": "La Gatera Rocódromo",
+   "country": "ES"
+  }
+ ]
+}

@@ -1,0 +1,671 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-denmark",
+ "inputs": {
+  "section_sha256": "f7576556aa13f15ee61327dd2db6a839711ae29f0f50ec633c7c4368beae7548",
+  "sources_sha256": "e57905b8219b0a3933e1790557979463607c93ba95c864088aa87caa4e5773cd",
+  "candidates_sha256": "a3c9f074ef4afd39eb8a0e023fce0f8f107ec256dcde12ccde187e74a58b19f1",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 20,
+  "ready": 2,
+  "review": 12,
+  "blocked": 6,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "dk-aalborg-klatreklub-eternitten",
+   "line": 12,
+   "name": "Aalborg Klatreklub - Eternitten",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-0e69dfc295"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate dk-boulders-aalborg \"Boulders - Aalborg\": related names \"Aalborg Klatreklub - Eternitten\" / \"Boulders - Aalborg\" 2542 m apart",
+     "ids": [
+      "dk-boulders-aalborg"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1344 \"Aalborg Klatreklub\": related names \"Aalborg Klatreklub - Eternitten\" / \"Aalborg Klatreklub\" 2840 m apart",
+     "ids": [
+      "seed-1344"
+     ]
+    }
+   ],
+   "review_ids": [
+    "dk-boulders-aalborg",
+    "seed-1344"
+   ]
+  },
+  {
+   "cid": "dk-aarhus-klatreklub",
+   "line": 10,
+   "name": "Aarhus Klatreklub",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-dc4c5a4dd2"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "dk-bison-kodbyen",
+   "line": 7,
+   "name": "Bison Boulders - Kødbyen",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-0d4dbf314c"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "dk-bison-tobaksbyen",
+   "line": 6,
+   "name": "Bison Boulders - Tobaksbyen",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-95ea557ece"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "dk-blocs-walls",
+   "line": 8,
+   "name": "Blocs & Walls",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-52b38cb505"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate dk-dbkk-sundholm \"DBKK Sundholm\": related names \"DBKK\" / \"DBKK Sundholm\" 3679 m apart",
+     "ids": [
+      "dk-dbkk-sundholm"
+     ]
+    }
+   ],
+   "review_ids": [
+    "dk-dbkk-sundholm"
+   ]
+  },
+  {
+   "cid": "dk-boulders-aalborg",
+   "line": 3,
+   "name": "Boulders - Aalborg",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-0a2be7df3a"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate dk-aalborg-klatreklub-eternitten \"Aalborg Klatreklub - Eternitten\": related names \"Boulders - Aalborg\" / \"Aalborg Klatreklub - Eternitten\" 2542 m apart",
+     "ids": [
+      "dk-aalborg-klatreklub-eternitten"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate dk-game-streetmekka-aalborg \"GAME Streetmekka Aalborg\": related names \"Boulders - Aalborg\" / \"GAME Streetmekka Aalborg\" 2446 m apart",
+     "ids": [
+      "dk-game-streetmekka-aalborg"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1344 \"Aalborg Klatreklub\": related names \"Boulders - Aalborg\" / \"Aalborg Klatreklub\" 5225 m apart",
+     "ids": [
+      "seed-1344"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aarhus-aaby has the same website",
+     "ids": [
+      "dk-boulders-aarhus-aaby"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aarhus-syd has the same website",
+     "ids": [
+      "dk-boulders-aarhus-syd"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-hvidovre has the same website",
+     "ids": [
+      "dk-boulders-hvidovre"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-vanlose has the same website",
+     "ids": [
+      "dk-boulders-vanlose"
+     ]
+    }
+   ],
+   "review_ids": [
+    "dk-aalborg-klatreklub-eternitten",
+    "dk-boulders-aarhus-aaby",
+    "dk-boulders-aarhus-syd",
+    "dk-boulders-hvidovre",
+    "dk-boulders-vanlose",
+    "dk-game-streetmekka-aalborg",
+    "seed-1344"
+   ]
+  },
+  {
+   "cid": "dk-boulders-aarhus-aaby",
+   "line": 2,
+   "name": "Boulders - Aarhus Aaby",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-4702a34a93"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aalborg has the same website",
+     "ids": [
+      "dk-boulders-aalborg"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aarhus-syd has the same website",
+     "ids": [
+      "dk-boulders-aarhus-syd"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-hvidovre has the same website",
+     "ids": [
+      "dk-boulders-hvidovre"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-vanlose has the same website",
+     "ids": [
+      "dk-boulders-vanlose"
+     ]
+    }
+   ],
+   "review_ids": [
+    "dk-boulders-aalborg",
+    "dk-boulders-aarhus-syd",
+    "dk-boulders-hvidovre",
+    "dk-boulders-vanlose"
+   ]
+  },
+  {
+   "cid": "dk-boulders-aarhus-syd",
+   "line": 1,
+   "name": "Boulders - Aarhus Syd",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-b4189fe3fb"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aalborg has the same website",
+     "ids": [
+      "dk-boulders-aalborg"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aarhus-aaby has the same website",
+     "ids": [
+      "dk-boulders-aarhus-aaby"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-hvidovre has the same website",
+     "ids": [
+      "dk-boulders-hvidovre"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-vanlose has the same website",
+     "ids": [
+      "dk-boulders-vanlose"
+     ]
+    }
+   ],
+   "review_ids": [
+    "dk-boulders-aalborg",
+    "dk-boulders-aarhus-aaby",
+    "dk-boulders-hvidovre",
+    "dk-boulders-vanlose"
+   ]
+  },
+  {
+   "cid": "dk-boulders-hvidovre",
+   "line": 4,
+   "name": "Boulders - Hvidovre",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-06fea3bf66"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aalborg has the same website",
+     "ids": [
+      "dk-boulders-aalborg"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aarhus-aaby has the same website",
+     "ids": [
+      "dk-boulders-aarhus-aaby"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aarhus-syd has the same website",
+     "ids": [
+      "dk-boulders-aarhus-syd"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-vanlose has the same website",
+     "ids": [
+      "dk-boulders-vanlose"
+     ]
+    }
+   ],
+   "review_ids": [
+    "dk-boulders-aalborg",
+    "dk-boulders-aarhus-aaby",
+    "dk-boulders-aarhus-syd",
+    "dk-boulders-vanlose"
+   ]
+  },
+  {
+   "cid": "dk-boulders-vanlose",
+   "line": 5,
+   "name": "Boulders - Vanløse",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-2010baa497"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1333 \"Beta Boulders - Vanløse\": related names \"Boulders - Vanløse\" / \"Beta Boulders - Vanløse\" 443 m apart",
+     "ids": [
+      "seed-1333"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aalborg has the same website",
+     "ids": [
+      "dk-boulders-aalborg"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aarhus-aaby has the same website",
+     "ids": [
+      "dk-boulders-aarhus-aaby"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-aarhus-syd has the same website",
+     "ids": [
+      "dk-boulders-aarhus-syd"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate dk-boulders-hvidovre has the same website",
+     "ids": [
+      "dk-boulders-hvidovre"
+     ]
+    }
+   ],
+   "review_ids": [
+    "dk-boulders-aalborg",
+    "dk-boulders-aarhus-aaby",
+    "dk-boulders-aarhus-syd",
+    "dk-boulders-hvidovre",
+    "seed-1333"
+   ]
+  },
+  {
+   "cid": "dk-dbkk-sundholm",
+   "line": 20,
+   "name": "DBKK Sundholm",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-814236a7fd"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "members-only venue: not open to the general public, never listed"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate dk-blocs-walls \"Blocs & Walls\": related names \"DBKK Sundholm\" / \"DBKK\" 3679 m apart",
+     "ids": [
+      "dk-blocs-walls"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "dk-blocs-walls"
+   ]
+  },
+  {
+   "cid": "dk-esbjerg-boulderklub",
+   "line": 9,
+   "name": "Esbjerg Boulderklub",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-8e11053e75"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "dk-game-streetmekka-aalborg",
+   "line": 17,
+   "name": "GAME Streetmekka Aalborg",
+   "class": "blocked",
+   "suggested": "reject not-a-gym",
+   "importer": {
+    "class": "new",
+    "id": "g-9cc0562630"
+   },
+   "blockers": [
+    {
+     "code": "not-a-gym",
+     "detail": "category other"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate dk-boulders-aalborg \"Boulders - Aalborg\": related names \"GAME Streetmekka Aalborg\" / \"Boulders - Aalborg\" 2446 m apart",
+     "ids": [
+      "dk-boulders-aalborg"
+     ]
+    }
+   ],
+   "review_ids": [
+    "dk-boulders-aalborg"
+   ]
+  },
+  {
+   "cid": "dk-kolding-klatreklub",
+   "line": 11,
+   "name": "Kolding Klatreklub",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-269e118f3e"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "dk-lillebaelt-bouldering",
+   "line": 16,
+   "name": "Lillebælt Bouldering",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-6726a52bb6"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    },
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "dk-ostjysk-klatreklub",
+   "line": 14,
+   "name": "Østjysk Klatreklub",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-7165ed5b7c"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    },
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "dk-ploks",
+   "line": 15,
+   "name": "PLØKS Skovlunde Klatreklub",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-fe1cd39aca"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    },
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "dk-roskilde-klatreklub",
+   "line": 13,
+   "name": "Roskilde Klatreklub - Boulderen",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-095c7142e0"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "dk-vejle-bouldering",
+   "line": 18,
+   "name": "Vejle Bouldering",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-299333518f"
+   },
+   "blockers": [
+    {
+     "code": "status-not-open",
+     "detail": "status_claim is opening-soon"
+    },
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "dk-viborg-klatreklub",
+   "line": 19,
+   "name": "Viborg Klatreklub",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-cf66564828"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "members-only venue: not open to the general public, never listed"
+    }
+   ],
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    },
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "978ce3eb9287ed889439e68edfaa59f6df28976e1763aa56eb1e6505240a796c"
+}

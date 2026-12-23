@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-spain",
+ "inputs": {
+  "section_sha256": "e05abf7a44ce218e62f0ba23cf9adbcff1a3392a83319b4da6b196f02bfd040a",
+  "sources_sha256": "01b53bb314358639b2aeb8fe5c5ff59f849df1c45b98fa35734449961aab8c43",
+  "candidates_sha256": "e94fdac6acf7a7ca7dcfdda73599fb9d83753d9d4023829f0fe904da5c8178f8",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-austria",
+   "2026-12-22-belgium",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-czechia",
+   "2026-12-22-denmark",
+   "2026-12-22-estonia",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-iceland",
+   "2026-12-22-latvia",
+   "2026-12-22-mexico",
+   "2026-12-22-new-zealand",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-poland",
+   "2026-12-22-romania",
+   "2026-12-22-south-africa",
+   "2026-12-22-sweden",
+   "2026-12-22-taiwan",
+   "2026-12-22-vietnam"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-spain-asturias",
+    "candidates_sha256": "c72b1268303123549564cb5428982e998d6f70592d8652ce724604edc7ba56f8"
+   },
+   {
+    "id": "2026-10-05-spain-owner-checks",
+    "candidates_sha256": "d597a3a009e127d62197e63852ada80cbe055666817d16b2d076192de05685c0"
+   },
+   {
+    "id": "2026-10-06-spain-cities",
+    "candidates_sha256": "c0284e833a0992e156cd5680a9b7945adbd514fef526c8e7d26daec626f3162b"
+   },
+   {
+    "id": "2026-10-06-spain-holds",
+    "candidates_sha256": "46467d7e5a0c3a074e8d7bc80a7e29d71f438d56122a77b1e636700bfbe3357a"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 7,
+  "ready": 3,
+  "review": 1,
+  "blocked": 3,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "es-balaitus",
+   "line": 7,
+   "name": "Rocódromo Balaitus",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-7a820c1b67"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "es-climbing-world",
+   "line": 2,
+   "name": "Climbing World Gran Canaria",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c4c57356a1"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "es-es-cau",
+   "line": 4,
+   "name": "Rocòdrom Es Cau",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fa1b865145"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "es-hang-on",
+   "line": 1,
+   "name": "Hang On Lanzarote",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-195a145b4e"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "es-la-gatera",
+   "line": 3,
+   "name": "La Gatera Rocódromo",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-17c43c4f73"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "es-la-ola",
+   "line": 6,
+   "name": "La Ola Centro de Escalada",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-7b97da6cb4"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "es-moma",
+   "line": 5,
+   "name": "MoMa Climbing",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-e902f13faf"
+   },
+   "blockers": [
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "59f3be9b8a5c9d5f11443ce34c6830a60e083307084530a0da961af0f7a7b265"
+}

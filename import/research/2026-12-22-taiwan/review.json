@@ -1,0 +1,125 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-taiwan",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "tw-tup-mingde": {
+   "decision": "accept",
+   "reason": "Own branch page: bouldering gym opened February 2024, single-entry prices and hours; OSM node agrees. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "seed-1623",
+    "seed-1624",
+    "seed-1625",
+    "tw-tup-xindian",
+    "tw-tup-zhonghe"
+   ]
+  },
+  "tw-tup-xindian": {
+   "decision": "accept",
+   "reason": "Own branch page: opened October 2023, 9 m auto-belay and top-rope wall plus a large bouldering area, entry prices. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "seed-1623",
+    "seed-1624",
+    "seed-1625",
+    "tw-tup-mingde",
+    "tw-tup-zhonghe"
+   ]
+  },
+  "tw-cave": {
+   "decision": "accept",
+   "reason": "Own site: bouldering gym with weekly resets, address and phone; its ticket page lists single entry and hours."
+  },
+  "tw-passion": {
+   "decision": "accept",
+   "reason": "Own site: gym with bouldering and top-rope, address and phone; OSM node agrees."
+  },
+  "tw-iclimb-shengli": {
+   "decision": "accept",
+   "reason": "Own site: second iClimb gym (bouldering hall), address, courses and half-price entry offer through 2026. The existing iClimb row is the Chenggong gym. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "seed-1607"
+   ]
+  },
+  "tw-jiu-tau": {
+   "decision": "accept",
+   "reason": "Own link page: beginner-friendly bouldering gym at this address; OSM node agrees."
+  },
+  "tw-dapro": {
+   "decision": "accept",
+   "reason": "Own Facebook page: 15 m wall, speed lane, 9 m wall and bouldering wall; active page; address from the VARO map."
+  },
+  "tw-redrock-hsinchu": {
+   "decision": "accept",
+   "reason": "Own Facebook page names two gyms, Shilin and Hsinchu; the hotel activity page describes adult bouldering at this address."
+  },
+  "tw-flow": {
+   "decision": "accept",
+   "reason": "Own Facebook page: rock climbing gym, name says bouldering gym (抱石館), active; address agrees across three listings."
+  },
+  "tw-babopapak": {
+   "decision": "accept",
+   "reason": "Own Facebook page: Hsinchu climbing gym offering bouldering, a walk from the back exit of the station. House number differs between listings (300 on OSM, 2 on VARO), so only the street is given; both pins agree."
+  },
+  "tw-highfun-rende": {
+   "decision": "accept",
+   "reason": "Own Facebook page for the Rende branch: adult bouldering and children classes. The existing High Fun row is the Dahe Road branch. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "tw-cozy-hualien"
+   ]
+  },
+  "tw-rockdance": {
+   "decision": "accept",
+   "reason": "Own Facebook page: bouldering gym in Yilan, active; address from the VARO map."
+  },
+  "tw-tup-zhonghe": {
+   "decision": "same-as",
+   "same_as": "seed-1625",
+   "followup": "location-update",
+   "reason": "Same gym and street address as the existing row, whose pin is about 1.5 km off; OSM and VARO agree on this position."
+  },
+  "tw-redrock-shilin": {
+   "decision": "same-as",
+   "same_as": "seed-1610",
+   "followup": "location-update",
+   "reason": "Same gym as the existing Red Rock Bouldering Training Center row, whose pin is about 1 km south."
+  },
+  "tw-titorock": {
+   "decision": "same-as",
+   "same_as": "seed-1628",
+   "followup": "location-update",
+   "reason": "Same sixth-floor wall in the Yonghe sports centre as the existing Yonghe Climbing Field row; its pin is about 800 m off."
+  },
+  "tw-panna": {
+   "decision": "defer",
+   "reason": "Own link page: walk-in climbing gym at this address, but bouldering is not stated."
+  },
+  "tw-camp4-beitou": {
+   "decision": "defer",
+   "reason": "Own site: public gym with hours and entry price; bouldering is not stated."
+  },
+  "tw-double8": {
+   "decision": "defer",
+   "reason": "Own booking shop sells instructed sessions on an 8 m wall; bouldering only appears in the VARO map."
+  },
+  "tw-cozy-hualien": {
+   "decision": "defer",
+   "reason": "Shared climbing, yoga and aerial classroom, group bookings; bouldering only in directories, pin approximate."
+  },
+  "tw-wusa-xinzhuang": {
+   "decision": "reject",
+   "reason_code": "not-public",
+   "reason": "Own site: instructed sessions by appointment only, weekends; bouldering for children."
+  },
+  "tw-wusa-tucheng": {
+   "decision": "reject",
+   "reason_code": "not-public",
+   "reason": "Own site: instructed sessions by appointment only."
+  },
+  "tw-bonus-hualien": {
+   "decision": "reject",
+   "reason_code": "closed",
+   "reason": "Both Hualien gyms are listed as closed for business; the website no longer resolves."
+  }
+ }
+}

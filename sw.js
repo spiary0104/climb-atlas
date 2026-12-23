@@ -46,7 +46,10 @@
 // v60: Delete your account page (delete-account.html) joins the precached static pages; Privacy and Terms rewritten.
 // v65: high-five, rest-day and pin-drop deer poses (me, log, add pages; page.css, i18n).
 // v67: gym page sticky action bar clears the START disc on phones (page.css).
-const CACHE_VERSION = 'v68';
+// v68: password sign-in for accounts that have one (auth.js, auth-ui.js, index.html, i18n).
+// v69: a located position stays out of the page address (geo.js, explore.js).
+// v70: rows right away after a mobile search, no photo cards first (explore.js, list.js).
+const CACHE_VERSION = 'v70';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;

@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-belgium",
+ "inputs": {
+  "section_sha256": "7f2afafe27e0000fb6c3a3774a1cf09db0240366c357f4e203ea41472b9948fe",
+  "sources_sha256": "d9a98c4f859e85b562b317b43260a46f35afffd2eba83e287f5b71a7695f2878",
+  "candidates_sha256": "f11f542a54f923c97507732505b5c777ef0030d5f0d15d733fd987bb31a4630c",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria",
+   "2026-12-23-canada",
+   "2026-12-23-czechia",
+   "2026-12-23-france",
+   "2026-12-23-germany",
+   "2026-12-23-italy",
+   "2026-12-23-netherlands",
+   "2026-12-23-poland",
+   "2026-12-23-spain",
+   "2026-12-23-switzerland",
+   "2026-12-23-united-kingdom",
+   "2026-12-23-united-states"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-06-belgium",
+    "candidates_sha256": "58634f23a4448ec4f73cedbb5cb540280ca46580c414e4e1c918b1a5f0eeb642"
+   },
+   {
+    "id": "2026-12-22-belgium",
+    "candidates_sha256": "e57d6cd2f1f7f479f474e72ca67ce34b664f45c2a7b6f161dc11c5f08afe5531"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 11,
+  "ready": 8,
+  "review": 2,
+  "blocked": 1,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "be-boulder-gare-maritime",
+   "line": 4,
+   "name": "Boulder Gare Maritime",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-53c09040b9"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-boulderzaal-topo",
+   "line": 5,
+   "name": "Boulderzaal Topo",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-cddf62cbd9"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-de-dam",
+   "line": 11,
+   "name": "De Dam",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-596332bd15"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "be-entre-ciel-et-terre",
+   "line": 8,
+   "name": "Entre Ciel et Terre",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-8d4bd3e33a"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "be-klimax-puurs",
+   "line": 10,
+   "name": "Klimax Puurs",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-3b9d951057"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-belgium#be-014 \"Klimax (BVKB)\": name-match renamed-or-related-name-nearby (\"Klimax Puurs\" / \"Klimax (BVKB)\", 16 m)",
+     "ids": [
+      "2026-10-06-belgium#be-014"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-belgium#be-014"
+   ]
+  },
+  {
+   "cid": "be-klimkaffee-oudenburg",
+   "line": 1,
+   "name": "KlimKaffee Oudenburg",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-202cd3aac5"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-klimzaal-arsenaal",
+   "line": 3,
+   "name": "Klimzaal Arsenaal",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-81f594e10b"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-maniak-braine",
+   "line": 2,
+   "name": "Maniak Braine",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-6a42076044"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-onyx-boulder",
+   "line": 6,
+   "name": "Onyx Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b009f5b591"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-spring-duffel",
+   "line": 7,
+   "name": "Spring Duffel",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-dc4b7c6379"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "be-transfo-climbing",
+   "line": 9,
+   "name": "Transfo Climbing",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a9fcf2a4b2"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "5a1348add3dd54b66234a74ee4c4aeb4813072b0fe2bb9b638cea62e9c56e07b"
+}

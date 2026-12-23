@@ -1,0 +1,544 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-mexico",
+ "inputs": {
+  "section_sha256": "59882a0b8006a7d36bbc9a57e1bfd8d5014a6c3a974601c822879f331d21e142",
+  "sources_sha256": "794511ce68dd38c25be2a35746f86cf12ebbf98d3402704a6574a0f1eac42c78",
+  "candidates_sha256": "87c2b0727e3aaffbedf4ce33de4a650e9bd6eeceb96622931dd1b65f0aac3891",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 25,
+  "ready": 7,
+  "review": 11,
+  "blocked": 7,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "mx-adamanta-del-valle",
+   "line": 3,
+   "name": "Adamanta Del Valle",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-f1e099a69e"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "mx-adamanta-gonzalitos",
+   "line": 4,
+   "name": "Adamanta Gonzalitos",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c2cfeba78f"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "mx-adamanta-puebla",
+   "line": 2,
+   "name": "Adamanta Puebla",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-7bdd97f1a1"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "mx-adamanta-satelite",
+   "line": 1,
+   "name": "Adamanta Satélite",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-fa4267c344"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "mx-altius-tijuana",
+   "line": 14,
+   "name": "Altius Boulder Gym",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-948e804f68"
+   },
+   "flags": [
+    {
+     "code": "importer-warning",
+     "detail": "far-from-country: nearest known MX gym is 1780 km away -- check coordinates/country"
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-ameyalli-chapalita",
+   "line": 7,
+   "name": "Ameyalli - Chapalita",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-694795eaa6"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate mx-ameyalli-chapultepec has the same website",
+     "ids": [
+      "mx-ameyalli-chapultepec"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "mx-ameyalli-chapultepec"
+   ]
+  },
+  {
+   "cid": "mx-ameyalli-chapultepec",
+   "line": 8,
+   "name": "Ameyalli - Chapultepec",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-dc80f0062e"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate mx-ameyalli-chapalita has the same website",
+     "ids": [
+      "mx-ameyalli-chapalita"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "mx-ameyalli-chapalita"
+   ]
+  },
+  {
+   "cid": "mx-arena-boulder",
+   "line": 6,
+   "name": "Arena Boulder",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-4638f740bc"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-bloc-e",
+   "line": 12,
+   "name": "Bloc E Centro de Escalada",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-11faa44fd6"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "mx-boulder-grid",
+   "line": 15,
+   "name": "Boulder Grid",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a50c151674"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "mx-casa-boulder",
+   "line": 18,
+   "name": "Casa Boulder",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-c3079d28c5"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "no-bouldering-evidence",
+     "detail": "bouldering is \"yes\" but no primary source (or 2+ recent visitor notes by different authors) confirms it"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-cima-morelia",
+   "line": 13,
+   "name": "CIMA Centro de Escalada",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-76bf93ee63"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-cubo-pxm",
+   "line": 16,
+   "name": "Cubo Bouldering",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-aeb4b957e2"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-fusion",
+   "line": 23,
+   "name": "Rocódromo Fusión",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-37252499e3"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-grip-tijuana",
+   "line": 24,
+   "name": "GRIP Bouldering",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-99a970ba05"
+   },
+   "flags": [
+    {
+     "code": "importer-warning",
+     "detail": "far-from-country: nearest known MX gym is 1779 km away -- check coordinates/country"
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-ika",
+   "line": 17,
+   "name": "Iká Climbing Gym",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-4b3df6f7cc"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-kaya",
+   "line": 20,
+   "name": "Kaya Escuela de Escalada",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-35e7d619ac"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "no-bouldering-evidence",
+     "detail": "bouldering is \"yes\" but no primary source (or 2+ recent visitor notes by different authors) confirms it"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate mx-levita has the same website",
+     "ids": [
+      "mx-levita"
+     ]
+    }
+   ],
+   "review_ids": [
+    "mx-levita"
+   ]
+  },
+  {
+   "cid": "mx-levita",
+   "line": 19,
+   "name": "Levita Centro de Escalada",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-80ecebd1f9"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "no-bouldering-evidence",
+     "detail": "bouldering is \"yes\" but no primary source (or 2+ recent visitor notes by different authors) confirms it"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate mx-kaya has the same website",
+     "ids": [
+      "mx-kaya"
+     ]
+    }
+   ],
+   "review_ids": [
+    "mx-kaya"
+   ]
+  },
+  {
+   "cid": "mx-moonrock",
+   "line": 5,
+   "name": "Moonrock Boulder",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-45c84cda24"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-motion-bugambilias",
+   "line": 25,
+   "name": "Motion Boulder Bugambilias",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-c566ce78d7"
+   },
+   "blockers": [
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1402 \"Motion Boulder\": related names \"Motion Boulder Bugambilias\" / \"Motion Boulder\" 13435 m apart",
+     "ids": [
+      "seed-1402"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "seed-1402"
+   ]
+  },
+  {
+   "cid": "mx-pico-norte-san-pedro",
+   "line": 22,
+   "name": "Pico Norte - San Pedro",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-86ba9e5c03"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-rocksolid-merida",
+   "line": 11,
+   "name": "RockSolid Mérida",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-e048e602ee"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "mx-santuario",
+   "line": 21,
+   "name": "Santuario Boulder",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-f7c50e50de"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "no-bouldering-evidence",
+     "detail": "bouldering is \"yes\" but no primary source (or 2+ recent visitor notes by different authors) confirms it"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "mx-summit-duo24",
+   "line": 9,
+   "name": "Summit Escalada - Duo24",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-1b65d81639"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate mx-summit-la-perla has the same website",
+     "ids": [
+      "mx-summit-la-perla"
+     ]
+    }
+   ],
+   "review_ids": [
+    "mx-summit-la-perla"
+   ]
+  },
+  {
+   "cid": "mx-summit-la-perla",
+   "line": 10,
+   "name": "Summit Escalada - La Perla",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-9af71636bf"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate mx-summit-duo24 has the same website",
+     "ids": [
+      "mx-summit-duo24"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "mx-summit-duo24"
+   ]
+  }
+ ],
+ "reconcile_sha256": "464b19c4ca45eeea9befee1e3a0ce59abbf1a377870c7b818620a09773719d8a"
+}

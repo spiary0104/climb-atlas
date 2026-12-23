@@ -343,6 +343,12 @@ export default {
   'auth.enterEmail': '请先输入邮箱。',
   'auth.checkEmail': '请查收邮箱中的登录链接。',
   'auth.sendFailed': '无法发送链接，请重试。',
+  'auth.password': '密码',
+  'auth.usePassword': '改用密码登录',
+  'auth.useLink': '改用邮箱链接登录',
+  'auth.enterPassword': '请输入密码。',
+  'auth.wrongPassword': '邮箱或密码错误。如果你从未设置过密码，请使用邮箱链接登录。',
+  'auth.passwordFailed': '无法登录，请重试。',
   'auth.avatarAria': '我的：攀岩馆与账户',
   'auth.signInToStart': '登录后开始',
 

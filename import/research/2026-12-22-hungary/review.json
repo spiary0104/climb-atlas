@@ -1,0 +1,105 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-hungary",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "hu-factory": {
+   "decision": "accept",
+   "reason": "Own page: 400 m2 climbing hall, 10 m ropes and a separate boulder block, 2026 hours, prices."
+  },
+  "hu-beta": {
+   "decision": "accept",
+   "reason": "Own page: 100 m2 boulder room with spraywall and 150 m2 rope wall, address."
+  },
+  "hu-focus": {
+   "decision": "accept",
+   "reason": "Own page: bouldering room with 30 problems, own ticket type, age 10+, open whenever the park is."
+  },
+  "hu-2bfit": {
+   "decision": "accept",
+   "reason": "Own site: boulder gym, daily 10-21, address, prices."
+  },
+  "hu-gi": {
+   "decision": "same-as",
+   "same_as": "seed-1425",
+   "followup": "location-update",
+   "reason": "Own site: bouldering gym in district 16 with over 100 problems reset weekly, hours for every day. Same gym as the existing GI Boulder Club, whose pin is 3.2 km off; the own contact page and the federation agree on this one."
+  },
+  "hu-manimal": {
+   "decision": "accept",
+   "reason": "Own site: boulder gym with walk-in hours Monday to Saturday."
+  },
+  "hu-unity": {
+   "decision": "accept",
+   "reason": "Own site: boulder gym, hours, prices, address."
+  },
+  "hu-hi5": {
+   "decision": "accept",
+   "reason": "Own site: boulder gym, open Monday to Saturday 9-22 and Sunday 9-21, prices."
+  },
+  "hu-goat": {
+   "decision": "accept",
+   "reason": "Own site: Kecskemet boulder gym, 50+ problems, weekly hours, address, 2026 news."
+  },
+  "hu-zenit": {
+   "decision": "accept",
+   "reason": "Own site: 50 colour problems reset every 3 weeks, hours for every day."
+  },
+  "hu-csipi": {
+   "decision": "accept",
+   "reason": "Own site: new boulder gym at Kassai út (the Hatvan utca gym closed), day ticket 4,000 HUF, daily hours."
+  },
+  "hu-ibex": {
+   "decision": "accept",
+   "reason": "Own site: 750 m2 climbing gym; bouldering needs no booking during opening hours; 2026 news."
+  },
+  "hu-flow2": {
+   "decision": "accept",
+   "reason": "Own site: second Flow gym at Forgách utca, 1700 m2 of bouldering, daily hours. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "seed-1424"
+   ]
+  },
+  "hu-klebi": {
+   "decision": "accept",
+   "reason": "Own site: rope climbing and bouldering, free climbing hours on Tuesday, Thursday and Sunday; January event listed."
+  },
+  "hu-torony": {
+   "decision": "defer",
+   "reason": "Own site: rope climbing gym with hours; it does not say that it has bouldering."
+  },
+  "hu-redrock": {
+   "decision": "defer",
+   "reason": "Own site: climbing gym with weekday hours; bouldering is not stated."
+  },
+  "hu-spider-budaors": {
+   "decision": "same-as",
+   "same_as": "seed-1433",
+   "followup": "location-update",
+   "reason": "Own site names Budaörs as its second place, but shows no bouldering or hours for it in readable text. Same address as the existing row, whose pin is 816 m off the federation GPS."
+  },
+  "hu-bxsc": {
+   "decision": "defer",
+   "reason": "Club site: training sessions and memberships only; open visitor climbing is not stated."
+  },
+  "hu-mfit": {
+   "decision": "defer",
+   "reason": "On the federation list and the town tourism site with hours; no own page found."
+  },
+  "hu-campone": {
+   "decision": "defer",
+   "reason": "On the federation list; its old domain now shows a climbing therapy site."
+  },
+  "hu-barlang": {
+   "decision": "reject",
+   "reason_code": "not-public",
+   "reason": "Own site: opening is by prior registration only."
+  },
+  "hu-climberry": {
+   "decision": "reject",
+   "reason_code": "not-public",
+   "reason": "Own site: skill development and climbing centre for children."
+  }
+ }
+}

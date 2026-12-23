@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-czechia",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-22",
+ "decisions": {
+  "cz-kladno": {
+   "decision": "accept",
+   "reason": "Own site: 3.5 m bouldering wall besides an 18 m rope wall, with the hours when the bouldering area is closed for courses; pin is the OSM house number."
+  },
+  "cz-boulder-point": {
+   "decision": "accept",
+   "reason": "Own page: one of the largest bouldering centres in the country, 2000 m2 of wall, hours and price list; OSM building."
+  },
+  "cz-hudy-liberec": {
+   "decision": "accept",
+   "reason": "Own page: bouldering wall open every day, 7:00-22:00 on weekdays, at the address of the former Šutr hall; pin is the OSM house number. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "2026-10-06-czechia-gap#cz-sutr-liberec"
+   ]
+  },
+  "cz-sokolovna": {
+   "decision": "accept",
+   "reason": "Own site: rope climbing, auto-belays and bouldering, hours and price list; pin is the OSM house number."
+  },
+  "cz-ruzyne": {
+   "decision": "accept",
+   "reason": "Own site: two bouldering rooms besides indoor and outdoor rope walls, daily hours; pin is the OSM house number, about 100 m from the car park pin that held it back in October. Related or nearby entries are different venues at other addresses.",
+   "reviewed_against": [
+    "2026-10-01-czechia#cz-008",
+    "2026-10-06-czechia-gap#cz-stena-ruzyne"
+   ]
+  },
+  "cz-vertikon": {
+   "decision": "accept",
+   "reason": "Own site: rope hall with a covered outdoor bouldering wall from spring to autumn and boulders in the indoor training area; daily hours; OSM node of its café."
+  },
+  "cz-jungle-holesovice": {
+   "decision": "same-as",
+   "same_as": "seed-1451",
+   "reason": "Existing row at the same address under the older name Boulder Bar; the gym now calls itself Jungle Holešovice, and its own map link still opens Boulder Bar."
+  },
+  "cz-jungle-vystaviste": {
+   "decision": "defer",
+   "reason": "Own contact page: closed for the season, opens again in April 2027. Pin is only the centre of its map link."
+  },
+  "cz-hlubina": {
+   "decision": "defer",
+   "reason": "Own site: climbing hall open daily with entry prices; bouldering is not mentioned."
+  },
+  "cz-klajda": {
+   "decision": "defer",
+   "reason": "Own page: climbing hall open daily with entry prices; bouldering is not mentioned."
+  }
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-mexico",
+ "index": {
+  "sha256": "67093a3a0a896061d87b1ba4cec2ac274ba6b660a47379b47796f3d9b2ef24e0",
+  "count": 3730,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-nepal",
+  "2026-12-22-netherlands",
+  "2026-12-22-new-zealand",
+  "2026-12-22-norway",
+  "2026-12-22-philippines",
+  "2026-12-22-poland",
+  "2026-12-22-romania",
+  "2026-12-22-south-africa",
+  "2026-12-22-spain",
+  "2026-12-22-sweden",
+  "2026-12-22-taiwan",
+  "2026-12-22-united-kingdom",
+  "2026-12-22-vietnam"
+ ],
+ "counts": {
+  "records": 18,
+  "new": 18,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 2
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "c2cb3f4dbe3325bbcaea967068145bb93af8e6211bdc88b370c90ca2f0374c7b",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-f1e099a69e",
+   "id_frozen": true,
+   "name": "Adamanta Del Valle",
+   "country": "MX"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-c2cfeba78f",
+   "id_frozen": true,
+   "name": "Adamanta Gonzalitos",
+   "country": "MX"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-7bdd97f1a1",
+   "id_frozen": true,
+   "name": "Adamanta Puebla",
+   "country": "MX"
+  },
+  {
+   "line": 4,
+   "class": "new",
+   "id": "g-fa4267c344",
+   "id_frozen": true,
+   "name": "Adamanta Satélite",
+   "country": "MX"
+  },
+  {
+   "line": 5,
+   "class": "new",
+   "id": "g-948e804f68",
+   "id_frozen": true,
+   "name": "Altius Boulder Gym",
+   "country": "MX",
+   "warnings": [
+    {
+     "code": "far-from-country",
+     "field": "lat",
+     "message": "nearest known MX gym is 1780 km away -- check coordinates/country"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "class": "new",
+   "id": "g-694795eaa6",
+   "id_frozen": true,
+   "name": "Ameyalli - Chapalita",
+   "country": "MX"
+  },
+  {
+   "line": 7,
+   "class": "new",
+   "id": "g-dc80f0062e",
+   "id_frozen": true,
+   "name": "Ameyalli - Chapultepec",
+   "country": "MX"
+  },
+  {
+   "line": 8,
+   "class": "new",
+   "id": "g-4638f740bc",
+   "id_frozen": true,
+   "name": "Arena Boulder",
+   "country": "MX"
+  },
+  {
+   "line": 9,
+   "class": "new",
+   "id": "g-11faa44fd6",
+   "id_frozen": true,
+   "name": "Bloc E Centro de Escalada",
+   "country": "MX"
+  },
+  {
+   "line": 10,
+   "class": "new",
+   "id": "g-a50c151674",
+   "id_frozen": true,
+   "name": "Boulder Grid",
+   "country": "MX"
+  },
+  {
+   "line": 11,
+   "class": "new",
+   "id": "g-76bf93ee63",
+   "id_frozen": true,
+   "name": "CIMA Centro de Escalada",
+   "country": "MX"
+  },
+  {
+   "line": 12,
+   "class": "new",
+   "id": "g-37252499e3",
+   "id_frozen": true,
+   "name": "Rocódromo Fusión",
+   "country": "MX"
+  },
+  {
+   "line": 13,
+   "class": "new",
+   "id": "g-99a970ba05",
+   "id_frozen": true,
+   "name": "GRIP Bouldering",
+   "country": "MX",
+   "warnings": [
+    {
+     "code": "far-from-country",
+     "field": "lat",
+     "message": "nearest known MX gym is 1779 km away -- check coordinates/country"
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "class": "new",
+   "id": "g-45c84cda24",
+   "id_frozen": true,
+   "name": "Moonrock Boulder",
+   "country": "MX"
+  },
+  {
+   "line": 15,
+   "class": "new",
+   "id": "g-86ba9e5c03",
+   "id_frozen": true,
+   "name": "Pico Norte - San Pedro",
+   "country": "MX"
+  },
+  {
+   "line": 16,
+   "class": "new",
+   "id": "g-e048e602ee",
+   "id_frozen": true,
+   "name": "RockSolid Mérida",
+   "country": "MX"
+  },
+  {
+   "line": 17,
+   "class": "new",
+   "id": "g-1b65d81639",
+   "id_frozen": true,
+   "name": "Summit Escalada - Duo24",
+   "country": "MX"
+  },
+  {
+   "line": 18,
+   "class": "new",
+   "id": "g-9af71636bf",
+   "id_frozen": true,
+   "name": "Summit Escalada - La Perla",
+   "country": "MX"
+  }
+ ]
+}

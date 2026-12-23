@@ -1,0 +1,43 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-22-sweden",
+ "index": {
+  "sha256": "9845c45740c28d6855d93203c5620ced4b208c928a9b360f2944a0a18144ddab",
+  "count": 3820,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-22-taiwan",
+  "2026-12-22-united-kingdom",
+  "2026-12-22-vietnam"
+ ],
+ "counts": {
+  "records": 1,
+  "new": 1,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "53ae1ed9a31f98c7df82b13d36550bfb51d7f4464695adde2966afb4d354c3be",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-f480b08b19",
+   "id_frozen": true,
+   "name": "Sundsvalls Klätterhall",
+   "country": "SE"
+  }
+ ]
+}

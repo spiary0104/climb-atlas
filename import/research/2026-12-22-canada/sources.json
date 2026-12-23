@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "DEL": {
+   "kind": "official-site",
+   "title": "Délire Escalade: gyms",
+   "url": "https://www.delirescalade.com/grimper/nos-gyms/",
+   "language": "fr",
+   "accessed": "2026-12-22"
+  },
+  "COY": {
+   "kind": "official-site",
+   "title": "Coyote Rock Gym, Ottawa",
+   "url": "https://coyoterockgym.ca/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "PEP": {
+   "kind": "official-site",
+   "title": "PEPS, Université Laval: free climbing",
+   "url": "https://peps.ulaval.ca/activite/escalade-libre",
+   "language": "fr",
+   "accessed": "2026-12-22"
+  },
+  "BRD": {
+   "kind": "official-site",
+   "title": "The Board Room by Climber's Rock",
+   "url": "https://climbersrock.com/boardroom",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "GEC": {
+   "kind": "official-site",
+   "title": "Gecko Bloc, Québec",
+   "url": "https://geckobloc.com/",
+   "language": "fr",
+   "accessed": "2026-12-22"
+  },
+  "GRA": {
+   "kind": "official-site",
+   "title": "Gravity Climbing Gym",
+   "url": "https://www.gravityclimbinggym.com/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "OV": {
+   "kind": "official-site",
+   "title": "O-Volt Sherbrooke",
+   "url": "https://o-volt.ca/sherbrooke/",
+   "language": "fr",
+   "accessed": "2026-12-22"
+  },
+  "CC": {
+   "kind": "directory",
+   "title": "Cliff Culture gym list: Canada",
+   "url": "https://cliffculture.com/climbing-gyms/canada/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-22"
+  }
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-canada",
+ "inputs": {
+  "section_sha256": "21c9fb79ca934669928f186890a461378d525d9300af41403adfb4eedbc1c07f",
+  "sources_sha256": "61d285e4680de5590dd09cd043da1f5f3f23d51af8a7a3643792cdfffee64e18",
+  "candidates_sha256": "b611fc2e0b5616d38487f06d82e5a6fb8a0cfa1f3dca3108b362856aa5c8f5bc",
+  "index": {
+   "sha256": "9e9defd0484f57ababff5c4f0f6b9336c7f4139c79f8ed7a587b1bf9916bf9fc",
+   "count": 3840
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria",
+   "2026-12-23-italy",
+   "2026-12-23-poland",
+   "2026-12-23-switzerland"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-06-canada",
+    "candidates_sha256": "c2113d16720fbdecb1aafeaa07217f7ce4e2a23eacc9003481cc0d484d1cb17f"
+   },
+   {
+    "id": "2026-12-22-canada",
+    "candidates_sha256": "1816b34a4489945637fe1ef1346546feb8a69023bf525e61f9ab8c0c3dcc621f"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 8,
+  "ready": 5,
+  "review": 0,
+  "blocked": 3,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ca-adrenaline-urbaine",
+   "line": 3,
+   "name": "Adrénaline Urbaine",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-65d321f923"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ca-beta-crux",
+   "line": 1,
+   "name": "Beta Crux",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-9b59cf3703"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ca-bloc-action",
+   "line": 2,
+   "name": "Bloc Action",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b29d3b14e7"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ca-fredericton-bouldering-co-op",
+   "line": 4,
+   "name": "Fredericton Bouldering Co-op",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-9a96e43637"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "ca-kingston-bouldering-co-op",
+   "line": 6,
+   "name": "Kingston Bouldering Co-op",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-d36236c517"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "ca-monolithe-escalade-bloc",
+   "line": 8,
+   "name": "Monolithe Escalade - Bloc",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-fef84665b4"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate ca-monolithe-escalade-voie \"Monolithe Escalade - Voie\": related names \"Monolithe Escalade - Bloc\" / \"Monolithe Escalade - Voie\" 741 m apart",
+     "ids": [
+      "ca-monolithe-escalade-voie"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ca-monolithe-escalade-voie has the same website",
+     "ids": [
+      "ca-monolithe-escalade-voie"
+     ]
+    }
+   ],
+   "review_ids": [
+    "ca-monolithe-escalade-voie"
+   ]
+  },
+  {
+   "cid": "ca-monolithe-escalade-voie",
+   "line": 7,
+   "name": "Monolithe Escalade - Voie",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-30df041ccb"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate ca-monolithe-escalade-bloc \"Monolithe Escalade - Bloc\": related names \"Monolithe Escalade - Voie\" / \"Monolithe Escalade - Bloc\" 741 m apart",
+     "ids": [
+      "ca-monolithe-escalade-bloc"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ca-monolithe-escalade-bloc has the same website",
+     "ids": [
+      "ca-monolithe-escalade-bloc"
+     ]
+    }
+   ],
+   "review_ids": [
+    "ca-monolithe-escalade-bloc"
+   ]
+  },
+  {
+   "cid": "ca-richmond-olympic-oval-climbing-wall",
+   "line": 5,
+   "name": "Richmond Olympic Oval Climbing Wall",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-cdd1ec8547"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "7c6565d0f1b4df736478eaf4176d210c993dda047cd723e57cd4f791352e7a10"
+}

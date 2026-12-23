@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-hungary",
+ "inputs": {
+  "section_sha256": "81b139d3765b78a16eb65a898ad1ec5850d86056863de1bfcb5403d8ab0bbdc4",
+  "sources_sha256": "acc631154aaab370f85b7e50dfe0f57c8b14f9c66ecd1b7c459388892c42b1e3",
+  "candidates_sha256": "c418fbce4261212924a30acf9d7bdb6bb653dadb0f6d5550e2fb256193611447",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-denmark",
+   "2026-12-22-finland",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 22,
+  "ready": 12,
+  "review": 2,
+  "blocked": 7,
+  "existing": 1,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "hu-2bfit",
+   "line": 4,
+   "name": "2BFit Boulder Gym",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-9e477b9a7d"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-barlang",
+   "line": 21,
+   "name": "Boulder Barlang",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-c65f7590d7"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "appointment-only venue: not open to the general public, never listed"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "hu-beta",
+   "line": 2,
+   "name": "BETA Climbing & Bouldering",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-bb95930e44"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-bxsc",
+   "line": 18,
+   "name": "Batta Xtreme Boulder",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-9f52e1be76"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "club wall: check it is open to the public"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "hu-campone",
+   "line": 20,
+   "name": "Camp One Gym",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-e7e20d3ce2"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate hu-mfit has the same website",
+     "ids": [
+      "hu-mfit"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "hu-mfit"
+   ]
+  },
+  {
+   "cid": "hu-climberry",
+   "line": 22,
+   "name": "Climberry",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-870e184107"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "kids-only venue: not open to the general public, never listed"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "hu-csipi",
+   "line": 11,
+   "name": "Csipi Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-883af07830"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-factory",
+   "line": 1,
+   "name": "Factory Aréna",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-42e9939196"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-flow2",
+   "line": 13,
+   "name": "Flow Boulder 2",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-0feafe7134"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1424 \"Flow Boulder\": related names \"Flow Boulder 2\" / \"Flow Boulder\" 8942 m apart",
+     "ids": [
+      "seed-1424"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1424"
+   ]
+  },
+  {
+   "cid": "hu-focus",
+   "line": 3,
+   "name": "Focus Boulder (Bobo Fun Park)",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ab942aaed1"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-gi",
+   "line": 5,
+   "name": "Gi boulder",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-0dc1e26b84"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1425 \"GI Boulder Club\": related names \"Gi boulder\" / \"GI Boulder Club\" 3208 m apart",
+     "ids": [
+      "seed-1425"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1425"
+   ]
+  },
+  {
+   "cid": "hu-goat",
+   "line": 9,
+   "name": "GOAT Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-72f92d6e69"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-hi5",
+   "line": 8,
+   "name": "Hi5 Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c26a942c3a"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-ibex",
+   "line": 12,
+   "name": "Ibex Sport Falmászás",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d30ce6a8b0"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-klebi",
+   "line": 14,
+   "name": "Klébi Sportmászás",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-2e1a725385"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-manimal",
+   "line": 6,
+   "name": "Manimal Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-660b8eab70"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-mfit",
+   "line": 19,
+   "name": "Békéscsaba Boulder (M-Fit)",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-3d10ebaf22"
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate hu-campone has the same website",
+     "ids": [
+      "hu-campone"
+     ]
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": [
+    "hu-campone"
+   ]
+  },
+  {
+   "cid": "hu-redrock",
+   "line": 16,
+   "name": "Redrock Falmászóterem",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-3e86995c9c"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "hu-spider-budaors",
+   "line": 17,
+   "name": "Spider Club Budaörs",
+   "class": "existing",
+   "suggested": "same-as seed-1433",
+   "importer": {
+    "class": "existing",
+    "id": "seed-1433",
+    "match": {
+     "id": "seed-1433",
+     "name": "Spider Club Budaörs",
+     "reason": "same-name",
+     "dist_m": 816
+    }
+   },
+   "blockers": [
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "importer-warning",
+     "detail": "content-differs: matches existing seed-1433 but content differs (lat, lng, address, types); NOT applied. Use an explicit update record if this change is intended."
+    },
+    {
+     "code": "name-match",
+     "detail": "seed-1433 \"Spider Club Budaörs\": same-name (\"Spider Club Budaörs\" / \"Spider Club Budaörs\", 816 m)",
+     "ids": [
+      "seed-1433"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1431 \"Spider Club\": related names \"Spider Club Budaörs\" / \"Spider Club\" 13528 m apart",
+     "ids": [
+      "seed-1431"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1431",
+    "seed-1433"
+   ]
+  },
+  {
+   "cid": "hu-torony",
+   "line": 15,
+   "name": "Torony Climbing",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-4b60434448"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "hu-unity",
+   "line": 7,
+   "name": "Unity Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d33f21cf2b"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "hu-zenit",
+   "line": 10,
+   "name": "Zenit Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-bdef14ea34"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "676178e5187bd9c5fa1f393a3052d52a0c2aa95e20ca5641de3bcbd8bfffecdc"
+}

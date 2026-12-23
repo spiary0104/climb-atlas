@@ -1,0 +1,567 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-taiwan",
+ "inputs": {
+  "section_sha256": "731504129f18259958fe9523b02f73b5a4bbe7e2c50a46c9c53c44bf5c247676",
+  "sources_sha256": "737d3643544875f6aa342e9aa59ddc3adbe0b3e291f5ca4a09205bf74712f419",
+  "candidates_sha256": "5e4059e0924d3a6aed76102e05d6726e67ee3e0cce3638b4ffb47130bd6f730b",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-denmark",
+   "2026-12-22-norway"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 22,
+  "ready": 10,
+  "review": 5,
+  "blocked": 7,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "tw-babopapak",
+   "line": 10,
+   "name": "BABO PAPAK",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ae0d8669a2"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-bonus-hualien",
+   "line": 22,
+   "name": "Bonus Bouldering Gym",
+   "class": "blocked",
+   "suggested": "reject closed",
+   "importer": {
+    "class": "new",
+    "id": "g-3b7e5e29b6"
+   },
+   "blockers": [
+    {
+     "code": "closed",
+     "detail": "status_claim is closed"
+    },
+    {
+     "code": "insufficient-evidence",
+     "detail": "needs a primary source (official site/social, chain store list) confirming it exists and is open, or 2+ recent visitor notes by different authors plus a map listing; a directory or search result alone is not enough"
+    },
+    {
+     "code": "no-bouldering-evidence",
+     "detail": "bouldering is \"yes\" but no primary source (or 2+ recent visitor notes by different authors) confirms it"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "tw-camp4-beitou",
+   "line": 17,
+   "name": "Camp 4 Climbing Gym - Beitou Sports Center",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-d72c66ded6"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "tw-cave",
+   "line": 3,
+   "name": "Cave Bouldering",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-3196bbc2f6"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-cozy-hualien",
+   "line": 19,
+   "name": "Cozy Activity Space",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-3566ea6f22"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    },
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate tw-highfun-rende has the same website",
+     "ids": [
+      "tw-highfun-rende"
+     ]
+    }
+   ],
+   "review_ids": [
+    "tw-highfun-rende"
+   ]
+  },
+  {
+   "cid": "tw-dapro",
+   "line": 7,
+   "name": "Dapro Indoor Climbing",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-9ec62067bf"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-double8",
+   "line": 18,
+   "name": "double 8 - Dadaocheng",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-989c3d670b"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "tw-flow",
+   "line": 9,
+   "name": "Flow Bouldering Gym",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-a731227205"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-highfun-rende",
+   "line": 11,
+   "name": "High Fun Climbing - Rende",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-3ee8daf1b9"
+   },
+   "flags": [
+    {
+     "code": "same-website",
+     "detail": "candidate tw-cozy-hualien has the same website",
+     "ids": [
+      "tw-cozy-hualien"
+     ]
+    }
+   ],
+   "review_ids": [
+    "tw-cozy-hualien"
+   ]
+  },
+  {
+   "cid": "tw-iclimb-shengli",
+   "line": 5,
+   "name": "iClimb - Shengli",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-625cec4d33"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1607 \"iClimb Rock Climbing Gym\": related names \"iClimb - Shengli\" / \"iClimb Rock Climbing Gym\" 1202 m apart",
+     "ids": [
+      "seed-1607"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1607"
+   ]
+  },
+  {
+   "cid": "tw-jiu-tau",
+   "line": 6,
+   "name": "Jiu Tau Climbing",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b5b473f780"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-panna",
+   "line": 16,
+   "name": "Panna Climbing Gym",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-06b06b5979"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "tw-passion",
+   "line": 4,
+   "name": "Passion Climbing Gym",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-d79204b028"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-redrock-hsinchu",
+   "line": 8,
+   "name": "RedRock Climbing - Hsinchu",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-0557ece729"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-redrock-shilin",
+   "line": 14,
+   "name": "RedRock Climbing - Shilin",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-cbddf3085d"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-rockdance",
+   "line": 12,
+   "name": "Rockdance Bouldering",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-1bd5c5f438"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-titorock",
+   "line": 15,
+   "name": "TitoRock - Yonghe Sports Center",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-ca55c9576b"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "tw-tup-mingde",
+   "line": 1,
+   "name": "T-UP Climbing Gym - Mingde",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-080ea19d73"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1623 \"T-UP Climbing Gym - Wanhua\": related names \"T-UP Climbing Gym - Mingde\" / \"T-UP Climbing Gym - Wanhua\" 8324 m apart",
+     "ids": [
+      "seed-1623"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1624 \"T-UP Climbing Gym - Nangang\": related names \"T-UP Climbing Gym - Mingde\" / \"T-UP Climbing Gym - Nangang\" 11052 m apart",
+     "ids": [
+      "seed-1624"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1625 \"T-UP Climbing Gym - Zhonghe\": related names \"T-UP Climbing Gym - Mingde\" / \"T-UP Climbing Gym - Zhonghe\" 12202 m apart",
+     "ids": [
+      "seed-1625"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate tw-tup-xindian \"T-UP Climbing Gym - Xindian\": related names \"T-UP Climbing Gym - Mingde\" / \"T-UP Climbing Gym - Xindian\" 14837 m apart",
+     "ids": [
+      "tw-tup-xindian"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate tw-tup-zhonghe \"T-UP Climbing Gym - Zhonghe\": related names \"T-UP Climbing Gym - Mingde\" / \"T-UP Climbing Gym - Zhonghe\" 11692 m apart",
+     "ids": [
+      "tw-tup-zhonghe"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1623",
+    "seed-1624",
+    "seed-1625",
+    "tw-tup-xindian",
+    "tw-tup-zhonghe"
+   ]
+  },
+  {
+   "cid": "tw-tup-xindian",
+   "line": 2,
+   "name": "T-UP Climbing Gym - Xindian",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-a9d6c7d9e2"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1623 \"T-UP Climbing Gym - Wanhua\": related names \"T-UP Climbing Gym - Xindian\" / \"T-UP Climbing Gym - Wanhua\" 7834 m apart",
+     "ids": [
+      "seed-1623"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1624 \"T-UP Climbing Gym - Nangang\": related names \"T-UP Climbing Gym - Xindian\" / \"T-UP Climbing Gym - Nangang\" 10445 m apart",
+     "ids": [
+      "seed-1624"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1625 \"T-UP Climbing Gym - Zhonghe\": related names \"T-UP Climbing Gym - Xindian\" / \"T-UP Climbing Gym - Zhonghe\" 5343 m apart",
+     "ids": [
+      "seed-1625"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate tw-tup-mingde \"T-UP Climbing Gym - Mingde\": related names \"T-UP Climbing Gym - Xindian\" / \"T-UP Climbing Gym - Mingde\" 14837 m apart",
+     "ids": [
+      "tw-tup-mingde"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate tw-tup-zhonghe \"T-UP Climbing Gym - Zhonghe\": related names \"T-UP Climbing Gym - Xindian\" / \"T-UP Climbing Gym - Zhonghe\" 6846 m apart",
+     "ids": [
+      "tw-tup-zhonghe"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1623",
+    "seed-1624",
+    "seed-1625",
+    "tw-tup-mingde",
+    "tw-tup-zhonghe"
+   ]
+  },
+  {
+   "cid": "tw-tup-zhonghe",
+   "line": 13,
+   "name": "T-UP Climbing Gym - Zhonghe",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "probable-duplicate",
+    "id": "g-f6dcd2abd8"
+   },
+   "flags": [
+    {
+     "code": "importer-probable-duplicate",
+     "detail": "seed-1625 same-name-but-pin-differs 1506 m",
+     "ids": [
+      "seed-1625"
+     ]
+    },
+    {
+     "code": "name-match",
+     "detail": "seed-1625 \"T-UP Climbing Gym - Zhonghe\": same-name-but-pin-differs (\"T-UP Climbing Gym - Zhonghe\" / \"T-UP Climbing Gym - Zhonghe\", 1506 m)",
+     "ids": [
+      "seed-1625"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1623 \"T-UP Climbing Gym - Wanhua\": related names \"T-UP Climbing Gym - Zhonghe\" / \"T-UP Climbing Gym - Wanhua\" 3441 m apart",
+     "ids": [
+      "seed-1623"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1624 \"T-UP Climbing Gym - Nangang\": related names \"T-UP Climbing Gym - Zhonghe\" / \"T-UP Climbing Gym - Nangang\" 13277 m apart",
+     "ids": [
+      "seed-1624"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate tw-tup-mingde \"T-UP Climbing Gym - Mingde\": related names \"T-UP Climbing Gym - Zhonghe\" / \"T-UP Climbing Gym - Mingde\" 11692 m apart",
+     "ids": [
+      "tw-tup-mingde"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate tw-tup-xindian \"T-UP Climbing Gym - Xindian\": related names \"T-UP Climbing Gym - Zhonghe\" / \"T-UP Climbing Gym - Xindian\" 6846 m apart",
+     "ids": [
+      "tw-tup-xindian"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1623",
+    "seed-1624",
+    "seed-1625",
+    "tw-tup-mingde",
+    "tw-tup-xindian"
+   ]
+  },
+  {
+   "cid": "tw-wusa-tucheng",
+   "line": 21,
+   "name": "WUSA Climbing - Tucheng",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-8e9a512935"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "appointment-only venue: not open to the general public, never listed"
+    },
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate tw-wusa-xinzhuang \"WUSA Climbing - Xinzhuang\": related names \"WUSA 攀岩館 土城館\" / \"WUSA 攀岩館 新莊館\" 5693 m apart",
+     "ids": [
+      "tw-wusa-xinzhuang"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate tw-wusa-xinzhuang has the same website",
+     "ids": [
+      "tw-wusa-xinzhuang"
+     ]
+    }
+   ],
+   "review_ids": [
+    "tw-wusa-xinzhuang"
+   ]
+  },
+  {
+   "cid": "tw-wusa-xinzhuang",
+   "line": 20,
+   "name": "WUSA Climbing - Xinzhuang",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "new",
+    "id": "g-9150392b1c"
+   },
+   "blockers": [
+    {
+     "code": "not-public",
+     "detail": "appointment-only venue: not open to the general public, never listed"
+    },
+    {
+     "code": "coarse-coordinates",
+     "detail": "coordinates only locate the area, not the gym"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "candidate tw-wusa-tucheng \"WUSA Climbing - Tucheng\": related names \"WUSA 攀岩館 新莊館\" / \"WUSA 攀岩館 土城館\" 5693 m apart",
+     "ids": [
+      "tw-wusa-tucheng"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate tw-wusa-tucheng has the same website",
+     "ids": [
+      "tw-wusa-tucheng"
+     ]
+    }
+   ],
+   "review_ids": [
+    "tw-wusa-tucheng"
+   ]
+  }
+ ],
+ "reconcile_sha256": "5bf00a6dca8d4e9d0d3a40b50987b04ae4ad5d85cbb942010993a2ec7a2cdadf"
+}

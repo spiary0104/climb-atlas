@@ -1,0 +1,66 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-23-czechia",
+ "index": {
+  "sha256": "e01dfee1aae592f5c6f2e8e9ea8e44c2c44da90c1db11e9a1c622cd70230d074",
+  "count": 3873,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-23-france",
+  "2026-12-23-germany",
+  "2026-12-23-italy",
+  "2026-12-23-netherlands",
+  "2026-12-23-poland",
+  "2026-12-23-romania",
+  "2026-12-23-spain",
+  "2026-12-23-switzerland",
+  "2026-12-23-united-kingdom",
+  "2026-12-23-united-states"
+ ],
+ "counts": {
+  "records": 3,
+  "new": 3,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "d5b650042841a39a56cdf85a64829125fbd5dd4c2b1e2b35bfdcf065d3c9b260",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-86a027b071",
+   "id_frozen": true,
+   "name": "Lezecká aréna Jirkov",
+   "country": "CZ"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-508400f3c9",
+   "id_frozen": true,
+   "name": "Sport Centrum Palmovka",
+   "country": "CZ"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-dfb0d29e88",
+   "id_frozen": true,
+   "name": "WallClub",
+   "country": "CZ"
+  }
+ ]
+}

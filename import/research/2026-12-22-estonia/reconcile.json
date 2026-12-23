@@ -1,0 +1,220 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-22-estonia",
+ "inputs": {
+  "section_sha256": "063bea554f07a910395fcb3c931c57801f3bd1bdd29f0f9fc3ac01dfff7ada8e",
+  "sources_sha256": "c9e3a9118c1b353329168b972681f3e58e012f94f8d2ab090e4b73a293cbd6dc",
+  "candidates_sha256": "dcd9bef5b0ee1bc5d44ad91ce3a557c62f2b107db0c9709b83db9cf258c4e83f",
+  "index": {
+   "sha256": "70d04dc6ff0f5557c99b9d43520fa1be41330f846e66fb7ed36e7d5f3171a908",
+   "count": 3644
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-22-argentina",
+   "2026-12-22-bulgaria",
+   "2026-12-22-chile",
+   "2026-12-22-colombia",
+   "2026-12-22-denmark",
+   "2026-12-22-finland",
+   "2026-12-22-hungary",
+   "2026-12-22-mexico",
+   "2026-12-22-norway",
+   "2026-12-22-philippines",
+   "2026-12-22-taiwan"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 5,
+  "ready": 1,
+  "review": 2,
+  "blocked": 2,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ee-net",
+   "line": 5,
+   "name": "NET Spordihall",
+   "class": "blocked",
+   "suggested": "defer",
+   "importer": {
+    "class": "probable-duplicate",
+    "id": "g-c3a157a085"
+   },
+   "blockers": [
+    {
+     "code": "bouldering-unknown",
+     "detail": "bouldering offering not established (never assumed)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "importer-probable-duplicate",
+     "detail": "seed-1688 same-name-but-pin-differs 2801 m",
+     "ids": [
+      "seed-1688"
+     ]
+    },
+    {
+     "code": "name-match",
+     "detail": "seed-1688 \"NET Spordihall\": same-name-but-pin-differs (\"NET Spordihall\" / \"NET Spordihall\", 2801 m)",
+     "ids": [
+      "seed-1688"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1688"
+   ]
+  },
+  {
+   "cid": "ee-rm-mustika",
+   "line": 2,
+   "name": "Ronimisministeerium - Mustika",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-8252c5c5a9"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1685 \"Ronimisministeerium\": related names \"Ronimisministeerium - Mustika\" / \"Ronimisministeerium\" 2821 m apart",
+     "ids": [
+      "seed-1685"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ee-rm-suur-paala has the same website",
+     "ids": [
+      "ee-rm-suur-paala"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ee-rm-t1 has the same website",
+     "ids": [
+      "ee-rm-t1"
+     ]
+    }
+   ],
+   "review_ids": [
+    "ee-rm-suur-paala",
+    "ee-rm-t1",
+    "seed-1685"
+   ]
+  },
+  {
+   "cid": "ee-rm-suur-paala",
+   "line": 4,
+   "name": "Ronimisministeerium - Suur-Paala",
+   "class": "blocked",
+   "suggested": "reject no-bouldering",
+   "importer": {
+    "class": "new",
+    "id": "g-e86b8595b6"
+   },
+   "blockers": [
+    {
+     "code": "no-bouldering",
+     "detail": "confirmed rope-only (new additions need a bouldering offering)"
+    }
+   ],
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1685 \"Ronimisministeerium\": related names \"Ronimisministeerium - Suur-Paala\" / \"Ronimisministeerium\" 5942 m apart",
+     "ids": [
+      "seed-1685"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ee-rm-mustika has the same website",
+     "ids": [
+      "ee-rm-mustika"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ee-rm-t1 has the same website",
+     "ids": [
+      "ee-rm-t1"
+     ]
+    },
+    {
+     "code": "weak-coordinates",
+     "detail": "coordinates are street-level, not the building"
+    }
+   ],
+   "review_ids": [
+    "ee-rm-mustika",
+    "ee-rm-t1",
+    "seed-1685"
+   ]
+  },
+  {
+   "cid": "ee-rm-t1",
+   "line": 1,
+   "name": "Ronimisministeerium - T1",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-ae4a586e52"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1685 \"Ronimisministeerium\": related names \"Ronimisministeerium - T1\" / \"Ronimisministeerium\" 4987 m apart",
+     "ids": [
+      "seed-1685"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ee-rm-mustika has the same website",
+     "ids": [
+      "ee-rm-mustika"
+     ]
+    },
+    {
+     "code": "same-website",
+     "detail": "candidate ee-rm-suur-paala has the same website",
+     "ids": [
+      "ee-rm-suur-paala"
+     ]
+    }
+   ],
+   "review_ids": [
+    "ee-rm-mustika",
+    "ee-rm-suur-paala",
+    "seed-1685"
+   ]
+  },
+  {
+   "cid": "ee-ronimaa",
+   "line": 3,
+   "name": "Ronimaa",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-080a123d4b"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "0880ca48a1d480e1826b51a316148dbfcf351d29f30ea7f9556730865b392a12"
+}
