@@ -1,0 +1,99 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-canada-2",
+ "inputs": {
+  "section_sha256": "ca7f22eccc81ee19263b2d7858dc02d067da68f3fd7603df392c084326c353e6",
+  "sources_sha256": "7e4f8b17d37873fb0bc7cab29cdef7714ceff0a65add12b08ef4bf52d53e65bb",
+  "candidates_sha256": "ed1d38ac22a93a5f70f5ed46116983385bdbe3be6daca29d26b32ab3fd3ea86a",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-austria-2",
+   "2026-12-23-czechia-2",
+   "2026-12-23-finland-2",
+   "2026-12-23-france-2",
+   "2026-12-23-germany-2",
+   "2026-12-23-india-2",
+   "2026-12-23-italy-2",
+   "2026-12-23-japan-2",
+   "2026-12-23-norway-2",
+   "2026-12-23-switzerland-2",
+   "2026-12-23-united-kingdom-2",
+   "2026-12-23-united-states-2"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-06-canada",
+    "candidates_sha256": "c2113d16720fbdecb1aafeaa07217f7ce4e2a23eacc9003481cc0d484d1cb17f"
+   },
+   {
+    "id": "2026-12-22-canada",
+    "candidates_sha256": "1816b34a4489945637fe1ef1346546feb8a69023bf525e61f9ab8c0c3dcc621f"
+   },
+   {
+    "id": "2026-12-23-canada",
+    "candidates_sha256": "b611fc2e0b5616d38487f06d82e5a6fb8a0cfa1f3dca3108b362856aa5c8f5bc"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 2,
+  "ready": 0,
+  "review": 2,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ca-birdcoop-bouldering-centre",
+   "line": 1,
+   "name": "BirdCoop Bouldering Centre",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-6cee074e8e"
+   },
+   "flags": [
+    {
+     "code": "limited-access",
+     "detail": "university wall: check it is open to the public"
+    },
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "ca-quartzite-climbing-gym",
+   "line": 2,
+   "name": "Quartzite Climbing Gym",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-ee879b1791"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "68991dfc03206b84c2187884c088dff5476772ed312b0e53030a80e08fc3d8fe"
+}

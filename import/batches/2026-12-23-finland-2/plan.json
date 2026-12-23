@@ -1,0 +1,53 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-23-finland-2",
+ "index": {
+  "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+  "count": 4004,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-23-austria-2",
+  "2026-12-23-canada-2",
+  "2026-12-23-czechia-2",
+  "2026-12-23-france-2",
+  "2026-12-23-germany-2",
+  "2026-12-23-india-2",
+  "2026-12-23-ireland-2",
+  "2026-12-23-italy-2",
+  "2026-12-23-japan-2",
+  "2026-12-23-norway-2",
+  "2026-12-23-switzerland-2",
+  "2026-12-23-united-kingdom-2",
+  "2026-12-23-united-states-2"
+ ],
+ "counts": {
+  "records": 1,
+  "new": 1,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "b2c81d8730741155f0b47b51b77ef52a655f893d67c82ea4a1a058e7a6223910",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-00f865b99f",
+   "id_frozen": true,
+   "name": "Kokkola Areena",
+   "country": "FI"
+  }
+ ]
+}

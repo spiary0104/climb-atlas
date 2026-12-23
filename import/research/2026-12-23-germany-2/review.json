@@ -1,0 +1,31 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-germany-2",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-23",
+ "decisions": {
+  "de-boulderhalle-plauen": {
+   "decision": "accept",
+   "reason": "Own site: bouldering hall, single entry 8.50 EUR, open six days a week, notice about the 2026 Christmas closing days."
+  },
+  "de-eastside-bouldern-im-p2": {
+   "decision": "accept",
+   "reason": "Own site: bouldering walls up to 4.5 metres in the P2 leisure park, single entry 11 EUR; news of December 16, 2026."
+  },
+  "de-ninja-bloc-ninja-hall-berlin": {
+   "decision": "accept",
+   "reason": "Own site: separate bouldering area Ninja Bloc, single ticket 9 EUR, own opening hours; page updated December 11, 2026."
+  },
+  "de-stuntwerk-koln-mulheim": {
+   "decision": "same-as",
+   "same_as": "seed-1060",
+   "followup": "location-update",
+   "reason": "Same gym as the listed Stuntwerk Köln Mülheim. Its listed pin is in the city centre, 4.7 km away, and it has no address; the gym's own site gives this address. Correction for the listed row."
+  },
+  "de-bouldercity-dresden": {
+   "decision": "reject",
+   "reason_code": "not-public",
+   "reason": "Own site: since 2025 run by an association; non-members can only climb as the guest of a member."
+  }
+ }
+}

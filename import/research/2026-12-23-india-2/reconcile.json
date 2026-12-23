@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-india-2",
+ "inputs": {
+  "section_sha256": "5e8d6dc1003c59128c79e84a57a87015a559fcaf3e086c82d8a02781215d57d8",
+  "sources_sha256": "b7b46c5e8d4d93934103ef84612534d1e20935522f89bde03fc4963270ce7d6a",
+  "candidates_sha256": "acfaa6800cfc31d0a85c0cf16d0f608860e775b177a904808113a14820df8f3a",
+  "index": {
+   "sha256": "2c84a0728244c0cbeb8ada42a12895d63035bf8be78d9f912eb31079e09b8025",
+   "count": 4004
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-23-finland-2",
+   "2026-12-23-norway-2"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-india",
+    "candidates_sha256": "a1050a21b82070ba5fbb827d91988b90d178a4a10014190e7cee870d2e96bd70"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 0,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "in-climb-central-delhi",
+   "line": 1,
+   "name": "Climb Central Delhi",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-9a94fdb8ac"
+   },
+   "flags": [
+    {
+     "code": "related-name-nearby",
+     "detail": "seed-1587 \"Delhi Rock\": related names \"Climb Central Delhi\" / \"Delhi Rock\" 13358 m apart",
+     "ids": [
+      "seed-1587"
+     ]
+    }
+   ],
+   "review_ids": [
+    "seed-1587"
+   ]
+  }
+ ],
+ "reconcile_sha256": "96b44b18c18937947e95894818ce942d1d0433fc02274caf92a03bc3f2d21183"
+}
