@@ -12,7 +12,7 @@
 | Rejected by a human decision | 0 |
 | **Total records in batch** | 44 |
 
-Index: 3840 known gyms (sha256 9e9defd0484f…). Plan: 0eb2f6e598cd… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-austria, 2026-12-23-belgium, 2026-12-23-canada, 2026-12-23-czechia, 2026-12-23-france, 2026-12-23-italy, 2026-12-23-netherlands, 2026-12-23-poland, 2026-12-23-romania, 2026-12-23-spain, 2026-12-23-switzerland, 2026-12-23-united-kingdom, 2026-12-23-united-states.
+Index: 3906 known gyms (sha256 97060e835ee1…). Plan: 8e7f3d7cdec5… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-23-italy, 2026-12-23-netherlands, 2026-12-23-poland, 2026-12-23-romania, 2026-12-23-spain, 2026-12-23-switzerland, 2026-12-23-united-kingdom, 2026-12-23-united-states.
 
 ## New gyms (44)
 
