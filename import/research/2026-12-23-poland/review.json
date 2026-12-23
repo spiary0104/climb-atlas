@@ -1,0 +1,35 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-23-poland",
+ "reviewer": "Spiar (owner); decisions drafted by Claude (AI) on the owner's instruction, pending owner sign-off",
+ "reviewed": "2026-12-23",
+ "decisions": {
+  "pl-primaroca": {
+   "decision": "accept",
+   "reason": "Own site: bouldering room and rope walls, single entry 42 PLN, hours; updated 12 December 2026."
+  },
+  "pl-rezon-centrum-wspinaczkowe": {
+   "decision": "accept",
+   "reason": "Own site: rope wall with a bouldering cave, price list, long daily hours; updated 23 November 2026. The listed gyms with a related name were compared by street address and are other venues.",
+   "reviewed_against": [
+    "seed-1329"
+   ]
+  },
+  "pl-chwyciarnia": {
+   "decision": "accept",
+   "reason": "Own site: single entry includes the bouldering wall, 29 to 35 PLN, hours for 23.12."
+  },
+  "pl-skarpa-bytom": {
+   "decision": "defer",
+   "reason": "Own site: three-floor bouldering room and price list, but the address it prints (ul. Kilara 33) is 2.5 km from the mapped hall (ul. Frycza-Modrzewskiego 5a). The right pin must be settled first. The street address comes from OpenStreetMap; the pages read do not print it in full."
+  },
+  "pl-redpoint-walbrzych": {
+   "decision": "defer",
+   "reason": "Own site has hours and counts its bouldering area, but the figure loads by script and could not be read."
+  },
+  "pl-lonza": {
+   "decision": "defer",
+   "reason": "Bouldering zone and ropes, but the site asks visitors to arrange every visit in advance."
+  }
+ }
+}
