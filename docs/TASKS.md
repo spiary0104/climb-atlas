@@ -29,14 +29,14 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
   `import/research/MANUAL-CHECKS-followup-2026-11-11.md`. Later: the ~70 pin/entrance checks (owner, map inspection); Korea + small EU files not covered.
 - Owner policy 2026-11-11: RedNote visitor notes count (2+ authors, 12 months, + map listing; flagged); kids-only, members-only municipal and
   appointment-only venues are not listed. Done 2026-11-22: 16 China kids-only venues retired (`not-public`); no other live venue matches.
-- Done: 8 gyms added, 1 tag fix, the rest declined (`import/research/MANUAL-CHECKS-2026-10-06.md`). Open: CAT Torino (bouldering for day visitors?);
-  re-check later: Kletterhütte Ilmenau (not open yet), Hwang Pyeong-ju (unsure).
+- Done: 8 gyms added, 1 tag fix, the rest declined (`import/research/MANUAL-CHECKS-2026-10-06.md`). Open: CAT Torino (own site shows lead and speed only; ask the venue);
+  Kletterhütte Ilmenau (still "opening soon" 2026-12-03), Hwang Pyeong-ju (no page found; call the venue).
 - Decisions: the merged Jeonnam-Gwangju region name in Korean addresses.
 ### Chain expansions
 - Camp5 MY (~6), Hive CA (~4), Boulderwelt DE (~4), B-PUMP JP (~3), 9 Degrees AU (~2), Boulder Co NZ (~1). Verify each branch.
 ### Gym information (website, hours, day pass, facilities)
 - ~1,418 live gyms still lack website/hours/day pass (KR 248, CN 440: Naver Place / RedNote/Amap/WeChat; rest: LatAm ~100 (mostly Instagram-only), JP ~77, US ~50, smaller countries). Applied: 2026-11-23 392 (hubs, FR, DE, CA, ES); 2026-11-24 330 (US, JP regions, NL/BE, DE towns, IT/AT); 2026-11-27 236 (US East/West 96, JP 58, LatAm 29, CA/GB/AU/NZ/IE 53). Dropped prices on a separate page from the cited one: listed in each 2026-11-27 report.md. Unfound gyms: each batch report.md.
-- Owner checks (older, open): closed? Climb Cleveland, Elite Climbing NJ, Edge Miami, Aiguille FL; dup? BOK Den Haag seed-1121, Ethos Toronto; addresses: ClimbPro Alicante, Arkose Canal. 2026-11-27: closed? Gravity Bear Tulsa, Pirqa Miraflores seed-1724, BoulderBase Izumo, SPOLE Tsukuba; old/not real: Crux Pickle Rd seed-141, Mahalo seed-1548; dup? Climbing Co Fulham g-025875152e, Play Mountain Okazaki; renamed: Ozark -> Stoneyard g-ef6f0389e0, Play Mountain Nagoya IC -> climbing.gym RAY g-2e11b2d5d0, First Ascent West Loop -> Brooklyn Boulders?; EVO Portland ME sold.
+- Owner checks (open, re-checked 2026-12-03, `import/research/2026-12-03-owner-holds-recheck.md`): batch `2026-12-03-owner-holds` staged, not applied (retire Mahalo seed-1548; address fixes ClimbPro g-8cd75fe6cc, Arkose Canal seed-1159, pins unchecked). Still open: EVO Portland ME g-16ff5289b4 (not renamed yet, re-check later); SPOLE Tsukuba (kept); Ozark -> Stoneyard (brand decision); Elite NJ, Edge Miami, Aiguille FL, Ethos Toronto kept (open per own sites).
 ### Locations and addresses
 - Owner manual pin checks: 39 (`import/pin-check/2026-10-06/MANUAL-CHECK-{europe,rest-of-world}.md`). China: 138 gyms with unconfirmed pins
   or no address (Amap pins, GCJ-02 -> WGS-84; several pin batches already applied).
@@ -48,7 +48,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Apply `supabase/migrations/20261114000100_gym_aliases.sql` (untested locally: Docker was off), then add `aliases` to LIST_COLUMNS in
   data-load.js AND spots-prefetch.js (a test keeps them identical) and regenerate the fallback; search-index.js already reads it.
 - Import pipeline: write only verified aliases (own signage/site/social). Visitor i18n model: `visitor` stays the original; optional `visitor_lang`, `visitor_i18n` jsonb {en:{...}}.
-### i18n (docs/i18n.md): 9 languages + place names live; open: native review, legal pages English only, unify 岩馆/攀岩馆; SEO per-language URLs and Play/TWA are owner decisions.
+### i18n (docs/i18n.md): 9 languages + place names live; legal pages translated (9 languages, English version prevails); open: native review, unify 岩馆/攀岩馆; SEO per-language URLs and Play/TWA are owner decisions.
 ### Welcome / account deletion / community publishing
 - One-time welcome after a new account's first sign-in: built 2026-11-23 (welcome.js). Account deletion built (Me page + Edge Function);
   deployed 2026-11-22 (docs/migrations.md).
