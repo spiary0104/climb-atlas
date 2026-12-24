@@ -13,6 +13,7 @@ module.exports = {
   },
 
   about: {
+    videoLabel: 'Bouldeer en 25 segundos: busca una ciudad, elige un rocódromo y a escalar.',
     title: 'Acerca de Bouldeer',
     metaTitle: 'Acerca de — Bouldeer',
     description: 'Bouldeer es un mapa gratuito de rocódromos para escaladores que viajan: más de 3600 rocódromos de búlder, top rope y de primero en más de 80 países, en 9 idiomas.',

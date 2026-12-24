@@ -16,6 +16,7 @@ module.exports = {
   },
 
   about: {
+    videoLabel: 'Bouldeer in 25 seconds: search a city, pick a gym, go climb.',
     title: 'About Bouldeer',
     metaTitle: 'About — Bouldeer',
     description: 'Bouldeer is a free map of indoor climbing gyms for climbers who travel: 3,600+ bouldering, top rope and lead gyms in 80+ countries, in 9 languages.',

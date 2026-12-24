@@ -1,5 +1,6 @@
 // Bouldeer entry point (ES module). Loaded after the classic scripts
 // supabase-init.js (window.sb) and auth.js (window.auth).
+import { offlineBannerHtml } from './modules/list-html.js';
 import { closeAuthModal, initAuthUI, renderAuthUI } from './modules/auth-ui.js';
 import { loadContributorCounts } from './modules/community.js';
 import { checkModerator, loadMarks, loadPending, loadSpots } from './modules/data-load.js';
@@ -59,7 +60,7 @@ document.addEventListener('click', (e) => {
 window.addEventListener('bouldeer:locale', () => {
   syncLangPickers();
   const banner = document.getElementById('offlineBanner');
-  if(appState.usingFallback && banner) banner.textContent = t('explore.offline');
+  if(appState.usingFallback && banner) banner.innerHTML = offlineBannerHtml();
   renderAuthUI(window.auth && window.auth.user);
   if(appState.loaded) render();
   refreshPage();
@@ -128,7 +129,7 @@ async function init(){
   if(appState.usingFallback){
     // The text lives here, not in the static shell: a crawler or reader mode must never pick up a warning that is not true.
     const banner = document.getElementById('offlineBanner');
-    banner.textContent = t('explore.offline');
+    banner.innerHTML = offlineBannerHtml();
     banner.classList.remove('hidden');
   }
 }

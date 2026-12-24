@@ -13,6 +13,7 @@ module.exports = {
   },
 
   about: {
+    videoLabel: '25초로 보는 Bouldeer: 도시를 검색하고, 클라이밍장을 고르고, 오르러 가세요.',
     title: 'Bouldeer 소개',
     metaTitle: '소개 — Bouldeer',
     description: 'Bouldeer는 여행하는 클라이머를 위한 무료 실내 클라이밍장 지도입니다. 80개국 이상, 3,600곳 이상의 볼더링, 탑로프, 리드 클라이밍장을 9개 언어로 제공합니다.',

@@ -4,6 +4,7 @@
 // delegated listener reads back, never inline handlers, so an id or name can never become code.
 import { TYPE_LABELS } from './constants.js';
 import { escapeHtml, safeUrl } from './html-safe.js';
+import { emptyArt } from './brand.js';
 import { directionsUrl } from './utils.js';
 import { icon } from './icons.js';
 import { currentLocale, pagePath, t, th } from './i18n.js';
@@ -154,16 +155,21 @@ export function introHtml(){
     + `<button type="button" class="btn btn-tertiary btn-icon btn-sm" data-intro-close aria-label="${th('common.dismiss')}">${icon('x', {size:'sm'})}</button>`;
 }
 
-// The three list empty states (sec. 7.10). No character in any of them (it is reserved for the first-run empties).
-export function emptyHtml(kind, term = ''){
-  if(kind === 'search') return `<div class="empty-state"><p class="empty-title">${th('empty.searchTitle', {term})}</p>`
+// The three list empty states (sec. 7.10), each with its deer (sec. 12.2 tier 4b) unless another one is already on screen
+// (art: false: the first-run backpacker or the offline banner).
+export function emptyHtml(kind, term = '', { art = true } = {}){
+  const deer = art ? emptyArt(kind === 'search' || kind === 'filters' ? 'results' : 'area') : '';
+  if(kind === 'search') return `<div class="empty-state">${deer}<p class="empty-title">${th('empty.searchTitle', {term})}</p>`
     + `<button type="button" class="btn btn-secondary" data-list-action="search-city">${th('empty.searchCity')}</button></div>`;
-  if(kind === 'filters') return `<div class="empty-state"><p class="empty-title">${th('empty.noMatch')}</p>`
+  if(kind === 'filters') return `<div class="empty-state">${deer}<p class="empty-title">${th('empty.noMatch')}</p>`
     + `<button type="button" class="btn btn-secondary" data-list-action="clear-filters">${th('empty.clearFilters')}</button></div>`;
-  return `<div class="empty-state"><p class="empty-title">${th('empty.area')}</p><div class="empty-actions">`
+  return `<div class="empty-state">${deer}<p class="empty-title">${th('empty.area')}</p><div class="empty-actions">`
     + `<button type="button" class="btn btn-secondary" data-list-action="zoom-out">${th('empty.zoomOut')}</button>`
     + `<button type="button" class="btn btn-secondary" data-list-action="add-gym">${th('topbar.addGym')}</button></div></div>`;
 }
+
+// The offline banner over the saved list (main.js): the deer without a signal, then the sentence.
+export const offlineBannerHtml = () => emptyArt('offline', 56) + `<span>${th('explore.offline')}</span>`;
 
 // "Zoom in to see all 1,204": the list never dumps more than the cap (sec. 7.2).
 export function capRowHtml(total){

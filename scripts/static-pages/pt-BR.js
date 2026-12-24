@@ -13,6 +13,7 @@ module.exports = {
   },
 
   about: {
+    videoLabel: 'Bouldeer em 25 segundos: busque uma cidade, escolha uma academia e vá escalar.',
     title: 'Sobre o Bouldeer',
     metaTitle: 'Sobre — Bouldeer',
     description: 'O Bouldeer é um mapa gratuito de academias de escalada indoor para escaladores que viajam: mais de 3600 academias de boulder, top rope e guiada em mais de 80 países, em 9 idiomas.',

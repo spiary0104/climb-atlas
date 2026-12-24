@@ -7,6 +7,7 @@
 // A check-in row: {id, spot_id, checked_at, note}. spotById: Map id -> gym {id, name, suburb, state, country}.
 
 import { t, tOrdinal } from './i18n.js';
+import { metroOf } from './metros.js';
 
 export const cityKey = g => [g.country || '', g.state || '', (g.suburb || '').trim().toLowerCase()].join(':');
 
@@ -21,13 +22,18 @@ function joined(checkins, spotById){
     .sort((a, b) => String(a.c.checked_at).localeCompare(String(b.c.checked_at)));
 }
 
-// One stamp per city: {key, city, state, country, gyms (distinct), visits, first, last, seed}; most recent first.
+// "JP:tokyo" for a gym inside a metro (metros.js), else '': picks the illustrated stamp (brand.js cityStamp).
+const metroSlug = g => { const m = metroOf(g); return m ? m.country + ':' + m.slug : ''; };
+// Bronze, silver and gold badges for 5+, 25+ and 50+ gyms.
+const gymsBadge = n => n >= 50 ? 'gyms-gold' : n >= 25 ? 'gyms-silver' : 'gyms-bronze';
+
+// One stamp per city: {key, city, metro, state, country, gyms (distinct), visits, first, last, seed}; most recent first.
 export function stamps(checkins, spotById){
   const by = new Map();
   for(const { c, g } of joined(checkins, spotById)){
     const key = cityKey(g);
     let s = by.get(key);
-    if(!s){ s = { key, city: g.suburb || g.name, state: g.state, country: g.country, gymIds: new Set(), visits: 0, first: c.checked_at, last: c.checked_at, seed: key }; by.set(key, s); }
+    if(!s){ s = { key, city: g.suburb || g.name, metro: metroSlug(g), state: g.state, country: g.country, gymIds: new Set(), visits: 0, first: c.checked_at, last: c.checked_at, seed: key }; by.set(key, s); }
     s.gymIds.add(g.id); s.visits++; s.last = c.checked_at;
   }
   return [...by.values()]
@@ -76,14 +82,14 @@ export function milestonesFor(all, newest, spotById, { home = '', countryName = 
   if(!before.some(x => x.g.country === g.country) && before.length && (!home || g.country !== home)){
     const abroadBefore = home ? before.some(x => x.g.country !== home) : true;
     out.push(abroadBefore || !home
-      ? { kind: 'country', title: t('ms.countryTitle', { country: countryName(g.country) }), sentence: t('ms.countriesIn', { count: new Set([...before.map(x => x.g.country), g.country]).size }), pose: 'fresh-stamp' }
-      : { kind: 'abroad', title: t('ms.abroadTitle'), sentence: t('ms.abroadSentence', { name: g.name, country: countryName(g.country) }), pose: 'fresh-stamp' });
+      ? { kind: 'country', title: t('ms.countryTitle', { country: countryName(g.country) }), sentence: t('ms.countriesIn', { count: new Set([...before.map(x => x.g.country), g.country]).size }), pose: 'country' }
+      : { kind: 'abroad', title: t('ms.abroadTitle'), sentence: t('ms.abroadSentence', { name: g.name, country: countryName(g.country) }), pose: 'abroad' });
   }
   const gymsBefore = new Set(before.map(x => x.g.id)), gymsNow = new Set([...gymsBefore, g.id]).size;
   if(gymsNow > gymsBefore.size && gymsNow % 5 === 0){
-    out.push({ kind: 'gyms', title: t('common.gymCount', { count: gymsNow }), sentence: t('ms.gymsSentence', { nth: ordinal(gymsNow), name: g.name }), pose: 'fresh-stamp' });
+    out.push({ kind: 'gyms', title: t('common.gymCount', { count: gymsNow }), sentence: t('ms.gymsSentence', { nth: ordinal(gymsNow), name: g.name }), pose: gymsBadge(gymsNow) });
   }
-  if(!before.length) out.push({ kind: 'first', title: t('ms.firstTitle'), sentence: t('ms.firstSentence', { name: g.name }), pose: 'topped-out' });
+  if(!before.length) out.push({ kind: 'first', title: t('ms.firstTitle'), sentence: t('ms.firstSentence', { name: g.name }), pose: 'first' });
   return out;
 }
 
@@ -116,7 +122,7 @@ export function newTopGrade(prev, next){
     const climb = (next || []).find(c => c.sent !== false && c.grade_system === system && gradeRank(c.grade, system) === now);
     if(!best || now - before > best.gain) best = { gain: now - before, system, grade: String(climb.grade).trim() };
   }
-  return best && { kind: 'grade', title: t('ms.gradeTitle', { grade: best.grade }), sentence: t('ms.gradeSentence'), pose: 'dyno' };
+  return best && { kind: 'grade', title: t('ms.gradeTitle', { grade: best.grade }), sentence: t('ms.gradeSentence'), pose: 'grade' };
 }
 
 // The person's home country for "abroad": the region of the browser locale (en-AU -> AU), else ''.

@@ -13,6 +13,7 @@ module.exports = {
   },
 
   about: {
+    videoLabel: 'Bouldeer en 25 secondes : cherchez une ville, choisissez une salle, allez grimper.',
     title: 'À propos de Bouldeer',
     metaTitle: 'À propos — Bouldeer',
     description: 'Bouldeer est une carte gratuite des salles d’escalade en intérieur pour les grimpeurs qui voyagent : plus de 3 600 salles de bloc, de moulinette et de tête dans plus de 80 pays, en 9 langues.',

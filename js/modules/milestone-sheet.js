@@ -1,5 +1,5 @@
-// The milestone sheet (DESIGN.md sec. 12.3, the Companion contribution): the topped-out (or, for a new highest grade,
-// the dyno) character breaking the top edge at 160px, a Fraunces title, one sentence, up to three other milestone
+// The milestone sheet (DESIGN.md sec. 12.3, the Companion contribution): the milestone's
+// badge (brand.js milestoneArt) breaking the top edge at 160px, a Fraunces title, one sentence, up to three other milestone
 // marks, Share card · Done. Never more than one per session (sessionStorage; an in-memory flag when storage is
 // blocked): if several trigger at once the highest shows and the others are listed in one line.
 import { shareCard } from './share-card.js';

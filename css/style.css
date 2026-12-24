@@ -11,7 +11,7 @@ body.app-body{overflow:hidden;}
 .account-slot{position:relative;display:flex;align-items:center;}
 
 /* ===== Offline notice ============================================================================================ */
-.offline-banner{border-radius:var(--radius-none);border-width:0 0 var(--border-width);justify-content:center;}
+.offline-banner{border-radius:var(--radius-none);border-width:0 0 var(--border-width);justify-content:center;align-items:center;}
 .offline-banner.hidden{display:none;}
 
 /* Floating paper objects over the map: hairline + shadow.raised (the only place that shadow is allowed). */
@@ -80,7 +80,10 @@ body.app-body{overflow:hidden;}
 .static-content a:not(.btn){color:var(--color-text-link);text-underline-offset:var(--text-underline-offset);}
 .static-content a:not(.btn):hover{color:var(--color-accent-hover);}
 .static-notfound{padding:var(--space-5) 0 var(--space-4);}
-.static-notfound .brand-crest{display:block;width:var(--space-8);height:auto;margin:0 0 var(--space-4);}
+.static-notfound .mascot--empty{margin:0 0 var(--space-4);}
+.static-video{margin:var(--space-4) 0 var(--space-6);}
+.static-video video{display:block;width:100%;height:auto;aspect-ratio:16 / 9;border:var(--border-width-object) solid var(--color-brand-outline);border-radius:var(--radius-lg);background:var(--page-art-ground);}
+.static-video figcaption{margin-top:var(--space-2);font-size:var(--type-caption-size);line-height:var(--type-caption-line);color:var(--color-text-secondary);}
 /* About: questions and answers (also the FAQPage structured data); every page: its translations */
 .static-content .faq{margin:0;max-width:var(--size-measure);}
 .static-content .faq dt{margin-top:var(--space-4);font-weight:var(--font-weight-semibold);}

@@ -25,24 +25,50 @@ export function firstRunArt(kind){
 //   medal     beside points and level on /me (the seal steps aside)             (medal)
 //   wave      heading the START sheet (not the sign-in dialog)                  (wave-badge)
 // Three more (owner decision 2026-11-28), same rules:
-//   highfive  the one-time card on /me after a first approved contribution (the medal and seal step aside)   (high-five)
+//   highfive  the one-time card on /me after a first approved contribution (the medal and seal step aside)   (badge-first-contribution, 2026-12-24)
 //   rest      the Log calendar's companion after a quiet week (replaces calendar-today)                      (rest-day)
 //   pin       the /add confirmation once a gym is sent for review                                            (pin-drop)
-const COMPANION = { calendar: 'calendar-today', map: 'city-map', medal: 'medal', wave: 'wave-badge', highfive: 'high-five', rest: 'rest-day', pin: 'pin-drop' };
+const COMPANION = { calendar: 'calendar-today', map: 'city-map', medal: 'medal', wave: 'wave-badge', highfive: 'badge-first-contribution', rest: 'rest-day', pin: 'pin-drop' };
 export function companionArt(kind, size = 96){
   const pose = Object.hasOwn(COMPANION, kind) ? COMPANION[kind] : null;
   const px = Math.min(96, Math.max(24, Number(size) || 96));
   return pose ? `<img class="mascot mascot--companion mascot--${pose}" src="assets/mascot/${pose}.svg" alt="" width="${Number(px)}" height="${Number(px)}" loading="lazy">` : '';
 }
 
-// Milestone art (sec. 12.3): the one sheet where the character may break an edge at 160px. topped-out for the first
-// stamp, fresh-stamp for travel milestones (new country, first abroad, every 5th gym), dyno for a new highest grade.
+// Empty and error screens (sec. 12.2 tier 4b, owner decision 2026-12-24): one deer per situation, decorative (the text says
+// what happened and the button says what to do). results = nothing matches a search or the filters; area = no gyms in the
+// visible map; offline = the banner over the saved list; error = page, gym or place not found.
+const EMPTY = { results: 'empty-no-results', area: 'empty-no-gyms-in-view', offline: 'empty-offline', error: 'empty-error' };
+export function emptyArt(kind, size = 96){
+  const pose = Object.hasOwn(EMPTY, kind) ? EMPTY[kind] : null;
+  const px = Math.min(96, Math.max(24, Number(size) || 96));
+  return pose ? `<img class="mascot mascot--empty" src="assets/mascot/${pose}.svg" alt="" width="${Number(px)}" height="${Number(px)}">` : '';
+}
+
+// Milestone art (sec. 12.3): the one sheet where the art may break an edge at 160px. A badge per milestone (2026-12-24).
 // Decorative; the sheet's title carries the meaning.
-const MILESTONE = { 'topped-out': 'topped-out-flag', 'fresh-stamp': 'fresh-stamp', dyno: 'dyno' };
+const MILESTONE = {
+  first: 'badge-first-check-in', abroad: 'badge-first-abroad', country: 'badge-new-country', grade: 'badge-new-top-grade',
+  'gyms-bronze': 'badge-gyms-bronze', 'gyms-silver': 'badge-gyms-silver', 'gyms-gold': 'badge-gyms-gold',
+};
 export function milestoneArt(pose){
-  const file = Object.hasOwn(MILESTONE, pose) ? MILESTONE[pose] : MILESTONE['topped-out'];
+  const file = Object.hasOwn(MILESTONE, pose) ? MILESTONE[pose] : MILESTONE.first;
   return `<img class="mascot mascot--milestone milestone-art" src="assets/mascot/${file}.svg" alt="" width="160" height="160">`;
 }
+
+// Illustrated city stamps (sec. 11.4, 2026-12-24): passport art for seven metros, keyed country:metro slug (metros.js). The art
+// has a blank band; name and date are set into it. Units are the art's 1024 artboard: view = the file's viewBox,
+// nameY / dateY = baselines, width / dateWidth = the room for each line.
+const CITY_STAMPS = {
+  'DE:berlin':   { file: 'stamp-berlin',   view: [10, 10, 1002, 1002], nameY: 872, dateY: 928, width: 780, dateWidth: 700 },
+  'GB:london':   { file: 'stamp-london',   view: [14, 12, 990, 992],   nameY: 788, dateY: 880, width: 560, dateWidth: 430 },
+  'US:new-york': { file: 'stamp-new-york', view: [62, 4, 896, 1020],   nameY: 812, dateY: 906, width: 600, dateWidth: 330 },
+  'KR:seoul':    { file: 'stamp-seoul',    view: [38, 38, 944, 946],   nameY: 838, dateY: 896, width: 740, dateWidth: 680 },
+  'CN:shanghai': { file: 'stamp-shanghai', view: [56, 0, 910, 1024],   nameY: 775, dateY: 817, width: 680, dateWidth: 640 },
+  'AU:sydney':   { file: 'stamp-sydney',   view: [8, 114, 1000, 828],  nameY: 768, dateY: 858, width: 690, dateWidth: 390 },
+  'JP:tokyo':    { file: 'stamp-tokyo',    view: [8, 10, 1002, 996],   nameY: 846, dateY: 898, width: 500, dateWidth: 400 },
+};
+export const cityStamp = key => Object.hasOwn(CITY_STAMPS, key) ? CITY_STAMPS[key] : null;
 
 // The antler crest (assets/brand/antlers.svg), drawn small at the foot of the seal.
 const CREST = '<path d="M47 58 C40 50 30 42 23 32 C19 25 17 18 17 8"/><path d="M25 35 C19 32 12 29 7 22"/><path d="M29 40 C31 32 33 26 33 17"/>'

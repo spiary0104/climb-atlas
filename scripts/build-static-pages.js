@@ -56,6 +56,15 @@ function structuredData(lang, page, c){
   return jsonLd({ '@context': 'https://schema.org', '@graph': graph });
 }
 
+// The promo video at the top of About (assets/video/): nothing but the poster loads until js/about-video.js starts it, muted.
+const VIDEO = 'bouldeer-hero-720.mp4', POSTER = 'bouldeer-hero-poster.jpg';
+const videoHtml = label => `    <figure class="static-video">
+      <video id="aboutVideo" controls muted playsinline preload="none" width="1280" height="720" poster="/assets/video/${POSTER}" aria-label="${esc(label)}">
+        <source src="/assets/video/${VIDEO}" type="video/mp4">
+      </video>
+      <figcaption>${esc(label)}</figcaption>
+    </figure>\n`;
+
 function render(lang, page, c){
   const p = c[key(page)], ui = c.ui;
   const alternates = LANGS.map(l => `<link rel="alternate" hreflang="${l.hreflang}" href="${SITE + urlPath(l, page)}">`).join('\n')
@@ -110,7 +119,7 @@ ${structuredData(lang, page, c)}
 
   <main class="info-modal static-content" id="main" tabindex="-1">
     <h1 class="t-display-lg">${esc(p.title)}</h1>${updated}${note}
-${fill(p.body, lang).replace(/^\n/, '')}${faq}
+${page === 'about' ? videoHtml(c.about.videoLabel) : ''}${fill(p.body, lang).replace(/^\n/, '')}${faq}
     <div class="close-row"><a class="btn btn-primary" href="/">${esc(ui.back)}</a></div>
 
     <nav class="static-languages" aria-label="${esc(ui.languages)}">
@@ -124,7 +133,7 @@ ${footer}
     </nav>
   </main>
 </div>
-
+${page === 'about' ? '<script src="/js/about-video.js" defer></script>\n' : ''}
 </body>
 </html>
 `;

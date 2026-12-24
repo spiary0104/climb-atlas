@@ -3,7 +3,7 @@
 // escapeHtml(); photos through safeUrl() first. Actions are data-page-action + data-spot-id; links are
 // <a href data-link> that the router turns into History API navigation. A section with no data renders nothing
 // (DNA #3); the only substitute is the single contribution prompt.
-import { companionArt, firstRunArt, sealSvg } from './brand.js';
+import { companionArt, emptyArt, firstRunArt, sealSvg } from './brand.js';
 import { essentialsRowsHtml, facilitiesHtml, hasPracticalInfo } from './gym-info.js';
 import { escapeHtml, safeUrl } from './html-safe.js';
 import { formatDate, formatNumber, languageOptionsHtml, pagePath, t, th } from './i18n.js';
@@ -349,7 +349,7 @@ export function meContributionsHtml(c, { medal = false, highFive = false } = {})
 
 export function notFoundHtml(what = 'page'){
   const title = t(what === 'gym' ? 'notFound.gym' : what === 'place' ? 'notFound.place' : 'notFound.page');
-  return `<article class="page page-empty"><h1 class="page-title">${escapeHtml(title)}</h1>`
+  return `<article class="page page-empty">${emptyArt('error')}<h1 class="page-title">${escapeHtml(title)}</h1>`
     + `<p class="section-note">${th('notFound.hint')}</p><p><a class="btn btn-secondary" href="/" data-link>${th('notFound.back')}</a></p></article>`;
 }
 

@@ -13,6 +13,7 @@ module.exports = {
   },
 
   about: {
+    videoLabel: '25秒でわかるBouldeer：都市を検索して、ジムを選んで、登りに行こう。',
     title: 'Bouldeerについて',
     metaTitle: 'Bouldeerについて — Bouldeer',
     description: 'Bouldeerは、旅するクライマーのための無料のインドアクライミングジム地図です。80か国以上、3,600軒以上のボルダリング、トップロープ、リードのジムを9言語で掲載しています。',

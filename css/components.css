@@ -453,6 +453,9 @@ input[type="checkbox"][role="switch"]{accent-color:var(--color-accent-solid);}
 .seal--mono .seal-mark{stroke:var(--color-stamp-ink);}
 .mascot.mascot--companion{display:block;flex:0 0 auto;height:auto;}   /* beats .mascot:empty (an img is :empty) */
 .mascot--spot{width:var(--size-mascot-spot);height:var(--size-mascot-spot);}
+.mascot.mascot--empty{display:block;flex:0 0 auto;object-fit:contain;}   /* beats .mascot:empty (an img is :empty) */
+.empty-state .mascot--empty{margin:0 auto var(--space-3);}
+@media (max-width:767px){.empty-state .mascot--empty{width:var(--space-8);height:var(--space-8);margin-bottom:var(--space-2);}}   /* half sheet: the buttons stay above the tab bar */
 .empty-state .mascot--spot{display:block;margin:0 auto var(--space-3);}
 .mascot--milestone{width:var(--size-mascot-milestone);height:var(--size-mascot-milestone);}
 

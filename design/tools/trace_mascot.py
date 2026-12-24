@@ -206,10 +206,10 @@ for c in sorted([p for p in present if p != ink], key=lambda c: -area[c]) + [ink
     if not ds: continue
     seam = '' if c == ink else ' stroke="%s" stroke-width="2" stroke-linejoin="round"' % hexc
     parts.append('<path fill="%s" fill-rule="evenodd"%s d="%s"/>' % (hexc, seam, ''.join(ds)))
-name = src.replace('\\', '/').split('/')[-1]
+name = src.replace('\\', '/')
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="%.0f %.0f %.0f %.0f" role="img" aria-label="Bouldeer deer">\n'
        % (x0*SCALE, y0*SCALE, (x1-x0)*SCALE, (y1-y0)*SCALE)
-       + '<!-- Flat-vector trace of design/mascot/deer/%s: the character\'s own colours reduced to a flat palette (shading\n'
+       + '<!-- Flat-vector trace of %s: the character\'s own colours reduced to a flat palette (shading\n'
          '     merged), region boundaries traced and smoothed. Generated from the source; regenerate rather than hand-edit. -->\n' % name
        + '\n'.join(parts) + '\n</svg>\n')
 open(out, 'w', encoding='utf-8').write(svg)
