@@ -238,3 +238,11 @@ test('page loads with any query string are served from the per-path shell cache 
   const js = await w.dispatchFetch(get('https://climbatlas.org/js/main.js')); await js.responded;
   assert.ok(w.stores.get('climbatlas-shell-' + CUR).has('https://climbatlas.org/js/main.js'));
 });
+
+test('video and byte-range requests are never intercepted (the Cache API refuses 206 responses)', async () => {
+  const w = makeWorker();
+  const origin = 'https://climbatlas.org';
+  assert.equal((await w.dispatchFetch(new Request(origin + '/assets/video/bouldeer-hero-720.mp4'))).responded, null);
+  assert.equal((await w.dispatchFetch(new Request(origin + '/css/tokens.css', { headers: { Range: 'bytes=0-' } }))).responded, null);
+  assert.notEqual((await w.dispatchFetch(new Request(origin + '/css/tokens.css'))).responded, null);
+});

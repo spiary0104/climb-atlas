@@ -49,7 +49,8 @@
 // v68: password sign-in for accounts that have one (auth.js, auth-ui.js, index.html, i18n).
 // v69: a located position stays out of the page address (geo.js, explore.js).
 // v70: rows right away after a mobile search, no photo cards first (explore.js, list.js).
-const CACHE_VERSION = 'v70';
+// v71: badges, city stamps, empty-screen deer and the About video (brand.js, stamp-html.js, list-html.js, about-video.js); video is never cached.
+const CACHE_VERSION = 'v71';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
@@ -77,6 +78,8 @@ const SHELL_FILES = [
   'assets/boulder.svg',
   'assets/mascot/head.svg',
   'assets/mascot/stamp-head.svg',
+  'assets/mascot/empty-offline.svg',
+  'assets/mascot/empty-error.svg',
   'assets/brand/antlers.svg',
   'icons/favicon.svg',
   'icons/icon.svg',
@@ -85,6 +88,7 @@ const SHELL_FILES = [
   'js/spots-prefetch.js',
   'js/main.js',
   'js/sw-register.js',
+  'js/about-video.js',
   'js/modules/state.js',
   'js/modules/constants.js',
   'js/modules/regions.js',
@@ -282,6 +286,9 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return; // never cache writes (spot submissions, marks, etc.)
 
   const url = new URL(request.url);
+
+  // Video: megabytes, and players ask for byte ranges (206 responses, which the Cache API refuses). Straight to the network.
+  if (request.headers.has('range') || url.pathname.startsWith('/assets/video/')) return;
 
   // Map basemap tiles/sprites/glyphs: cache-first, they're immutable per URL.
   if (TILE_HOSTS.includes(url.hostname)) {

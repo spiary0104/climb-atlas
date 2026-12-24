@@ -13,6 +13,7 @@ module.exports = {
   },
 
   about: {
+    videoLabel: '25 秒了解 Bouldeer：搜索城市，选一家岩馆，出发去攀岩。',
     title: '关于 Bouldeer',
     metaTitle: '关于 — Bouldeer',
     description: 'Bouldeer 是一张免费的室内攀岩馆地图，为出门旅行的攀岩者而做：收录 80 多个国家的 3,600 多家抱石、顶绳和先锋攀岩馆，支持 9 种语言。',

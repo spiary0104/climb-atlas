@@ -1,7 +1,7 @@
 // Stamp, passport, check-in and milestone markup (DESIGN.md sec. 11, 12.3). Pure: no DOM, no appState; unit-tested with
 // hostile data in tests/render-html.test.js. Every gym or city name comes from rows anyone can propose, so every
 // interpolated value is escaped; buttons carry only fixed action names or the escaped city key.
-import { firstRunArt, milestoneArt } from './brand.js';
+import { cityStamp, firstRunArt, milestoneArt } from './brand.js';
 import { escapeHtml } from './html-safe.js';
 import { currentLocale, formatDate, t, th } from './i18n.js';
 import { icon } from './icons.js';
@@ -44,11 +44,29 @@ export function stampSvg({ title, date, seed, label } = {}){
     + '<image href="assets/mascot/stamp-head.svg" x="38" y="41" width="44" height="37.5"/></g></svg>';
 }
 
+// Room a line needs at font size 1: CJK letters are about a full em wide, Latin caps (with their spacing) about 0.78.
+const ems = s => [...s].reduce((n, ch) => n + (ch.codePointAt(0) > 0x2E7F ? 1.05 : 0.78), 0);
+// The city stamp (sec. 11.4): the illustrated art where the metro has one (brand.js cityStamp), else the ring stamp above.
+// Same label and tilt either way; the name shrinks to fit the art's blank band.
+export function cityStampSvg({ title, date, seed, label, metro } = {}){
+  const art = cityStamp(metro);
+  if(!art) return stampSvg({ title, date, seed, label });
+  let name = String(title || '').trim().toUpperCase();
+  if([...name].length > 20) name = [...name].slice(0, 19).join('').trim() + '…';
+  const when = stampDate(date), aria = { label: label || t('stamp.label'), title: title || '', date: when };
+  const size = Math.min(84, art.width / Math.max(1, ems(name))), small = Math.min(44, art.dateWidth / Math.max(1, ems(when)));
+  const [x, y, w, h] = art.view;
+  return `<svg class="stamp stamp--city" viewBox="0 0 1024 1024" role="img" aria-label="${escapeHtml(when ? t('stamp.aria', aria) : t('stamp.ariaNoDate', aria))}" focusable="false">`
+    + `<g transform="rotate(${Number(stampTilt(seed))} 512 512)"><image href="assets/mascot/${art.file}.svg" x="${Number(x)}" y="${Number(y)}" width="${Number(w)}" height="${Number(h)}"/>`
+    + `<text class="stamp-name" x="512" y="${Number(art.nameY)}" text-anchor="middle" font-size="${Number(size.toFixed(1))}">${escapeHtml(name)}</text>`
+    + `<text class="stamp-date" x="512" y="${Number(art.dateY)}" text-anchor="middle" font-size="${Number(small.toFixed(1))}">${escapeHtml(when)}</text></g></svg>`;
+}
+
 // ----- /me/passport (sec. 11.3) -----
 // One city stamp in the grid: a toggle button that filters the rows (aria-pressed).
 function stampCellHtml(st, filter){
   return `<li><button type="button" class="stamp-btn" data-passport-city="${escapeHtml(st.key)}" aria-pressed="${st.key === filter ? 'true' : 'false'}">`
-    + stampSvg({ title: st.city, date: st.first, seed: st.seed, label: t('stamp.cityLabel') })
+    + cityStampSvg({ title: st.city, date: st.first, seed: st.seed, label: t('stamp.cityLabel'), metro: st.metro })
     + `<span class="stamp-caption"><span class="stamp-city">${escapeHtml(st.city)}</span><span class="stamp-count tnum">${th('common.gymCount', { count: st.gyms })}</span></span></button></li>`;
 }
 // One recent check-in: the dense row (gym, city · date, note snippet) linking to the gym page.
@@ -57,7 +75,7 @@ function checkinRowHtml(r){
     + `<span class="gym-row-text"><span class="gym-row-title">${escapeHtml(r.g.name)}</span><span class="gym-row-meta">${escapeHtml([r.ctx.city, r.ctx.date].filter(Boolean).join(' · '))}</span>`
     + (r.ctx.note ? `<span class="checkin-note">${escapeHtml(r.ctx.note)}</span>` : '') + '</span></a>';
 }
-// p: {signedIn, stats (text), stamps: [{key, city, gyms, first, last, seed}], rows: [{g, ctx:{href, city, date, note}}],
+// p: {signedIn, stats (text), stamps: [{key, city, metro, gyms, first, last, seed}], rows: [{g, ctx:{href, city, date, note}}],
 //     filter: city key or '', filterLabel}
 export function passportPageHtml(p){
   const head = `<header class="place-header"><nav class="breadcrumb" aria-label="${th('nav.breadcrumb')}"><ol><li><a href="/me" data-link>${th('me.title')}</a></li><li aria-current="page">${th('me.passport')}</li></ol></nav>`

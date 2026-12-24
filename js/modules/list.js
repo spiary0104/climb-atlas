@@ -145,8 +145,9 @@ export function renderList({zoom = 0} = {}){
   list.setAttribute('aria-busy', 'false');
   if(!appState.inView.length){
     const anyInArea = appState.spots.some(g => inBounds(g, appState.scopeBounds));
-    list.innerHTML = appState.searchTerm && !appState.filtered.length ? emptyHtml('search', appState.searchTerm)
-      : anyInArea && filtersActive() ? emptyHtml('filters') : emptyHtml('area');
+    const deer = { art: !appState.usingFallback && !!$('exploreFirstRun').hidden };   // one character per screen (sec. 12.2)
+    list.innerHTML = appState.searchTerm && !appState.filtered.length ? emptyHtml('search', appState.searchTerm, deer)
+      : anyInArea && filtersActive() ? emptyHtml('filters', '', deer) : emptyHtml('area', '', deer);
     return;
   }
   const shown = appState.inView.slice(0, LIST_CAP);

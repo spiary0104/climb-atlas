@@ -10,6 +10,7 @@
 .stamp-name{fill:var(--color-stamp-ink);font-family:var(--font-display);font-weight:var(--font-weight-semibold);font-variation-settings:var(--font-wordmark-soft);}
 .stamp-date{fill:var(--color-stamp-ink);font-family:var(--font-text);font-weight:var(--font-weight-semibold);}
 .stamp-dot{fill:var(--color-stamp-ink);}
+.stamp--city .stamp-name,.stamp--city .stamp-date{fill:var(--color-text-primary);}   /* set in the illustrated stamp's blank band */
 .stamp--landing{transform-origin:50% 50%;animation:stamp-land var(--motion-reveal) var(--ease-stamp) both;}
 @keyframes stamp-land{
   from{transform:scale(1.3) rotate(12deg);opacity:0;}

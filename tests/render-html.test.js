@@ -81,7 +81,8 @@ test('explore builders: hostile values in every field cannot add tags/attributes
     assert.deepEqual(shape(opt), shape(list.searchOptionHtml({ kind: 'city', label: 'Sydney', secondary: 'NSW', count: 3 }, 0)), 'search option: ' + h);
     assert.deepEqual(shape(list.searchOptionHtml({ kind: h, label: 'x' }, h)), shape(list.searchOptionHtml({ kind: 'gym', label: 'x' }, 0)), 'unknown kind/index cannot change markup: ' + h);
     assert.deepEqual(shape(list.searchGroupHtml(h, '')), shape(list.searchGroupHtml('Cities', '')), 'search group: ' + h);
-    assert.ok(!/<script|<img/i.test(list.emptyHtml('search', h)), 'search empty state: ' + h);
+    assert.deepEqual(shape(list.emptyHtml('search', h)), shape(list.emptyHtml('search', 'Sydney')), 'search empty state: only its own deer, whatever was typed: ' + h);
+    assert.ok(!/<script|<img/i.test(list.emptyHtml('search', h, { art: false })), 'search empty state: ' + h);
   }
 });
 
@@ -552,13 +553,13 @@ test('check-in sheet: hostile names stay text; near shows the distance, confirm 
   assert.ok(svgOk(hostileDone) && hasHandlerAttrs(hostileDone) === false && !/<img/.test(hostileDone));
 });
 
-test('milestone sheet: topped-out by default, fresh-stamp for travel, dyno for a grade; escaped; at most three other marks; one primary', async () => {
+test('milestone sheet: the first check-in badge by default, one badge per kind; escaped; at most three other marks; one primary', async () => {
   const { stamp } = await modules;
-  const m = stamp.milestoneHtml({ title: 'First stamp', sentence: 'x', pose: 'topped-out', others: [] });
-  assert.ok(/topped-out-flag\.svg" alt="" width="160" height="160"/.test(m), 'topped-out at 160px (the one sheet allowed to break an edge)');
-  assert.ok(/dyno\.svg/.test(stamp.milestoneHtml({ title: 'First V6', pose: 'dyno' })));
-  assert.ok(/fresh-stamp\.svg" alt="" width="160" height="160"/.test(stamp.milestoneHtml({ title: 'First stamp abroad', pose: 'fresh-stamp' })));
-  assert.ok(/topped-out-flag\.svg/.test(stamp.milestoneHtml({ title: 'x', pose: 'constructor' })), 'unknown poses fall back, never build a path');
+  const m = stamp.milestoneHtml({ title: 'First stamp', sentence: 'x', pose: 'first', others: [] });
+  assert.ok(/badge-first-check-in\.svg" alt="" width="160" height="160"/.test(m), 'the badge at 160px (the one sheet allowed to break an edge)');
+  assert.ok(/badge-new-top-grade\.svg/.test(stamp.milestoneHtml({ title: 'First V6', pose: 'grade' })));
+  assert.ok(/badge-first-abroad\.svg" alt="" width="160" height="160"/.test(stamp.milestoneHtml({ title: 'First stamp abroad', pose: 'abroad' })));
+  assert.ok(/badge-first-check-in\.svg/.test(stamp.milestoneHtml({ title: 'x', pose: 'constructor' })), 'unknown poses fall back, never build a path');
   assert.equal((m.match(/\bbtn-primary\b/g) || []).length, 1);
   assert.deepEqual(tags(m).filter(t => t.attrs['data-ms-action']).map(t => t.attrs['data-ms-action']), ['share', 'done']);
   const many = stamp.milestoneHtml({ title: 'a', others: ['b', 'c', 'd', 'e'] });

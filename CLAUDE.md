@@ -40,14 +40,14 @@ css/page.css            Pages (gym, region/city, log, me)
 css/style.css           App layer (shell, map controls, forms, sessions); css/mod.css = /mod; css/passport.css = stamps, passport, sheets
 assets/icons.svg        Phosphor sprite; js/modules/icons.js icon(name)
 assets/boulder.svg      Photo placeholder (contour.svg: passport only)
-assets/mascot/, assets/brand/, icons/  Deer head, stamp head, first-run poses; antler crest, seals; app icon, favicon
+assets/mascot/, assets/brand/, icons/  Deer head, stamp head, first-run and empty-screen poses, badges, city stamps; antler crest, seals; app icon, favicon
 design/mascot/deer/     The owner's deer renders: source of the character (DESIGN.md sec. 1A, 12)
 design/tools/           Dev-only Python: mascot tracer + seal generator (not part of the app; README)
 js/supabase-init.js     window.sb (classic script)
 js/auth.js              window.auth (classic script)
 js/spots-prefetch.js    Starts the gym-list read before the app runs (classic script; loadSpots takes it once)
 js/main.js              Entry ES module: init*() in order, then boot
-js/sw-register.js       Service-worker registration
+js/sw-register.js       Service-worker registration; js/about-video.js + assets/video/ = the promo video on About
 js/modules/state.js     appState — ALL shared mutable state
 js/modules/constants.js Labels, fly targets, zoom thresholds, LIST_CAP
 js/modules/regions.js   STATES_BY_COUNTRY (static)

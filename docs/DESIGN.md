@@ -23,7 +23,7 @@ These fourteen constraints govern every screen. They are not up for reinterpreta
 8. **Every place has a URL.** Gyms, regions, cities and profiles are pages, never popups or modals.
 9. **The map and the list are one view.** The list is scoped to the viewport with a visible count; selection is synced both ways; on mobile the list is a persistent three-stop sheet, never a separate screen.
 10. **Provenance is always visible and always quiet.** A small mark on the card, one line on the page, never a badge that competes with the name.
-11. **The deer is the brand, not a sticker.** Cute character, mature interface: the deer supplies the personality, the Field Guide supplies the credibility. The deer appears as a brand mark (app icon, favicon, wordmark lockup, START, the seal and default avatar, stamps) and as full-body art only at spot size in first-run empties, milestones and the passport (§12.2). Never in forms, errors, moderation, the map canvas, dense lists or repeat-visit empties; one character appearance per screen besides START. Never larger than the primary action. Motion only on the stamp landing and the milestone reveal.
+11. **The deer is the brand, not a sticker.** Cute character, mature interface: the deer supplies the personality, the Field Guide supplies the credibility. The deer appears as a brand mark (app icon, favicon, wordmark lockup, START, the seal and default avatar, stamps) and as full-body art only at spot size in first-run empties, empty / offline / not-found screens (owner decision 2026-12-24), milestones and the passport (§12.2). Never in forms, validation errors, moderation, the map canvas or dense lists; one character appearance per screen besides START. Never larger than the primary action. Motion only on the stamp landing and the milestone reveal.
 12. **The stamp is the souvenir.** Check-in → stamp → passport → share card. First release.
 13. **Indoor first in vocabulary, place-agnostic in structure.** Copy and imagery speak gym. Page structure works for a crag with different fields. Photo placeholders use the deer art's holds boulder; contour texture only on the passport and travel moments.
 14. **Tokens are the product.** Every colour, radius, shadow, size and duration is a named semantic role in one file that web and app both read. Components never reference a raw value.
@@ -570,7 +570,7 @@ A "Map / List" pill toggle is not used; the sheet's snap points do that job.
 
 Loading: six skeleton rows (or three skeleton cards in card mode) mirroring the row layout; pins fade in at 60% opacity until data arrives; the count shows "…". No spinner, no character.
 
-Empty in viewport: "No gyms in this area yet" + two secondary buttons, "Zoom out" and "Add a gym". Empty from filters: "No gyms match" + "Clear filters". Empty from search: "Nothing for 'xyz'" + "Search a city instead". First-ever visit with no home area (no camera in the URL or on this device, and the browser locale's country has no gyms): the character (backpacker pose, 96px) with "Where are you climbing?" and a "Search a city" button above "Worth traveling for", at world/continent zoom only; on desktop the search field is focused (on phones the button opens search, since focusing would cover the map). It ends for good once the person zooms past continent level, picks a place or searches; the camera saved on the first move means the next visit is not a first run. The other first-run empties: Log with no sessions (chalking-up) and /me Saved when nothing is saved or climbed (field-notes); the one-time welcome sheet after a new account's first sign-in (wave-badge, `welcome.js`, 2026-11-23); see §12.2.
+Empty in viewport: "No gyms in this area yet" + two secondary buttons, "Zoom out" and "Add a gym". Empty from filters: "No gyms match" + "Clear filters". Empty from search: "Nothing for 'xyz'" + "Search a city instead". Each carries its deer (§12.2 tier 4b, 2026-12-24), left out while the first-run backpacker or the offline banner shows. First-ever visit with no home area (no camera in the URL or on this device, and the browser locale's country has no gyms): the character (backpacker pose, 96px) with "Where are you climbing?" and a "Search a city" button above "Worth traveling for", at world/continent zoom only; on desktop the search field is focused (on phones the button opens search, since focusing would cover the map). It ends for good once the person zooms past continent level, picks a place or searches; the camera saved on the first move means the next visit is not a first run. The other first-run empties: Log with no sessions (chalking-up) and /me Saved when nothing is saved or climbed (field-notes); the one-time welcome sheet after a new account's first sign-in (wave-badge, `welcome.js`, 2026-11-23); see §12.2.
 
 No photo: the boulder placeholder (§13).
 
@@ -665,11 +665,13 @@ New table `checkins (id uuid pk, user_id uuid fk, spot_id text fk, checked_at ti
 
 ### 11.3 Passport (`/me/passport`)
 
-A paper page with a subtle contour background (the one permitted surface texture, because this page *is* the passport). The passport itself is drawn as in the source art: a forest cover with the mustard antler crest. Header: "Passport" (display-lg), a stat line "11 gyms · 4 cities · 2 countries". Body: **Stamps** — a grid of city stamps (one per distinct city, most recent first), each a circular ink stamp with the city name arched, the gym count and the first date; **Recent check-ins** — dense rows (gym, city, date, note snippet). Tapping a city stamp filters the rows. The traveller pose (96px) appears only when there are zero check-ins, with "Your first stamp is one check-in away."
+A paper page with a subtle contour background (the one permitted surface texture, because this page *is* the passport). The passport itself is drawn as in the source art: a forest cover with the mustard antler crest. Header: "Passport" (display-lg), a stat line "11 gyms · 4 cities · 2 countries". Body: **Stamps** — a grid of city stamps (one per distinct city, most recent first), each a circular ink stamp with the city name arched, the gym count and the first date (illustrated in seven metros, §11.4); **Recent check-ins** — dense rows (gym, city, date, note snippet). Tapping a city stamp filters the rows. The traveller pose (96px) appears only when there are zero check-ins, with "Your first stamp is one check-in away."
 
 ### 11.4 Stamp visual
 
 An SVG component, single ink (`stamp.ink`, forest, on cream; the mustard `stamp.emblem` only for the antler crest): two dashed concentric rings, the gym or city name arched at the top in Fraunces 600 SOFT 100 caps with 3px tracking, the date in Inter 600 caps at the bottom, and the stamp head (`assets/mascot/stamp-head.svg`) in the centre. It shares its geometry with the mono BOULDEER seal. Rendered slightly rotated (−8° to +8°, seeded by the gym id so it is stable). The stamp is the only component allowed to use uppercase display text.
+
+**Illustrated city stamps (2026-12-24):** in the passport grid, a city inside the Berlin, London, New York, Seoul, Shanghai, Sydney or Tokyo metro (`metros.js`) uses that city's art, with the gym's own suburb name and first date set into its blank band (`brand.js cityStamp`, `stamp-html.js cityStampSvg`; same tilt and label). Every other city, the check-in landing and the share card keep the ink stamp. To add a city: trace the art, add one row to `CITY_STAMPS`.
 
 ### 11.5 Share card
 
@@ -703,15 +705,18 @@ The deer is the brand's character (§1A). **Source of truth:** the owner's rende
 | Backpacker | `assets/mascot/backpacker.svg` | first-run Explore (sec. 7.10); new city/country | done |
 | Field notes | `assets/mascot/field-notes.svg` | first-run /me Saved (nothing saved or climbed yet) | done (2026-10-03) |
 | Traveller with passport | `assets/mascot/traveller-passport.svg` | empty passport (not the check-in sheet: the stamp head arrives with the stamp, one character per screen) | done |
-| Topped-out (flag) | `assets/mascot/topped-out-flag.svg` | milestone sheet: first stamp | done |
-| Fresh stamp | `assets/mascot/fresh-stamp.svg` | milestone sheet: travel milestones (first gym in a country, first stamp abroad, every 5th gym) | done (2026-10-03) |
+| Milestone badges (8) | `assets/mascot/badge-*.svg` | milestone sheet (§12.3); `badge-first-contribution` on the /me high-five card | done (2026-12-24) |
+| City stamps (7) | `assets/mascot/stamp-<city>.svg` | passport grid (§11.4) | done (2026-12-24) |
+| Empty screens (4) | `assets/mascot/empty-*.svg` | no results, no gyms in view, offline banner, not found (§12.2 tier 4b) | done (2026-12-24) |
+| Topped-out (flag) | `assets/mascot/topped-out-flag.svg` | was the first-stamp milestone until 2026-12-24 | not in use |
+| Fresh stamp | `assets/mascot/fresh-stamp.svg` | was the travel milestones until 2026-12-24 | not in use |
 | Pin drop | `assets/mascot/pin-drop.svg` | /add confirmation after a gym is sent for review (3b) | done (2026-11-28) |
 | Calendar today | `assets/mascot/calendar-today.svg` | Log calendar title, current month (3b) | done (2026-11-22) |
 | City map | `assets/mascot/city-map.svg` | Regions index map tile (3b) | done (2026-11-22) |
 | Medal | `assets/mascot/medal.svg` | /me points and level (3b) | done (2026-11-22) |
 | Wave badge | `assets/mascot/wave-badge.svg` | START sheet header (3b) | done (2026-11-22) |
-| Dyno | `assets/mascot/dyno.svg` | new top grade (milestone) | done |
-| High five | `assets/mascot/high-five.svg` | /me one-time card after the first approved contribution (3b) | done (2026-11-28) |
+| Dyno | `assets/mascot/dyno.svg` | was the new-top-grade milestone until 2026-12-24 | not in use |
+| High five | `assets/mascot/high-five.svg` | was the /me first-contribution card until 2026-12-24 | not in use |
 | Rest day | `assets/mascot/rest-day.svg` | /log calendar after a quiet week, replaces calendar-today (3b) | done (2026-11-28) |
 | On the wall, fell off | — | marketing and stickers only | not in product |
 
@@ -722,7 +727,8 @@ The deer is the brand's character (§1A). **Source of truth:** the owner's rende
 3. **Collecting and progression** (Phase 5): passport cover and stamps, milestone sheet (topped-out, dyno), empty passport (traveller).
 3b. **Companion placements** (owner decision 2026-11-22, inspired by the 攀搭攀岩 mini program; `brand.js` `companionArt`, 96px max, each the only character on its screen): the calendar deer beside the Log month title while the current month is shown and the log has sessions (`--size-mascot-companion`); the city-map deer in the map tile at the top of the Regions index; the medal deer beside points and level on /me (not with first-run art; the seal steps aside); the waving badge heading the START sheet (`--size-mascot-badge`; not the sign-in dialog). Added 2026-11-28: the high-five card on /me once, after the first approved contribution (approved gyms + edits >= 1, per-device flag `bouldeer_highfive_<userId>`; it is the screen's character, so the medal, the seal and first-run art step aside); the rest-day deer takes the calendar deer's place after a quiet week (sessions exist, none in the last 7 days) with one line; the pin-drop deer above the /add "sent for review" confirmation.
 4. **First run only, 96px max** (`--size-mascot-spot`): first-ever Explore visit with no home area (backpacker, sec. 7.10); Log with no sessions (chalking-up); /me Saved when nothing is saved or climbed (field-notes); native onboarding (high-five); optionally rest-day for a quiet log week. All character markup comes from `js/modules/brand.js` (`firstRunArt`, `sealSvg`).
-5. **Never:** forms and inputs; filters; sign-in; moderation; errors and toasts (the fell-off pose stays marketing: failure is not made cute in product); the map canvas, pins, clusters, labels; gym, country, region and city page bodies (the Regions index map tile aside, 3b); dense rows; points and level displays other than the /me medal (3b); any empty state after the person has had content there; hover or tap reactions.
+4b. **Empty and error screens** (owner decision 2026-12-24; `brand.js` `emptyArt`): list with no search or filter match (magnifier), no gyms in the visible map (binoculars), the offline banner (56px), page / gym / place not found and `404.html` (tangled rope). 96px max, decorative; the sentence and the button still do the work. Skipped in the list while the first-run backpacker or the offline banner is on screen.
+5. **Never:** forms and inputs; filters; sign-in; moderation; validation errors and toasts (the fell-off pose stays marketing); the map canvas, pins, clusters, labels; gym, country, region and city page bodies (the Regions index map tile aside, 3b); dense rows; points and level displays other than the /me medal (3b); /me and Log empties after the person has had content there; hover or tap reactions.
 
 **One character per screen** besides START (persistent chrome): where first-run art shows, the seal steps aside (/me). The lockup (top bar, >= 600px) and START (tab bar, < 600px) never share a screen.
 
@@ -730,7 +736,7 @@ Scale: 96px maximum in product, except the milestone sheet at 160px; always narr
 
 ### 12.3 Milestone sheet (the Companion contribution)
 
-A bottom sheet (dialog on desktop) over a dimmed page: the character breaking the top edge of the sheet at 160px (topped-out for the first stamp, fresh-stamp for travel milestones, dyno for a new highest grade), a title in Fraunces 600 26px in `collect.text` ("First V6" / "10 gyms" / "First stamp abroad"), one sentence of data, up to three milestone marks as 44px ink-outline glyphs, and two actions (Share card · Done). Triggers: first check-in; every 5th distinct gym; first gym in a new country; a new highest grade in the log. Never more than one per session; if several trigger, show the highest and list the others in one line.
+A bottom sheet (dialog on desktop) over a dimmed page: the milestone's badge breaking the top edge of the sheet at 160px (first check-in; first stamp abroad; new country; 5+ gyms bronze, 25+ silver, 50+ gold; new top grade; 2026-12-24), a title in Fraunces 600 26px in `collect.text` ("First V6" / "10 gyms" / "First stamp abroad"), one sentence of data, up to three milestone marks as 44px ink-outline glyphs, and two actions (Share card · Done). Triggers: first check-in; every 5th distinct gym; first gym in a new country; a new highest grade in the log. Never more than one per session; if several trigger, show the highest and list the others in one line.
 
 ---
 
@@ -756,6 +762,10 @@ Three flat-vector scenes give the sparse non-map pages a large, warm opening ima
 - **Same drawing rules as the deer (sec. 12.0):** one ink outline, flat fills, character palette, no gradients or texture; generated by `design/tools/page_art.py` (seeded, byte for byte), not hand-edited.
 - **No character in them:** the deer stays at spot size where sec. 12.2 allows it (one character per screen; never in region page bodies). Signed-in Log and Me keep their content and first-run art instead.
 - **Crop:** 1260 x 540 artboard, subject inside the central 960 x 420; shown at 3:1 from tablet up and 16:9 on phones (`.page-art`, `object-fit: cover`), radius lg (md on phones), on `--page-art-ground` while loading. Decorative (`aria-hidden`, empty alt): the page title carries the meaning.
+
+### 13B. Promo video (2026-12-24)
+
+About only (all languages), under the title: `assets/video/bouldeer-hero-720.mp4` (25 s, 3.2 MB) with its poster and a one-line caption (`about.videoLabel`). `preload="none"`, native controls; `js/about-video.js` starts it once, muted, when in view, and never under reduced motion or data saving. The service worker never intercepts video. Sources and licences: the owner's `design/store/promo-video/` (not in git).
 
 ---
 

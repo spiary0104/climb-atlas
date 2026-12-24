@@ -13,6 +13,7 @@ module.exports = {
   },
 
   about: {
+    videoLabel: 'Bouldeer in 25 Sekunden: Stadt suchen, Halle auswählen, klettern gehen.',
     title: 'Über Bouldeer',
     metaTitle: 'Über uns — Bouldeer',
     description: 'Bouldeer ist eine kostenlose Karte für Kletterhallen, gemacht für Kletternde, die reisen: über 3.600 Boulder-, Toprope- und Vorstieghallen in über 80 Ländern, in 9 Sprachen.',

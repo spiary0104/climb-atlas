@@ -265,7 +265,8 @@ test('mascot: brand marks only where sec. 12.2 allows (START, wordmark lockup, d
   const usedIn = JS.filter(f => /assets\/mascot\//.test(read(f)));
   assert.deepEqual(usedIn, ['js/modules/auth-ui.js', 'js/modules/brand.js', 'js/modules/share-card.js', 'js/modules/stamp-html.js'],
     'from JS: the default avatar, brand.js (seal, first-run and milestone art), the stamp head on stamps and the share card only');
-  assert.ok(!/assets\/mascot\/(?!stamp-head\.svg)/.test(read('js/modules/stamp-html.js')), 'stamps carry only the single-ink stamp head');
+  assert.ok(!/assets\/mascot\/(?!stamp-head\.svg|\$\{art\.file\}\.svg)/.test(read('js/modules/stamp-html.js')), 'stamps carry only the single-ink stamp head, or the city art of brand.js cityStamp');
+  assert.deepEqual(JS.filter(f => /emptyArt\(/.test(read(f))), ['js/modules/brand.js', 'js/modules/list-html.js', 'js/modules/page-html.js'], 'empty-screen deer (sec. 12.2 tier 4b): list empties, offline banner and not found only');
   assert.deepEqual([...read('js/modules/share-card.js').matchAll(/assets\/mascot\/[a-z-]+\.svg/g)].map(m => m[0]).sort(), ['assets/mascot/head.svg', 'assets/mascot/stamp-head.svg'], 'share card: the stamp head and the lockup head');
   assert.deepEqual((read('js/modules/logbook.js').match(/firstRunArt\([^)]*\)/g) || []), ["firstRunArt('log')"], 'Log: chalking-up on the first-run empty state only');
   assert.deepEqual((read('js/modules/page-html.js').match(/firstRunArt\([^)]*\)/g) || []), ["firstRunArt('saved')"], '/me: field-notes on a first-run Saved tab only');
@@ -363,7 +364,7 @@ test('START reads "Check in", never the Log tab\'s word; its visible label is in
 
 test('companion art (sec. 12.2 tier 3b): seven fixed poses, each the only character on its screen', async () => {
   const brand = await import('../js/modules/brand.js');
-  for (const [k, f] of [['calendar', 'calendar-today'], ['map', 'city-map'], ['medal', 'medal'], ['wave', 'wave-badge'], ['highfive', 'high-five'], ['rest', 'rest-day'], ['pin', 'pin-drop']]) {
+  for (const [k, f] of [['calendar', 'calendar-today'], ['map', 'city-map'], ['medal', 'medal'], ['wave', 'wave-badge'], ['highfive', 'badge-first-contribution'], ['rest', 'rest-day'], ['pin', 'pin-drop']]) {
     assert.match(brand.companionArt(k), new RegExp(`^<img class="mascot mascot--companion mascot--${f}" src="assets/mascot/${f}\.svg" alt="" width="96" height="96" loading="lazy">$`), k);
     const svg = read('assets/mascot/' + f + '.svg');
     assert.ok(!/<script|\son[a-z]+=|javascript:|href=|<image|<foreignObject/i.test(svg), f + ' is plain vector shapes');
@@ -383,11 +384,11 @@ test('companion art (sec. 12.2 tier 3b): seven fixed poses, each the only charac
   assert.ok(!/medal\.svg/.test(first) && /field-notes\.svg/.test(first), 'first run: field-notes only');
   // High five (first approved contribution): the card is the one character; the medal, the seal and first-run art step aside.
   const hf = page.mePageHtml({ ...base, highFive: true });
-  assert.match(hf, /high-five\.svg/); assert.ok(!/medal\.svg/.test(hf) && !/class="seal/.test(hf), 'high-five: no medal, no seal');
+  assert.match(hf, /badge-first-contribution\.svg/); assert.ok(!/medal\.svg/.test(hf) && !/class="seal/.test(hf), 'high-five: no medal, no seal');
   assert.equal((hf.match(/class="mascot /g) || []).length, 1, 'high-five: one character on /me');
   const hfFirst = page.mePageHtml({ ...base, saved: [], highFive: true });
-  assert.ok(/high-five\.svg/.test(hfFirst) && !/field-notes\.svg/.test(hfFirst) && (hfFirst.match(/class="mascot /g) || []).length === 1, 'high-five outranks first-run art');
-  assert.ok(!/high-five/.test(me) && !/high-five/.test(page.mePageHtml({ ...base, highFive: true, community: null })), 'no card without the flag or the data');
+  assert.ok(/badge-first-contribution\.svg/.test(hfFirst) && !/field-notes\.svg/.test(hfFirst) && (hfFirst.match(/class="mascot /g) || []).length === 1, 'high-five outranks first-run art');
+  assert.ok(!/badge-first/.test(me) && !/badge-first/.test(page.mePageHtml({ ...base, highFive: true, community: null })), 'no card without the flag or the data');
   // Rest day: replaces the calendar deer after a quiet week, current month only.
   const rest = page.calendarHtml(2026, 10, new Map(), '2026-11-22', { companion: true, rest: true });
   assert.ok(/rest-day\.svg/.test(rest) && !/calendar-today/.test(rest) && /calendar-rest/.test(rest), 'quiet week: rest-day replaces calendar-today');

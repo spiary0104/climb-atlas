@@ -61,10 +61,10 @@ test('milestones: first stamp; every 5th distinct gym; first stamp abroad, then 
   assert.deepEqual(milestonesFor([...five, again], again, byId, { home: 'AU' }), [], 'a repeat visit earns nothing');
   const sixth = ci('h', '03-10');
   assert.deepEqual(milestonesFor([...five, sixth], sixth, byId, { home: 'AU' }), []);
-  for (const m of milestonesFor([first], first, byId)) assert.equal(m.pose, 'topped-out');
-  // travel milestones carry the fresh-stamp pose (2026-10-03); the first stamp keeps topped-out
-  assert.deepEqual(abroad.map(m => m.pose), ['fresh-stamp']);
-  assert.deepEqual(milestonesFor(five, five[4], byId, { home: 'AU' }).map(m => m.pose), ['fresh-stamp']);
+  for (const m of milestonesFor([first], first, byId)) assert.equal(m.pose, 'first');
+  // a badge per milestone (2026-12-24)
+  assert.deepEqual(abroad.map(m => m.pose), ['abroad']);
+  assert.deepEqual(milestonesFor(five, five[4], byId, { home: 'AU' }).map(m => m.pose), ['gyms-bronze']);
 });
 
 test('grades: V-scale and YDS rank within their system; a new highest SENT grade earns the dyno milestone; nothing else does', async () => {
@@ -77,7 +77,7 @@ test('grades: V-scale and YDS rank within their system; a new highest SENT grade
   assert.equal(gradeRank('V3', 'font'), null, 'unknown systems do not rank');
   const v = (grade, sent = true) => ({ grade, grade_system: 'v-scale', sent });
   assert.equal(newTopGrade([], [v('V5')]), null, 'the first logged grade is not a milestone');
-  assert.deepEqual(newTopGrade([v('V3'), v('V5', false)], [v('V4'), v('V2')]), { kind: 'grade', title: 'First V4', sentence: 'A new highest grade in your log.', pose: 'dyno' });
+  assert.deepEqual(newTopGrade([v('V3'), v('V5', false)], [v('V4'), v('V2')]), { kind: 'grade', title: 'First V4', sentence: 'A new highest grade in your log.', pose: 'grade' });
   assert.equal(newTopGrade([v('V5')], [v('V5'), v('V4')]), null, 'equal is not new');
   assert.equal(newTopGrade([v('V3')], [v('V6', false)]), null, 'an unsent attempt is not a send');
   assert.equal(newTopGrade([v('V3')], [{ grade: '5.12a', grade_system: 'yds', sent: true }]), null, 'a first YDS grade does not beat a V grade');
