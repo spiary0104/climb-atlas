@@ -1,0 +1,289 @@
+# Alternative names not used yet (2026-12-24)
+
+353 names of 285 live gyms, from the research files. Search does not find the gym by them, and they were not found on the gym's own website by an automatic text check (or the gym has no website, or the page could not be read). Only names the gym uses itself may be added (docs/import-workflow.md). Left out by hand although the text is on the page: Hadsel Hallpark, Trønderhallen, Vents de Muntanya, Токио, プレイマウンテン名古屋IC店 (a city, two shops, two halls).
+
+- `seed-478` NZ Northern Rocks: Northern Rocks Climbing Gym
+- `g-7d5b01519a` NZ The Edge Indoor Rockwall (Taupo): The Edge Rock Wall
+- `g-fd4da13330` NZ Rocktopia: The Rock House; Rock House Mount Maunganui
+- `g-5d090f1fec` NZ The Crux Climbing Space (YMCA Taranaki): YMCA Taranaki Climbing Wall
+- `seed-481` NZ Fergs Wellington: Fergs Kayaks Wellington; Fergs Climbing
+- `g-a5b72e8615` NZ Resistance Climbing: Resistance 2.0; Resistance Climbing Gym
+- `seed-1809` BY Plato: Skalodrom Plato; Plato Climbing Gym
+- `seed-1812` BY Vershina: Skalodrom Vershina
+- `seed-1479` HR Boulder Zona: ArtRock; SPK ArtRock; Bolderana d.o.o.
+- `g-2efa49968e` HR BoldeRi: SPK Bolderi
+- `g-96713e45e8` CZ UltraAnt: UltraAnt Climbing Club
+- `g-4ec0acdd4f` CZ HANGAR Ostrava: HANGAR climbing playground by Adam Ondra Ostrava
+- `g-9d32a01682` CZ Tendon Blok: BLOK CENTRUM Ostrava
+- `g-491eb60dc0` CZ Replay boulder: Boulder lezecká stěna Replay
+- `g-4aaf1c3c1c` CZ Pajkland: Lezecké centrum U Pajka; Pajkland boulder
+- `g-7e12eb91e7` IN Climb Central Gurugram: Climb Central India Gurugram
+- `g-299c332855` IN Climb Central Bengaluru: Climb Central India Bengaluru
+- `g-cf5ecdc4f5` IN Crag Studio Mettuguda: Crag Sport
+- `g-a8c3eb6e21` IN Boulder 21: Girivihar Boulder 21; Artificial Bouldering Wall by NMMC and Girivihar
+- `g-7c8c2678c1` ID Indoclimb FX Sudirman: Indoclimb Climbing and Bouldering FX Sudirman
+- `g-d8d207d948` ID Indoclimb Lippo Mall Kemang: Indoclimb Kemang Village; Indoclimb Kemvil
+- `g-a50d448379` IR Boulderland Climbing Gym: Boulder Land; Bolderland; بولدرلند
+- `g-6a1b8f68b9` IR Moj Climbing Gym: Moj Sports Club
+- `g-275a0398fd` IL Performance Rock Haifa: PerformanceRock Haifa
+- `g-0a211b9124` IL VKING Tel Aviv: ויקינג מועדון טיפוס
+- `g-6e5ed8fefe` IL Urban Climbing Rehovot: uclimb
+- `g-cea6787feb` IL Urban Climbing Jerusalem: uclimb
+- `g-ac215a02d6` IL iClimb Rishon LeZion: I Climb Rishon
+- `seed-1597` IL Venga: Venga Climbing Wall
+- `g-f1f37e170b` MY Camp5 1Utama: Camp5 One Utama
+- `g-848aaca6f8` MY Camp5 KL Eco City: Camp5 Climbing Gym KL Eco City
+- `g-955c407d0e` MY Camp5 Jumpa: Camp5 Climbing Gym Jumpa; Beastpark Camp5
+- `g-346ab53621` MY Bhub Bouldering: B-Hub Bouldering
+- `g-786d562102` MY Klimbzone: KlimbZone Indoor Rock Climbing Gym
+- `g-020b112ed4` PE Vertigo Valle Sagrado: Vertigo Valle Sagrado Climbing Gym; Vertigo Climbing Urubamba
+- `g-18d02cfa65` PT Vertigo Climbing Center Marvila: Vertigo Climbing Wall
+- `g-b01c57ad57` PT IN WALL Climbing Center: INWALL; Rocódromo Setúbal
+- `g-af739d3c4c` RU BigWall Riviera: BigVol Riviera; Bigwall Sport Riviera
+- `g-9cf8d6f650` RU BigWall Gavan: BigVol Vodny Stadion; Bigwall Sport Gavan
+- `g-8488e9fee9` RU Climb Lab Aminyevskaya: ClimbLab Aminyevskaya
+- `g-0a824a8a09` RU Atmosfera: Atmosphere climbing gym
+- `g-042e11766f` RU Tokyo ClimbIN: TOKIO; Токио
+- `g-f3171a9b64` RU CSKA Climbing Centre: ЦСКА скалодром
+- `g-fec3a85643` RU Ekstrim Climbing Gym: Vertikalny Mir; Вертикальный мир
+- `g-cd9ace0c0d` RU Neolit: Neolit Club
+- `g-d1e2b92778` RU Energiya Vysoty: Energy of Height
+- `g-f30febad48` RU ClimbArt: Climb Art; КлаймбАрт
+- `g-734d215c65` RU Rock and Wall (bouldering hall): Рок энд Волл
+- `g-adaffdabdd` RU Kray Sveta: Kraj Sveta
+- `g-6f86cb6f45` RU Iskra Center: Искра Центр; Iskra Tsentr
+- `g-245272594b` RU Iskra Severok: Искра Северок
+- `g-ddb52e98da` SG boulder+ Aperia: Boulder Plus Aperia
+- `g-07178b23cb` SG boulder+ The Chevrons: Boulder Plus Chevrons
+- `g-3c144dfa48` SG BFF Climb Tampines Yoha: b8a
+- `seed-1731` SG Ground Up Climbing: Ground Up Climb Asia
+- `g-6f2fb86cf4` SG Climba: Climba Bouldering Gym
+- `g-b3dbddb113` SK Lezecká stena K2 Bratislava: K2 Climbing wall Bratislava
+- `g-025610eaf1` SK LOZILLA: Lozilla Climbing Gym
+- `g-c878c90a17` SK Lezecká stena Rozlomity: Lezecké centrum Rozlomity
+- `g-9565fc6597` SK WoodRock: Hala WoodRock; Športový klub WoodRock
+- `g-8377fc0297` SK WallHalla: Lezecká stena WallHalla Stará Ľubovňa
+- `g-3673d98980` SK PRALEZ: PRALEZ Climbing Gym
+- `g-560fdbdd8f` SK Bouldrovka Prešov (BOULDERFIT): Boulderfit Outdoor Park; Indoorová lezecká stena Bouldrovka
+- `g-a326286d49` SE BLX Bouldering Club: BLX Climbing Club
+- `g-5661495368` SE Klättercentret Partille: Volym Partille
+- `seed-1107` SE Malmö Klätterklubb: Stadions klätterhall
+- `g-fd7af4c044` SE Hangaren Klätterhall: Linköpings klätterhall
+- `g-34538e5d42` SE Klättra Motala Klätterhall: Billobulls Klättra Motala
+- `g-4015941056` SE Mono Loco: Monoloco
+- `g-1281064e8f` CH Kletterzentrum Gaswerk Greifensee: Kletterzentrum Milandia
+- `g-46ed95f76b` CH thurclimb: Kletterhalle thurclimb
+- `g-ace906808b` CH Kletterhalle SAC Bodan: Kletterwand SAC Bodan
+- `g-771f03fa19` CH Kletterzentrum St. Gallen: Die Kletterhalle St. Gallen AG
+- `g-067ede39c1` CH Quergang: Quergang Boulderhalle Rapperswil-Jona
+- `g-63a42146f7` CH Boulder Box: Boulderbox Unterwasser
+- `g-04a7320e40` CH O'Bloc: OBLOC
+- `g-b014958766` CH Kletterhalle Haslital: Boulderhalle Meiringen
+- `g-245e85c7f1` CH Forum Sumiswald: Forum Sumiswald Kletterhalle
+- `g-6b4f6bf992` CH Blockchäfer: Blockchäfer Boulder- & Kletterhalle
+- `g-8df63dd5be` CH Boulder Arena Sursee: Badminton-, Padel- & Boulder Arena
+- `g-a24b51f264` CH Kletterhalle Wolhusen: SAC Entlebuch Kletterhalle
+- `g-8952111b89` CH Planet Climbing Plan-les-Ouates: PLO Planet
+- `g-161cf94e89` CH Grimper.ch Givisiez (Bloczone): Grimper.ch Fribourg-Givisiez
+- `g-104902e680` CH Le Cube: LE CUBE Escalade & Bar
+- `g-e16b22c855` CH Escalade Chavornay: Mur d'escalade Chavornay
+- `g-5ab53036a3` CH Vertic-Halle Baltschieder: Vertic-Halle Visp
+- `g-bc40a35e0e` CH C+ Urban Climbing: C+ salle de bloc Neuchâtel
+- `g-ee6ea57df4` TH Balance Prime: Balance Prime Boulder Gym; Balance Climbing Sathorn
+- `g-aaf76529ff` TH The Bunker Koh Tao: The Bunker Climbing Gym Koh Tao; Bunker Climbing Koh Tao
+- `g-49a3a48cc8` TR Boulder Istanbul: Boulderistanbul
+- `seed-1726` TR Boulderhane: Boulderhane Levent
+- `g-67f956b4f2` TR Boulder Jungle: Boulder Jungle Climbing Gym
+- `g-bfa3da0734` TR Tragos Boulder: Tragos Boulder & Outdoor
+- `seed-1705` UA Hyperion: Hyperion Climbing Stand
+- `seed-1701` UA UP!: Скеледром UP!; Climbing Gym UP; Climbing gym up
+- `seed-1702` UA Funattic: Funnatic; Tsekh; Цех; Скеледром Funnatic
+- `g-26b7401a1f` UA KPI Climbing Club: KPIskala; КПІскала; Скалодром КПІскала; Скеледром КПІ
+- `g-39090687fe` UA MurawayNick: Muraway Nick; Скеледром МуравейНік
+- `g-8ef7fc893a` UA FormAT: FormAT Climbing Club
+- `g-d0a5fe3997` UA Montana: Montana скеледром
+- `g-0afab3b30c` CZ Boulder V síti: Bar & Boulder V síti
+- `g-17381ec784` CZ Jungle Pardubice: Jungle sport park Pardubice; 4 move
+- `g-b083192899` CZ MakakAréna: Makak Aréna; Makak Arena Jablonec; Lezecká aréna Jablonec nad Nisou
+- `g-4b13af1f36` CZ Komec: Horolezecká stěna Komec
+- `g-28f182daaf` FR MRoc Laennec: M'ROC Laennec
+- `g-4c156c806c` FR MRoc Villeurbanne: M'ROC Villeurbanne
+- `g-16ce0a549b` FR Bloc Session Loire Estuaire: BS.27 Loire Estuaire
+- `seed-968` DE Blockpark Erfurt: Kletterhalle Erfurt Blockpark
+- `g-7e3233afc7` DE Nordwand Erfurt: Kletter- & Boulderzentrum Nordwand Erfurt
+- `g-9384ac6b84` DE rocks. Kletterzentrum Jena: Kletter- und Boulderzentrum rocks
+- `g-e540824c2e` DE DAV Kletterhalle Jena (Umspannwerk Jena-Nord): DAV / BSV Kletterhalle Jena; DAV Kletteranlage Imaginata Jena
+- `g-e762a4af0a` DE EnergieWände Kletterhalle Weimar: DAV Kletterhalle Weimar; Kletter- und Boulderhalle Weimar
+- `g-53a5fda96e` DE Kletterthalia: IG Klettern Halle Kletterthalia
+- `seed-969` DE BlocSchmiede: BlocSchmiede Boulderhalle Magdeburg
+- `g-bf83e0c087` DE Schmiedebloc: Schmiedebloc Boulderhalle
+- `g-0f06d341c1` DE Kletteratelier Sangerhausen: DAV Kletter-Atelier Sangerhausen
+- `seed-1038` DE Kletterzentrum Saarbrücken: Kletterzentrum Saarbrücken GmbH
+- `g-f4a13de335` DE Rocklands Saarlouis: Rocklands Kletterzentrum Saarlouis
+- `g-da30bc5be4` DE Der Kegel: Der Kegel Kletterturm und Boulderhalle
+- `g-8effe6e7cb` KR Bawi Climbing Center: 바위클라이밍센터; 바위클라이밍
+- `g-563f41e62b` KR Red One Climbing: 레드원 클라이밍 봉선점; Red One Climbing Bongseon
+- `g-7eb5a242e3` KR Red One Climbing Cheomdan: 레드원클라이밍첨단; 광주클라이밍 레드원클라이밍 첨단
+- `g-1ea3385419` KR Handwerk Climbing Jeondae: 핸드워크클라이밍짐; Handwerk Climbing Gym
+- `g-d9c58244ce` KR Handwerk Climbing Bongseon: 핸드워크 봉선점
+- `g-63f79b82f4` KR Incave Climbing Sangmu: 인케이브 클라이밍짐 상무점
+- `g-42b42d4d24` KR Bitgoeul Climbing Cheomdan: 빛고을클라이밍 첨단점; 첨단빛고을클라이밍; 빛고을 클라이밍 광주 첨단; Bit Climbing Boulder
+- `g-dbdf4c16a4` KR On Climbing: ON CLIMBIG GYM; Oncle; 온클; 수완지구클라이밍
+- `g-f9ee389d86` KR G1 Climbing Songjeong: G1클라이밍 송정; 광주 G1 클라이밍센터; G1 Climbing Center Gwangju
+- `g-f4248196e5` KR Carpe Climb: 카르페클라임; 남악 카르페클라임
+- `g-872a27e5d8` KR Yeosu Climbing Gym: 여수실내암벽; 여수 클라이밍 짐; 원클라임 여수
+- `g-104198715a` KR Hwasun Rock Climbing Center: 화순 락 클라이밍센터; 화순클라이밍센터
+- `g-f412ee9caf` KR Mokpo International Sport Climbing Center: 목포국제클라이밍센터; 목포암벽교실
+- `g-104198715a` KR Hwasun Rock Climbing Center: Hwasun Rak Climbing Center
+- `g-872a27e5d8` KR Yeosu Climbing Gym: Yeosu Indoor Climbing Wall; 여수실내암벽
+- `g-f412ee9caf` KR Mokpo International Sport Climbing Center: 목포암벽교실
+- `g-3dd3441c21` GB Keswick Climbing Wall: Keswick Climbing Wall & Activity Centre
+- `g-b8639826ea` GB LancasterWall: Lancaster Wall
+- `seed-903` GB White Spider: White Spider Climbing
+- `g-d8019fc80a` GB Yellow Spider: Yellow Spider Climbing
+- `g-fc40b51763` GB Red Spider: Red Spider Climbing
+- `g-66083cf9e6` GB Green Spider: Green Spider Climbing
+- `seed-893` GB The Climbing Experience: G13 Bouldering
+- `g-0e0952ce1c` GB BoulderRyn: Boulder Ryn
+- `g-1d224ac512` GB The Arc: TCA The Arc; The Arc (The Climbing Academy)
+- `g-669ac10d78` GB The Wall @ ROF59 Climbing Centre: ROF 59
+- `seed-864` GB Climbing Hut Ellesmere Port: Boulder Hut
+- `seed-900` GB The Weedon Project: Weedon Project Bouldering Gym
+- `g-ad7bbd34af` GB The XC: XC Adventure Centre
+- `g-b188ec2982` AT BOULDER-Halle Atoll Achensee: Atoll Achensee Boulderhalle
+- `g-b9a29e084f` AT VOLUME Boulderhalle Villach: VOLUME Bouldern Villach
+- `g-b5c696f8f4` CA DÉLIRE Escalade Sainte-Foy: Délire Escalade Ste-Foy
+- `g-68887b81fd` CA Hook Escalade: Hook Centre d'escalade; Hook Bouldering
+- `g-9d578db42a` CA L'Escarpé: L'Escarpe centre de bloc
+- `g-0eea3390b1` CA L'Accroché: L'Accroché - Climbing Center
+- `g-7f837f0de5` CA BLOCS: Blocs Climbing
+- `g-4f4d948dfb` CA Boulders Climbing: Rock Jungle Boulders
+- `g-7f559f26dd` CA Calgary Climbing Centre Hanger: Calgary Climbing Centre Hangar
+- `g-42f1822db1` CA Calgary Climbing Centre Stronghold: The Stronghold
+- `g-d4fe5a6d61` CA The Hive Port Coquitlam: Hive PoCo
+- `g-b9cbd6e663` CA Coastal Climbing Centre: Vertical Reality
+- `g-9754015a69` CA Seven Bays Bouldering Gottingen: Seven Bays North End
+- `g-9e3a40d3ed` CA ClimbArq: Arq Mountain Centre
+- `g-d4b2d372f9` DE urban apes Hamburg Ost: urban apes Boulderquartier Hamburg
+- `g-e340987347` DE urban apes Hamburg St. Pauli: urban apes Bunker St. Pauli
+- `g-aebfb13ca1` DE urban apes Norderstedt: urban apes Boulderwerk Norderstedt
+- `g-1a3b12436e` DE urban apes Hannover: Escaladrom
+- `g-3246b8a261` DE dieHalle Aachen: MooVe Boulderhalle Aachen; Die Halle
+- `g-7ea441787f` DE Center of Gravity Boulderhalle: CoG Bielefeld
+- `g-7af58d8d90` DE BlocBuster Paderborn: BlocBuster Kletterhalle Paderborn
+- `g-709674a322` DE Greifhaus: Greifhaus Bouldern
+- `g-a970beed22` DE DAV Alpinzentrum Bielefeld: DAV alpin zentrum Bielefeld
+- `g-95211265ca` DE Volksbank Kletterhalle Marburg: DAV Kletterzentrum Marburg
+- `g-401e7f2a37` DE DAV Kletter- und Boulderzentrum Gießen: DAV Kletterhalle Gießen
+- `g-a74480d342` DE Kletterzentrum Buchholz in der Nordheide: Kletterzentrum Blau-Weiss Buchholz
+- `g-6ea431c2ea` DE Camp4 Kletterzentrum: Camp 4 Kletterhalle Zweibrücken
+- `g-9d2cefa21d` DE Freiraum Basecamp: Freiraum Basecamp Funclimbing
+- `g-cc208b127b` DE The Cave: The Cave Boulderhalle & Bistro
+- `g-5dd31eb55c` FR Le Labo (Espace Vertical): EV Labo
+- `g-f70a8a56dd` FR Au Perchoir: Le Perchoir Crolles
+- `g-b45e6000fb` FR Boulder Line 1 (Castelnau-le-Lez): BL1 Montpellier
+- `g-1b48f454c4` FR Boulder Line 3 City (Montpellier): BL3 Montpellier
+- `g-b4563f186e` FR Bloc'n Roll: Solo Escalade L'Union
+- `g-bd2116952e` FR Wattabloc: Wattabloc Chambéry
+- `g-0336b04f7e` DE Life Kletterhalle Saalfeld: Life Fitness- und Gesundheitsclub
+- `g-2a33a4832d` DE St. Veit Climbing Tower (DAV Meiningen): DAV-Kletteranlage Meiningen; Kletterturm St. Veit Sülzfeld
+- `g-c3eb253cd7` DE Kletterzentrum Zuckerturm: DAV Kletterzentrum Dessau Zuckerturm
+- `g-2e11b2d5d0` JP Climbing Gym RAY: Play Mountain Nagoya IC; プレイマウンテン名古屋IC店
+- `g-e62451917b` JP KLIM Climbing: Teal Climbing; ティールクライミング
+- `g-a5d879ed9c` JP Bouldering Park Bu-Rock: Bu-Rock Morerra Gifu
+- `g-9c09cf4908` JP Climbing JAM Shizuoka: Climbing JAM Higashi-Shizuoka
+- `g-2c37df287f` JP OWL Line & Wall: オウル ライン アンド ウォール
+- `g-83c717cf0c` JP Climbing Asuka: Climbing Aska
+- `g-a171039626` JP D.Bouldering Plus Adachi Hokima: HOKIMABOULDERS
+- `g-fd446b6b39` JP D.Bouldering Plus Nishi-Hachioji: VAC Climbing Gym
+- `g-6065117d7a` JP rocks Bouldering Gym: rocks climbing gym Okayama
+- `g-9961a6ae9d` JP MyWay Climbing Gym: Fukuoka Westside Climbing My Way
+- `g-1385ed51d8` JP Whipper Snapper Gym: Whips
+- `g-c03f1007a0` JP HOMIE: Homie Bouldering Gym
+- `g-1f30d1fc23` JP Bouldering Gym Xtreme: Extreme
+- `g-5066b9c2e3` JP Boulbaka: BOULBAKA 1
+- `g-0e97233a22` JP B'nuts Osaki Furukawa: Climbing Gym B'nuts Osaki Furukawa
+- `g-f6e53041ba` GB Climbing District Building One: The Arch Climbing Wall: Building One; Arch Building One
+- `g-fc6a351a39` GB Climbing District Tottenham Hale: Stronghold Tottenham Hale
+- `g-d41cc4f3e9` GB CanaryWall Climbing Centre: Canary Wall
+- `g-0aa33c91da` GB The Font Wandsworth: Parthian Climbing Wandsworth
+- `g-6b47dd6df9` GB Westway Climbing Centre: Westway Sports & Fitness Centre climbing wall
+- `g-9b0e7cca6f` ES La Bauma: La Bauma - Escola d'Escalada
+- `g-9ea0a82eb4` ES Búlder Planet Mataró: Bulder Planet Maresme
+- `g-eaf38da56c` ES Rockandbloc: Rock'n'Bloc
+- `g-29bd2c8625` ES Arkose Madrid Carabanchel: Arkose Climbing Carabanchel
+- `g-51de64e903` ES La Reunión Escalada: Rocódromo La Reunión
+- `g-58c3ca0ce2` ES Vents Búlder: Vents de Muntanya
+- `g-5e5bc8e1ac` ES Cal Mico: Rocòdrom Girona
+- `g-9be2fb9806` ES El Roko: Rocódromo El Roko
+- `g-45cf121b23` US Vertical Endeavors Twin Cities Bouldering: VE TCB
+- `g-96bd50d2e9` US Adventure Rock Milwaukee: Adventure Rock MKE
+- `g-ed43d21553` US Adventure Rock Brookfield: Adventure Rock BKF
+- `g-36f3fd912d` US Rock Mill: Rock Mill Climbing
+- `g-f7c96cfe74` US Bliss Climbing and Fitness: Bliss Bouldering & Climbing Complex
+- `g-4be05bc789` US Approach Climbing Gym: Omaha Rock Gym
+- `g-c432ac435a` US Movement Callowhill: The Cliffs at Callowhill
+- `g-b754b42b1e` US Movement Columbia: Earth Treks Columbia
+- `g-45345fb0c5` US Movement Hampden: Earth Treks Hampden
+- `g-653934814e` US Movement Rockville: Earth Treks Rockville
+- `g-0da862988b` US Movement Timonium: Earth Treks Timonium
+- `g-0457e68e62` US Movement Crystal City: Earth Treks Crystal City
+- `g-cbe6440d07` US PRG East Falls: Philadelphia Rock Gym East Falls
+- `g-21ef272712` US PRG Oaks: Philadelphia Rock Gym Oaks
+- `g-5af10a33de` US PRG Wyncote: Philadelphia Rock Gym Wyncote
+- `g-a3a2fe1749` US Salt Pump Scarborough: Salt Pump Climbing Company
+- `g-58f777d036` US NH Climbing & Fitness: EVO Rock + Fitness Concord
+- `g-e5f92d09db` US The Edge Rock Gym – Miami: X-treme: The Rock Climbing Center
+- `g-43260b83d3` US HEXROCK Climbing: Project 24 Climbing
+- `g-a365f2b47a` US Alchemy Climbing: Tallahassee Rock Gym
+- `g-2d1d95c0a7` US Triangle Rock Club – Salvage Yard: TRC Salvage Yard
+- `g-4a7882f6b0` US Inner Peaks – South End: Inner Peaks Climbing Center
+- `g-3b3d7d1cef` US Cliff Hangers Climbing and Fitness: Cliffhangers
+- `g-559897cf32` US Cultivate Climbing – Foundy Street: Foundy Street Bouldering Gym
+- `g-253268432a` US Cultivate Climbing – The Bunker: ClimbMax Downtown
+- `g-3e1daf2704` US BlocHaven: Bloc Haven
+- `g-ef6f0389e0` US Ozark Climbing Gym: Stoneyard Climbing
+- `g-62d3069b55` US Oahu Bouldering Gym: The Arch Project Climbing Center
+- `g-cebc822510` US Klimb Rock Gym: Yeti's Lair
+- `g-d82ee0739c` CN Yanxuan Climbing (Donghu) [岩选攀岩]: Rockpick
+- `g-cac758ee08` CN DOME Climbing Camp (Qianwan MEGA) [DOME攀岩营地闵行前湾印象城店]: DOME攀岩营地前湾印象城店
+- `g-f4af64c291` CN HEY BOULDERING (MixC Shanghai) [HEY BOULDERING嘿抱万象城店]: 嘿抱万象城
+- `g-cc1b394184` CN BLOC Climbing [BLOC攀岩]: BLOC Boulders
+- `g-309bc8bd1e` CN Cishan Climbing (Longfor Hongqiao Tiandi) [此山攀岩龙湖虹桥天街店]: THE WALL 此山攀岩
+- `g-8433519a90` CN Benchmark 3.0 (Livat Hub) [Benchmark攀岩馆荟聚中心]: BM3.0; Benchmark荟聚
+- `g-804f338c91` KR Byeok Climbing (벽 클라이밍): 벽클라이밍스쿨
+- `g-39865335b1` KR Jump Climbing Gym Bondong (점프 클라이밍짐): 점프클라이밍짐
+- `g-a0da46face` KR Gyeongju Climbing Center (경주클라이밍센터): 경주클라이밍센터앤암벽등반교실
+- `g-69d531fddb` KR Gravity Climb Yeongtong (그래비티 클라이밍 영통구청점): 그래비티클라이밍
+- `g-f1c7d3b493` KR Climb Together Suwon (클라임투게더 수원점): 클라임투게더 수원영통센터
+- `g-a69f3c3d8f` KR Mountain Ground Heungdeok (마운틴그라운드 흥덕점): 경기레포츠클라이밍
+- `g-ca2ca3b250` KR CL Climbing (CL 클라이밍): 클라임라이트
+- `g-b0d5bf5412` KR Boulderbox Climb (볼더박스 클라이밍): 볼더박스 클라임
+- `g-367f5a066f` KR Climbing Zoom (클라이밍줌): 클줌
+- `g-3681919a66` KR Boly Climbing (볼리 클라이밍): 볼리클라이밍
+- `g-23960218a1` KR Ganseok Climbing (간석클라이밍): 간석실내암벽; Ganseok Indoor Climbing Wall
+- `g-d0b029f9cb` AU Northside Boulders Abbotsford: The Lactic Factory
+- `g-19a0e2d570` AU Rock It Derwent Park: Rock It Bouldering
+- `g-c20daab68b` IT Boulder&Co: Boulder and Co
+- `g-1208df3c99` IT Big Walls Brugherio: Big Walls Camp 4
+- `g-d866344724` IT Lezard Climbing: ASD Lezard Tradate
+- `g-adc20c05ff` IT GAM Climbing: Gamclimbing; Gruppo Alpinismo Moderno
+- `g-bd1219f0ad` IT Vi-Block Climb Park: ViBlock Climbing Park
+- `g-ec88a6f54f` IT Intellighenzia Project: Intellighenzia Project A.S.D.
+- `g-5d05f1578b` IT Campfour Boulder: Camp4 Boulder; Boulder City
+- `g-746b12b1fb` IT Heliks Kletterzentrum Bruneck: HELIKS Centro d'Arrampicata Brunico
+- `g-2ec5d8247d` IT Vertikale Kletterzentrum Brixen: Centro d'arrampicata Bressanone Vertikale
+- `g-5c98a80031` IT K3 Palestra di Arrampicata: K3 Climbing Gym
+- `g-62225a775a` IT Vertigo Climbing Village: ASD Vertigo Climbing Village
+- `g-5df6ee668e` GB KendalWall (Lakeland Climbing Centre Kendal): Kendal Wall
+- `g-ace6844f69` GB Boulders Newport Road (Cardiff): Boulders Climbing Centre Cardiff
+- `g-07d957a8e0` GB Flashpoint Cardiff: Roc-Bloc
+- `g-5f969ec7fc` GB Flashpoint Bristol - Easton: Bloc Climbing Bristol
+- `g-5649d0bd95` US First Ascent West Loop: Brooklyn Boulders Chicago: West Loop; Brooklyn Boulders West Loop
+- `g-3552a25b4e` US Momentum Memorial: Momentum Indoor Climbing Memorial
+- `g-095c7142e0` DK Roskilde Klatreklub - Boulderen: ROKK
+- `g-912cf4f01f` NO Sør Amfi Klatrevegg: Grimstad-Arendal Klatreklubb
+- `g-8d8de3d38c` NO Vår Energi Arena Sørmarka - Klatring: Sørmarka Klatresenter
+- `g-f3da90e7be` NO Levanger Arena Klatring: Trønderhallen
+- `g-b7430b414c` NO Trollfjordveggen: Hadsel Hallpark
+- `g-3196bbc2f6` TW Cave Bouldering: Qianshou Bouldering
