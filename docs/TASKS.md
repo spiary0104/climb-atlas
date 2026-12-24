@@ -44,9 +44,8 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Wave 3C paused. Global gap ranking (58 countries, 2026-10-06): `docs/research/coverage-gap-2026-10/ranking-countries.md`.
 
 ## Product
-### Gym aliases (i18n PR 3 follow-up; owner approval needed)
-- Order matters: 1. owner applies `supabase/migrations/20261114000100_gym_aliases.sql` (tested 92/92 on Postgres 17); 2. batches `2026-12-24-gym-aliases-1`, `-2`
-  (126 gyms, 136 names); 3. ONLY THEN add `aliases` to LIST_COLUMNS in data-load.js AND spots-prefetch.js. Unverified names: `import/research/FOLLOW-UPS-2026-12-24-aliases.md`.
+### Gym aliases: live since 2026-12-24 (column applied, 136 checked names on 126 gyms, searchable)
+- Open: 353 names not confirmed on a gym's own site: `import/research/FOLLOW-UPS-2026-12-24-aliases.md`.
 - Import pipeline: write only verified aliases (own signage/site/social). Visitor i18n model: `visitor` stays the original; optional `visitor_lang`, `visitor_i18n` jsonb {en:{...}}.
 ### i18n (docs/i18n.md): 9 languages + place names live; legal pages translated (9 languages, English version prevails); open: native review, unify 岩馆/攀岩馆; SEO per-language URLs and Play/TWA are owner decisions.
 ### Welcome / account deletion / community publishing

@@ -176,11 +176,13 @@ SECURITY DEFINER. Readers in the app: owner (community.js), moderators (mod-page
 `scripts/migration-tests/20-tests.sql`.
 **Applied 2026-11-27** by the owner, by running the file in the Supabase SQL editor (not `db push`, so `20261114000100_gym_aliases`
 stayed unapplied), then recording it with `supabase migration repair --status applied 20261127000100 --linked`. `migration list --linked`
-shows it on both sides; only `20261114000100_gym_aliases` remains unapplied. Verified read-only: anon `GET /rest/v1/profiles` returns
+shows it on both sides; only `20261114000100_gym_aliases` remained unapplied then (applied 2026-12-24). Verified read-only: anon `GET /rest/v1/profiles` returns
 401 permission denied; `rpc/spot_provenance` returns 200 (the "added by" line still works); `spots` is still publicly readable.
 Rollback: `create policy "display names are public" on public.profiles for select using (true); grant select on public.profiles to anon;`.
 
-## Gym aliases (NOT APPLIED; owner)
+## Gym aliases (applied 2026-12-24)
+Applied with the owner's approval through the Supabase CLI (`db query --remote --file`), then `migration repair 20261114000100 --status applied`. Checked: 4,180 rows kept, all `'{}'`, check and trigger active,
+anon read works. Then batches `2026-12-24-gym-aliases-1` and `-2` (owner): 126 gyms, 136 names, verified.
 `20261114000100_gym_aliases`: `spots.aliases text[]` (at most 10 names, search only), its check, and the submission trigger clears it for community rows. Tested 2026-12-24 with
 `scripts/migration-tests/run.js` on Postgres 17 (92/92, applied twice). Apply it BEFORE any release whose LIST_COLUMNS names `aliases`: without the column the gym list request fails and the app falls back to the offline list.
 Rollback: recreate `pin_community_submission()` from `20261101000100`, then `alter table public.spots drop constraint spots_aliases_check, drop column aliases; drop function public.spot_aliases_valid(text[]);`

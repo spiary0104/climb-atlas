@@ -52,7 +52,8 @@
 // v71: badges, city stamps, empty-screen deer and the About video (brand.js, stamp-html.js, list-html.js, about-video.js); video is never cached.
 // v72: the typed-text filter also matches local-script names and verified aliases (filters.js).
 // v73: the first-visit card on Explore (list-html.js, list.js, explore.css, i18n).
-const CACHE_VERSION = 'v73';
+// v74: the gym list carries the verified aliases, so search finds them (data-load.js, spots-prefetch.js).
+const CACHE_VERSION = 'v74';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
