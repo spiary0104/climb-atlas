@@ -295,10 +295,10 @@ test('manifest: TWA-ready basics (name, scope, standalone, maskable 512 icon) an
 
 test('i18n Phase 2: the Explore intro places the brand per language (particles attach: Bouldeer는, Bouldeerは)', async () => {
   const { introHtml } = await import('../js/modules/list-html.js');
-  const want = { en: '<strong>Bouldeer</strong> helps', ko: '<strong>Bouldeer</strong>는 ', ja: '<strong>Bouldeer</strong>は、', 'zh-TW': '<strong>Bouldeer</strong> 幫助' };
+  const want = { en: '<strong>Bouldeer</strong> maps', ko: '<strong>Bouldeer</strong>는 ', ja: '<strong>Bouldeer</strong>は、', 'zh-TW': '<strong>Bouldeer</strong> 的地圖' };
   for(const [code, start] of Object.entries(want)){
     await I.setLocale(code);
-    assert.ok(introHtml().startsWith('<p class="explore-intro-text">' + start), code + ': ' + introHtml().slice(0, 90));
+    assert.ok(introHtml().includes('<p class="explore-intro-text">' + start), code + ': ' + introHtml().slice(0, 90));
     assert.ok(!introHtml().includes('{brand}'), code + ': placeholder left in');
   }
   for(const l of I.enabledLocales()) assert.ok(String((l.code === 'en' ? EN : DICTS.find(d => d[0] === l.code)[1])['explore.intro']).includes('{brand}'), l.code);

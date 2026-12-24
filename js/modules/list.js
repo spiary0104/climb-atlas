@@ -88,13 +88,14 @@ function renderStatus(zoomedIn){
   sort.value = effectiveSort();
 }
 
-// Orientation (final-stage audit): a first-time visitor is told what Bouldeer is, in one line above the list, once per
+// First-visit card (sec. 7.10): a first-time visitor is told what Bouldeer is, above the list (in the sheet on phones), once per
 // device. Shown at start-up, before the data, with fixed wording: inserting it when the gyms arrive pushed the list down
-// (a measured layout shift). Dismissed with its button.
+// (a measured layout shift). Dismissed with its button, or by using its search.
 export const INTRO_KEY = 'bouldeer_intro_seen';
 function showIntro(el){
   el.innerHTML = introHtml();
-  el.querySelector('[data-intro-close]').addEventListener('click', () => { el.hidden = true; });
+  el.querySelector('[data-intro-close]').addEventListener('click', () => { el.hidden = true; $('gymList').focus({preventScroll: true}); });
+  el.querySelector('[data-intro-search]').addEventListener('click', () => { el.hidden = true; cb.onListAction('open-search'); });
 }
 function renderIntro(){
   const el = $('exploreIntro');
@@ -132,6 +133,7 @@ function renderFirstRun(zoom){
       + `<button type="button" class="btn btn-secondary btn-sm" data-list-action="search-city">${th('explore.searchCity')}</button>`;
   }
   el.hidden = !show;
+  $('exploreIntro').classList.toggle('is-plain', show);      // the backpacker brings its own deer and search button
 }
 
 export function renderList({zoom = 0} = {}){
@@ -145,7 +147,7 @@ export function renderList({zoom = 0} = {}){
   list.setAttribute('aria-busy', 'false');
   if(!appState.inView.length){
     const anyInArea = appState.spots.some(g => inBounds(g, appState.scopeBounds));
-    const deer = { art: !appState.usingFallback && !!$('exploreFirstRun').hidden };   // one character per screen (sec. 12.2)
+    const deer = { art: !appState.usingFallback && !!$('exploreFirstRun').hidden && !!$('exploreIntro').hidden };   // one character per screen (sec. 12.2)
     list.innerHTML = appState.searchTerm && !appState.filtered.length ? emptyHtml('search', appState.searchTerm, deer)
       : anyInArea && filtersActive() ? emptyHtml('filters', '', deer) : emptyHtml('area', '', deer);
     return;

@@ -74,7 +74,8 @@ export default {
   'explore.detailsOpen': '{name}: detalles abiertos',
   'explore.locateError': 'Ubicación no disponible: ordenado por nombre',
   'explore.offline': 'No se puede conectar con Bouldeer ahora. Se muestra una lista guardada de rocódromos; el inicio de sesión, los guardados y los check-ins volverán cuando tengas conexión.',
-  'explore.intro': '{brand} ayuda a los escaladores que viajan a encontrar un rocódromo en cualquier lugar: miles de rocódromos de búlder y escalada en más de 80 países, investigados uno a uno.',
+  'explore.introTitle': 'Encuentra un rocódromo vayas donde vayas',
+  'explore.intro': '{brand} reúne en un mapa miles de rocódromos de búlder y escalada en más de 80 países. Haz check-in donde escales y consigue sellos en tu pasaporte.',
   'explore.whereClimbing': '¿Dónde vas a escalar?',
   'explore.searchCity': 'Buscar una ciudad',
 

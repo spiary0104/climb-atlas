@@ -237,6 +237,7 @@ function openGymPage(id){
 }
 
 function listAction(action){
+  if(action === 'open-search'){ openSearch(); return; }        // the first-visit card: may be tapped before the gyms load
   const z = map.getZoom();
   if(action === 'zoom-out') map.easeTo({zoom: Math.max(1, z - 2), duration: motion(500)});
   else if(action === 'zoom-in') map.easeTo({zoom: Math.min(18, z + 2), duration: motion(500)});

@@ -4,7 +4,7 @@
 // delegated listener reads back, never inline handlers, so an id or name can never become code.
 import { TYPE_LABELS } from './constants.js';
 import { escapeHtml, safeUrl } from './html-safe.js';
-import { emptyArt } from './brand.js';
+import { emptyArt, firstRunArt } from './brand.js';
 import { directionsUrl } from './utils.js';
 import { icon } from './icons.js';
 import { currentLocale, pagePath, t, th } from './i18n.js';
@@ -146,12 +146,14 @@ export function peekHtml(g, ctx = {}){
     + `<button type="button" class="btn btn-tertiary btn-sm" data-gym-action="report" data-spot-id="${id}">${icon('flag', {size:'sm'})}${th('peek.report')}</button></div>`;
 }
 
-// The one-line orientation shown to a first-time visitor (list.js renderIntro), before the data loads: fixed wording, no
-// character here.
+// The first-visit card (list.js renderIntro; sec. 7.10), shown before the data loads: the waving deer, what Bouldeer is, and a
+// city search. Fixed wording, so nothing moves when the gyms arrive.
 export function introHtml(){
   // The brand sits inside the sentence ({brand}) so each language places it (and attaches its particles: Bouldeer는).
   const [introBefore, introAfter = ''] = th('explore.intro', {}).split('{brand}');   // no value: t() keeps the placeholder
-  return `<p class="explore-intro-text">${introBefore}<strong>Bouldeer</strong>${introAfter} <a class="link" href="${escapeHtml(pagePath('about'))}">${th('me.about')}</a></p>`
+  return firstRunArt('intro') + `<div class="explore-intro-body"><h2 class="explore-intro-title">${th('explore.introTitle')}</h2>`
+    + `<p class="explore-intro-text">${introBefore}<strong>Bouldeer</strong>${introAfter} <a class="link" href="${escapeHtml(pagePath('about'))}">${th('me.about')}</a></p>`
+    + `<button type="button" class="btn btn-primary explore-intro-search" data-intro-search>${icon('magnifying-glass', {size:'sm'})}${th('explore.searchCity')}</button></div>`
     + `<button type="button" class="btn btn-tertiary btn-icon btn-sm" data-intro-close aria-label="${th('common.dismiss')}">${icon('x', {size:'sm'})}</button>`;
 }
 
