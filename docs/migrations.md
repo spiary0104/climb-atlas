@@ -180,6 +180,11 @@ shows it on both sides; only `20261114000100_gym_aliases` remains unapplied. Ver
 401 permission denied; `rpc/spot_provenance` returns 200 (the "added by" line still works); `spots` is still publicly readable.
 Rollback: `create policy "display names are public" on public.profiles for select using (true); grant select on public.profiles to anon;`.
 
+## Gym aliases (NOT APPLIED; owner)
+`20261114000100_gym_aliases`: `spots.aliases text[]` (at most 10 names, search only), its check, and the submission trigger clears it for community rows. Tested 2026-12-24 with
+`scripts/migration-tests/run.js` on Postgres 17 (92/92, applied twice). Apply it BEFORE any release whose LIST_COLUMNS names `aliases`: without the column the gym list request fails and the app falls back to the offline list.
+Rollback: recreate `pin_community_submission()` from `20261101000100`, then `alter table public.spots drop constraint spots_aliases_check, drop column aliases; drop function public.spot_aliases_valid(text[]);`
+
 ## Edge Functions
 `supabase/functions/delete-account` (Me page > Delete account): deletes the caller's own auth user with the service role
 (Supabase provides SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY to functions; nothing to configure). The foreign keys of

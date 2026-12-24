@@ -14,16 +14,20 @@ const LIMITS = { name: 200, suburb: 200, state: 100, address: 400, notes: 4000 }
 // Fields a batch record may carry. Everything else (status, community=true, edited, submitted_by, created_at, ...) is
 // decided by the importer, never by research data, so it is rejected instead of silently ignored.
 const RECORD_KEYS = new Set(['id', 'intent', 'name', 'suburb', 'state', 'country', 'lat', 'lng', 'types', 'address', 'notes', 'photo', 'community', 'source', 'name_local', 'address_local']);
-const UPDATABLE = ['name', 'suburb', 'state', 'lat', 'lng', 'types', 'address', 'notes', 'photo', 'website', 'hours', 'day_pass', 'facilities', 'name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on'];
+const UPDATABLE = ['name', 'suburb', 'state', 'lat', 'lng', 'types', 'address', 'notes', 'photo', 'website', 'hours', 'day_pass', 'facilities', 'name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on', 'aliases'];
 // Gym-information fields (migration 20261004000100) plus `notes`. An "info update" only FILLS them on a gym that has none (updater.js enforces
 // fill-only against production); it never carries any other field, so a record never mixes them with the location fields.
 // website/hours/day_pass/facilities are not in the content hash; `notes` IS (normalize.js contentHash), so updater.js reads a notes fill's state from
 // the hash of the row with notes removed (see stateOfInfo there). The index carries none of the five.
 // Migration 20261101000100 adds name_local, address_local, visitor and the provenance trio info_source / info_source_kind / info_checked_on to the fill-only fields (also outside the
 // content hash and the index). hours, day_pass and visitor must come with the full trio (provenanceProblems below); the trio itself is fill-only too (updater.js stateOfInfo).
-const INFO_FIELDS = Object.freeze(['website', 'hours', 'day_pass', 'facilities', 'notes', 'name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on']);
+const INFO_FIELDS = Object.freeze(['website', 'hours', 'day_pass', 'facilities', 'notes', 'name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on', 'aliases']);
 const MIGRATION_LOCAL = '20261101000100';
 const NEW_COLUMNS = Object.freeze(['name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on']);   // exist only once MIGRATION_LOCAL is applied
+// aliases: verified alternative names, search only (never shown as the gym's name). Fill-only like the rest; an alias-only record's source is the official page that shows the names.
+const MIGRATION_ALIASES = '20261114000100';
+const MAX_ALIASES = 10;   // = spot_aliases_valid (at most 10 entries of 1-120 characters)
+const COLUMN_MIGRATION = Object.freeze({ ...Object.fromEntries(NEW_COLUMNS.map(c => [c, MIGRATION_LOCAL])), aliases: MIGRATION_ALIASES });
 const PROVENANCE_FIELDS = Object.freeze(['info_source', 'info_source_kind', 'info_checked_on']);
 const NEEDS_PROVENANCE = Object.freeze(['hours', 'day_pass', 'visitor']);
 const INFO_SOURCE_KINDS = Object.freeze(['official-site', 'official-social']);
@@ -31,7 +35,7 @@ const VISITOR_KEYS = Object.freeze(['booking', 'payment', 'english_help', 'id_re
 const MIN_CHECKED_ON = '2020-01-01';   // = spots_info_source_check
 const HOUR_DAYS = Object.freeze(['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']);
 // name_local / address_local / visitor_value / info_source = spots_name_local_check / spots_address_local_check / spots_visitor_check / spots_info_source_check (migration 20261101000100)
-const INFO_LIMITS = Object.freeze({ website: 300, hour: 40, day_pass: 120, notes: 2000, name_local: 120, address_local: 300, visitor_value: 160, info_source: 400 });  // = spots_website_check / spots_hours_check / spots_day_pass_len_check and js/modules/gym-info.js LIMITS; notes 2000 = the text-length cap (migration 20261002000200)
+const INFO_LIMITS = Object.freeze({ website: 300, hour: 40, day_pass: 120, notes: 2000, name_local: 120, address_local: 300, alias: 120, visitor_value: 160, info_source: 400 });  // = spots_website_check / spots_hours_check / spots_day_pass_len_check and js/modules/gym-info.js LIMITS; notes 2000 = the text-length cap (migration 20261002000200)
 // = spots_facilities_check and the keys of js/modules/gym-info.js FACILITIES, in that file's order: a record must list them in this
 // canonical order, so the database value equals the record byte for byte (compared with deep equality, never as a set).
 const FACILITY_KEYS = Object.freeze(['cafe', 'training', 'kids', 'shoe-hire', 'shop', 'showers', 'parking', 'yoga']);
@@ -202,6 +206,16 @@ function checkLocalText(field, v, out) {
   if (v !== v.trim()) err('untrimmed', `${field} has leading/trailing whitespace (the database value must equal the record exactly)`);
   if (CTRL_DB.test(v)) err('control-chars', `${field} contains control characters, tabs or line breaks`);
 }
+// aliases: 1-10 distinct names (compared without case), each trimmed text of 1-120 characters without control characters (= spots_aliases_check).
+function checkAliases(v, out) {
+  const err = (code, message) => out.push({ code, field: 'aliases', message });
+  if (!Array.isArray(v) || !v.length || v.length > MAX_ALIASES) return err('bad-aliases', `aliases must be a list of 1-${MAX_ALIASES} names`);
+  for (const a of v) {
+    if (!isStr(a) || !a.length || cpLen(a) > INFO_LIMITS.alias) err('bad-aliases', `each alias must be text of 1-${INFO_LIMITS.alias} characters`);
+    else if (a !== a.trim() || CTRL_DB.test(a)) err('bad-aliases', `alias ${JSON.stringify(a)} must be trimmed single-line text without control characters`);
+  }
+  if (new Set(v.map(a => String(a).normalize('NFKC').toLowerCase())).size !== v.length) err('bad-aliases', 'aliases must not repeat a name');
+}
 // visitor: an object whose only keys are VISITOR_KEYS and whose values are non-empty, trimmed, single-line strings of at most 160 characters (= spots_visitor_check).
 function checkVisitor(v, out) {
   const err = (code, message) => out.push({ code, field: 'visitor', message });
@@ -233,6 +247,7 @@ const checkUpdateField = (field, v, full, d, out) => {
   if (field === 'notes') return checkNotesFill(v, out);
   if (field === 'name_local' || field === 'address_local') return checkLocalText(field, v, out);
   if (field === 'visitor') return checkVisitor(v, out);
+  if (field === 'aliases') return checkAliases(v, out);
   if (PROVENANCE_FIELDS.includes(field)) return checkProvenanceValue(field, v, out);
   return checkField(field, v, full, d, out);
 };
@@ -279,6 +294,7 @@ async function validateUpdateRecord(rec) {
       // Owner decision 2026-11-22: the local-script LABELS (name_local / address_local, how the name and address are written) may
       // come from the gym's Amap listing or the 攀搭攀岩 mini program when a record sets nothing else. Facts (hours, prices, visitor,
       // facilities, notes, website) stay official-only, and every other map / directory / review host stays refused.
+      if (rec.set.aliases !== undefined && !/^https?:\/\/\S+/.test(isStr(rec.source) ? rec.source.trim() : '')) errors.push({ code: 'bad-source', field: 'source', message: 'aliases need the URL of the gym\'s own page that shows the names as the source' });
       const labelOnly = Object.keys(rec.set).every(k => LABEL_FIELDS.includes(k));
       const bad = isStr(rec.source) ? [...new Set(rec.source.match(/https?:\/\/[^\s)]+/gi) || [])].filter(x => { try { const u = new URL(x); return deniedUrl(u) && !(labelOnly && hostIn(u.hostname, LABEL_MAP_HOSTS)); } catch (e) { return false; } }) : [];
       if (bad.length) errors.push({ code: 'bad-source', field: 'source', message: `source ${bad[0]} is a map / directory / review site; gym information comes from the gym's own site or its official social account` });
@@ -297,7 +313,7 @@ function describeInfoSet(set) {
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return '?'; } };
   return [set.website !== undefined && `website ${host(set.website)}`, set.hours && typeof set.hours === 'object' && `hours ${HOUR_DAYS.filter(k => k in set.hours).join(',')}`,
     set.day_pass !== undefined && 'day pass', Array.isArray(set.facilities) && `facilities (${set.facilities.length})`,
-    typeof set.name_local === 'string' && 'name_local', typeof set.address_local === 'string' && 'address_local', set.visitor && typeof set.visitor === 'object' && `visitor ${VISITOR_KEYS.filter(k => k in set.visitor).join(',')}`,
+    Array.isArray(set.aliases) && `aliases ${set.aliases.map(a => JSON.stringify(a)).join(', ')}`, typeof set.name_local === 'string' && 'name_local', typeof set.address_local === 'string' && 'address_local', set.visitor && typeof set.visitor === 'object' && `visitor ${VISITOR_KEYS.filter(k => k in set.visitor).join(',')}`,
     typeof set.info_source_kind === 'string' && `source ${set.info_source_kind} ${host(set.info_source)} ${set.info_checked_on}`,
     typeof set.notes === 'string' && `notes "${set.notes.length > 140 ? set.notes.slice(0, 137) + '...' : set.notes}"`].filter(Boolean).join(' + ');
 }
@@ -341,4 +357,4 @@ async function validateRetireRecord(rec) {
   return { errors, warnings };
 }
 
-module.exports = { MIGRATION_LOCAL, NEW_COLUMNS, PROVENANCE_FIELDS, NEEDS_PROVENANCE, INFO_SOURCE_KINDS, VISITOR_KEYS, MIN_CHECKED_ON, provenanceProblems, TYPES, UPDATABLE, INFO_FIELDS, IDENTITY_FIELDS, isIdentitySet, typesOutOfOrder, sameIdentityValue, identitySetProblems, HOUR_DAYS, INFO_LIMITS, FACILITY_KEYS, isInfoSet, infoSetProblems, describeInfoSet, RECORD_KEYS, EXPECT_H, REASON_CODES, validateNewRecord, validateUpdateRecord, validateRetireRecord, deps };
+module.exports = { MIGRATION_ALIASES, MAX_ALIASES, COLUMN_MIGRATION, MIGRATION_LOCAL, NEW_COLUMNS, PROVENANCE_FIELDS, NEEDS_PROVENANCE, INFO_SOURCE_KINDS, VISITOR_KEYS, MIN_CHECKED_ON, provenanceProblems, TYPES, UPDATABLE, INFO_FIELDS, IDENTITY_FIELDS, isIdentitySet, typesOutOfOrder, sameIdentityValue, identitySetProblems, HOUR_DAYS, INFO_LIMITS, FACILITY_KEYS, isInfoSet, infoSetProblems, describeInfoSet, RECORD_KEYS, EXPECT_H, REASON_CODES, validateNewRecord, validateUpdateRecord, validateRetireRecord, deps };

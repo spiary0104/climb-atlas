@@ -1,0 +1,1042 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-24-gym-aliases-1",
+ "index": {
+  "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+  "count": 4049,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha"
+ ],
+ "counts": {
+  "records": 63,
+  "new": 0,
+  "existing": 0,
+  "update": 63,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "c23de7f08059e7c223216c381882d6c3126bb919166bcaa521072bd0bfbc73e6",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "g-5e2d865d02",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "KI Climbing Center"
+     ]
+    }
+   ],
+   "expect_h": "5acf0160ddf98af8",
+   "update_reason": "KI Kletterzentrum Innsbruck: also known as KI Climbing Center (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "g-ff563d0a24",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BlocBox-Training"
+     ]
+    }
+   ],
+   "expect_h": "1dba8fdc43bcd72c",
+   "update_reason": "BlocBox Innsbruck: also known as BlocBox-Training (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "g-daa4827f2e",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Crux Bouldering"
+     ]
+    }
+   ],
+   "expect_h": "218983ead6877e88",
+   "update_reason": "The Crux: also known as Crux Bouldering (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 4,
+   "class": "update",
+   "id": "seed-1809",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Скалодром Плато"
+     ]
+    }
+   ],
+   "expect_h": "13c80ad81a4ce598",
+   "update_reason": "Plato: also known as Скалодром Плато (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 5,
+   "class": "update",
+   "id": "seed-1812",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Скалодром \"Вершина\""
+     ]
+    }
+   ],
+   "expect_h": "60f29fedab5c728a",
+   "update_reason": "Vershina: also known as Скалодром \"Вершина\" (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "g-14c2acd7c6",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "GB-Boulderhalle"
+     ]
+    }
+   ],
+   "expect_h": "b81de1ceb5b59ddd",
+   "update_reason": "GrindelBoulder: also known as GB-Boulderhalle (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 7,
+   "class": "update",
+   "id": "g-2ea6c188ee",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Kletterhalle SAC Prättigau"
+     ]
+    }
+   ],
+   "expect_h": "badd0207b16a8f67",
+   "update_reason": "Kletterhalle Rätikon: also known as Kletterhalle SAC Prättigau (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 8,
+   "class": "update",
+   "id": "g-46ed95f76b",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Kletterclub Weinfelden"
+     ]
+    }
+   ],
+   "expect_h": "664ffa9a4dac988a",
+   "update_reason": "thurclimb: also known as Kletterclub Weinfelden (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 9,
+   "class": "update",
+   "id": "g-60e15efebd",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Cityboulder"
+     ]
+    }
+   ],
+   "expect_h": "2a221c45b72cbe46",
+   "update_reason": "CITY BOULDER: also known as Cityboulder (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 10,
+   "class": "update",
+   "id": "g-ab212b06d9",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Boulderhalle Hebdi"
+     ]
+    }
+   ],
+   "expect_h": "28143d42af160266",
+   "update_reason": "Hebdi: also known as Boulderhalle Hebdi (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 11,
+   "class": "update",
+   "id": "g-f2360c9cf0",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "grimpebloc"
+     ]
+    }
+   ],
+   "expect_h": "0e5e7259112bddee",
+   "update_reason": "BlocUp: also known as grimpebloc (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 12,
+   "class": "update",
+   "id": "g-f3f5ef1071",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Bzwei"
+     ]
+    }
+   ],
+   "expect_h": "9123e4c36a96d63b",
+   "update_reason": "B2 Boulders & Bar: also known as Bzwei (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 13,
+   "class": "update",
+   "id": "g-491eb60dc0",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Replay sportovní centrum"
+     ]
+    }
+   ],
+   "expect_h": "9b3639efb8d7accb",
+   "update_reason": "Replay boulder: also known as Replay sportovní centrum (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 14,
+   "class": "update",
+   "id": "g-648f4f1542",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Lezecké centrum V16"
+     ]
+    }
+   ],
+   "expect_h": "86e8c61b28bc5b9b",
+   "update_reason": "V16: also known as Lezecké centrum V16 (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 15,
+   "class": "update",
+   "id": "g-7cdfe857b7",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "HANGAR climbing playground by Adam Ondra"
+     ]
+    }
+   ],
+   "expect_h": "97b18f7923b10261",
+   "update_reason": "HANGAR Brno: also known as HANGAR climbing playground by Adam Ondra (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 16,
+   "class": "update",
+   "id": "g-96713e45e8",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Ultra Ant",
+      "Týnská stěna"
+     ]
+    }
+   ],
+   "expect_h": "2439c976ef22fec4",
+   "update_reason": "UltraAnt: also known as Ultra Ant, Týnská stěna (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 17,
+   "class": "update",
+   "id": "g-9d32a01682",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Blok centrum"
+     ]
+    }
+   ],
+   "expect_h": "46321d08fe9783ba",
+   "update_reason": "Tendon Blok: also known as Blok centrum (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 18,
+   "class": "update",
+   "id": "g-a32198c132",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Stěna Lanovka a Bar"
+     ]
+    }
+   ],
+   "expect_h": "122075ea6a35fe3c",
+   "update_reason": "Stěna Lanovka: also known as Stěna Lanovka a Bar (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 19,
+   "class": "update",
+   "id": "g-29800838af",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "2T Kletter- und Boulderhalle"
+     ]
+    }
+   ],
+   "expect_h": "a6baff27af91fd38",
+   "update_reason": "2T Kletter+Boulderhalle: also known as 2T Kletter- und Boulderhalle (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 20,
+   "class": "update",
+   "id": "g-35143927e5",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Hold on Tide Boulderhalle"
+     ]
+    }
+   ],
+   "expect_h": "f1915f53d9567261",
+   "update_reason": "Hold on Tide: also known as Hold on Tide Boulderhalle (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 21,
+   "class": "update",
+   "id": "g-680de65433",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Kleki"
+     ]
+    }
+   ],
+   "expect_h": "5abb74979d3fff20",
+   "update_reason": "Kletterkirche: also known as Kleki (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 22,
+   "class": "update",
+   "id": "g-6a37cf87df",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Kletterhalle Schmölln",
+      "Freizeit- und Kletterhalle Schmölln"
+     ]
+    }
+   ],
+   "expect_h": "1cd13854160be0d7",
+   "update_reason": "Kletter- & Freizeithalle Schmölln: also known as Kletterhalle Schmölln, Freizeit- und Kletterhalle Schmölln (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 23,
+   "class": "update",
+   "id": "g-6ea431c2ea",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Campvier"
+     ]
+    }
+   ],
+   "expect_h": "d14165ef83733d8e",
+   "update_reason": "Camp4 Kletterzentrum: also known as Campvier (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 24,
+   "class": "update",
+   "id": "g-7a7a3fba11",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "DAV Kletterzentrum Fulda"
+     ]
+    }
+   ],
+   "expect_h": "15e8dd7344241c76",
+   "update_reason": "DAV Kletter- und Boulderzentrum Fulda: also known as DAV Kletterzentrum Fulda (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 25,
+   "class": "update",
+   "id": "g-84a999eb03",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Zenit-Klettern"
+     ]
+    }
+   ],
+   "expect_h": "76eecec335b565dc",
+   "update_reason": "Zenit Boulderhalle: also known as Zenit-Klettern (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 26,
+   "class": "update",
+   "id": "g-ae098fe6ba",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Boulder Church"
+     ]
+    }
+   ],
+   "expect_h": "440329588a8f27c2",
+   "update_reason": "Boulderchurch: also known as Boulder Church (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 27,
+   "class": "update",
+   "id": "g-bb437cb06d",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Bouldercafé Wuppertal"
+     ]
+    }
+   ],
+   "expect_h": "cda5ec7e0777bdad",
+   "update_reason": "Bahnhof Blo: also known as Bouldercafé Wuppertal (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 28,
+   "class": "update",
+   "id": "g-d80b02d45c",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Block and Roll"
+     ]
+    }
+   ],
+   "expect_h": "3d06fd2c42baf7b9",
+   "update_reason": "Block'n'Roll Boulderhalle Weimar: also known as Block and Roll (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 29,
+   "class": "update",
+   "id": "g-edad9249bc",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Superblock Boulderhalle"
+     ]
+    }
+   ],
+   "expect_h": "58bc17d217d99a05",
+   "update_reason": "Superblock: also known as Superblock Boulderhalle (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 30,
+   "class": "update",
+   "id": "g-fa2c07dbe8",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Jungs Boulderhalle"
+     ]
+    }
+   ],
+   "expect_h": "6927e44910c2c9b1",
+   "update_reason": "Schlüsselstelle - Jung's Boulderhalle & Café: also known as Jungs Boulderhalle (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 31,
+   "class": "update",
+   "id": "g-52b38cb505",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "DBKK"
+     ]
+    }
+   ],
+   "expect_h": "227b9800c03a04be",
+   "update_reason": "Blocs & Walls: also known as DBKK (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 32,
+   "class": "update",
+   "id": "g-8e11053e75",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Boulder Hulen"
+     ]
+    }
+   ],
+   "expect_h": "09f6ec4a4197487e",
+   "update_reason": "Esbjerg Boulderklub: also known as Boulder Hulen (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 33,
+   "class": "update",
+   "id": "g-cfe126372f",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Sala Golem"
+     ]
+    }
+   ],
+   "expect_h": "9a3f46446fa0a58a",
+   "update_reason": "Golem Arenys: also known as Sala Golem (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 34,
+   "class": "update",
+   "id": "g-00ef0fe045",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.11 Lyon Craponne"
+     ]
+    }
+   ],
+   "expect_h": "af1797499eb66e17",
+   "update_reason": "Bloc Session Lyon Craponne: also known as BS.11 Lyon Craponne (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 35,
+   "class": "update",
+   "id": "g-15ffed3aa2",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.22 Béziers"
+     ]
+    }
+   ],
+   "expect_h": "9214faf1c1b44b7f",
+   "update_reason": "Bloc Session Béziers: also known as BS.22 Béziers (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 36,
+   "class": "update",
+   "id": "g-3515cabc4e",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.28 Pontarlier"
+     ]
+    }
+   ],
+   "expect_h": "d430d174d0953cf9",
+   "update_reason": "Bloc Session Pontarlier: also known as BS.28 Pontarlier (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 37,
+   "class": "update",
+   "id": "g-4724015231",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.32 Chinon"
+     ]
+    }
+   ],
+   "expect_h": "f6048bbb2c98099d",
+   "update_reason": "Bloc Session Chinon: also known as BS.32 Chinon (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 38,
+   "class": "update",
+   "id": "g-5671a2c0e4",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.5 Pertuis"
+     ]
+    }
+   ],
+   "expect_h": "a6be3f9dbb37239b",
+   "update_reason": "Bloc Session Pertuis: also known as BS.5 Pertuis (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 39,
+   "class": "update",
+   "id": "g-59c668af00",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "El Cap Escalade"
+     ]
+    }
+   ],
+   "expect_h": "6e740ffaff898f99",
+   "update_reason": "ELCAP: also known as El Cap Escalade (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 40,
+   "class": "update",
+   "id": "g-59d3478619",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.8 Ajaccio"
+     ]
+    }
+   ],
+   "expect_h": "c701c735e3544cb2",
+   "update_reason": "Bloc Session Ajaccio: also known as BS.8 Ajaccio (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 41,
+   "class": "update",
+   "id": "g-63613953bc",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.15 Haguenau"
+     ]
+    }
+   ],
+   "expect_h": "0ca6bd4c39875c19",
+   "update_reason": "Bloc Session Haguenau: also known as BS.15 Haguenau (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 42,
+   "class": "update",
+   "id": "g-66ac06b0d9",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.23 Salon"
+     ]
+    }
+   ],
+   "expect_h": "7db2b05a62af8a25",
+   "update_reason": "Bloc Session Salon: also known as BS.23 Salon (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 43,
+   "class": "update",
+   "id": "g-685df4d86d",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.12 Strasbourg"
+     ]
+    }
+   ],
+   "expect_h": "0468af9c1d494f0d",
+   "update_reason": "Bloc Session Strasbourg: also known as BS.12 Strasbourg (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 44,
+   "class": "update",
+   "id": "g-7007ead23e",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.18 Belfort"
+     ]
+    }
+   ],
+   "expect_h": "e24902095c0d1d8b",
+   "update_reason": "Bloc Session Belfort: also known as BS.18 Belfort (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 45,
+   "class": "update",
+   "id": "g-7c3105fa67",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "EV3 Grenoble"
+     ]
+    }
+   ],
+   "expect_h": "3b6ccfdc936ec54f",
+   "update_reason": "Espace Vertical 3: also known as EV3 Grenoble (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 46,
+   "class": "update",
+   "id": "g-86f45a6c06",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.31 Biarritz"
+     ]
+    }
+   ],
+   "expect_h": "c47bf51cbf22834a",
+   "update_reason": "Bloc Session Biarritz: also known as BS.31 Biarritz (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 47,
+   "class": "update",
+   "id": "g-95a27d6ef5",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.1 La Ciotat"
+     ]
+    }
+   ],
+   "expect_h": "ef6cd40478276767",
+   "update_reason": "Bloc Session La Ciotat: also known as BS.1 La Ciotat (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 48,
+   "class": "update",
+   "id": "g-96d0b309b5",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.29 Marne-la-Vallée"
+     ]
+    }
+   ],
+   "expect_h": "5d25dbf63eacdb39",
+   "update_reason": "Bloc Session Marne-la-Vallée: also known as BS.29 Marne-la-Vallée (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 49,
+   "class": "update",
+   "id": "g-a51b939708",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.26 Rouen"
+     ]
+    }
+   ],
+   "expect_h": "828ca0d883ae089a",
+   "update_reason": "Bloc Session Rouen: also known as BS.26 Rouen (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 50,
+   "class": "update",
+   "id": "g-b54d1864e5",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.2 Toulon ouest"
+     ]
+    }
+   ],
+   "expect_h": "234fa5cee32641ea",
+   "update_reason": "Bloc Session Toulon ouest: also known as BS.2 Toulon ouest (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 51,
+   "class": "update",
+   "id": "g-c325ca9c55",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.4 Marseille sud"
+     ]
+    }
+   ],
+   "expect_h": "59dbe80b94f50568",
+   "update_reason": "Bloc Session Marseille sud: also known as BS.4 Marseille sud (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 52,
+   "class": "update",
+   "id": "g-cc2534030c",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Modjo Escalade"
+     ]
+    }
+   ],
+   "expect_h": "a5f7eb39dc108f17",
+   "update_reason": "Modjo: also known as Modjo Escalade (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 53,
+   "class": "update",
+   "id": "g-d014ec9e78",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.19 Ardennes"
+     ]
+    }
+   ],
+   "expect_h": "1a6ab30a6271fd80",
+   "update_reason": "Bloc Session Ardennes: also known as BS.19 Ardennes (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 54,
+   "class": "update",
+   "id": "g-d92771320e",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.30 Chalon-sur-Saône"
+     ]
+    }
+   ],
+   "expect_h": "1f3320d0d4f71c36",
+   "update_reason": "Bloc Session Chalon-sur-Saône: also known as BS.30 Chalon-sur-Saône (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 55,
+   "class": "update",
+   "id": "g-ee78f54336",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.16 Vienne"
+     ]
+    }
+   ],
+   "expect_h": "9e6016716e3a996e",
+   "update_reason": "Bloc Session Vienne: also known as BS.16 Vienne (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 56,
+   "class": "update",
+   "id": "g-ef5b48f0bb",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.9 Gap"
+     ]
+    }
+   ],
+   "expect_h": "be85cee8d9daa551",
+   "update_reason": "Bloc Session Gap: also known as BS.9 Gap (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 57,
+   "class": "update",
+   "id": "g-f99ac1d300",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "BS.13 Lyon Beynost"
+     ]
+    }
+   ],
+   "expect_h": "5c268fc0520e3f00",
+   "update_reason": "Bloc Session Lyon Beynost: also known as BS.13 Lyon Beynost (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 58,
+   "class": "update",
+   "id": "g-19829aff2a",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Mad Volume Climbing"
+     ]
+    }
+   ],
+   "expect_h": "932364739d3cf116",
+   "update_reason": "Mad Volume: also known as Mad Volume Climbing (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 59,
+   "class": "update",
+   "id": "g-5f969ec7fc",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Bloc Climbing"
+     ]
+    }
+   ],
+   "expect_h": "b21b61b3073f479b",
+   "update_reason": "Flashpoint Bristol - Easton: also known as Bloc Climbing (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 60,
+   "class": "update",
+   "id": "g-61ca434f8b",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "boulderbrighton.com"
+     ]
+    }
+   ],
+   "expect_h": "f83b8678e1944aa7",
+   "update_reason": "Boulder Brighton: also known as boulderbrighton.com (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 61,
+   "class": "update",
+   "id": "g-8773360f57",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Rockburn Bouldering Centre"
+     ]
+    }
+   ],
+   "expect_h": "a09bb266f7ec0244",
+   "update_reason": "Rockburn: also known as Rockburn Bouldering Centre (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 62,
+   "class": "update",
+   "id": "g-a43e94dabf",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "Folkestone51"
+     ]
+    }
+   ],
+   "expect_h": "a5dbd869e929c3ac",
+   "update_reason": "F51 Climbing Centre: also known as Folkestone51 (text found on the gym's own page, 2026-12-24)"
+  },
+  {
+   "line": 63,
+   "class": "update",
+   "id": "g-a8ed00161d",
+   "changes": [
+    {
+     "field": "aliases",
+     "before": null,
+     "after": [
+      "North West Face"
+     ]
+    }
+   ],
+   "expect_h": "5ed7cf5b5c9dd983",
+   "update_reason": "The Northwest Face: also known as North West Face (text found on the gym's own page, 2026-12-24)"
+  }
+ ]
+}

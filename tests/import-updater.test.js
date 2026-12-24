@@ -49,7 +49,7 @@ function fakeProd({ approved, pending = [] }) {
     },
     async updateSpotInfo(u, gate) {
       assert.ok(gate && Array.isArray(gate.updates) && gate.payloadSha, 'only a gated information fill reaches the database');
-      assert.ok(Object.keys(u.set).every(k => ['website', 'hours', 'day_pass', 'facilities', 'notes', 'name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on'].includes(k)), 'an information fill carries the gym-information fields only');
+      assert.ok(Object.keys(u.set).every(k => ['website', 'hours', 'day_pass', 'facilities', 'notes', 'name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on', 'aliases'].includes(k)), 'an information fill carries the gym-information fields only');
       if (state.hooks.beforePatch) state.hooks.beforePatch(u, state);
       state.infoPatches.push({ id: u.id, set: u.set, updatedAt: u.updatedAt });
       const row = state.approved.find(r => r.id === u.id && r.status === 'approved' && r.updated_at === u.updatedAt);
@@ -847,7 +847,7 @@ test('info records: day_pass and facilities values are validated strictly (byte 
   for (const set of edge) { const w = await world({ records: ix => [info(ix, 'seed-100', set)], approved: infoBase2() }); assert.equal(w.plan.counts.update, 1, JSON.stringify(set).slice(0, 60)); assert.equal(w.plan.importable, true, w.plan.blockers.join()); }
   const V = require('../scripts/lib/gym-import/validate');
   assert.deepEqual([...V.FACILITY_KEYS], ['cafe', 'training', 'kids', 'shoe-hire', 'shop', 'showers', 'parking', 'yoga']);
-  assert.deepEqual([...V.INFO_FIELDS], ['website', 'hours', 'day_pass', 'facilities', 'notes', 'name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on']);
+  assert.deepEqual([...V.INFO_FIELDS], ['website', 'hours', 'day_pass', 'facilities', 'notes', 'name_local', 'address_local', 'visitor', 'info_source', 'info_source_kind', 'info_checked_on', 'aliases']);
 });
 
 test('info day pass + facilities: the validator keys equal the migration check and js/modules/gym-info.js (no drift)', () => {

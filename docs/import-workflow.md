@@ -59,7 +59,7 @@ http(s) URL (same `safeUrl` rule as the app). Any other field (`status`, `commun
 **Record (update existing gym):** `{"intent":"update","id":"<existing id>","reason":"why","set":{"types":[...]}}` — only
 `name, suburb, state, lat, lng, types, address, notes, photo, website, hours, day_pass, facilities` may be set for *planning*; a full record that differs from an existing
 gym is never treated as an update. Optional `expect_h` (the gym's content hash when researched): the plan marks the record invalid
-if the index no longer has that content. **Only location updates, gym-information fills (`website`, `hours`, `day_pass`, `facilities`, `notes`, `name_local`, `address_local`, `visitor` + the provenance trio) and identity corrections (`name`, `suburb`, `types`) can be written** (see "Updating the location of existing gyms", "Filling gym information (website, hours, day pass, facilities, notes)" and "Correcting gym identity (name, suburb, type tags)").
+if the index no longer has that content. **Only location updates, gym-information fills (`website`, `hours`, `day_pass`, `facilities`, `notes`, `name_local`, `address_local`, `aliases`, `visitor` + the provenance trio) and identity corrections (`name`, `suburb`, `types`) can be written** (see "Updating the location of existing gyms", "Filling gym information (website, hours, day pass, facilities, notes)" and "Correcting gym identity (name, suburb, type tags)").
 
 ### Staging records that already exist as a JSON array
 `node scripts/gym-import.js stage-from-file <source.json> --slug <slug> --date YYYY-MM-DD --description "..." [--decisions <decisions.json>]`
@@ -343,7 +343,7 @@ A maintenance batch can also **fill** the public gym-information fields `website
 same updater, gates and verification as a location update. It only ever fills empty fields; nothing is overwritten.
 
 Record: `{"intent":"update","id":"seed-884","expect_h":"<16 hex>","reason":"why (>= 8 chars)","source":"<official URL>","set":{"website":"https://…","hours":{"mon":"6am–10pm","sat":"8am–6pm"},"day_pass":"A$28 adult, A$22 concession","facilities":["cafe","shoe-hire","parking"]}}`
-- `set` holds any of `website`, `hours`, `day_pass`, `facilities`, `notes`, `name_local`, `address_local`, `visitor`, `info_source`, `info_source_kind`, `info_checked_on` (an *info update*) **or** `address/lat/lng` (a location update), never both families in one record; one record per gym (so a gym
+- `set` holds any of `website`, `hours`, `day_pass`, `facilities`, `notes`, `name_local`, `address_local`, `visitor`, `info_source`, `info_source_kind`, `info_checked_on`, `aliases` (an *info update*) **or** `address/lat/lng` (a location update), never both families in one record; one record per gym (so a gym
   that needs both goes in two batches), at most 100 records; a batch may mix info updates, location updates and retirements across different gyms.
 - `website`: a string matching `^https?://\S+$`, parseable as an http(s) URL without credentials, at most 300 characters. `hours`: a plain object with at least one key,
   keys ⊆ `mon tue wed thu fri sat sun`, each value a string of 1–40 characters that is already trimmed and on one line. Anything else is invalid (never silently cleaned), so the
@@ -365,6 +365,9 @@ Record: `{"intent":"update","id":"seed-884","expect_h":"<16 hex>","reason":"why 
 - **Local names and visitor facts (migration `20261101000100`):** `name_local` (1-120) and `address_local` (1-300): trimmed text, no control characters, tabs or line breaks. `visitor`: a non-empty object whose only keys are
   `booking payment english_help id_required shoe_hire note`, each a non-empty trimmed single-line string of at most 160 characters (`spots_visitor_check`). All three are **fill-only** like the other fields (empty = `null`, `''`, or
   `{}` for visitor; a held value is never overwritten and refuses the batch), are not in the content hash or the index, and the PATCH body is exactly the approved set.
+- **Alternative names (migration `20261114000100`):** `aliases`: 1-10 distinct names of 1-120 characters, trimmed, on one line. **Search only**: never shown as the gym's name. Fill-only (empty = `[]`), not in the content
+  hash. Only names the gym uses itself (its site, signage or own social account); `source` must start with the URL of the page that shows them. Aliases in research candidates are leads, not verified: `research stage` never copies
+  them. The same preflight refuses the batch while the column is missing.
 - **Provenance trio:** `info_source` (an `https://` URL, max 400, no credentials/whitespace), `info_source_kind` (`official-site` | `official-social`; `map`, `directory` and everything else are refused) and
   `info_checked_on` (a real `YYYY-MM-DD`, not before 2020-01-01, not in the future) are set **together** in the same `set`. A record whose `set` contains `hours`, `day_pass` or `visitor` **must** carry the whole trio; the trio
   alone, or two of its three fields, is refused. `name_local`, `address_local`, `website`, `facilities` and `notes` may be filled without it (they keep the record-level `source`). With the trio, `source` must be exactly

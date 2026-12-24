@@ -262,3 +262,22 @@ select t.try('a user cannot write someone else''s profile', 'authenticated', '00
   $q$ insert into public.profiles (user_id, display_name) values ('00000000-0000-0000-0000-00000000000b', 'Hijack') $q$, 'row-level security');
 select t.is_true('spot_provenance still shows the adder name to anon (SECURITY DEFINER)', 'anon', null,
   $q$ select added_by = 'Alpha2' from public.spot_provenance('seed-pa') $q$);
+
+-- =============== verified gym aliases (20261114000100_gym_aliases) ===============
+select t.is_true('existing gyms have no aliases', 'anon', null, $q$ select count(*) > 0 and bool_and(aliases = '{}') from public.spots $q$);
+select t.try('the service role can set aliases', 'service_role', null,
+  $q$ update public.spots set aliases = array['Rock Palace', '岩石宫殿'] where id = 'seed-pa' $q$, 'ok');
+select t.is_true('anon reads the aliases of an approved gym', 'anon', null,
+  $q$ select aliases = array['Rock Palace', '岩石宫殿'] from public.spots where id = 'seed-pa' $q$);
+select t.try('11 aliases are refused', 'service_role', null,
+  $q$ update public.spots set aliases = array['1','2','3','4','5','6','7','8','9','10','11'] where id = 'seed-pa' $q$, 'spots_aliases_check');
+select t.try('an untrimmed alias is refused', 'service_role', null, $q$ update public.spots set aliases = array[' x'] where id = 'seed-pa' $q$, 'spots_aliases_check');
+select t.try('an empty alias is refused', 'service_role', null, $q$ update public.spots set aliases = array[''] where id = 'seed-pa' $q$, 'spots_aliases_check');
+select t.try('a null alias is refused', 'service_role', null, $q$ update public.spots set aliases = array[null]::text[] where id = 'seed-pa' $q$, 'spots_aliases_check');
+select t.try('an alias over 120 characters is refused', 'service_role', null, $q$ update public.spots set aliases = array[repeat('x', 121)] where id = 'seed-pa' $q$, 'spots_aliases_check');
+select t.try('an alias with a line break is refused', 'service_role', null, $q$ update public.spots set aliases = array[E'a\nb'] where id = 'seed-pa' $q$, 'spots_aliases_check');
+select t.try('a user may submit a gym that names aliases', 'authenticated', '00000000-0000-0000-0000-00000000000b',
+  $q$ insert into public.spots (id, name, suburb, state, country, lat, lng, types, submitted_by, aliases) values
+      ('community-abababab-abab-abab-abab-abababababab', 'Alias Try', 'Perth', 'WA', 'AU', -31.9, 115.8, '{top-rope}', '00000000-0000-0000-0000-00000000000b', array['Sneaky']) $q$, 'ok');
+select t.is_true('...but the aliases are dropped', 'postgres', null,
+  $q$ select aliases = '{}' and status = 'pending' from public.spots where id = 'community-abababab-abab-abab-abab-abababababab' $q$);

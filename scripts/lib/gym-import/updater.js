@@ -94,7 +94,7 @@ function locationProblems(rec) {
 const emptyInfo = (f, v) => v === null || v === undefined
   || (f === 'hours' && !!v && typeof v === 'object' && !Array.isArray(v) && !Object.keys(v).length)
   || (f === 'day_pass' && v === '')
-  || (f === 'facilities' && Array.isArray(v) && !v.length)
+  || (['facilities', 'aliases'].includes(f) && Array.isArray(v) && !v.length)
   || (['notes', 'name_local', 'address_local'].includes(f) && v === '')
   || (f === 'visitor' && !!v && typeof v === 'object' && !Array.isArray(v) && !Object.keys(v).length);
 // `notes` is the one info field that IS in the content hash. For a record that sets notes the "content unchanged" test therefore uses h0, the hash of the row
@@ -275,12 +275,13 @@ async function runUpdate(opts) {
       res.coverage = 'PARTIAL';
     }
     if (fails().length) return refuse();
-    // Columns added by migration 20261101000100: a batch that fills one must not run against a database that does not have it yet (a missing column would read as "empty").
-    const usedCols = V.NEW_COLUMNS.filter(c => res.updates.some(u => c in u.set));
+    // Columns added by a later migration (validate.js COLUMN_MIGRATION): a batch that fills one must not run against a database that does not have it yet (a missing column would read as "empty").
+    const usedCols = Object.keys(V.COLUMN_MIGRATION).filter(c => res.updates.some(u => c in u.set));
     if (usedCols.length) {
+      const migs = cols => [...new Set(cols.map(c => V.COLUMN_MIGRATION[c]))].join(' + ');
       const missing = await api.missingColumns(usedCols, { service: !!target.serviceKey });
-      if (missing.length) { add('FAIL', `migration ${V.MIGRATION_LOCAL} applied`, `migration ${V.MIGRATION_LOCAL} not applied: production has no column ${missing.join(', ')} (this batch fills ${usedCols.join(', ')}); apply the migration first. Nothing was written.`); return refuse(); }
-      add('PASS', `migration ${V.MIGRATION_LOCAL} applied`, `production has ${usedCols.join(', ')} (read check)`);
+      if (missing.length) { add('FAIL', `migration ${migs(missing)} applied`, `migration ${migs(missing)} not applied: production has no column ${missing.join(', ')} (this batch fills ${usedCols.join(', ')}); apply the migration first. Nothing was written.`); return refuse(); }
+      add('PASS', `migration ${migs(usedCols)} applied`, `production has ${usedCols.join(', ')} (read check)`);
     }
     const snap = await snapshot();
     res.approvedCount = snap.approved.length;

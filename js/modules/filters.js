@@ -32,8 +32,8 @@ export function matches(g, f){
   if(f.open && status(g).state !== 'open') return false;   // unknown hours never count as open
   if(!inPlace(g, f.place)) return false;
   if(f.text){
-    // Name, suburb, address, region and country, by label and by code ("NSW", "JP"), diacritic-insensitive.
-    const hay = fold([g.name, g.suburb, g.address, g.state, stateLabel(g.country, g.state), g.country, COUNTRY_LABELS[g.country], countryEnglish(g.country)].join(' '));
+    // Name (also the local-script one and the verified aliases), suburb, address, region and country, by label and by code ("NSW", "JP"), diacritic-insensitive.
+    const hay = fold([g.name, g.name_local, ...(Array.isArray(g.aliases) ? g.aliases : []), g.suburb, g.address, g.state, stateLabel(g.country, g.state), g.country, COUNTRY_LABELS[g.country], countryEnglish(g.country)].join(' '));
     if(!hay.includes(fold(f.text).trim())) return false;
   }
   return true;
