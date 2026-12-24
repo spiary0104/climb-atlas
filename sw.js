@@ -51,7 +51,8 @@
 // v70: rows right away after a mobile search, no photo cards first (explore.js, list.js).
 // v71: badges, city stamps, empty-screen deer and the About video (brand.js, stamp-html.js, list-html.js, about-video.js); video is never cached.
 // v72: the typed-text filter also matches local-script names and verified aliases (filters.js).
-const CACHE_VERSION = 'v72';
+// v73: the first-visit card on Explore (list-html.js, list.js, explore.css, i18n).
+const CACHE_VERSION = 'v73';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;

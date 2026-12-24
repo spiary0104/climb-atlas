@@ -28,12 +28,17 @@ test('filters: "Has photos" is offered only once 5% of gyms have a photo, and st
   assert.match(read('index.html'), /<fieldset class="filter-section" id="filterSheetPhotos">/);
 });
 
-test('orientation: one escaped line with live counts, an About link and a dismiss button; once per device', async () => {
+test('first-visit card: deer, title, text, city search, an About link and a dismiss button; once per device', async () => {
   const { introHtml } = await listHtml;
   const html = introHtml();
-  assert.match(html, /<strong>Bouldeer<\/strong> helps climbers who travel find a gym anywhere: thousands of bouldering and climbing gyms in 80\+ countries, researched gym by gym\./);
+  assert.match(html, /^<img class="mascot mascot--spot" src="assets\/mascot\/wave-badge\.svg" alt=""/);
+  assert.match(html, /<h2 class="explore-intro-title">Find a climbing gym wherever you travel<\/h2>/);
+  assert.match(html, /<strong>Bouldeer<\/strong> maps thousands of bouldering and climbing gyms in 80\+ countries\. Check in where you climb to collect passport stamps\./);
+  assert.match(html, /<button type="button" class="btn btn-primary explore-intro-search" data-intro-search>.*Search a city<\/button>/);
+  assert.match(read('js/modules/list.js'), /classList\.toggle\('is-plain', show\)/, 'the backpacker replaces the card\'s deer and button (one character per screen)');
+  assert.match(read('js/modules/explore.js'), /if\(action === 'open-search'\)\{ openSearch\(\); return; \}/, 'opens search without touching filters or the URL (works before the gyms load)');
   assert.match(html, /href="\/about"/); assert.match(html, /data-intro-close aria-label="Dismiss"/);
-  assert.ok(!/mascot/.test(read('js/modules/list-html.js')), 'no character in the list builders');
+  assert.ok(!/mascot/.test(read('js/modules/list-html.js')), 'the art comes from brand.js only');
   const src = read('js/modules/list.js');
   assert.match(src, /export const INTRO_KEY = 'bouldeer_intro_seen';/);
   assert.match(src, /export function initList\(callbacks\)\{\r?\n  renderIntro\(\);/, 'rendered at start-up, before the data (no layout shift when the gyms arrive)');

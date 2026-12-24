@@ -71,7 +71,8 @@ export default {
   'explore.detailsOpen': '{name} — Details geöffnet',
   'explore.locateError': 'Standort nicht verfügbar — sortiert nach Name',
   'explore.offline': 'Bouldeer ist gerade nicht erreichbar. Du siehst eine gespeicherte Hallenliste; Anmelden, Speichern und Check-ins gehen wieder, sobald du online bist.',
-  'explore.intro': '{brand} hilft Kletternden auf Reisen, überall eine Halle zu finden: tausende Boulder- und Kletterhallen in über 80 Ländern, Halle für Halle recherchiert.',
+  'explore.introTitle': 'Finde eine Kletterhalle, wohin du auch reist',
+  'explore.intro': '{brand} zeigt tausende Boulder- und Kletterhallen in über 80 Ländern auf der Karte. Checke dort ein, wo du kletterst, und sammle Passstempel.',
   'explore.whereClimbing': 'Wo kletterst du?',
   'explore.searchCity': 'Stadt suchen',
 

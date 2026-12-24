@@ -71,7 +71,8 @@ export default {
   'explore.detailsOpen': '{name} — details open',
   'explore.locateError': 'Location unavailable — sorting by name',
   'explore.offline': 'Can’t reach Bouldeer right now. Showing a saved list of gyms; sign-in, saving and check-ins come back when you’re online.',
-  'explore.intro': '{brand} helps climbers who travel find a gym anywhere: thousands of bouldering and climbing gyms in 80+ countries, researched gym by gym.',
+  'explore.introTitle': 'Find a climbing gym wherever you travel',
+  'explore.intro': '{brand} maps thousands of bouldering and climbing gyms in 80+ countries. Check in where you climb to collect passport stamps.',
   'explore.whereClimbing': 'Where are you climbing?',
   'explore.searchCity': 'Search a city',
 

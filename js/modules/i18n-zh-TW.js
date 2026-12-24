@@ -71,7 +71,8 @@ export default {
   'explore.detailsOpen': '{name} — 已開啟詳細資訊',
   'explore.locateError': '無法取得目前位置，已改為依名稱排序',
   'explore.offline': '暫時無法連線到 Bouldeer，目前顯示已儲存的岩館列表。恢復網路後即可使用登入、收藏和打卡。',
-  'explore.intro': '{brand} 幫助出門旅行的攀岩者在世界各地找到攀岩館：收錄 80 多個國家的數千間抱石館和攀岩館，逐間調查。',
+  'explore.introTitle': '無論去哪裡旅行，都能找到攀岩館',
+  'explore.intro': '{brand} 的地圖收錄 80 多個國家的數千間抱石館和攀岩館。在你攀岩的場館打卡，為護照集印章。',
   'explore.whereClimbing': '你想去哪裡攀岩？',
   'explore.searchCity': '搜尋城市',
 

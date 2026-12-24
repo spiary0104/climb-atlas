@@ -69,7 +69,8 @@ export default {
   'explore.detailsOpen': '{name} — 詳細を表示中',
   'explore.locateError': '位置情報を取得できません — 名前順で並べ替えます',
   'explore.offline': 'Bouldeerに接続できません。保存済みのジム一覧を表示しています。ログイン、保存、チェックインはオンラインに戻ると使えます。',
-  'explore.intro': '{brand}は、旅するクライマーがどこでもジムを見つけられる地図です。80か国以上の数千軒のボルダリングジム・クライミングジムを、1軒ずつ調べて掲載しています。',
+  'explore.introTitle': '旅先でもクライミングジムが見つかる',
+  'explore.intro': '{brand}は、80か国以上の数千軒のボルダリングジム・クライミングジムを載せた地図です。登ったジムでチェックインして、パスポートにスタンプを集めましょう。',
   'explore.whereClimbing': 'どこで登りますか？',
   'explore.searchCity': '都市を検索',
 

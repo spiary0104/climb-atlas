@@ -21,7 +21,9 @@ let timer = null;
 let mode = 'query';        // 'query' | 'browse'
 
 export function rebuildSearchIndex(){
+  const first = !appState.searchIndex;
   appState.searchIndex = buildSearchIndex(appState.spots, { countryLabels: COUNTRY_LABELS, countryAlt: countryEnglish, stateLabel, stateLabelEn, metroName, localFirst });
+  if(first && isSearchOpen()) render();      // opened before the gyms arrived: replace the loading note
 }
 
 function readRecent(){

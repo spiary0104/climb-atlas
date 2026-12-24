@@ -72,7 +72,8 @@ export default {
   'explore.detailsOpen': '{name} — détails ouverts',
   'explore.locateError': 'Position indisponible — tri par nom',
   'explore.offline': 'Impossible de joindre Bouldeer pour le moment. Une liste de salles enregistrée s’affiche\u00a0; la connexion, les favoris et les pointages reviendront une fois en ligne.',
-  'explore.intro': '{brand} aide les grimpeurs qui voyagent à trouver une salle partout\u00a0: des milliers de salles de bloc et d’escalade dans plus de 80 pays, étudiées une à une.',
+  'explore.introTitle': 'Trouvez une salle d’escalade partout où vous voyagez',
+  'explore.intro': '{brand} rassemble sur une carte des milliers de salles de bloc et d’escalade dans plus de 80 pays. Pointez là où vous grimpez pour gagner des tampons de passeport.',
   'explore.whereClimbing': 'Où grimpez-vous\u00a0?',
   'explore.searchCity': 'Rechercher une ville',
 
