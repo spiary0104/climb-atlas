@@ -8,7 +8,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 ## In progress
 ### Apply queue — owner runs scriptsapply-batch.ps1
 - Applied 2026-11-11 (36 batches, verified): Korea 8 sections, cn-shanghai, 14 cn 2026-11-08 cities, 12 China info fills, retire seed-713/499;
-  production then 3,612 gyms. Applied 2026-12-22 and 2026-12-23 (new-gym rounds, verified; last one 46 gyms in 15 countries): production 4,049 gyms (after the 2026-12-24 corrections). Staged 2026-12-25, NOT applied: 31 new gyms in 19 countries (`2026-12-25-*`) and `2026-12-25-corrections` + `-corrections-2` (102 fixes, 8 closed/removed). Open leads: `import/research/FOLLOW-UPS-2026-12-25.md`, `FOLLOW-UPS-2026-12-23-round-2.md`. Still held: 2026-10-12-cn-kunming-changsha and cn-beijing-chengdu (re-review: 3 gyms already exist).
+  production then 3,612 gyms. Applied 2026-12-22 and 2026-12-23 (new-gym rounds, verified; last one 46 gyms in 15 countries): applied 2026-12-25 (22 batches, verified): 31 new gyms in 19 countries, 102 fixes, 8 retired: production 4,072 gyms. Open leads: `import/research/FOLLOW-UPS-2026-12-25.md`, `FOLLOW-UPS-2026-12-23-round-2.md`. Still held: 2026-10-12-cn-kunming-changsha and cn-beijing-chengdu (re-review: 3 gyms already exist).
 - apply-batch.ps1 rebuilds the index and re-plans each batch itself, so committed plan.json files going stale is expected.
 ### China data
 - Chinese names worklist (`import/research/2026-11-22-cn-names-worklist.md`, Results section): 54 names applied 2026-11-22 (`2026-11-22-cn-names-amap-3`, verified 61/61);

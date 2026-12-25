@@ -1,6 +1,6 @@
 # Follow-ups of the third research round (2026-12-25)
 
-Nothing here is applied. New gyms are in the `2026-12-25-<country>` batches, corrections of listed gyms in `2026-12-25-corrections`. The cross-check of 510 listed gyms is `AUDIT-2026-12-25.md`; its confirmed errors were re-checked before staging.
+Applied 2026-12-25 (all 22 batches, verified). New gyms are in the `2026-12-25-<country>` batches, corrections of listed gyms in `2026-12-25-corrections`. The cross-check of 510 listed gyms is `AUDIT-2026-12-25.md`; its confirmed errors were re-checked before staging.
 
 ## Listed gyms whose pin is probably wrong (one source only, so not corrected yet)
 Distance between the listed pin and the US Census point of the listed address. Census interpolates along the street: below about 600 m the pin may be right.

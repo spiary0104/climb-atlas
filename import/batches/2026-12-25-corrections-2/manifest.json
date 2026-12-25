@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-25-corrections-2",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "73c64fb2e56dbe99c89504ce1ee3cab67202e9a78aeee769a5e7224b1489a42e",
+  "payload_sha256": "e1c8be62fcd3d58e2eeae4c811f76eb23a2c61726540a05a78db89c864b5f86a",
+  "confirm_token": "63748b1bafa77b6e",
+  "live_state_sha256": "c2f9f65a52fc26435aa3f518ee369c58898bd76ccbd2057984e777a5ec987a67",
+  "rows_updated": 44,
+  "approved_before": 4047,
+  "approved_after": 4041,
+  "changes": [
+    {
+      "id": "seed-460",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "3ece16b5dea7b1a2",
+      "after_h": "b3a6180895c73acc"
+    },
+    {
+      "id": "seed-437",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "d7507860bdf0c981",
+      "after_h": "4ebbbfe8a0fd6973"
+    },
+    {
+      "id": "seed-443",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "e10a05b479723926",
+      "after_h": "184c916f9c429e59"
+    },
+    {
+      "id": "seed-438",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "02d05213bd2200f5",
+      "after_h": "d4c8a58e7e0c4ba2"
+    },
+    {
+      "id": "seed-456",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "9a3e821bbcef4bbc",
+      "after_h": "03c7d8c3cf2a14d7"
+    },
+    {
+      "id": "seed-432",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "8c246bf869a87ad6",
+      "after_h": "f8bc884cfc24f69a"
+    },
+    {
+      "id": "seed-414",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "ada5945b52de3702",
+      "after_h": "f5f21934028866eb"
+    },
+    {
+      "id": "seed-410",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "a1af2f872c2d3da8",
+      "after_h": "fcd197f970b95f95"
+    },
+    {
+      "id": "seed-431",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "e75019a993af1169",
+      "after_h": "20647c92192ef1aa"
+    },
+    {
+      "id": "seed-440",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "f3277e2c4c7a32b5",
+      "after_h": "4fa7bda91f396dd5"
+    },
+    {
+      "id": "seed-413",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "371bc53bcead5dc8",
+      "after_h": "5df91e8cd9433adc"
+    },
+    {
+      "id": "seed-455",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "1c40fc44f021a2de",
+      "after_h": "37e0762cd71183ac"
+    },
+    {
+      "id": "seed-450",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "9432a12ed7c1d92f",
+      "after_h": "b824925af29f9404"
+    },
+    {
+      "id": "seed-408",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "0cf9ff86160be104",
+      "after_h": "9a7b99c4f5cbe4ad"
+    },
+    {
+      "id": "seed-451",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "c6fef82536f3d2f6",
+      "after_h": "aab50876b76ccbd7"
+    },
+    {
+      "id": "g-708f28b761",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "8b55634d8f6b4eaa",
+      "after_h": "e2cb2e63760e0b93"
+    },
+    {
+      "id": "g-1051fd5339",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "00ec5f419edc0be8",
+      "after_h": "0d2890ae4b9bdb8b"
+    },
+    {
+      "id": "g-5a3527de6f",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "f1d57d668d841c3c",
+      "after_h": "cad60fd2725a4e36"
+    },
+    {
+      "id": "g-8d47c63847",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "d6235e9386a98360",
+      "after_h": "5af93d2819be1997"
+    },
+    {
+      "id": "g-271ed72c15",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "19536901cc02e6e4",
+      "after_h": "1f7b7526c3ce265f"
+    },
+    {
+      "id": "seed-415",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "3561c33c9c10ee17",
+      "after_h": "40f621c575297365"
+    },
+    {
+      "id": "seed-419",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "c650e40310a3f89f",
+      "after_h": "41210bc7a2fc3218"
+    },
+    {
+      "id": "seed-453",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "78f73f7416ebd171",
+      "after_h": "60aed16cc2091634"
+    },
+    {
+      "id": "g-f277b39f92",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "fcea94be59722a54",
+      "after_h": "b8bd43101bc0c9eb"
+    },
+    {
+      "id": "g-e13991e972",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "121425cb56c48228",
+      "after_h": "852641c028f5a1ab"
+    },
+    {
+      "id": "seed-1247",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "625419e378fd07a8",
+      "after_h": "d3e541885b600663"
+    },
+    {
+      "id": "g-0703ea4135",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "9b73a4119a82a005",
+      "after_h": "9728a2d0169166ef"
+    },
+    {
+      "id": "g-30e50e2133",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "ec47837485aa43c3",
+      "after_h": "afbb88b77c3d60b8"
+    },
+    {
+      "id": "g-fcab43fa8c",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "4f9e6793e0001a0f",
+      "after_h": "8c7c987bb47c492c"
+    },
+    {
+      "id": "seed-256",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "e8ef3f35b7db8d12",
+      "after_h": "5d0adab87a5913c9"
+    },
+    {
+      "id": "seed-215",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "084de88bdd18d9f3",
+      "after_h": "f89f05d415c2731d"
+    },
+    {
+      "id": "seed-1365",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "bf31303959278860",
+      "after_h": "1fc974d0da40860d"
+    },
+    {
+      "id": "seed-335",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "dcbf092be949db22",
+      "after_h": "34c199fc0e453f4f"
+    },
+    {
+      "id": "seed-259",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "eb1bc7348e3879af",
+      "after_h": "5afe198b4238ec20"
+    },
+    {
+      "id": "seed-379",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "701ee00a90aaaa84",
+      "after_h": "3801c250a06058bf"
+    },
+    {
+      "id": "seed-94",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "f6d819629d0c04cc",
+      "after_h": "c765c82f05c5f682"
+    },
+    {
+      "id": "seed-1099",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "b16e40da9c692d6d",
+      "after_h": "1375c43d3983c8a9"
+    },
+    {
+      "id": "seed-1100",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "3f37d5010dd3085a",
+      "after_h": "cdb2d0f757df37ae"
+    },
+    {
+      "id": "seed-949",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "01bd8bc1aff3e711",
+      "after_h": "25fdbe726bce2274"
+    },
+    {
+      "id": "seed-885",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "57d91f9344cf8655",
+      "after_h": "c95300e940dffa65"
+    },
+    {
+      "id": "seed-1743",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "1527102ce587cd1a",
+      "after_h": "d9bd0b1e7aebd813"
+    },
+    {
+      "id": "g-7f559f26dd",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "b030c258fefd16f2",
+      "after_h": "dbe4e366ff12c83b"
+    },
+    {
+      "id": "g-51de64e903",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "6518908a5ba31ba4",
+      "after_h": "63fceb1c0fb3a037"
+    },
+    {
+      "id": "seed-925",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "97cadc4bd60b89f2",
+      "after_h": "3f30d6c22309dae9"
+    }
+  ],
+  "rows_identity_changed": 1,
+  "identity_changed": [
+    {
+      "id": "seed-1836",
+      "fields": [
+        "types"
+      ],
+      "expect_h": "9b57930a4cbe34fa",
+      "after_h": "0399b59948a9ecd8"
+    }
+  ],
+  "rows_retired": 6,
+  "retired": [
+    "g-955c407d0e",
+    "g-3ee5338026",
+    "g-f96c32d46b",
+    "g-f230eccf5d",
+    "g-e10b8d6c40",
+    "g-e16d7c02e8"
+  ],
+  "retirements": [
+    {
+      "id": "g-955c407d0e",
+      "reason_code": "closed",
+      "reason": "Closed for good on 21 December 2026 (own site).",
+      "expect_h": "e5ef6c23d5ac75ee"
+    },
+    {
+      "id": "g-3ee5338026",
+      "reason_code": "closed",
+      "reason": "Closed for good on 7 November 2026 (own site).",
+      "expect_h": "d50904a59e01f3e8"
+    },
+    {
+      "id": "g-f96c32d46b",
+      "reason_code": "closed",
+      "reason": "Closed: last day was 15 November 2026 (own announcement).",
+      "expect_h": "172847970f24d4d9"
+    },
+    {
+      "id": "g-f230eccf5d",
+      "reason_code": "closed",
+      "reason": "Closed: last day was 26 June 2025 (gym announcement, reported by Mothership).",
+      "expect_h": "0544179b4b113bf8"
+    },
+    {
+      "id": "g-e10b8d6c40",
+      "reason_code": "closed",
+      "reason": "Closed: the owner announced 29 November 2026 as the last day; no new lease.",
+      "expect_h": "e421e974bc4541fb"
+    },
+    {
+      "id": "g-e16d7c02e8",
+      "reason_code": "insufficient-evidence",
+      "reason": "No longer in the gym lists of Block'Out or its partner Arkose (checked 2026-12-25); its own page is gone. Arkose - Tours Nord stays listed.",
+      "expect_h": "c5cd021d0ce4868c"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 51,
+    "problems": []
+  },
+  "started_at": "2026-12-25T04:54:47.530Z",
+  "finished_at": "2026-12-25T04:55:02.025Z",
+  "ids": [
+    "seed-460",
+    "seed-437",
+    "seed-443",
+    "seed-438",
+    "seed-456",
+    "seed-432",
+    "seed-414",
+    "seed-410",
+    "seed-431",
+    "seed-440",
+    "seed-413",
+    "seed-455",
+    "seed-450",
+    "seed-408",
+    "seed-451",
+    "g-708f28b761",
+    "g-1051fd5339",
+    "g-5a3527de6f",
+    "g-8d47c63847",
+    "g-271ed72c15",
+    "seed-415",
+    "seed-419",
+    "seed-453",
+    "g-f277b39f92",
+    "g-e13991e972",
+    "seed-1247",
+    "g-0703ea4135",
+    "g-30e50e2133",
+    "g-fcab43fa8c",
+    "seed-256",
+    "seed-215",
+    "seed-1365",
+    "seed-335",
+    "seed-259",
+    "seed-379",
+    "seed-94",
+    "seed-1099",
+    "seed-1100",
+    "seed-949",
+    "seed-885",
+    "seed-1743",
+    "g-7f559f26dd",
+    "g-51de64e903",
+    "seed-925",
+    "g-955c407d0e",
+    "g-3ee5338026",
+    "g-f96c32d46b",
+    "g-f230eccf5d",
+    "g-e10b8d6c40",
+    "g-e16d7c02e8",
+    "seed-1836"
+  ]
+}
