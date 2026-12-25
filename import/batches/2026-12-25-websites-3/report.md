@@ -12,7 +12,7 @@
 | Rejected by a human decision | 0 |
 | **Total records in batch** | 81 |
 
-Index: 4072 known gyms (sha256 398ffc03f4fe…). Plan: 459272f2f115… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha.
+Index: 4068 known gyms (sha256 8dd14e68ae86…). Plan: b9800154c404… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha.
 
 ## Updates to existing gyms (81)
 

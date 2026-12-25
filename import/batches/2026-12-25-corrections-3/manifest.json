@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-25-corrections-3",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "a40517671e221f89296ba8622c547bc63729bf9132f4381f0fba8e4475a4d964",
+  "payload_sha256": "bb5bf9f5f6928e1fc5476ee7faac86c9317f9f659c9d58a7114ce24536689552",
+  "confirm_token": "42a01627f21aa8a3",
+  "live_state_sha256": "3ab41a1a6664db3920fcc8244a90a3c9bbc31276f7ff5cdb507581db20710891",
+  "rows_updated": 1,
+  "approved_before": 4072,
+  "approved_after": 4068,
+  "changes": [
+    {
+      "id": "seed-1608",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "61939167960e5210",
+      "after_h": "38c2acef97fa0b05"
+    }
+  ],
+  "rows_retired": 4,
+  "retired": [
+    "seed-144",
+    "seed-1831",
+    "seed-1844",
+    "seed-1851"
+  ],
+  "retirements": [
+    {
+      "id": "seed-144",
+      "reason_code": "closed",
+      "reason": "Closed since a fire on 2 November 2025; website offline, no reopening found (owner decision 2026-12-25).",
+      "expect_h": "f7b4426eb0b8da3c"
+    },
+    {
+      "id": "seed-1831",
+      "reason_code": "closed",
+      "reason": "Closed in April 2025 according to the BaseClimb list of Hong Kong gyms (updated August 2026); the Little Steps Asia guide also marks the venue as closed.",
+      "expect_h": "70a3acc3f8db84c4"
+    },
+    {
+      "id": "seed-1844",
+      "reason_code": "closed",
+      "reason": "Marked closed in the BaseClimb list of Hong Kong gyms (updated August 2026); a search extract of the operator's own Facebook page announces a stock clearance and the end of the gym.",
+      "expect_h": "15ac9184474c54be"
+    },
+    {
+      "id": "seed-1851",
+      "reason_code": "closed",
+      "reason": "Last day of business was 18 August 2024 according to the BaseClimb list of Hong Kong gyms (updated August 2026).",
+      "expect_h": "fa7df3e63c594ce9"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 5,
+    "problems": []
+  },
+  "started_at": "2026-12-25T09:32:20.792Z",
+  "finished_at": "2026-12-25T09:32:26.001Z",
+  "ids": [
+    "seed-144",
+    "seed-1831",
+    "seed-1844",
+    "seed-1851",
+    "seed-1608"
+  ]
+}
