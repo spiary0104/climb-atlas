@@ -218,13 +218,13 @@ Browser check of sites that had failed, websites found through OpenStreetMap, cl
 
 299 of the 1,240 listed gyms still open were checked (`CHECKED-2026-12-25-round-5.ndjson`): 118 of them only by a match in the
 Climb Map directory, which shows the place exists there but is weaker than the gym's own site. 941 are left (China 450, South Korea 134).
-Staged: `2026-12-25-websites-3`, `-4` (161 websites), `2026-12-25-corrections-3` (4 closed, 1 taken over, 1 moved).
+Staged: `2026-12-25-websites-3`, `-4` (161 websites), `2026-12-25-corrections-3` (4 closed, 1 moved).
 
 ### Check again
 - Klimzaal Boulder, Herent, Belgium (`g-d91bb7acc2`): closed in Herent since 2026-12-25, moving to Studio Manhattan, Kolonel Begaultlaan 21, Leuven.
   Opening date not announced (https://www.boulder.one/). Change address and pin once it is open.
 - Urban Stone, Hong Kong (`seed-1851`, retire staged): one source with an exact last day (18 August 2024); no notice of the gym itself read.
-- `seed-1833` (Proxy, renamed to Vita Beta Quarry Bay in the staged batch): afterwards fill the website https://www.vitabeta.hk/ in a separate batch.
+- `seed-1833` Proxy Climbing, Hong Kong: Vita Beta (https://www.vitabeta.hk/) runs this hall since August 2026. The rename is blocked by the duplicate check (same name as `seed-1849`, 13.7 km away); needs an owner decision, nothing staged.
 - `seed-1177` Hong Jong-Yeol, Pyeongtaek: Climb Map shows Freewall (프리월) at this address and Hong Jong-Yeol at 비전2로 216. One source.
 - `seed-1230` Cheongju International Sports Climbing Center: Climb Map says 내수읍 초정약수로 57, 2.9 km from our pin. One source.
 - `seed-1609` B-Plus, Taichung: Climb Map pin 24.1880096,120.6378785 is 3.3 km from ours. One source.

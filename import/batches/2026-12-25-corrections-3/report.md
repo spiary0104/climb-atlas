@@ -1,6 +1,6 @@
 # Import dry-run: 2026-12-25-corrections-3
 
-**Result: NOT importable yet** — this report is a dry-run; nothing was written anywhere except this batch directory.
+**Result: READY for review/import** — this report is a dry-run; nothing was written anywhere except this batch directory.
 
 | What would happen | Records |
 |---|---:|
@@ -9,23 +9,15 @@
 | Retire existing gyms (closed / duplicate: status becomes rejected, record kept) | 4 |
 | Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
 | Probable duplicates — need a human decision | 0 |
-| Invalid — rejected | 1 |
+| Invalid — rejected | 0 |
 | Rejected by a human decision | 0 |
-| **Total records in batch** | 6 |
+| **Total records in batch** | 5 |
 
 Index: 4072 known gyms (sha256 398ffc03f4fe…). Plan: a40517671e22… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha.
 
-## Blockers
-- 1 invalid record(s) must be fixed or removed
-
-## Invalid records (1)
-
-- line 5:
-  - `rename-duplicates-other-gym` (name): the corrected identity of seed-1833 "Proxy Climbing" would make it a probable duplicate of seed-1849 "Vita Beta Climbing Gym (Tsuen Wan)" -- same-name-but-pin-differs, 13684 m
-
 ## Updates to existing gyms (1)
 
-- line 6 `seed-1608` — The gym is now at Lane 56 of Zhongzheng Road (travel.yam.com and housefeel.com.tw print this address); OpenStreetMap has this exact house number.
+- line 5 `seed-1608` — The gym is now at Lane 56 of Zhongzheng Road (travel.yam.com and housefeel.com.tw print this address); OpenStreetMap has this exact house number.
   - address: "No.58-12 Sanhe Rd, Xinzhuang District, New Taipei City 242, Taiwan" → "No. 5, Lane 56, Zhongzheng Rd, Xinzhuang District, New Taipei City 242, Taiwan"
   - lat: 25.0351413 → 25.0409365
   - lng: 121.4453134 → 121.4608591
@@ -41,5 +33,5 @@ Each gym is set to `rejected` with the reason below (the moderator UI's own deci
 
 ## Warnings
 
-- `large-pin-move` × 1: lines 6
+- `large-pin-move` × 1: lines 5
 
