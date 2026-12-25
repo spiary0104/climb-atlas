@@ -53,7 +53,7 @@ js/modules/constants.js Labels, fly targets, zoom thresholds, LIST_CAP
 js/modules/regions.js   STATES_BY_COUNTRY (static)
 js/modules/utils.js     escapeHtml, directionsUrl, showToast
 js/modules/explore.js   Explore controller: render(), selection, peek, URL state, landing
-js/modules/map.js       Map, clusters, pins, label tiers (handlers from explore.js)
+js/modules/map.js       Map, clusters, pins, label tiers (handlers from explore.js); stars.js = star field behind the globe
 js/modules/list.js      Viewport-scoped list, sort, cap, empty states, carousel
 js/modules/filters.js   Chips, All filters sheet, filter predicate
 js/modules/search.js    Search combobox (+ search-index.js, pure)

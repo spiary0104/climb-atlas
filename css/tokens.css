@@ -222,6 +222,7 @@
   --map-sky:var(--palette-paper-4);
   --map-horizon:var(--palette-paper-5);
   --map-fog:var(--palette-paper-4);
+  --map-star:var(--palette-bark-3);      /* the quiet star field behind the globe (stars.js) */
   /* Paper-toned mini maps on document pages (gym, region, city); Explore stays dark (sec. 8, Brand Pass) */
   --map-paper-land:var(--palette-paper-1);
   --map-paper-line:var(--palette-paper-5);
@@ -257,6 +258,7 @@
   --map-sky:var(--palette-rock-0);
   --map-horizon:var(--palette-rock-3);
   --map-fog:var(--palette-rock-0);
+  --map-star:var(--palette-rock-8);
   --map-road-label:var(--palette-rock-8);
   --map-tint:var(--palette-rock-4);   /* hue/saturation given to every dark basemap fill/line (warmBasemap) */
 }
