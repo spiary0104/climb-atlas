@@ -296,6 +296,7 @@
 }
 
 /* Region labels over the map: Inter, ink text + paper halo, no accent colour. */
+/* Label colours are --map-* only: the dark map style changes those, not the --color-text-* roles. */
 .region-label{
   color:var(--map-label-text);
   font-family:var(--font-text);
@@ -304,11 +305,11 @@
   text-shadow:0 0 var(--space-1) var(--map-label-halo), 0 0 var(--space-2) var(--map-label-halo);
   white-space:nowrap;pointer-events:none;
 }
-.region-label.continent-label{pointer-events:auto;cursor:pointer;font-size:var(--type-text-md-size);line-height:var(--type-text-md-line);color:var(--color-text-primary);}
+.region-label.continent-label{pointer-events:auto;cursor:pointer;font-size:var(--type-text-md-size);line-height:var(--type-text-md-line);}
 /* MapLibre dims markers on the globe's far side; a continent label is a permanent navigation anchor, so it never fades. */
 .region-label.continent-label.maplibregl-marker-covered{opacity:1 !important;}
 .region-label.country-tier-label{font-size:var(--type-caption-size);line-height:var(--type-caption-line);}
-.region-label.state-tier-label{font-weight:var(--font-weight-medium);color:var(--color-text-secondary);}
+.region-label.state-tier-label{font-weight:var(--font-weight-medium);color:var(--map-label-text-secondary);}
 
 /* ===== Peek card (desktop: over the map, below the "Search as I move" toggle) ======================================== */
 .peek{
