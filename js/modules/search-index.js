@@ -61,7 +61,7 @@ export function buildSearchIndex(spots, { countryLabels = {}, countryAlt = () =>
       if(!e) continue;
       e.count++; e.bounds = extend(e.bounds, g);
     }
-    // g.aliases (verified alternative names, migration 20261114000100) is read when the list query carries it; absent today.
+    // g.aliases (verified alternative names, migration 20261114000100) comes with the list query (LIST_COLUMNS).
     const aliases = Array.isArray(g.aliases) ? g.aliases.filter(a => typeof a === 'string').join(' ') : '';
     const other = g.name_local && String(g.name_local).trim() !== String(g.name || '').trim() ? String(g.name_local).trim() : '';
     const swap = !!other && localFirst(g);   // the gym's own name leads (list-html localFirst); the English name goes second
