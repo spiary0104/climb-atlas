@@ -88,7 +88,7 @@ node scripts/gym-import.js research stage <section>       # needs a current reco
 
 **Candidate:** `cid` (unique, not `seed-`/`community-`/`g-`), `name`, `name_local`, `address_local`, `aliases[]`, `chain`, `country`, `state`, `suburb`, `address`,
 `lat`, `lng`, `coord_source{source, method: osm|official-map|chain-store-list|geocoded-address|map-service-pin, ref}`, `coord_precision`
-(`entrance|building|street|area`), `types`, `website`, `category` (`commercial-gym|university|club|outdoor-area|shop|other|kids-only|members-only|appointment-only`; the last three are never listed: blocked `not-public`, owner decision 2026-11-11), `status_claim`
+(`entrance|building|street|area`), `types`, `website`, `category` (`commercial-gym|university|club|outdoor-area|shop|other|board-only|kids-only|members-only|appointment-only`; the last three are never listed: blocked `not-public`, owner decision 2026-11-11; `board-only`, a room with training boards only, is blocked `not-a-gym`, owner decision 2026-12-25), `status_claim`
 (`open|closed|opening-soon|temporary|unknown`), `bouldering` (`yes|no|unknown`), `evidence[{source, url, accessed, supports[]}]`, `research_notes`, `notes`,
 `photo`. Coordinates always come from an identified source; `website`, evidence and notes stay in the research files; a gym's website, hours, day pass and facilities reach production only through a separate fill batch (see "Filling gym information (website, hours, day pass, facilities, notes)").
 `types` includes `indoor-bouldering` exactly when `bouldering` is `yes`; a candidate whose bouldering is `unknown` or `no` may have an empty `types`

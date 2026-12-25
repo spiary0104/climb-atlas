@@ -41,12 +41,12 @@
   "existing_identical": 0,
   "existing_content_differs": 0,
   "new_id_not_frozen": 0,
-  "warnings": 41
+  "warnings": 42
  },
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "78501b1ebb3d1346450048f59383b667b6e5ee4c7fb00dfc5abae0805cd33f90",
+ "plan_sha256": "762b658f94abec4be66dec9775f7a1e7f34e25c2a2840270ad331a725575886a",
  "records": [
   {
    "line": 1,
@@ -1141,10 +1141,27 @@
      "field": "address",
      "before": null,
      "after": "Königsbrücker Str. 96, 01099 Dresden, Germany"
+    },
+    {
+     "field": "lat",
+     "before": 51.06,
+     "after": 51.0799639
+    },
+    {
+     "field": "lng",
+     "before": 13.745,
+     "after": 13.7601293
     }
    ],
    "expect_h": "4c025ab0e4b855b4",
-   "update_reason": "The gym's own site prints this address; the listing had none. The pin is not changed."
+   "update_reason": "The gym's own site prints this address; the listing had none. OpenStreetMap has the gym at this address (hall 8), 2.5 km from the old pin.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 2459 m"
+    }
+   ]
   },
   {
    "line": 44,

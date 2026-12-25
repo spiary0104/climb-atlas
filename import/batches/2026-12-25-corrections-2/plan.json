@@ -1,0 +1,1176 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-25-corrections-2",
+ "index": {
+  "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+  "count": 4049,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-25-belgium",
+  "2026-12-25-bulgaria",
+  "2026-12-25-czechia",
+  "2026-12-25-france",
+  "2026-12-25-germany",
+  "2026-12-25-hungary",
+  "2026-12-25-italy",
+  "2026-12-25-latvia",
+  "2026-12-25-luxembourg",
+  "2026-12-25-malaysia",
+  "2026-12-25-new-zealand",
+  "2026-12-25-poland",
+  "2026-12-25-romania",
+  "2026-12-25-slovakia",
+  "2026-12-25-slovenia",
+  "2026-12-25-spain",
+  "2026-12-25-switzerland",
+  "2026-12-25-ukraine",
+  "2026-12-25-united-kingdom"
+ ],
+ "counts": {
+  "records": 50,
+  "new": 0,
+  "existing": 0,
+  "update": 44,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "retire": 6,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 26
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "63ccefaf302a55abb4a62cf07d645b3ff9e8079c60ff10eb9933b5efd4f76cd3",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "seed-460",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.7433912,
+     "after": 35.782436
+    },
+    {
+     "field": "lng",
+     "before": 139.8473472,
+     "after": 139.884705
+    }
+   ],
+   "expect_h": "3ece16b5dea7b1a2",
+   "update_reason": "The map pin is 5.5 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 5496 m"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "seed-437",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 34.6889,
+     "after": 34.662354
+    },
+    {
+     "field": "lng",
+     "before": 135.1833,
+     "after": 135.152344
+    }
+   ],
+   "expect_h": "d7507860bdf0c981",
+   "update_reason": "The map pin is 4.1 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4090 m"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "seed-443",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 34.3644789,
+     "after": 34.399899
+    },
+    {
+     "field": "lng",
+     "before": 132.3608463,
+     "after": 132.360565
+    }
+   ],
+   "expect_h": "e10a05b479723926",
+   "update_reason": "The map pin is 3.9 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 3939 m"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "class": "update",
+   "id": "seed-438",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 38.224298,
+     "after": 38.195137
+    },
+    {
+     "field": "lng",
+     "before": 140.8772465,
+     "after": 140.871063
+    }
+   ],
+   "expect_h": "02d05213bd2200f5",
+   "update_reason": "The map pin is 3.3 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 3287 m"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "class": "update",
+   "id": "seed-456",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.7512814,
+     "after": 35.762962
+    },
+    {
+     "field": "lng",
+     "before": 139.7087794,
+     "after": 139.694565
+    }
+   ],
+   "expect_h": "9a3e821bbcef4bbc",
+   "update_reason": "The map pin is 1.8 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1825 m"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "seed-432",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.5389,
+     "after": 35.553181
+    },
+    {
+     "field": "lng",
+     "before": 139.5893,
+     "after": 139.579468
+    }
+   ],
+   "expect_h": "8c246bf869a87ad6",
+   "update_reason": "The map pin is 1.8 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1820 m"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "class": "update",
+   "id": "seed-414",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 34.6656,
+     "after": 34.681332
+    },
+    {
+     "field": "lng",
+     "before": 135.5008,
+     "after": 135.502548
+    }
+   ],
+   "expect_h": "ada5945b52de3702",
+   "update_reason": "The map pin is 1.8 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1757 m"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "class": "update",
+   "id": "seed-410",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.6285,
+     "after": 35.626842
+    },
+    {
+     "field": "lng",
+     "before": 139.7387,
+     "after": 139.756729
+    }
+   ],
+   "expect_h": "a1af2f872c2d3da8",
+   "update_reason": "The map pin is 1.6 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1640 m"
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "class": "update",
+   "id": "seed-431",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.5476,
+     "after": 35.536182
+    },
+    {
+     "field": "lng",
+     "before": 139.6363,
+     "after": 139.633606
+    }
+   ],
+   "expect_h": "e75019a993af1169",
+   "update_reason": "The map pin is 1.3 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1293 m"
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "class": "update",
+   "id": "seed-440",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 38.2661529,
+     "after": 38.256306
+    },
+    {
+     "field": "lng",
+     "before": 140.909842,
+     "after": 140.912933
+    }
+   ],
+   "expect_h": "f3277e2c4c7a32b5",
+   "update_reason": "The map pin is 1.1 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1128 m"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "class": "update",
+   "id": "seed-413",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.6595,
+     "after": 35.663479
+    },
+    {
+     "field": "lng",
+     "before": 139.8735,
+     "after": 139.877853
+    }
+   ],
+   "expect_h": "371bc53bcead5dc8",
+   "update_reason": "The map pin is 592 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 592 m"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "class": "update",
+   "id": "seed-455",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.7086179,
+     "after": 35.71254
+    },
+    {
+     "field": "lng",
+     "before": 139.6629399,
+     "after": 139.667267
+    }
+   ],
+   "expect_h": "1c40fc44f021a2de",
+   "update_reason": "The map pin is 586 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 586 m"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "class": "update",
+   "id": "seed-450",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.9018551,
+     "after": 35.905388
+    },
+    {
+     "field": "lng",
+     "before": 139.6304748,
+     "after": 139.626755
+    }
+   ],
+   "expect_h": "9432a12ed7c1d92f",
+   "update_reason": "The map pin is 516 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 516 m"
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "class": "update",
+   "id": "seed-408",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.6924,
+     "after": 35.692272
+    },
+    {
+     "field": "lng",
+     "before": 139.7268,
+     "after": 139.722198
+    }
+   ],
+   "expect_h": "0cf9ff86160be104",
+   "update_reason": "The map pin is 416 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged."
+  },
+  {
+   "line": 15,
+   "class": "update",
+   "id": "seed-451",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.8493501,
+     "after": 35.847034
+    },
+    {
+     "field": "lng",
+     "before": 139.6294447,
+     "after": 139.626251
+    }
+   ],
+   "expect_h": "c6fef82536f3d2f6",
+   "update_reason": "The map pin is 386 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged."
+  },
+  {
+   "line": 16,
+   "class": "update",
+   "id": "g-708f28b761",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.711499,
+     "after": 35.713528
+    },
+    {
+     "field": "lng",
+     "before": 139.696544,
+     "after": 139.702347
+    }
+   ],
+   "expect_h": "8b55634d8f6b4eaa",
+   "update_reason": "The map pin is 570 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 570 m"
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "class": "update",
+   "id": "g-1051fd5339",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 32.8290881,
+     "after": 32.829399
+    },
+    {
+     "field": "lng",
+     "before": 130.7966143,
+     "after": 130.791458
+    }
+   ],
+   "expect_h": "00ec5f419edc0be8",
+   "update_reason": "The map pin is 483 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged."
+  },
+  {
+   "line": 18,
+   "class": "update",
+   "id": "g-5a3527de6f",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.701479,
+     "after": 35.69788
+    },
+    {
+     "field": "lng",
+     "before": 139.646228,
+     "after": 139.644882
+    }
+   ],
+   "expect_h": "f1d57d668d841c3c",
+   "update_reason": "The map pin is 418 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged."
+  },
+  {
+   "line": 19,
+   "class": "update",
+   "id": "g-8d47c63847",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 24.3902249,
+     "after": 24.337194
+    },
+    {
+     "field": "lng",
+     "before": 124.1725445,
+     "after": 124.169868
+    }
+   ],
+   "expect_h": "d6235e9386a98360",
+   "update_reason": "The map pin is 5.9 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 5903 m"
+    }
+   ]
+  },
+  {
+   "line": 20,
+   "class": "update",
+   "id": "g-271ed72c15",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.7954167,
+     "after": 35.793278
+    },
+    {
+     "field": "lng",
+     "before": 139.7312236,
+     "after": 139.72995
+    }
+   ],
+   "expect_h": "19536901cc02e6e4",
+   "update_reason": "The map pin is 264 m away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged."
+  },
+  {
+   "line": 21,
+   "class": "update",
+   "id": "seed-415",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 34.7024,
+     "after": 34.70583
+    },
+    {
+     "field": "lng",
+     "before": 135.4959,
+     "after": 135.49434
+    }
+   ],
+   "expect_h": "3561c33c9c10ee17",
+   "update_reason": "The map pin is 407 m away from the gym: Japan's national address search puts the listed address here. The address is unchanged."
+  },
+  {
+   "line": 22,
+   "class": "update",
+   "id": "seed-419",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.0116,
+     "after": 35.00668
+    },
+    {
+     "field": "lng",
+     "before": 135.7681,
+     "after": 135.76752
+    }
+   ],
+   "expect_h": "c650e40310a3f89f",
+   "update_reason": "The map pin is 550 m away from the gym: Japan's national address search puts the listed address here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 550 m"
+    }
+   ]
+  },
+  {
+   "line": 23,
+   "class": "update",
+   "id": "seed-453",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.6469025,
+     "after": 35.6432
+    },
+    {
+     "field": "lng",
+     "before": 139.652531,
+     "after": 139.66904
+    }
+   ],
+   "expect_h": "78f73f7416ebd171",
+   "update_reason": "The map pin is 1.5 km away from the gym: Japan's national address search puts the listed address here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1548 m"
+    }
+   ]
+  },
+  {
+   "line": 24,
+   "class": "update",
+   "id": "g-f277b39f92",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.5302136,
+     "after": 35.53135
+    },
+    {
+     "field": "lng",
+     "before": 139.6973611,
+     "after": 139.70015
+    }
+   ],
+   "expect_h": "fcea94be59722a54",
+   "update_reason": "The map pin is 282 m away from the gym: Japan's national address search puts the listed address here. The address is unchanged."
+  },
+  {
+   "line": 25,
+   "class": "update",
+   "id": "g-e13991e972",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 36.021833,
+     "after": 36.02778
+    },
+    {
+     "field": "lng",
+     "before": 138.088976,
+     "after": 138.10788
+    }
+   ],
+   "expect_h": "121425cb56c48228",
+   "update_reason": "The map pin is 1.8 km away from the gym: Japan's national address search puts the listed address here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1824 m"
+    }
+   ]
+  },
+  {
+   "line": 26,
+   "class": "update",
+   "id": "seed-1247",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 40.4513912,
+     "after": 40.46534
+    },
+    {
+     "field": "lng",
+     "before": -3.9997373,
+     "after": -3.69594
+    }
+   ],
+   "expect_h": "625419e378fd07a8",
+   "update_reason": "The map pin is 25.8 km away from the gym: the gym's own site prints this address and Spain's official geocoder (CartoCiudad) puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 25750 m"
+    }
+   ]
+  },
+  {
+   "line": 27,
+   "class": "update",
+   "id": "g-0703ea4135",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 46.3359162,
+     "after": 46.339475
+    },
+    {
+     "field": "lng",
+     "before": -0.4249215,
+     "after": -0.419709
+    }
+   ],
+   "expect_h": "9b73a4119a82a005",
+   "update_reason": "The map pin is 563 m away from the gym: the gym's own site prints this address and the French national address register puts it here. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 563 m"
+    }
+   ]
+  },
+  {
+   "line": 28,
+   "class": "update",
+   "id": "g-30e50e2133",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 43.111521,
+     "after": 43.108968
+    },
+    {
+     "field": "lng",
+     "before": 5.842324,
+     "after": 5.84305
+    }
+   ],
+   "expect_h": "ec47837485aa43c3",
+   "update_reason": "The map pin is 290 m away from the gym: the gym's own site prints this address and the French national address register puts it here. The address is unchanged."
+  },
+  {
+   "line": 29,
+   "class": "update",
+   "id": "g-fcab43fa8c",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 46.1727808965635,
+     "after": 46.1727028
+    },
+    {
+     "field": "lng",
+     "before": 8.99829409067932,
+     "after": 9.0032978
+    }
+   ],
+   "expect_h": "4f9e6793e0001a0f",
+   "update_reason": "The map pin is 385 m away from the gym: the gym's own site prints this address and the Swiss federal building register puts it here. The address is unchanged."
+  },
+  {
+   "line": 30,
+   "class": "update",
+   "id": "seed-256",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 37.0965,
+     "after": 37.1232604
+    },
+    {
+     "field": "lng",
+     "before": -113.5684,
+     "after": -113.5247927
+    }
+   ],
+   "expect_h": "e8ef3f35b7db8d12",
+   "update_reason": "The map pin is 4.9 km away from the gym: the gym's own site gives these coordinates. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4879 m"
+    }
+   ]
+  },
+  {
+   "line": 31,
+   "class": "update",
+   "id": "seed-215",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 41.0760835,
+     "after": 41.0881445
+    },
+    {
+     "field": "lng",
+     "before": -73.7797846,
+     "after": -73.7872205
+    }
+   ],
+   "expect_h": "084de88bdd18d9f3",
+   "update_reason": "The map pin is 1.5 km away from the gym: the gym's own site gives these coordinates. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1479 m"
+    }
+   ]
+  },
+  {
+   "line": 32,
+   "class": "update",
+   "id": "seed-1365",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 52.722222,
+     "after": 52.6835403
+    },
+    {
+     "field": "lng",
+     "before": -8.553889,
+     "after": -8.5782165
+    }
+   ],
+   "expect_h": "bf31303959278860",
+   "update_reason": "The map pin is 4.6 km away from the gym: the gym's own site gives these coordinates. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4603 m"
+    }
+   ]
+  },
+  {
+   "line": 33,
+   "class": "update",
+   "id": "seed-335",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 38.5891,
+     "after": 38.6123532
+    },
+    {
+     "field": "lng",
+     "before": -121.3027,
+     "after": -121.2592835
+    }
+   ],
+   "expect_h": "dcbf092be949db22",
+   "update_reason": "The map pin is 4.6 km away from the gym: the gym's own site gives these coordinates, 234 m from where the US Census geocoder puts the address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4574 m"
+    }
+   ]
+  },
+  {
+   "line": 34,
+   "class": "update",
+   "id": "seed-259",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 40.5069,
+     "after": 40.49871
+    },
+    {
+     "field": "lng",
+     "before": -111.4133,
+     "after": -111.41976
+    }
+   ],
+   "expect_h": "eb1bc7348e3879af",
+   "update_reason": "The map pin is 1.1 km away from the gym: the gym's own site gives these coordinates and OpenStreetMap has the building with this address there. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1062 m"
+    }
+   ]
+  },
+  {
+   "line": 35,
+   "class": "update",
+   "id": "seed-379",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 33.8422979,
+     "after": 33.84795
+    },
+    {
+     "field": "lng",
+     "before": -118.1427557,
+     "after": -118.14266
+    }
+   ],
+   "expect_h": "701ee00a90aaaa84",
+   "update_reason": "The map pin is 629 m away from the gym: the US Census geocoder puts the listed address here and the map on the gym's own site agrees. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 629 m"
+    }
+   ]
+  },
+  {
+   "line": 36,
+   "class": "update",
+   "id": "seed-94",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 39.5661142,
+     "after": 39.568914
+    },
+    {
+     "field": "lng",
+     "before": -104.8760439,
+     "after": -104.8748659
+    }
+   ],
+   "expect_h": "f6d819629d0c04cc",
+   "update_reason": "The map pin is 327 m away from the gym: OpenStreetMap has the gym here and the coordinates on its own site agree. The address is unchanged."
+  },
+  {
+   "line": 37,
+   "class": "update",
+   "id": "seed-1099",
+   "changes": [
+    {
+     "field": "address",
+     "before": "131 Chemin du Sang de Serp, 31100 Toulouse, France",
+     "after": "131 Chemin du Sang de Serp, 31200 Toulouse, France"
+    }
+   ],
+   "expect_h": "b16e40da9c692d6d",
+   "update_reason": "The gym's own site prints this address; the French national address register agrees on postcode 31200."
+  },
+  {
+   "line": 38,
+   "class": "update",
+   "id": "seed-1100",
+   "changes": [
+    {
+     "field": "address",
+     "before": "10 Place de la Charte des Libertés Communales, 31200 Toulouse, France",
+     "after": "10 Place de la Charte des Libertés Communales, 31300 Toulouse, France"
+    }
+   ],
+   "expect_h": "3f37d5010dd3085a",
+   "update_reason": "The gym's own site prints this address; the listing had postcode 31200."
+  },
+  {
+   "line": 39,
+   "class": "update",
+   "id": "seed-949",
+   "changes": [
+    {
+     "field": "address",
+     "before": "23 Dunedin Street, Edinburgh EH7 4GJ, United Kingdom",
+     "after": "23 Dunedin Street, Edinburgh EH7 4JG, United Kingdom"
+    }
+   ],
+   "expect_h": "01bd8bc1aff3e711",
+   "update_reason": "The gym's own site prints this address; the listing had postcode EH7 4GJ."
+  },
+  {
+   "line": 40,
+   "class": "update",
+   "id": "seed-885",
+   "changes": [
+    {
+     "field": "address",
+     "before": "The Mall, Bromley, BR1 1TS",
+     "after": "Units 6 & 7, The Mall, Bromley, BR1 1TR"
+    }
+   ],
+   "expect_h": "57d91f9344cf8655",
+   "update_reason": "The gym's own site prints this address; the listing had postcode BR1 1TS and no unit."
+  },
+  {
+   "line": 41,
+   "class": "update",
+   "id": "seed-1743",
+   "changes": [
+    {
+     "field": "address",
+     "before": "501 Palladium Drive, Kanata, Ottawa, ON K2V 1A6, Canada",
+     "after": "501 Palladium Drive, Kanata, Ottawa, ON K2V 0E5, Canada"
+    }
+   ],
+   "expect_h": "1527102ce587cd1a",
+   "update_reason": "The gym's own site prints this address; the listing had postcode K2V 1A6."
+  },
+  {
+   "line": 42,
+   "class": "update",
+   "id": "g-7f559f26dd",
+   "changes": [
+    {
+     "field": "address",
+     "before": "106-588 Aero Dr NE, Calgary, AB T2E 8Z9",
+     "after": "106-588 Aero Dr NE, Calgary, AB T2E 7Y4"
+    }
+   ],
+   "expect_h": "b030c258fefd16f2",
+   "update_reason": "The gym's own site prints this address; the listing had postcode T2E 8Z9."
+  },
+  {
+   "line": 43,
+   "class": "update",
+   "id": "g-51de64e903",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Calle de Juana Francés 2, nave 15, 28529 Rivas-Vaciamadrid",
+     "after": "Calle de Juana Francés 2, nave 15, 28522 Rivas-Vaciamadrid"
+    }
+   ],
+   "expect_h": "6518908a5ba31ba4",
+   "update_reason": "The gym's own site prints this address; Spain's official geocoder agrees on postcode 28522."
+  },
+  {
+   "line": 44,
+   "class": "update",
+   "id": "seed-925",
+   "changes": [
+    {
+     "field": "address",
+     "before": "NE6 1LB, Newcastle upon Tyne",
+     "after": "Quality Row, Newcastle upon Tyne, NE6 1LN"
+    }
+   ],
+   "expect_h": "97cadc4bd60b89f2",
+   "update_reason": "The gym's own site prints this address; the listing had only a postcode (NE6 1LB)."
+  },
+  {
+   "line": 45,
+   "class": "retire",
+   "id": "g-955c407d0e",
+   "name": "Camp5 Jumpa",
+   "country": "MY",
+   "expect_h": "e5ef6c23d5ac75ee",
+   "reason_code": "closed",
+   "retire_reason": "Closed for good on 21 December 2026 (own site).",
+   "entry": {
+    "id": "g-955c407d0e",
+    "name": "Camp5 Jumpa",
+    "country": "MY",
+    "state": "KUALA_LUMPUR",
+    "suburb": "Kuala Lumpur",
+    "lat": 3.1441346,
+    "lng": 101.7108582,
+    "address": "3rd Floor, Jumpa Mall, Sungei Wang Plaza, Jalan Sultan Ismail, Bukit Bintang, 59200 Kuala Lumpur",
+    "types": [
+     "indoor-bouldering",
+     "lead-climbing",
+     "top-rope"
+    ],
+    "h": "e5ef6c23d5ac75ee"
+   }
+  },
+  {
+   "line": 46,
+   "class": "retire",
+   "id": "g-3ee5338026",
+   "name": "RockHaus Climbing",
+   "country": "CA",
+   "expect_h": "d50904a59e01f3e8",
+   "reason_code": "closed",
+   "retire_reason": "Closed for good on 7 November 2026 (own site).",
+   "entry": {
+    "id": "g-3ee5338026",
+    "name": "RockHaus Climbing",
+    "country": "CA",
+    "state": "ON",
+    "suburb": "Vaughan",
+    "lat": 43.7951304,
+    "lng": -79.5422884,
+    "address": "167 Chrislea Rd Unit 5, Vaughan, ON L4L 8N6",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "d50904a59e01f3e8"
+   }
+  },
+  {
+   "line": 47,
+   "class": "retire",
+   "id": "g-f96c32d46b",
+   "name": "Boulder Movement Downtown",
+   "country": "SG",
+   "expect_h": "172847970f24d4d9",
+   "reason_code": "closed",
+   "retire_reason": "Closed: last day was 15 November 2026 (own announcement).",
+   "entry": {
+    "id": "g-f96c32d46b",
+    "name": "Boulder Movement Downtown",
+    "country": "SG",
+    "state": "CENTRAL",
+    "suburb": "Downtown Core",
+    "lat": 1.2772792,
+    "lng": 103.8486231,
+    "address": "6A Shenton Way, #B1-03 Downtown Gallery, Singapore 068815",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "172847970f24d4d9"
+   }
+  },
+  {
+   "line": 48,
+   "class": "retire",
+   "id": "g-f230eccf5d",
+   "name": "Project Send",
+   "country": "SG",
+   "expect_h": "0544179b4b113bf8",
+   "reason_code": "closed",
+   "retire_reason": "Closed: last day was 26 June 2025 (gym announcement, reported by Mothership).",
+   "entry": {
+    "id": "g-f230eccf5d",
+    "name": "Project Send",
+    "country": "SG",
+    "state": "CENTRAL",
+    "suburb": "Esplanade",
+    "lat": 1.2892982,
+    "lng": 103.8562701,
+    "address": "8 Raffles Avenue, #02-29 Esplanade Mall, Singapore 039802",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "0544179b4b113bf8"
+   }
+  },
+  {
+   "line": 49,
+   "class": "retire",
+   "id": "g-e10b8d6c40",
+   "name": "Asana Climbing Gym",
+   "country": "US",
+   "expect_h": "e421e974bc4541fb",
+   "reason_code": "closed",
+   "retire_reason": "Closed: the owner announced 29 November 2026 as the last day; no new lease.",
+   "entry": {
+    "id": "g-e10b8d6c40",
+    "name": "Asana Climbing Gym",
+    "country": "US",
+    "state": "ID",
+    "suburb": "Garden City",
+    "lat": 43.650795,
+    "lng": -116.2814057,
+    "address": "4977 N Glenwood St, Garden City, ID 83714",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "e421e974bc4541fb"
+   }
+  },
+  {
+   "line": 50,
+   "class": "retire",
+   "id": "g-e16d7c02e8",
+   "name": "Block'Out - Tours",
+   "country": "FR",
+   "expect_h": "c5cd021d0ce4868c",
+   "reason_code": "insufficient-evidence",
+   "retire_reason": "No longer in the gym lists of Block'Out or its partner Arkose (checked 2026-12-25); its own page is gone. Arkose - Tours Nord stays listed.",
+   "entry": {
+    "id": "g-e16d7c02e8",
+    "name": "Block'Out - Tours",
+    "country": "FR",
+    "state": "CENTRE_VAL_DE_LOIRE",
+    "suburb": "Tours",
+    "lat": 47.432802,
+    "lng": 0.6944422,
+    "address": "7-9 avenue du Danemark, 37100 Tours, France",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "c5cd021d0ce4868c"
+   }
+  }
+ ]
+}

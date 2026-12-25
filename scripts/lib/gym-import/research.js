@@ -51,7 +51,8 @@ const VISITOR = Object.freeze({ MIN_NOTES: 2, MAX_AGE_DAYS: 365 });
 const SUPPORTS = new Set(['exists', 'open', 'name', 'address', 'location', 'bouldering', 'ropes', 'closed', 'relocated', 'chain']);
 // kids-only, members-only and appointment-only venues are never listed (owner decision 2026-11-11): always blocked as not-public.
 const NOT_PUBLIC = new Set(['kids-only', 'members-only', 'appointment-only']);
-const CATEGORIES = new Set(['commercial-gym', 'university', 'club', 'outdoor-area', 'shop', 'other', ...NOT_PUBLIC]);
+// board-only: a room with training boards only (MoonBoard, Kilter, ...) and no set walls; never listed (owner decision 2026-12-25).
+const CATEGORIES = new Set(['commercial-gym', 'university', 'club', 'outdoor-area', 'shop', 'other', 'board-only', ...NOT_PUBLIC]);
 const STATUSES = new Set(['open', 'closed', 'opening-soon', 'temporary', 'unknown']);
 const BOULDERING = new Set(['yes', 'no', 'unknown']);
 const PRECISIONS = new Set(['entrance', 'building', 'street', 'area']);
@@ -179,7 +180,7 @@ async function checkCandidate(c, { section, sources, sectionId }) {
   else if (Array.isArray(sc.states) && !sc.states.includes(c.state)) block('out-of-scope', `state ${c.state} is outside this section (${sc.states.join(', ')})`);
   if (Array.isArray(sc.bbox) && !(c.lng >= sc.bbox[0] && c.lng <= sc.bbox[2] && c.lat >= sc.bbox[1] && c.lat <= sc.bbox[3])) block('out-of-scope', 'the pin is outside the section bbox');
   if (c.category === 'outdoor-area') block('outdoor-area', 'outdoor climbing areas are not gyms');
-  else if (c.category === 'shop' || c.category === 'other') block('not-a-gym', `category ${c.category}`);
+  else if (c.category === 'shop' || c.category === 'other' || c.category === 'board-only') block('not-a-gym', `category ${c.category}`);
   else if (NOT_PUBLIC.has(c.category)) block('not-public', `${c.category} venue: not open to the general public, never listed`);
   else if (c.category !== 'commercial-gym') flag('limited-access', `${c.category} wall: check it is open to the public`);
   if (c.status_claim !== 'open') block(c.status_claim === 'closed' ? 'closed' : c.status_claim === 'temporary' ? 'temporary' : 'status-not-open', `status_claim is ${c.status_claim}`);

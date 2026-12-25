@@ -305,3 +305,9 @@ test('research category: kids-only, members-only and appointment-only venues are
   for (const cid of ['au-040', 'au-041', 'au-042']) { assert.equal(byCid(rc, cid).class, 'blocked', cid); assert.ok(codes(byCid(rc, cid)).includes('not-public'), cid); }
   assert.ok(RS.REJECT_CODES.has('not-public'));
 });
+
+test('research category: a board-only room is always blocked as not-a-gym (owner decision 2026-12-25)', async () => {
+  const w = await world({ candidates: [cand('au-043', { name: 'Board Room', suburb: 'Manly', lat: -33.8, lng: 151.28, category: 'board-only' })] });
+  const c = byCid(await reconcile(w), 'au-043');
+  assert.equal(c.class, 'blocked'); assert.ok(codes(c).includes('not-a-gym'));
+});

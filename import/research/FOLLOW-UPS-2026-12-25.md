@@ -66,7 +66,7 @@ Kivi Tallinn seed-1684, Block'Out Tours g-e16d7c02e8, Uadibloc Madrid seed-1254,
 Arkose Lille g-fa62612c5f: the chain's own menu still lists Lille bloc. Evolution Center Taverne g-045d430a73: its own site shows it open, keep.
 
 ## Left over from the cross-check
-- `seed-1046` Mandala Dresden: address staged, pin still wrong (several halls at no. 96; one is at 51.08030,13.76060)
+- `seed-1046` Mandala Dresden: address and pin staged (OpenStreetMap node 4167137223, hall 8)
 - `seed-1369` Klatreverket Oslo: rename to "Klatreverket - Torshov" after the corrections batch (a gym can be in one batch once)
 - `seed-1688` NET Spordihall Tartu: own site describes a 15 m wall; is there bouldering?
 - `seed-1141` Solid Climbing Club: OpenStreetMap puts Via del Commercio 49 in Buccinasco, the listing says Milano; own site refuses automatic reading
@@ -85,8 +85,9 @@ Arkose Lille g-fa62612c5f: the chain's own menu still lists Lille bloc. Evolutio
 ## Bouldering confirmed on the gym's site, pin missing
 Splüia, via Bavona 1, Cavergno CH; GoatZilla, Via Europa 1428, Berbenno IT; Boulder Jungle, Ettenkofen 19, Neufahrn i. NB DE; Relax Triblavinská, Chorvátsky Grob SK; Vértice, SHIN CA 7, Brasília BR; B-ROCK, Jaboatão BR; Casa Altú, Escazú CR; Rock Island, Jl. Sempol 25, Pererenan ID; VB Climbing, Taichung TW (own page links pin 24.1441572,120.6945648; no bouldering statement read yet); Double8 Dadaocheng, Taipei TW.
 
-## Owner decision
-- Caya Climb – The Boardroom, Postpassage 11, Basel CH: two training boards only, slot booking, 15 CHF, 06:00-23:00. Is a board room a gym for the map?
+## Owner decision 2026-12-25
+- A room with training boards only is not listed (Caya Climb – The Boardroom, Basel: two boards). Research category `board-only`, blocked `not-a-gym`.
+- `seed-1836` Boardroom, Wan Chai HK: listed; whether it has set walls besides boards is not confirmed (own site is empty; the designer's page says "climb training features"). Owner or a visitor to check.
 
 ## Bouldering, price or status not confirmed
 El Pati Vertical (Manresa, own-site pin 41.729067,1.832702, and Sant Fruitós), Big Up Cuneo (its site is hacked and shows casino spam: do not link it), GO-UP Batumi, Vertika Guatemala, EsQalar Aspire Zone, NSA Sofia, BricAlp, MSU Mankato, Basecamp Boquete, TED Club, IKSU Lofoten, Odesa skalodrom, Wibrem Arena, Pannon, Odsherred Boulders, Flash Boulder Brno (Jaroslava Foglara 13).
@@ -96,3 +97,63 @@ Klimzaal Roeselare, Le Camp Avancé Ixelles, Manta Leuven, Gravity Fun Kraainem,
 
 ## Not listed on purpose
 GaK Hillerød (appointment only), Næstved (guests of members only), Boulder Klub Mamer (members only), High Rock Mumbai (own site: no bouldering). Countries without a region list in the app: LI, MD, IM, KH, XK, BH, BN, KW, MA, MK.
+
+## Second verification round (2026-12-25)
+Own sites of 2,170 listed gyms opened by script (2,051 loaded, 119 refused or failed; that is no evidence of closure). Addresses in FR, NL, CH, ES, GB, BE, CA compared with official address data, 231 Japanese gyms with the national address search, 339 German gyms with boulderhallenfinder.de. Confirmed results are in `2026-12-25-corrections-2`.
+
+Not settled:
+- `g-ac215a02d6` iClimb Rishon LeZion: its website link now opens a gambling page. An import batch cannot change a filled website; edit it in the app.
+- `seed-1397` Delta Monterrey: the linked site belongs to another gym (Mad Complex, Oscar Wilde 224-b). `seed-1535` Gran Pared: own site gives rounded coordinates 1.3 km away
+- Parcel-level address match only: `g-5e6f270e19` SORANI (1.2 km), `g-aebb393231` Edge and Sofa Matsumoto (394 m). Block level: `g-f2796e3f1f` Soga (251 m)
+- Own-site coordinates differ, no second source: `seed-16` Beta One, `seed-60` Oasis Malaga (two different points on its site), `seed-27` Sandbox, `seed-262` Momentum Fort Union, `seed-1466` Natural High Bucharest (350 m), `seed-463` Rock Oasis (geogratis 6.6 km)
+- Sources disagree: `g-4c46ac5a73` Climb Up Aubervilliers (register 476 m, OpenStreetMap at our pin)
+- US postcodes differ on the gym's site: `g-e62a1b3b70`, `g-28b4bfa1e6`, `seed-374`, `seed-373`. `seed-860` Big Rock Bond: postcode MK1 1JJ ended in November 2025
+- `g-3f71a1851a` CRUX Portugal: website domain gone, no other sign of closure
+- Polish and Danish registers did not answer; gyms without a readable website are not verified
+
+Two halls the matching had paired with a different hall, also missing: Boulderplanet, Oskar-Jäger-Straße 143H, Köln; BlocBuster, Herforder Str. 265A, Bielefeld.
+
+Halls on boulderhallenfinder.de that did not match our list (directory leads, not checked): 43
+- Andres Boulder Club Aachen | Charlottenstraße 14 | Aachen 50.7715267 6.1057927 .de/aachen/andres-boulder-club dieHalle Aachen 1610
+- The Jesus Playground Altenkirchen | Im Sportzentrum 8 | Altenkirchen 50.692404599999996 7.6580349 .de/altenkirchen/the-jesus-playground
+- Sandstein Boulderhalle Aschaffenburg | Mainaschaffer Str. 113 | Aschaffenburg 49.9790747 9.1142582 .de/aschaffenburg/sandstein-boulderhalle DAV Kletter- und Boulderzentrum Aschaffenburg 4786
+- Boulder Pool Bad Essen | Schulallee 2 | Bad Essen 52.3218599 8.3464859 .de/bad-essen/boulder-pool
+- b34 Beilngries | Bräuhausstraße 34-36 | Beilngries 49.0362 11.4694 .de/beilngries/b34
+- Kletterhalle Bensheim | Albert-Einstein-Allee 8 | Bensheim 49.6703955 8.5856357 .de/bensheim/kletterhalle-bensheim
+- FightClub Betzenstein | Nürnberger Str. 10A | Betzenstein 49.7069 11.4256 .de/betzenstein/fightclub Zugzwang Boulderhalle Auerbach 14823
+- Kraftraum Boulderhalle Bocholt | Siegstraße 8 | Bocholt 51.8275536 6.6267454 .de/bocholt/kraftraum-boulderhalle
+- DAV Kletterzentrum Coburg | Dammweg 4 | Coburg 50.2698085 10.9725346 .de/coburg/dav-kletterzentrum-coburg Cogito Boulderhalle Coburg 6137
+- High Out Boulderhalle Delbrück | Am Grubebach 17 | Delbrück 51.76508 8.463149999999999 .de/delbrueck/high-out-boulderhalle
+- Bouldern am See Döhlau | Quellitzweg 4 | Döhlau 50.2937126 11.9650154 .de/doehlau/bouldern-am-see
+- Fitness Park Delmenhorst | Annenheider Allee 98 | Delmenhorst 53.035264 8.666864 .de/delmenhorst/fitness-park-delmenhorst Boulder Base Bremen Tabakquartier 8262
+- Bouldercity Dresden | Bischofsweg 32 | Dresden 51.0700099 13.753463 .de/dresden/bouldercity-dresden Mandala Boulderhalle Dresden Zeitenströmung 1260
+- XXL Sport Dresden | Breitscheidstraße 40 | Dresden 51.0149683 13.805918 .de/dresden/xxl-sport YOYO 4561
+- einstein Düsseldorf | Lierenfelder Str. 49 | Düsseldorf 51.2127675 6.8214413 .de/duesseldorf/einstein-duesseldorf Superblock 645
+- MOVE Kletterhalle Düsseldorf | Diepenstraße 83 | Düsseldorf 51.233477 6.841433 .de/duesseldorf/move-kletterhalle Superblock 2981
+- HT16 Kletterhalle Hamburg | Sievekingdamm 1 | Hamburg 53.5564093 10.0422363 .de/hamburg/ht16-kletterhalle Boulderwelt Hamburg 1435
+- Crimp Heidelberg | Wieblinger Weg 100 | Heidelberg 49.4125606 8.6440301 .de/heidelberg/crimp DAV Kletter- und Boulderzentrum Heidelberg (VertiGo) 3013
+- Avalonia (Outdoor) Herdecke | Wetterstraße 131 | Herdecke 51.4008561 7.4061312 .de/herdecke/avalonia Boulderwelt Dortmund 10614
+- Boulderhalle RockTown Kaiserslautern | Kantstraße 38 | Kaiserslautern 49.4342282 7.7821459 .de/kaiserslautern/boulderhalle-rocktown DAV Kletterzentrum Kaiserslautern 1977
+- Kletterhalle Kirchberg | Otto-Hahn-Straße 10 | Kirchberg (Hunsrück) 49.95828 7.394493 .de/kirchberg-hunsrueck/kletterhalle-kirchberg
+- K11 Köln | Kyllstraße 11 | Köln 50.9155541 6.9613997 .de/koeln/k11 Stuntwerk Köln Zollstock 1582
+- KletterTurm Leipzig | Tauchaer Straße 14 | Leipzig 51.378763 12.418027 .de/leipzig/kletterturm-leipzig Bloc No Limit 3388
+- Fingerfood Boulderhalle Lingen (Ems) | Darmer Esch 60 | Lingen (Ems) 52.4908729 7.3261318 .de/lingen-ems/fingerfood-boulderhalle
+- MAP Munich Action Park München | Spiridon-Louis-Ring 21 | München 48.175246 11.550993 .de/muenchen/map-munich-action-park Einstein Boulderhalle München 4387
+- The Boulder Room München | Arnulfstraße 195 | München 48.148298 11.5238683 .de/muenchen/the-boulder-room Einstein Boulderhalle München 863
+- Boulder Jungle Neufahrn in Niederbayern | Ettenkofen 19 | Neufahrn in Niederbayern 48.7264711 12.136650999999999 .de/neufahrn-in-niederbayern/boulder-jungle
+- Boulderhalle Projekt Eins Neutraubling | Pommernstraße 1 | Neutraubling 48.9822583 12.1930352 .de/neutraubling/boulderhalle-projekt-eins Boulderwelt Regensburg 7272
+- Kletterwache 95111 Rehau | Goethestraße 12 | Rehau 50.248992 12.0296594 .de/rehau/kletterwache-95111
+- Räumle Reutlingen | Hans-Reyhing-Straße 42 | Reutlingen 48.4765455 9.199173 .de/reutlingen/raeumle Boulderhaus Reutlingen 2490
+- DAV Kletterzentrum Allgäu Rieden am Forggensee | Dietringer Straße 50 | Rieden am Forggensee 47.6210218 10.7186578 .de/rieden-am-forggensee/dav-kletterzentrum-allgaeu
+- BOX-X ARENA Roth | Sieh-Dich-Für-Weg 4-12 | Roth 49.2481658 11.0918542 .de/roth/box-x-arena
+- DAV Alpinzentrum Schorndorf | Richard-Kapphan-Straße 10 | Schorndorf 48.8143283 9.5364587 .de/schorndorf/dav-alpinzentrum-schorndorf Active Garden Korb 12823
+- Biwak2 Simbach am Inn | Obersimbach 10 | Simbach am Inn 48.2749058 13.0241524 .de/simbach-am-inn/biwak2
+- DAV Kletterzentrum Taufkirchen | Flaring 11 | Taufkirchen (Vils) 48.334561 12.141454 .de/taufkirchen-vils/dav-kletterzentrum-taufkirchen
+- Boulderhalle im Sportzentrum Traunstein | Sonntagshornstr. 8 | Traunstein 47.855112 12.624929 .de/traunstein/boulderhalle-im-sportzentrum-traunstein
+- Stuntwerk Trostberg | Wiesenleite 10 | Trostberg 48.0193442 12.5353881 .de/trostberg/stuntwerk-trostberg
+- Dada Boulders Wadgassen | Provinzialstraße 57 | Wadgassen 49.2611527 6.8099241 .de/wadgassen/dada-boulders DAV Kletterhalle Ensdorf 6033
+- Kletterhalle Waldstetten | Robert-Bosch-Str. 9 | Waldstetten 48.771288 9.833927 .de/waldstetten/kletterhalle-waldstetten Kletterschmiede Schwäbisch Gmünd 4869
+- DAV Boulderhalle Wasserburg | Kaspar-Aiblinger-Platz 3 | Wasserburg am Inn 48.062768399999996 12.234054599999999 .de/wasserburg-am-inn/dav-boulderhalle-wasserburg
+- Boulderlounge Linie 9 Wallmenroth | In d. Aue 10 | Wallmenroth 50.793012 7.836292899999999 .de/wallmenroth/boulderlounge-linie-9 DAV Kletterzentrum Siegerland 14531
+- Boulderverein Glashaus Weiden in der Oberpfalz | Friedrich-Ebert-Straße 14 | Weiden in der Oberpfalz 49.6759244 12.1720507 .de/weiden-in-der-oberpfalz/boulderverein-glashaus
+- Boulder-Werft Werder (Havel) | Adolf-Damaschke-Straße 56/58 | Werder (Havel) 52.3919368 12.9310092 .de/werder-havel/boulder-werft 7a+ bouldergym 11789
