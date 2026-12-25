@@ -158,3 +158,58 @@ Halls on boulderhallenfinder.de that did not match our list (directory leads, no
 - Boulderlounge Linie 9 Wallmenroth | In d. Aue 10 | Wallmenroth 50.793012 7.836292899999999 .de/wallmenroth/boulderlounge-linie-9 DAV Kletterzentrum Siegerland 14531
 - Boulderverein Glashaus Weiden in der Oberpfalz | Friedrich-Ebert-Straße 14 | Weiden in der Oberpfalz 49.6759244 12.1720507 .de/weiden-in-der-oberpfalz/boulderverein-glashaus
 - Boulder-Werft Werder (Havel) | Adolf-Damaschke-Straße 56/58 | Werder (Havel) 52.3919368 12.9310092 .de/werder-havel/boulder-werft 7a+ bouldergym 11789
+
+## Third verification round (2026-12-25)
+
+Browser check of sites that had failed, websites found through OpenStreetMap, closure news, and a German hall directory. Checked by script: 265 more gyms (ids in `CHECKED-2026-12-25-round-4.ndjson`); not yet rechecked: 1,241 of 4,072 (CN 450, KR 248, JP 76, US 40, rest in small numbers; nearly all have no website on file).
+
+- **HangDog, Lower Hutt (seed-482)** closes for good on 31 January 2027 (https://wellingtonclimbing.co.nz/). Retire it after that date.
+- **Dyno-Rock, Arlington TX (seed-144)**: fire on 2 November 2025, "closed until further notice" (WFAA), its website is disconnected, no reopening found. Owner decision: retire or keep.
+- **Boulderhalle Straubing (seed-960)**: closed 30 October 2026, reopens 2 January 2027 under the DAV Straubing (https://www.alpenverein-straubing.de/Boulderhalle). Keep.
+- Closed and reopened, keep: Climb Nittany (reopened October 2026), Rogue Rock Gym Medford (reopened May 2026 under new owners).
+- Status unclear, website gone or broken: Rock Punk Norwich (seed-886), Sunrise Bouldering Geneseo (seed-219), CRUX Climbing Center Portugal (g-3f71a1851a), Mapache Vigo (g-1e91e78898), GIRI.GIRI Tokyo (g-758d79d131), Sheung Shan Hong Kong (seed-1844), Top Rock Liège (seed-1158), São Rock Porto (seed-1268), Urban Climbing Jerusalem and Rehovot (g-cea6787feb, g-6e5ed8fefe; new site uclimb.co.il).
+- Flash Białystok (g-bf3e47bb00): website suspended, but it hosted competitions in April-June 2026. Keep.
+- Pins that a gym's site or the directory put elsewhere were compared with OpenStreetMap: ours were right, except The Crux, Willsboro NY (seed-221), whose address could not be located, so that pin stays unconfirmed.
+
+### German halls not on our list (41, directory leads only: each needs its own site, bouldering and access rules checked)
+- dresden/bouldercity-dresden | Bischofsweg 32, 01099
+- bielefeld/blocbuster-climbing-hall-bielefeld | Herforder Str. 265A, 33609
+- duesseldorf/einstein-duesseldorf | Lierenfelder Str. 49, 40231
+- aachen/andres-boulder-club | Charlottenstraße 14, 52070
+- delmenhorst/fitness-park-delmenhorst | Annenheider Allee 98, 27751
+- herdecke/avalonia | Wetterstraße 131, 58313
+- dresden/xxl-sport | Breitscheidstraße 40, 01237
+- duesseldorf/move-kletterhalle | Diepenstraße 83, 40625
+- hamburg/ht16-kletterhalle | Sievekingdamm 1, 20535
+- heidelberg/crimp | Wieblinger Weg 100, 69123
+- koeln/k11 | Kyllstraße 11, 50678
+- leipzig/kletterturm-leipzig | Tauchaer Straße 14, 04357
+- bensheim/kletterhalle-bensheim | Albert-Einstein-Allee 8, 64625
+- muenchen/map-munich-action-park | Spiridon-Louis-Ring 21, 80809
+- muenchen/the-boulder-room | Arnulfstraße 195, 80634
+- altenkirchen/the-jesus-playground | Im Sportzentrum 8, 57610
+- bad-essen/boulder-pool | Schulallee 2, 49152
+- betzenstein/fightclub | Nürnberger Str. 10A, 91282
+- bocholt/kraftraum-boulderhalle | Siegstraße 8, 46395
+- coburg/dav-kletterzentrum-coburg | Dammweg 4, 96450
+- delbrueck/high-out-boulderhalle | Am Grubebach 17, 33129
+- doehlau/bouldern-am-see | Quellitzweg 4, 95182
+- kaiserslautern/boulderhalle-rocktown | Kantstraße 38, 67663
+- kirchberg-hunsrueck/kletterhalle-kirchberg | Otto-Hahn-Straße 10, 55481
+- lingen-ems/fingerfood-boulderhalle | Darmer Esch 60, 49811
+- neufahrn-in-niederbayern/boulder-jungle | Ettenkofen 19, 84088
+- neutraubling/boulderhalle-projekt-eins | Pommernstraße 1, 93073
+- rehau/kletterwache-95111 | Goethestraße 12, 95111
+- reutlingen/raeumle | Hans-Reyhing-Straße 42, 72762
+- rieden-am-forggensee/dav-kletterzentrum-allgaeu | Dietringer Straße 50, 87669
+- roth/box-x-arena | Sieh-Dich-Für-Weg 4-12, 91154
+- schorndorf/dav-alpinzentrum-schorndorf | Richard-Kapphan-Straße 10, 73614
+- simbach-am-inn/biwak2 | Obersimbach 10, 84359
+- taufkirchen-vils/dav-kletterzentrum-taufkirchen | Flaring 11, 84416
+- traunstein/boulderhalle-im-sportzentrum-traunstein | Sonntagshornstr. 8, 83278
+- trostberg/stuntwerk-trostberg | Wiesenleite 10, 83308
+- waldstetten/kletterhalle-waldstetten | Robert-Bosch-Str. 9, 73550
+- wallmenroth/boulderlounge-linie-9 | In d. Aue 10, 57584
+- wasserburg-am-inn/dav-boulderhalle-wasserburg | Kaspar-Aiblinger-Platz 3, 83512
+- weiden-in-der-oberpfalz/boulderverein-glashaus | Friedrich-Ebert-Straße 14, 92637
+- werder-havel/boulder-werft | Adolf-Damaschke-Straße 56/58, 14542
