@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-25-corrections",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "762b658f94abec4be66dec9775f7a1e7f34e25c2a2840270ad331a725575886a",
+  "payload_sha256": "37cbf5a68115fb71d02201b6dc7fb874bdd1c7fa552e0458ff005df282a6fec2",
+  "confirm_token": "a898cbf38a4c0021",
+  "live_state_sha256": "6baa3593cee4b72a637b34cd75ff8a4b2558ff5c8df689501efe027fa811975a",
+  "rows_updated": 56,
+  "approved_before": 4049,
+  "approved_after": 4047,
+  "changes": [
+    {
+      "id": "seed-1695",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "797c849a6574b25b",
+      "after_h": "701b5da50f011cc1"
+    },
+    {
+      "id": "seed-462",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "e722d237eb7f44c6",
+      "after_h": "480067a6e407d8d2"
+    },
+    {
+      "id": "seed-306",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "1ffb33aa9156b51a",
+      "after_h": "0579de607bff7809"
+    },
+    {
+      "id": "seed-370",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "42283868f0966493",
+      "after_h": "af9b3f5209768ec4"
+    },
+    {
+      "id": "seed-246",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "c6b2fd7242b12cdb",
+      "after_h": "768200ce1ee214f6"
+    },
+    {
+      "id": "seed-1736",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "2741a6afea049f81",
+      "after_h": "2af9aa6e6e54492e"
+    },
+    {
+      "id": "seed-1749",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "da1db6d3908c36be",
+      "after_h": "f717b09a389e0f4c"
+    },
+    {
+      "id": "seed-1346",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "adaa73f7571a6972",
+      "after_h": "0ec76a836c0aa0fc"
+    },
+    {
+      "id": "g-c5e291d2dd",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "9e83442ad5b9868d",
+      "after_h": "096c5b238e1600f4"
+    },
+    {
+      "id": "g-9e58ce39ed",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "04d5533c56dafc04",
+      "after_h": "5cdaa0af716e67ed"
+    },
+    {
+      "id": "seed-241",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "1808e0a8640439bb",
+      "after_h": "751581c8fcc5e20e"
+    },
+    {
+      "id": "seed-1655",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "54eecc2bef75c3f4",
+      "after_h": "4c972a35aa9f80a5"
+    },
+    {
+      "id": "seed-1433",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "8f97d9b28bbb7d7b",
+      "after_h": "4d3aa98e4b14c7fd"
+    },
+    {
+      "id": "seed-263",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "b90bc8c8c0b7a52f",
+      "after_h": "2dcdbefd1604138c"
+    },
+    {
+      "id": "seed-264",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "efb4519e2fe4c7a8",
+      "after_h": "ce30fc2913cdffb5"
+    },
+    {
+      "id": "seed-1596",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "51f61c2814c50356",
+      "after_h": "2a084ff2a4ff37e0"
+    },
+    {
+      "id": "seed-1141",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "4dac196f394038a5",
+      "after_h": "8ac8dc4b4c9017c2"
+    },
+    {
+      "id": "seed-1347",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "859f3788478fcdf5",
+      "after_h": "c340e27ad76b293c"
+    },
+    {
+      "id": "seed-1632",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "de8dee93fa9eeaa2",
+      "after_h": "ece87a8b50f5a95c"
+    },
+    {
+      "id": "seed-1445",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "6700b28bb8e9119e",
+      "after_h": "9b481416c31a9cfe"
+    },
+    {
+      "id": "seed-1618",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "89a161ce5649a356",
+      "after_h": "a7e5a0d278eb5354"
+    },
+    {
+      "id": "seed-454",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "049de61691d8a0d0",
+      "after_h": "ea29509c3a91241d"
+    },
+    {
+      "id": "seed-411",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "5c231548f913b275",
+      "after_h": "d46a7f7672b53832"
+    },
+    {
+      "id": "seed-406",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "8da6e0e4a2e118f0",
+      "after_h": "d2387aa2a87bd986"
+    },
+    {
+      "id": "seed-427",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "7e3b83569a7867b4",
+      "after_h": "d2b4ff23311b029f"
+    },
+    {
+      "id": "g-49235a35ae",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "856f7fd3979d1274",
+      "after_h": "c4302fb0d88f12c0"
+    },
+    {
+      "id": "g-7c0a77d8de",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "4b9caf08af5b2a31",
+      "after_h": "0b21f847eddb1150"
+    },
+    {
+      "id": "g-456ad25d11",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "b8965c4d79466490",
+      "after_h": "f1a30f060bee8e76"
+    },
+    {
+      "id": "seed-1087",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "96ef79e24854539d",
+      "after_h": "5287c52b82580c55"
+    },
+    {
+      "id": "seed-176",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "126cd18bc4d32225",
+      "after_h": "ea869e05be5da2bc"
+    },
+    {
+      "id": "seed-280",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "3a3f803a833b845f",
+      "after_h": "518f6c9588776386"
+    },
+    {
+      "id": "seed-1060",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "67d50238131a8b8a",
+      "after_h": "79af6a9e02a6005b"
+    },
+    {
+      "id": "g-6d6338ee0c",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "7eddff6bcfb2d480",
+      "after_h": "f64fb3b8fba53b9a"
+    },
+    {
+      "id": "seed-1363",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "973e65ba0f0719a5",
+      "after_h": "28ed72f9fcb955c9"
+    },
+    {
+      "id": "seed-1096",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "f8d1678342504981",
+      "after_h": "8e8bcc851df335a6"
+    },
+    {
+      "id": "seed-1757",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "d8748f25e141a5e0",
+      "after_h": "a68b29319c247970"
+    },
+    {
+      "id": "seed-1688",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "f6746fc8065f6dce",
+      "after_h": "71ba2d11bbf8b8e8"
+    },
+    {
+      "id": "seed-1425",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "ea51fdaf31dea182",
+      "after_h": "63d19d2af27c82ca"
+    },
+    {
+      "id": "seed-1664",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "d808e6a84bc8f7dc",
+      "after_h": "14c5636b902b1a6a"
+    },
+    {
+      "id": "seed-1369",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "f4a471b75c069e43",
+      "after_h": "d954085c952759b4"
+    },
+    {
+      "id": "seed-1471",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "14ff9aaaeb5e8f7e",
+      "after_h": "03ab69afbf861f52"
+    },
+    {
+      "id": "seed-1637",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "11c822ee6609c083",
+      "after_h": "ce42789f781109ba"
+    },
+    {
+      "id": "seed-1046",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "4c025ab0e4b855b4",
+      "after_h": "67ef78d4eb86c495"
+    },
+    {
+      "id": "g-71c64e4c84",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "19c86e604592c90e",
+      "after_h": "f6c229a0d3d0f93e"
+    },
+    {
+      "id": "g-b29d3b14e7",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "fa98e68c1011e440",
+      "after_h": "c781a2baf1f8c71f"
+    },
+    {
+      "id": "g-f36f99de0e",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "c506a777e286efa8",
+      "after_h": "c361f9703687f142"
+    },
+    {
+      "id": "g-dc80f0062e",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "4f2849a552776403",
+      "after_h": "760f01cd73bee4ca"
+    },
+    {
+      "id": "g-7d0ddd3318",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "3d49f5dd9ad53dbb",
+      "after_h": "94e96a7ca09eb593"
+    },
+    {
+      "id": "g-d52fede8e3",
+      "fields": [
+        "address"
+      ],
+      "expect_h": "32cb4fdf8691667c",
+      "after_h": "37c735542a49871d"
+    },
+    {
+      "id": "seed-1703",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "0adbdf911fe82824",
+      "after_h": "d9baf5d125ef8865"
+    },
+    {
+      "id": "seed-1334",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "9c3d85e998ebc749",
+      "after_h": "ac04f43cd9ea22ec"
+    },
+    {
+      "id": "seed-274",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "037388dce28dbb87",
+      "after_h": "1f3d7aefa19bfc4b"
+    },
+    {
+      "id": "seed-11",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "1dbb357c11bbc78c",
+      "after_h": "670e8e5d8a85ede7"
+    },
+    {
+      "id": "seed-1625",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "685cd82642fa8128",
+      "after_h": "b4975166fb6b31ee"
+    },
+    {
+      "id": "seed-1241",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "ac6c04460ad8440e",
+      "after_h": "084f024ae64dbb3c"
+    },
+    {
+      "id": "g-8d8de3d38c",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "2e61ee09cf3e39ef",
+      "after_h": "9f3f18fdd5ad3aca"
+    }
+  ],
+  "rows_identity_changed": 1,
+  "identity_changed": [
+    {
+      "id": "seed-1451",
+      "fields": [
+        "name"
+      ],
+      "expect_h": "1cbef92e96c3e19c",
+      "after_h": "d31482f19a59c718"
+    }
+  ],
+  "rows_retired": 2,
+  "retired": [
+    "seed-1685",
+    "seed-1478"
+  ],
+  "retirements": [
+    {
+      "id": "seed-1685",
+      "reason_code": "closed",
+      "reason": "Closed: the Hipodroomi hall ended in September 2026 (own history page). The halls at T1 and Mustika are listed.",
+      "expect_h": "53c46d116da409a0"
+    },
+    {
+      "id": "seed-1478",
+      "reason_code": "closed",
+      "reason": "Closed: the Bucium hall closed for good on 10 November 2026 (own site). The new hall at Calea Chișinăului 132 is listed.",
+      "expect_h": "69a80b7dcc02284e"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 59,
+    "problems": []
+  },
+  "started_at": "2026-12-25T04:54:06.679Z",
+  "finished_at": "2026-12-25T04:54:24.792Z",
+  "ids": [
+    "seed-1695",
+    "seed-462",
+    "seed-306",
+    "seed-370",
+    "seed-246",
+    "seed-1736",
+    "seed-1749",
+    "seed-1346",
+    "g-c5e291d2dd",
+    "g-9e58ce39ed",
+    "seed-241",
+    "seed-1655",
+    "seed-1433",
+    "seed-263",
+    "seed-264",
+    "seed-1596",
+    "seed-1141",
+    "seed-1347",
+    "seed-1632",
+    "seed-1445",
+    "seed-1618",
+    "seed-454",
+    "seed-411",
+    "seed-406",
+    "seed-427",
+    "g-49235a35ae",
+    "g-7c0a77d8de",
+    "g-456ad25d11",
+    "seed-1087",
+    "seed-176",
+    "seed-280",
+    "seed-1060",
+    "g-6d6338ee0c",
+    "seed-1363",
+    "seed-1096",
+    "seed-1757",
+    "seed-1688",
+    "seed-1425",
+    "seed-1664",
+    "seed-1369",
+    "seed-1471",
+    "seed-1637",
+    "seed-1046",
+    "g-71c64e4c84",
+    "g-b29d3b14e7",
+    "g-f36f99de0e",
+    "g-dc80f0062e",
+    "g-7d0ddd3318",
+    "g-d52fede8e3",
+    "seed-1703",
+    "seed-1334",
+    "seed-274",
+    "seed-11",
+    "seed-1625",
+    "seed-1241",
+    "g-8d8de3d38c",
+    "seed-1451",
+    "seed-1685",
+    "seed-1478"
+  ]
+}
