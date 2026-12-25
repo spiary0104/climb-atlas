@@ -1,6 +1,6 @@
 # Follow-ups of the third research round (2026-12-25)
 
-Nothing here is applied. New gyms are in the `2026-12-25-<country>` batches, pin fixes in `2026-12-25-pin-corrections`.
+Nothing here is applied. New gyms are in the `2026-12-25-<country>` batches, corrections of listed gyms in `2026-12-25-corrections`. The cross-check of 510 listed gyms is `AUDIT-2026-12-25.md`; its confirmed errors were re-checked before staging.
 
 ## Listed gyms whose pin is probably wrong (one source only, so not corrected yet)
 Distance between the listed pin and the US Census point of the listed address. Census interpolates along the street: below about 600 m the pin may be right.
@@ -18,7 +18,6 @@ Distance between the listed pin and the US Census point of the listed address. C
 - `seed-259` Fit Stop Rock Climbing Gym: 920 m (Census 40.500049,-111.419391)
 - `seed-376` Sanctuary Climbing & Fitness: 762 m (Census 36.613173,-121.843459)
 - `seed-331` Far North Climbing Gym: 757 m (Census 40.871024,-124.089526)
-- `seed-274` High Point Climbing – Birmingham: 742 m (Census 33.421388,-86.697587)
 - `seed-236` Nevada Climbing Center: 730 m (Census 36.078940,-115.108125)
 - `seed-379` Sender One Climbing – Lakewood: 629 m (Census 33.847953,-118.142656)
 - `g-c8ad94eac7` Elite Climbing: 556 m (Census 39.944543,-74.976932)
@@ -39,19 +38,18 @@ Distance between the listed pin and the US Census point of the listed address. C
 - `g-86ba9680ae` Aiguille Climbing Gym: 356 m (Census 28.689403,-81.346085)
 - `seed-150` Momentum – Katy: 356 m (Census 29.776270,-95.812715)
 - `seed-300` Central Rock Gym – Cambridge (Alewife): 353 m (Census 42.389584,-71.142399)
+- `seed-242` Adrenaline Climbing: 1.1 km (Census 34.064124,-84.063925); own site confirms the address
+- `g-524594bd39` Planet Rock Grand Rapids: 1.1 km (Census 42.906069,-85.651793); own site confirms the address
 
 Granite Arch (seed-335): the gym's own site data says 38.6123532,-121.2592835 (4.4 km from the listed pin, 234 m from the Census point).
 
 Same name in OpenStreetMap, but no address there to compare. It may also be a move or another branch:
-- `seed-1664` BONOBO Climbing: 3198 m from the OpenStreetMap object of the same name (n13892129781, 54.6760039,25.2205571)
 - `g-2fed1e9638` Volta Climbing Gym: 3089 m from the OpenStreetMap object of the same name (w1298890896, 44.4660293,-68.3612349)
 - `seed-1344` Aalborg Klatreklub: 2840 m from the OpenStreetMap object of the same name (n14085228169, 57.0338905,9.9343229)
-- `seed-1334` Boulders - Amager: 2367 m from the OpenStreetMap object of the same name (n11760931112, 55.6193787,12.6305707)
 - `seed-1562` BALANCE: 3365 m from the OpenStreetMap object of the same name (n14029407498, -35.4289047,-71.6290095)
 - `seed-1645` Monodedo: 1597 m from the OpenStreetMap object of the same name (w562075638, -0.2099963,-78.4819778)
 - `seed-1644` Vertigo Escalada: 1611 m from the OpenStreetMap object of the same name (n7184900073, -0.2054429,-78.4282318)
 - `seed-1756` Estación Vertical: 1173 m from the OpenStreetMap object of the same name (n10197461317, -34.5306954,-58.4976646)
-- `seed-11` The Ledge Climbing Centre: 710 m from the OpenStreetMap object of the same name (n5624657599, -33.887411,151.1861626)
 - `seed-1636` Valley Crag Indoor Climbing Centre: 654 m from the OpenStreetMap object of the same name (n8701356378, -33.9683053,25.6201767)
 - `seed-1388` Adamanta Escandón: 642 m from the OpenStreetMap object of the same name (n13768788485, 19.4017993,-99.1759225)
 - `seed-1394` TOKA climbing: 584 m from the OpenStreetMap object of the same name (w1298637493, 19.4562699,-99.1646176)
@@ -59,7 +57,6 @@ Same name in OpenStreetMap, but no address there to compare. It may also be a mo
 - `seed-169` Climb Tacoma: 3832 m from the OpenStreetMap object of the same name (n5653311621, 47.2399712,-122.4344087)
 - `seed-262` Momentum Fort Union: 314 m from the OpenStreetMap object of the same name (n12654128662, 40.6204273,-111.8604943)
 - `seed-94` Movement Centennial: 327 m from the OpenStreetMap object of the same name (n13139992475, 39.568914,-104.8748659)
-- `seed-1363` Awesome Walls - Dublin: 811 m from the OpenStreetMap object of the same name (n1699660626, 53.4016337,-6.3161516)
 
 Checked and correct as listed: Trondheim Buldresenter (seed-1377), Altissimo Metz (g-787c4d3a6a).
 Not checked: addresses of the Japanese, Korean and Chinese seed entries, and about half of the other non-US seed entries. Several older Taiwan pins look synthetic (T-UP Zhonghe 1.5 km off n8330698331; T-UP Nangang, Kirin, Civic, B-TOPIA, Bouldering Base, Qingchang, CORNER, Yes Power, CLK).
@@ -67,6 +64,16 @@ Not checked: addresses of the Japanese, Korean and Chinese seed entries, and abo
 ## Listed gyms reported closed or moved by a directory (no gym page confirms it; nothing retired)
 Kivi Tallinn seed-1684, Block'Out Tours g-e16d7c02e8, Uadibloc Madrid seed-1254, Alte Ziegelei Straubing seed-960, Rise Climbing London g-5de3d2392c, Rockstar Techno Swindon seed-871, Eifelblock Koblenz seed-1007 (own site names Metternich and Kids), Boulder Point Liberec g-2ff08493e4.
 Arkose Lille g-fa62612c5f: the chain's own menu still lists Lille bloc. Evolution Center Taverne g-045d430a73: its own site shows it open, keep.
+
+## Left over from the cross-check
+- `seed-1046` Mandala Dresden: address staged, pin still wrong (several halls at no. 96; one is at 51.08030,13.76060)
+- `seed-1369` Klatreverket Oslo: rename to "Klatreverket - Torshov" after the corrections batch (a gym can be in one batch once)
+- `seed-1688` NET Spordihall Tartu: own site describes a 15 m wall; is there bouldering?
+- `seed-1141` Solid Climbing Club: OpenStreetMap puts Via del Commercio 49 in Buccinasco, the listing says Milano; own site refuses automatic reading
+- `g-a2a820e7a9` FlyWall Rzeszów: postcode 35-234 instead of 35-203? Not seen on its site in the re-check
+- Possibly closed: `seed-1833` Proxy Hong Kong, `seed-163` The District San Antonio, `g-98d6afb03d` Seacoast Climb
+- `g-a12070addf` Pump Factory: may have moved (1.65 km). Pins to check: `seed-1403`, `seed-1610`, `seed-1628`
+- 318 of the 422 gyms the audit calls ok were only checked by script (site loads, nothing flagged)
 
 ## Not open yet: check again
 - Momentum Bulgaria Mall, Sofia: "coming soon"
