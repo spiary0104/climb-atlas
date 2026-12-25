@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-malaysia",
+ "inputs": {
+  "section_sha256": "c8a1cf09f9eeec1a2fe72075d7d81bb0567fe2f761fc33a93eb09321e678ce56",
+  "sources_sha256": "34b140f83ea2fc91cdbe71b9ad5b6e43e3f8e74d4b631f766f545480ddb2a766",
+  "candidates_sha256": "748c21d3b20b260e94402fd72aa8ec6138e3debfc2ba0e7b4da65c665e43796f",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-25-belgium",
+   "2026-12-25-bulgaria",
+   "2026-12-25-france",
+   "2026-12-25-italy",
+   "2026-12-25-luxembourg",
+   "2026-12-25-poland",
+   "2026-12-25-romania",
+   "2026-12-25-spain"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-malaysia",
+    "candidates_sha256": "6e1a399b2e8e8f4943dec8366820ba3babd9407b1317b6052c3281c776899a7d"
+   },
+   {
+    "id": "2026-12-22-malaysia",
+    "candidates_sha256": "7fe5fefd293fa36eeb8c80c37f682d6a12e5448a78d5663c91565b2d3acf3dd0"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 0,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "my-camp5-paradigm-johor-bahru",
+   "line": 1,
+   "name": "Camp5 Paradigm Johor Bahru",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-41830095ca"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-12-22-malaysia#my-camp5-paradigm \"Camp5 Paradigm\": name-match similar-name-nearby (\"Camp5 Paradigm Johor Bahru\" / \"Camp5 Paradigm\", 170 m)",
+     "ids": [
+      "2026-12-22-malaysia#my-camp5-paradigm"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-12-22-malaysia#my-camp5-paradigm"
+   ]
+  }
+ ],
+ "reconcile_sha256": "3e91fc9305831d5b749769c0d3410a59619f09a4a6f9367ace624a36495f7f22"
+}

@@ -1,0 +1,67 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-ukraine",
+ "inputs": {
+  "section_sha256": "317e632c0b9abbd1b78f5dbefd81552ae89a6c62807abd298b01b35f36d4c74f",
+  "sources_sha256": "90abe281ad1f6dccbed2e88a03dd2ec43a899e85a6f454bee07dc28793e341d0",
+  "candidates_sha256": "e35733760484ff6415478fc61e4453087e6b6c42ebc56e877ff51f7a8ee9342d",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-25-belgium",
+   "2026-12-25-bulgaria",
+   "2026-12-25-czechia",
+   "2026-12-25-france",
+   "2026-12-25-germany",
+   "2026-12-25-hungary",
+   "2026-12-25-italy",
+   "2026-12-25-luxembourg",
+   "2026-12-25-malaysia",
+   "2026-12-25-new-zealand",
+   "2026-12-25-poland",
+   "2026-12-25-romania",
+   "2026-12-25-slovakia",
+   "2026-12-25-slovenia",
+   "2026-12-25-spain",
+   "2026-12-25-united-kingdom"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-ukraine",
+    "candidates_sha256": "76629ef84ba06337814ed9d1c00d36215cfbf5b6d82a2983f348055ac540b4d9"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 1,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ua-skelia",
+   "line": 1,
+   "name": "Skelia",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-96c733688c"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "a5d67a657af5f7358a8d814e97bca94a95e630d347769c665e3c17085505b800"
+}

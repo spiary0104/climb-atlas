@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "BoulderForest: official website",
+   "url": "https://boulderforest.lu/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  }
+ }
+}

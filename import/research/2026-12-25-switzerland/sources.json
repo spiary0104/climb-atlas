@@ -1,0 +1,33 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "BoulderBurg: official website",
+   "url": "https://www.boulderburg.ch",
+   "language": "de",
+   "accessed": "2026-12-25"
+  },
+  "S2": {
+   "kind": "official-site",
+   "title": "Südwand Engelberg: official website",
+   "url": "https://www.suedwand.ch",
+   "language": "de",
+   "accessed": "2026-12-25"
+  }
+ }
+}

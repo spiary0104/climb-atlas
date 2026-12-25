@@ -1,0 +1,99 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-switzerland",
+ "inputs": {
+  "section_sha256": "69409ee3fcef262c9468d6361055e1c34c2c26cd6470b9f7f95597e743cbb6ce",
+  "sources_sha256": "2ca2d5da42c4e45ca51a33d2b82dd9ca4e7f578433320037219e88c37f5d661c",
+  "candidates_sha256": "8c2d5c266f92f980b329c40dbe1d76f0cdbb04b9e3ff601a1d342bb3c4012024",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-25-belgium",
+   "2026-12-25-bulgaria",
+   "2026-12-25-czechia",
+   "2026-12-25-france",
+   "2026-12-25-germany",
+   "2026-12-25-hungary",
+   "2026-12-25-italy",
+   "2026-12-25-luxembourg",
+   "2026-12-25-malaysia",
+   "2026-12-25-new-zealand",
+   "2026-12-25-poland",
+   "2026-12-25-romania",
+   "2026-12-25-slovakia",
+   "2026-12-25-slovenia",
+   "2026-12-25-spain",
+   "2026-12-25-ukraine",
+   "2026-12-25-united-kingdom"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-01-switzerland",
+    "candidates_sha256": "f2b903c802faf5c4e8dbaa312bd3e6e4990617a47d2cd488ccef53530f1c2e16"
+   },
+   {
+    "id": "2026-12-23-switzerland",
+    "candidates_sha256": "5080ae8c9a5bf0e8279dd1b84214dbdc0e87d39914f64764e1132ca0c1b1b0a4"
+   },
+   {
+    "id": "2026-12-23-switzerland-2",
+    "candidates_sha256": "90744d171529657fac6359dda67464dcc32ca08164431a1b1642998ae7fa02e4"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 2,
+  "ready": 1,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "ch-boulderburg",
+   "line": 1,
+   "name": "BoulderBurg",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-652d234f20"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-01-switzerland#ch-035 \"BoulderBurg\": name-match same-name (\"BoulderBurg\" / \"BoulderBurg\", 0 m)",
+     "ids": [
+      "2026-10-01-switzerland#ch-035"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-01-switzerland#ch-035"
+   ]
+  },
+  {
+   "cid": "ch-sudwand-engelberg",
+   "line": 2,
+   "name": "Südwand Engelberg",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-bdbfebc1c6"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "2088da0b803a0804f389ba59cc8681b22f25cbd533addc1169838e16fd55bf12"
+}

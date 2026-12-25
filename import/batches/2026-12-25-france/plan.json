@@ -1,0 +1,107 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-25-france",
+ "index": {
+  "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+  "count": 4049,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-25-belgium",
+  "2026-12-25-italy",
+  "2026-12-25-poland"
+ ],
+ "counts": {
+  "records": 9,
+  "new": 9,
+  "existing": 0,
+  "update": 0,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "4884c958f5acc6f2d9f46daeaa1a97ed1219ab2e62c5bf54520ee1c36976ccac",
+ "records": [
+  {
+   "line": 1,
+   "class": "new",
+   "id": "g-1e3a237fab",
+   "id_frozen": true,
+   "name": "Bloc à Bleau",
+   "country": "FR"
+  },
+  {
+   "line": 2,
+   "class": "new",
+   "id": "g-41d4a9afd2",
+   "id_frozen": true,
+   "name": "Boomsy",
+   "country": "FR"
+  },
+  {
+   "line": 3,
+   "class": "new",
+   "id": "g-6268459d70",
+   "id_frozen": true,
+   "name": "El Cap La Conserverie",
+   "country": "FR"
+  },
+  {
+   "line": 4,
+   "class": "new",
+   "id": "g-875a16c362",
+   "id_frozen": true,
+   "name": "ESCAPAD Lille",
+   "country": "FR"
+  },
+  {
+   "line": 5,
+   "class": "new",
+   "id": "g-2fd45834e4",
+   "id_frozen": true,
+   "name": "ESCAPAD Paris Est",
+   "country": "FR"
+  },
+  {
+   "line": 6,
+   "class": "new",
+   "id": "g-1c1dd17927",
+   "id_frozen": true,
+   "name": "Fontainebloc",
+   "country": "FR"
+  },
+  {
+   "line": 7,
+   "class": "new",
+   "id": "g-50f975626c",
+   "id_frozen": true,
+   "name": "L'Usine Escalade",
+   "country": "FR"
+  },
+  {
+   "line": 8,
+   "class": "new",
+   "id": "g-e6eadcf6a5",
+   "id_frozen": true,
+   "name": "Le Lâcher Prise",
+   "country": "FR"
+  },
+  {
+   "line": 9,
+   "class": "new",
+   "id": "g-170b9a666f",
+   "id_frozen": true,
+   "name": "UpZone 360",
+   "country": "FR"
+  }
+ ]
+}

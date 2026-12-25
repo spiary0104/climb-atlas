@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-poland",
+ "inputs": {
+  "section_sha256": "feab92df97aaba3f86b5f1804f0d46929800295af8096499aa4de6b1b0e6fa5a",
+  "sources_sha256": "276d0d88c835416e32812fcbc7adea1420335a6612776a8ffd45b4c4fef60fff",
+  "candidates_sha256": "071b516ca7cdf6d57236fc9152f5929c4e3ad33c0bce001b805b91ffa50dc44b",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-06-poland",
+    "candidates_sha256": "3d5779cedf521d2b6ca625c5b5e8da357a3123ae383428d92671ab0e06ceb640"
+   },
+   {
+    "id": "2026-12-22-poland",
+    "candidates_sha256": "fbc77ca8570c133eb4d8de60a6cecb432039a0915e59c33ad32171af75a19b17"
+   },
+   {
+    "id": "2026-12-23-poland",
+    "candidates_sha256": "8b7aa5df14e4fdf3d22f4393b958a07834151af4bdaab4eada0a3b2c793b3c02"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 1,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "pl-k2-arena",
+   "line": 1,
+   "name": "K2 Arena",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-dbbb11e198"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "995b16981ce3ef599447c7bc0ff4709aed354ce81de8a87154efbc40fc3f7398"
+}

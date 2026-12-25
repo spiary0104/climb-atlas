@@ -1,0 +1,89 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "Fontainebloc: official website",
+   "url": "https://fontainebloc.fr/infos-pratiques/",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "BAN": {
+   "kind": "map-data",
+   "title": "Base Adresse Nationale (French national address register)",
+   "url": "https://api-adresse.data.gouv.fr/",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "S2": {
+   "kind": "official-site",
+   "title": "UpZone 360: official website",
+   "url": "https://upzone360.com",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "S3": {
+   "kind": "official-site",
+   "title": "Le Lâcher Prise: official website",
+   "url": "https://lacherprise-roanne.fr/",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "S4": {
+   "kind": "official-site",
+   "title": "Boomsy: official website",
+   "url": "https://boomsy.fr/sports/escalade/",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "S5": {
+   "kind": "official-site",
+   "title": "Bloc à Bleau: official website",
+   "url": "https://blocableau.fr/tarifs",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "S6": {
+   "kind": "official-site",
+   "title": "El Cap La Conserverie: official website",
+   "url": "https://laconserverie.elcap.fr",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "S7": {
+   "kind": "official-site",
+   "title": "L'Usine Escalade: official website",
+   "url": "https://www.usine-escalade.com",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "S8": {
+   "kind": "official-site",
+   "title": "ESCAPAD Lille: official website",
+   "url": "https://www.escapad.fr/tarifs-lille",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  },
+  "S9": {
+   "kind": "official-site",
+   "title": "ESCAPAD Paris Est: official website",
+   "url": "https://www.escapad.fr/escalade",
+   "language": "fr",
+   "accessed": "2026-12-25"
+  }
+ }
+}

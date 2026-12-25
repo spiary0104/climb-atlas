@@ -1,0 +1,82 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-italy",
+ "inputs": {
+  "section_sha256": "15827184afd9ddf0a43504c3e83de2ee9b1f1c56619046e1e9814d30645bd066",
+  "sources_sha256": "6f44ccc7a0c8d1e8969f0468f44fb9b057ddc36283fbfb774e4def6ca0ed3be0",
+  "candidates_sha256": "9487327fd5eeec77564e6a7c613cf168855f77d7d7ec7fc4f1543567c0950235",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-italy-city-gaps",
+    "candidates_sha256": "8af9380b03f755505790d7bb22c1805a59dde1db03ab7bca637128c4bb3c357e"
+   },
+   {
+    "id": "2026-10-05-italy-owner-checks",
+    "candidates_sha256": "6782170b772a351ded1cd54ba9fc3ad95c0e2ac87358412064cef881c5b15b8c"
+   },
+   {
+    "id": "2026-10-06-italy-holds-napoli",
+    "candidates_sha256": "479a19d4cb2f1eaca9733043e7030d22a93d7a485db8758b4b0ac5ad29590449"
+   },
+   {
+    "id": "2026-10-13-italy-cities",
+    "candidates_sha256": "36d47b3c8731e6ab6af4354f141cace733984eb77f35ab3208d78991a69282a8"
+   },
+   {
+    "id": "2026-12-23-italy",
+    "candidates_sha256": "292dff9b8c405a703f45e3d480ce54afc8bc1f5d257df33a5cbcb7ef9c93f630"
+   },
+   {
+    "id": "2026-12-23-italy-2",
+    "candidates_sha256": "c7d3ec220dc3c8bb0103dccc38ac5bb0e08185a642ad754a5caff8cbe595871b"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 0,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "it-crazy-center-prato",
+   "line": 1,
+   "name": "Crazy Center Prato",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-a60b8c377f"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-13-italy-cities#ic-025 \"Crazy Center Prato\": name-match same-name (\"Crazy Center Prato\" / \"Crazy Center Prato\", 0 m)",
+     "ids": [
+      "2026-10-13-italy-cities#ic-025"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-13-italy-cities#ic-025"
+   ]
+  }
+ ],
+ "reconcile_sha256": "f500524646d0d2dabfaaa014cf9240bbef47d45d73eb0d0184529337d20864fa"
+}
