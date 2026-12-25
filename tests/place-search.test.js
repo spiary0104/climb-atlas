@@ -65,8 +65,8 @@ test('search: a gym is found by its verified aliases when the row carries them (
   assert.doesNotThrow(() => S.buildSearchIndex([{ ...spots[0], aliases: 'not-an-array' }, { ...spots[1], aliases: [null, 5, 'ok'] }], opts));
 });
 
-test('aliases are not read from production yet: LIST_COLUMNS has no aliases; the migration is prepared', () => {
-  assert.ok(!/aliases/.test(fs.readFileSync(__dirname + '/../js/modules/data-load.js', 'utf8').match(/LIST_COLUMNS = '[^']*'/)[0]));
+test('aliases are read from production with the gym list (applied 2026-12-24); the migration keeps its limits', () => {
+  assert.ok(/,aliases'/.test(fs.readFileSync(__dirname + '/../js/modules/data-load.js', 'utf8').match(/LIST_COLUMNS = '[^']*'/)[0]));
   const sql = fs.readFileSync(__dirname + '/../supabase/migrations/20261114000100_gym_aliases.sql', 'utf8');
   assert.match(sql, /add column if not exists aliases text\[\] not null default '\{\}'/);
   assert.match(sql, /<= 10/); assert.match(sql, /between 1 and 120/); assert.match(sql, /x <> btrim\(x\)/);
