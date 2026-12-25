@@ -26,14 +26,15 @@
   "2026-12-25-slovenia",
   "2026-12-25-spain",
   "2026-12-25-switzerland",
+  "2026-12-25-switzerland-board-rooms",
   "2026-12-25-ukraine",
   "2026-12-25-united-kingdom"
  ],
  "counts": {
-  "records": 50,
+  "records": 51,
   "new": 0,
   "existing": 0,
-  "update": 44,
+  "update": 45,
   "probable-duplicate": 0,
   "invalid": 0,
   "rejected": 0,
@@ -46,7 +47,7 @@
  "importable": true,
  "blockers": [],
  "unused_decisions": [],
- "plan_sha256": "63ccefaf302a55abb4a62cf07d645b3ff9e8079c60ff10eb9933b5efd4f76cd3",
+ "plan_sha256": "66e6227578e63f151e9b089021f14e48e258eba93e901449fcfce454ef33fbe5",
  "records": [
   {
    "line": 1,
@@ -1171,6 +1172,25 @@
     ],
     "h": "c5cd021d0ce4868c"
    }
+  },
+  {
+   "line": 51,
+   "class": "update",
+   "id": "seed-1836",
+   "changes": [
+    {
+     "field": "types",
+     "before": [
+      "indoor-bouldering"
+     ],
+     "after": [
+      "indoor-bouldering",
+      "board-room"
+     ]
+    }
+   ],
+   "expect_h": "9b57930a4cbe34fa",
+   "update_reason": "Board room: the owner of Bouldeer confirms it has training boards only; new tag board-room."
   }
  ]
 }

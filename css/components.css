@@ -426,10 +426,12 @@ input[type="checkbox"][role="switch"]{accent-color:var(--color-accent-solid);}
 .type-tag--boulder{background:var(--color-type-boulder-subtle);color:var(--color-type-boulder-text);}
 .type-tag--toprope{background:var(--color-type-toprope-subtle);color:var(--color-type-toprope-text);}
 .type-tag--lead{background:var(--color-type-lead-subtle);color:var(--color-type-lead-text);}
+.type-tag--board{background:var(--color-type-board-subtle);color:var(--color-type-board-text);}
 .type-dot{display:inline-block;flex:none;width:var(--size-dot-type);height:var(--size-dot-type);border-radius:var(--radius-circle);border:var(--border-width) solid var(--map-pin-outline);}
 .type-dot--boulder{background:var(--color-type-boulder);}
 .type-dot--toprope{background:var(--color-type-toprope);}
 .type-dot--lead{background:var(--color-type-lead);}
+.type-dot--board{background:var(--color-type-board);}
 
 /* ===== Mascot hooks (no artwork yet; DESIGN sec. 12). A slot stays hidden until an approved asset is placed in it.
    Allowed placements only: START, default avatar, first-run empties, milestone sheet, passport, stamp, share card. ==== */

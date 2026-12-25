@@ -152,6 +152,7 @@ export default {
   'type.indoorBouldering': 'Boulder indoor',
   'type.topRope': 'Top rope',
   'type.leadClimbing': 'Escalada guiada',
+  'type.boardRoom': 'Sala de boards',
   'continent.asia': 'Ásia',
   'continent.europe': 'Europa',
   'continent.northAmerica': 'América do Norte',

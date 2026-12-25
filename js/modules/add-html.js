@@ -17,7 +17,7 @@ export const PIN_ZOOM = 14;          // street level: the crosshair is precise e
 export const AREA_KM = 25;           // take the area from the nearest gym only when it is this close
 export const DUPLICATE_KM = 0.15;    // a gym this close to the crosshair is probably the same gym
 
-const TYPE_DOT = { 'indoor-bouldering': 'boulder', 'top-rope': 'toprope', 'lead-climbing': 'lead' };
+const TYPE_DOT = { 'indoor-bouldering': 'boulder', 'top-rope': 'toprope', 'lead-climbing': 'lead', 'board-room': 'board' };
 
 // Nearest gym to a point, and the area to copy from it when it is close enough.
 export function areaFor(spots, pt){

@@ -149,6 +149,7 @@ export default {
   'type.indoorBouldering': 'Bloc en salle',
   'type.topRope': 'Moulinette',
   'type.leadClimbing': 'Escalade en tête',
+  'type.boardRoom': 'Salle de boards',
   'continent.asia': 'Asie',
   'continent.europe': 'Europe',
   'continent.northAmerica': 'Amérique du Nord',

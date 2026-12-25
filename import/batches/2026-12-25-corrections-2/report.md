@@ -5,17 +5,17 @@
 | What would happen | Records |
 |---|---:|
 | Insert as NEW gyms | 0 |
-| Update existing gyms (explicit update records) | 44 |
+| Update existing gyms (explicit update records) | 45 |
 | Retire existing gyms (closed / duplicate: status becomes rejected, record kept) | 6 |
 | Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
 | Probable duplicates — need a human decision | 0 |
 | Invalid — rejected | 0 |
 | Rejected by a human decision | 0 |
-| **Total records in batch** | 50 |
+| **Total records in batch** | 51 |
 
-Index: 4049 known gyms (sha256 64d6c26081e8…). Plan: 63ccefaf302a… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-25-belgium, 2026-12-25-bulgaria, 2026-12-25-czechia, 2026-12-25-france, 2026-12-25-germany, 2026-12-25-hungary, 2026-12-25-italy, 2026-12-25-latvia, 2026-12-25-luxembourg, 2026-12-25-malaysia, 2026-12-25-new-zealand, 2026-12-25-poland, 2026-12-25-romania, 2026-12-25-slovakia, 2026-12-25-slovenia, 2026-12-25-spain, 2026-12-25-switzerland, 2026-12-25-ukraine, 2026-12-25-united-kingdom.
+Index: 4049 known gyms (sha256 64d6c26081e8…). Plan: 66e6227578e6… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-25-belgium, 2026-12-25-bulgaria, 2026-12-25-czechia, 2026-12-25-france, 2026-12-25-germany, 2026-12-25-hungary, 2026-12-25-italy, 2026-12-25-latvia, 2026-12-25-luxembourg, 2026-12-25-malaysia, 2026-12-25-new-zealand, 2026-12-25-poland, 2026-12-25-romania, 2026-12-25-slovakia, 2026-12-25-slovenia, 2026-12-25-spain, 2026-12-25-switzerland, 2026-12-25-switzerland-board-rooms, 2026-12-25-ukraine, 2026-12-25-united-kingdom.
 
-## Updates to existing gyms (44)
+## Updates to existing gyms (45)
 
 - line 1 `seed-460` — The map pin is 5.5 km away from the gym: the gym's own site prints this address and Japan's national address search puts it here. The address is unchanged.
   - lat: 35.7433912 → 35.782436
@@ -92,7 +92,7 @@ Index: 4049 known gyms (sha256 64d6c26081e8…). Plan: 63ccefaf302a… Also comp
 - line 25 `g-e13991e972` — The map pin is 1.8 km away from the gym: Japan's national address search puts the listed address here. The address is unchanged.
   - lat: 36.021833 → 36.02778
   - lng: 138.088976 → 138.10788
-- … and 19 more (see plan.json)
+- … and 20 more (see plan.json)
 
 ## Retirements of existing gyms (6)
 

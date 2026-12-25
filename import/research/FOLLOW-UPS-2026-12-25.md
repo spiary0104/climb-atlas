@@ -86,8 +86,9 @@ Arkose Lille g-fa62612c5f: the chain's own menu still lists Lille bloc. Evolutio
 Splüia, via Bavona 1, Cavergno CH; GoatZilla, Via Europa 1428, Berbenno IT; Boulder Jungle, Ettenkofen 19, Neufahrn i. NB DE; Relax Triblavinská, Chorvátsky Grob SK; Vértice, SHIN CA 7, Brasília BR; B-ROCK, Jaboatão BR; Casa Altú, Escazú CR; Rock Island, Jl. Sempol 25, Pererenan ID; VB Climbing, Taichung TW (own page links pin 24.1441572,120.6945648; no bouldering statement read yet); Double8 Dadaocheng, Taipei TW.
 
 ## Owner decision 2026-12-25
-- A room with training boards only is not listed (Caya Climb – The Boardroom, Basel: two boards). Research category `board-only`, blocked `not-a-gym`.
-- `seed-1836` Boardroom, Wan Chai HK: listed; whether it has set walls besides boards is not confirmed (own site is empty; the designer's page says "climb training features"). Owner or a visitor to check.
+- A room with training boards only (Kilter, Tension, MoonBoard, ...) is listed and tagged `board-room`, together with `indoor-bouldering`.
+- `seed-1836` Boardroom, Wan Chai HK is a board room (owner): tag staged in `2026-12-25-corrections-2`. Caya Climb, Basel: staged in `2026-12-25-switzerland-board-rooms`.
+- The Board Room, Burlington CA: still open whether it is its own entry or part of Climber's Rock.
 
 ## Bouldering, price or status not confirmed
 El Pati Vertical (Manresa, own-site pin 41.729067,1.832702, and Sant Fruitós), Big Up Cuneo (its site is hacked and shows casino spam: do not link it), GO-UP Batumi, Vertika Guatemala, EsQalar Aspire Zone, NSA Sofia, BricAlp, MSU Mankato, Basecamp Boquete, TED Club, IKSU Lofoten, Odesa skalodrom, Wibrem Arena, Pannon, Odsherred Boulders, Flash Boulder Brno (Jaroslava Foglara 13).

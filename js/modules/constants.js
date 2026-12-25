@@ -10,7 +10,7 @@ const localized = (prefix, keys) => {
   for(const [k, id] of Object.entries(keys)) Object.defineProperty(o, k, { enumerable: true, get: () => t(prefix + id) });
   return o;
 };
-export const TYPE_LABELS = localized('type.', {'indoor-bouldering':'indoorBouldering','top-rope':'topRope','lead-climbing':'leadClimbing'});
+export const TYPE_LABELS = localized('type.', {'indoor-bouldering':'indoorBouldering','top-rope':'topRope','lead-climbing':'leadClimbing','board-room':'boardRoom'});
 const COUNTRY_CODES = ['AU', 'US', 'JP', 'CA', 'NZ', 'CN', 'GB', 'DE', 'FR', 'SE', 'NL', 'IT', 'BE', 'KR', 'ES', 'PT', 'AT', 'CH', 'PL', 'DK', 'FI', 'IE', 'NO', 'MX', 'BR', 'HU', 'GR', 'CZ', 'IS', 'RO', 'HR', 'RU', 'BG', 'AR', 'PH', 'CO', 'CL', 'VE', 'IN', 'IL', 'ID', 'TW', 'ZA', 'EC', 'VN', 'LT', 'RS', 'BO', 'IR', 'EE', 'MY', 'TH', 'UA', 'SK', 'CY', 'PA', 'PE', 'TR', 'LV', 'SG', 'BA', 'AD', 'AE', 'GE', 'LU', 'SI', 'KZ', 'CR', 'BY', 'UY', 'SA', 'HK', 'EG', 'KE', 'QA', 'AM', 'LB', 'JO', 'NP', 'GT', 'ME', 'MN', 'OM', 'PY'];
 export const COUNTRY_LABELS = localized('country.', Object.fromEntries(COUNTRY_CODES.map(c => [c, c])));
 export const countryEnglish = code => EN['country.' + code] || '';

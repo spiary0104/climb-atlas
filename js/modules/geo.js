@@ -77,7 +77,7 @@ export function viewShowsPosition(bounds, near){
 }
 
 // ----- query state ----------------------------------------------------------------------------------------------
-export const TYPE_CODES = { 'indoor-bouldering': 'boulder', 'top-rope': 'toprope', 'lead-climbing': 'lead' };
+export const TYPE_CODES = { 'indoor-bouldering': 'boulder', 'top-rope': 'toprope', 'lead-climbing': 'lead', 'board-room': 'board' };
 export const ALL_TYPES = Object.keys(TYPE_CODES);
 const CODE_TYPES = Object.fromEntries(Object.entries(TYPE_CODES).map(([k, v]) => [v, k]));
 

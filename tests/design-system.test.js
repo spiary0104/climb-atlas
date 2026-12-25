@@ -46,7 +46,7 @@ test('tokens: three layers -- primitives only in tokens.css, every role themed c
   for (const name of Object.keys(tokens.rock)) assert.ok(name in tokens.paper, 'rock overrides an unknown role: ' + name);
   for (const req of ['--color-surface-canvas', '--color-surface-default', '--color-text-primary', '--color-border-subtle', '--color-border-strong',
     '--color-accent-solid', '--color-collect-solid', '--color-focus-ring']) assert.ok(req in tokens.paper, 'missing paper role ' + req);
-  for (const req of ['--color-type-boulder', '--color-type-toprope', '--color-type-lead', '--color-provenance-community', '--color-provenance-verified',
+  for (const req of ['--color-type-boulder', '--color-type-toprope', '--color-type-lead', '--color-type-board', '--color-provenance-community', '--color-provenance-verified',
     '--color-provenance-pending', '--font-display', '--font-text', '--shadow-raised', '--shadow-overlay', '--radius-sm', '--radius-md', '--radius-lg',
     '--radius-xl', '--radius-pill', '--motion-fast', '--motion-reveal', '--ease-stamp', '--size-touch-min', '--size-row-dense', '--map-canvas', '--pin-size-city']) {
     assert.ok(DEFINED.has(req), 'missing token ' + req);
@@ -93,7 +93,7 @@ test('the region colour system is gone (no per-region variables, no chips.css, n
 
 test('climb-type colours appear only through the type roles (pins, type dots/tags)', () => {
   const css = read('css/explore.css');
-  for (const [cls, role] of [['boulder', 'boulder'], ['toprope', 'toprope'], ['lead', 'lead']]) assert.match(css, new RegExp('\\.pin-body--' + cls + '\\{fill:var\\(--color-type-' + role + '\\);\\}'), 'pin colour for ' + cls);
+  for (const [cls, role] of [['boulder', 'boulder'], ['toprope', 'toprope'], ['lead', 'lead'], ['board', 'board']]) assert.match(css, new RegExp('\\.pin-body--' + cls + '\\{fill:var\\(--color-type-' + role + '\\);\\}'), 'pin colour for ' + cls);
   const uses = COMPONENT_CSS.flatMap(f => rules(read(f)).filter(r => /--color-type-/.test(r.body)).map(r => r.selector));
   for (const s of uses) assert.match(s, /type-tag|type-dot|pin-body/, 'type colour used outside pins and type tags/dots: ' + s);
 });

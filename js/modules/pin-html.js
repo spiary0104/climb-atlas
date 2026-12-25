@@ -4,12 +4,13 @@
 // States are rings outside the outline, innermost first in priority order selected > saved > climbed; checked-in turns the
 // centre dot forest. Colours are CSS classes resolved in css/explore.css (type roles and --map-pin-* tokens), never data.
 
-// Multi-type gyms use boulder if present, else top rope, else lead (sec. 7.7). Unknown/empty types get the neutral pin.
+// Multi-type gyms use boulder if present, else top rope, else lead, else board room (sec. 7.7). Unknown/empty types get the neutral pin.
 export function pinType(types){
   const t = Array.isArray(types) ? types : [];
   if(t.includes('indoor-bouldering')) return 'boulder';
   if(t.includes('top-rope')) return 'toprope';
   if(t.includes('lead-climbing')) return 'lead';
+  if(t.includes('board-room')) return 'board';
   return 'other';
 }
 

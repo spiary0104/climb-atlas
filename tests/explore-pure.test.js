@@ -135,8 +135,8 @@ test('search index: result groups respect the per-group limits (cities 5, region
 
 test('pins: teardrop vs dot, type colour class by priority, rings stacked selected > saved > climbed (sec. 7.7)', async () => {
   const { pin } = await mods;
-  assert.deepEqual([['top-rope', 'indoor-bouldering'], ['lead-climbing', 'top-rope'], ['lead-climbing'], [], null, ['<x>']].map(pin.pinType),
-    ['boulder', 'toprope', 'lead', 'other', 'other', 'other']);
+  assert.deepEqual([['top-rope', 'indoor-bouldering'], ['lead-climbing', 'top-rope'], ['lead-climbing'], ['indoor-bouldering', 'board-room'], ['board-room'], [], null, ['<x>']].map(pin.pinType),
+    ['boulder', 'toprope', 'lead', 'boulder', 'board', 'other', 'other', 'other']);
   const plain = pin.pinSvg({ types: ['top-rope'] });
   assert.match(plain, /width="16" height="21" viewBox="0 0 24 32"/);
   assert.match(plain, /class="pin-body pin-body--toprope"/);

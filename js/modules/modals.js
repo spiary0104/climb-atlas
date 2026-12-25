@@ -120,6 +120,7 @@ export async function openEditModal(id, { focus = '' } = {}){
   document.getElementById('eTypeIndoor').checked = g.types.includes('indoor-bouldering');
   document.getElementById('eTypeTopRope').checked = g.types.includes('top-rope');
   document.getElementById('eTypeLead').checked = g.types.includes('lead-climbing');
+  document.getElementById('eTypeBoard').checked = g.types.includes('board-room');
   localizeCountrySelect();
   editPinStatus.textContent = t('edit.pinCurrent', { lat: g.lat.toFixed(4), lng: g.lng.toFixed(4) });
   editPinStatus.classList.remove('set');
@@ -138,7 +139,7 @@ function closeEditModal(){
   appState.currentEditId = null;
 }
 function selectedEditTypes(){
-  const map = {eTypeIndoor:'indoor-bouldering', eTypeTopRope:'top-rope', eTypeLead:'lead-climbing'};
+  const map = {eTypeIndoor:'indoor-bouldering', eTypeTopRope:'top-rope', eTypeLead:'lead-climbing', eTypeBoard:'board-room'};
   return Object.keys(map).filter(id=>document.getElementById(id).checked).map(id=>map[id]);
 }
 function checkEditFormReady(){
@@ -241,7 +242,7 @@ export function initForms(){
   ['eName','eSuburb'].forEach(id=>{
     document.getElementById(id).addEventListener('input', checkEditFormReady);
   });
-  ['eTypeIndoor','eTypeTopRope','eTypeLead'].forEach(id=>{
+  ['eTypeIndoor','eTypeTopRope','eTypeLead','eTypeBoard'].forEach(id=>{
     document.getElementById(id).addEventListener('change', checkEditFormReady);
   });
   ['eCountryOther','eStateOther'].forEach(id=>{
