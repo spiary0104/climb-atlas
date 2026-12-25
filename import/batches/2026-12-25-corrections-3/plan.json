@@ -1,0 +1,177 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-25-corrections-3",
+ "index": {
+  "sha256": "398ffc03f4fecc7cd7884d2b752436724cfa3d043aeb488f31a4f20b000b5350",
+  "count": 4072,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha"
+ ],
+ "counts": {
+  "records": 6,
+  "new": 0,
+  "existing": 0,
+  "update": 1,
+  "probable-duplicate": 0,
+  "invalid": 1,
+  "rejected": 0,
+  "retire": 4,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 1
+ },
+ "importable": false,
+ "blockers": [
+  "1 invalid record(s) must be fixed or removed"
+ ],
+ "unused_decisions": [],
+ "plan_sha256": "a40517671e221f89296ba8622c547bc63729bf9132f4381f0fba8e4475a4d964",
+ "records": [
+  {
+   "line": 1,
+   "class": "retire",
+   "id": "seed-144",
+   "name": "Dyno-Rock",
+   "country": "US",
+   "expect_h": "f7b4426eb0b8da3c",
+   "reason_code": "closed",
+   "retire_reason": "Closed since a fire on 2 November 2025; website offline, no reopening found (owner decision 2026-12-25).",
+   "entry": {
+    "id": "seed-144",
+    "name": "Dyno-Rock",
+    "country": "US",
+    "state": "TX",
+    "suburb": "Arlington",
+    "lat": 32.7375146,
+    "lng": -97.1011746,
+    "address": "608 E Front St, Arlington, TX 76011",
+    "types": [
+     "indoor-bouldering",
+     "top-rope"
+    ],
+    "h": "f7b4426eb0b8da3c"
+   }
+  },
+  {
+   "line": 2,
+   "class": "retire",
+   "id": "seed-1831",
+   "name": "Verm City",
+   "country": "HK",
+   "expect_h": "70a3acc3f8db84c4",
+   "reason_code": "closed",
+   "retire_reason": "Closed in April 2025 according to the BaseClimb list of Hong Kong gyms (updated August 2026); the Little Steps Asia guide also marks the venue as closed.",
+   "entry": {
+    "id": "seed-1831",
+    "name": "Verm City",
+    "country": "HK",
+    "state": "EASTERN",
+    "suburb": "Quarry Bay",
+    "lat": 22.2927079,
+    "lng": 114.2068626,
+    "address": "4/F, Kodak House 1, 321 Java Road, Quarry Bay, Hong Kong",
+    "types": [
+     "indoor-bouldering",
+     "top-rope"
+    ],
+    "h": "70a3acc3f8db84c4"
+   }
+  },
+  {
+   "line": 3,
+   "class": "retire",
+   "id": "seed-1844",
+   "name": "Sheung Shan Rock Gym (尚山岩舘)",
+   "country": "HK",
+   "expect_h": "15ac9184474c54be",
+   "reason_code": "closed",
+   "retire_reason": "Marked closed in the BaseClimb list of Hong Kong gyms (updated August 2026); a search extract of the operator's own Facebook page announces a stock clearance and the end of the gym.",
+   "entry": {
+    "id": "seed-1844",
+    "name": "Sheung Shan Rock Gym (尚山岩舘)",
+    "country": "HK",
+    "state": "SHAM_SHUI_PO",
+    "suburb": "Sham Shui Po",
+    "lat": 22.3278238,
+    "lng": 114.1626214,
+    "address": "234 Tai Nam Street, Sham Shui Po, Kowloon",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "15ac9184474c54be"
+   }
+  },
+  {
+   "line": 4,
+   "class": "retire",
+   "id": "seed-1851",
+   "name": "Urban Stone Climbing Gym",
+   "country": "HK",
+   "expect_h": "fa7df3e63c594ce9",
+   "reason_code": "closed",
+   "retire_reason": "Last day of business was 18 August 2024 according to the BaseClimb list of Hong Kong gyms (updated August 2026).",
+   "entry": {
+    "id": "seed-1851",
+    "name": "Urban Stone Climbing Gym",
+    "country": "HK",
+    "state": "KWAI_TSING",
+    "suburb": "Kwai Chung",
+    "lat": 22.3558622,
+    "lng": 114.1246173,
+    "address": "Unit 2, G/F, Tai Hung Fai (Kwai Chung) Centre Phase 2, 38 Kwai Fung Crescent, Kwai Chung, NT",
+    "types": [
+     "indoor-bouldering",
+     "lead-climbing"
+    ],
+    "h": "fa7df3e63c594ce9"
+   }
+  },
+  {
+   "line": 5,
+   "class": "invalid",
+   "id": "seed-1833",
+   "errors": [
+    {
+     "code": "rename-duplicates-other-gym",
+     "field": "name",
+     "message": "the corrected identity of seed-1833 \"Proxy Climbing\" would make it a probable duplicate of seed-1849 \"Vita Beta Climbing Gym (Tsuen Wan)\" -- same-name-but-pin-differs, 13684 m"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "seed-1608",
+   "changes": [
+    {
+     "field": "address",
+     "before": "No.58-12 Sanhe Rd, Xinzhuang District, New Taipei City 242, Taiwan",
+     "after": "No. 5, Lane 56, Zhongzheng Rd, Xinzhuang District, New Taipei City 242, Taiwan"
+    },
+    {
+     "field": "lat",
+     "before": 25.0351413,
+     "after": 25.0409365
+    },
+    {
+     "field": "lng",
+     "before": 121.4453134,
+     "after": 121.4608591
+    }
+   ],
+   "expect_h": "61939167960e5210",
+   "update_reason": "The gym is now at Lane 56 of Zhongzheng Road (travel.yam.com and housefeel.com.tw print this address); OpenStreetMap has this exact house number.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1694 m"
+    }
+   ]
+  }
+ ]
+}
