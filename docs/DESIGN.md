@@ -300,6 +300,7 @@ Map:
 --map-label-text            rock.8
 --map-control-surface       paper.0
 --map-control-border        ink.alpha.20
+--map-star                  rock.8 (light map: bark.3)   star field behind the globe
 --map-paper-land/-line/-road/-water/-label/-tint   paper mini maps on document pages (paper.1, paper.5, paper.0, forest.2, ink.9, fawn.3)
 --placeholder-ground/-boulder/-line/-hold-a/-hold-b/-letter   the boulder placeholder (fawn.1, paper.0, fawn.3, forest.3, mustard.3, bark.5)
 ```
@@ -554,6 +555,10 @@ All filters sheet (side sheet 400px on desktop, bottom sheet on mobile): section
 Pin shape: a teardrop 16 × 21px (viewBox 24 × 32) filled with the climb-type colour (first type in the gym's array; multi-type gyms use boulder if present, else top rope), 1px ink outline, a 4px paper dot at the centre. Below zoom `--pin-zoom-dot-max` (11) pins render as 6px filled circles with a 1px ink outline and no drop. At zoom ≥ 14, pins carry a paper label pill with the gym name (Inter 500 12px) if it does not collide (MapLibre symbol collision handles this when pins move to a symbol layer; until then, labels only on selected/hovered).
 
 States, applied as rings outside the outline: **selected** 2px forest ring + scale to 20px + label; **saved** 2px mustard ring; **climbed** 2px forest.6 ring; **checked-in** the centre dot becomes forest.7. Combined states stack in the order selected > saved > climbed. Hover = selected ring without the label.
+
+### 7.7a Stars behind the globe
+
+A quiet star field fills the space around the globe (owner request 2026-12-25): small `--map-star` specks and some four-point stars, at most 6px from centre to tip, at 50-95% opacity. They turn with the globe and hold still otherwise (no twinkle), sit under the map, take no clicks, and are gone once the globe covers the view. Explore only, not the mini maps.
 
 ### 7.8 Clusters
 

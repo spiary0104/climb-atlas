@@ -53,7 +53,8 @@
 // v72: the typed-text filter also matches local-script names and verified aliases (filters.js).
 // v73: the first-visit card on Explore (list-html.js, list.js, explore.css, i18n).
 // v74: the gym list carries the verified aliases, so search finds them (data-load.js, spots-prefetch.js).
-const CACHE_VERSION = 'v75';
+// v76: a quiet star field behind the globe (stars.js, map.js, tokens.css, explore.css).
+const CACHE_VERSION = 'v76';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
@@ -120,6 +121,7 @@ const SHELL_FILES = [
   'js/modules/places-pt-BR.js',
   'js/modules/list-html.js',
   'js/modules/pin-html.js',
+  'js/modules/stars.js',
   'js/modules/geo.js',
   'js/modules/search-index.js',
   'js/modules/metros.js',

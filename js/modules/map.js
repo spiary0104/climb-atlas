@@ -8,6 +8,7 @@ import { CONTINENT_LABEL_ZOOM, COUNTRY_FLY_TARGETS, COUNTRY_LABELS, COUNTRY_LABE
 import { boundsOf, decodeExploreState, fitCamera, stackOffsets, viewBox } from './geo.js';
 import { currentLocale, t } from './i18n.js';
 import { pinSvg } from './pin-html.js';
+import { addStars } from './stars.js';
 import { appState } from './state.js';
 
 export const LAST_CAMERA_KEY = 'bouldeer_last_camera';
@@ -472,6 +473,8 @@ function setUpMap(lib){
   gl.addControl(locate, 'bottom-right');
   locate.on('geolocate', (e)=> handlers.onLocate({lat: e.coords.latitude, lng: e.coords.longitude}));
   locate.on('error', ()=> handlers.onLocateError());
+
+  try{ addStars(gl, () => cssToken('--map-star')); }catch(err){ console.warn('Could not draw the stars behind the globe', err); }
 
   // 'on', not 'once': a Map style change on the Me page swaps the style and this runs again.
   gl.on('style.load', ()=>{
