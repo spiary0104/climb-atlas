@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-slovenia",
+ "inputs": {
+  "section_sha256": "5bea32cadcc54f78a9ba809bd0a0f855a25cb6994376ad36768d090d7ad08394",
+  "sources_sha256": "11aabcc2ca4d6b6558ec5aa688dc0a7337f5d8d8657c0367d62054c9d0025a92",
+  "candidates_sha256": "ae8a695c3c6e4baf00e74d40918cdb1679ec17282c747f65b37000fcd894c4cf",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-25-belgium",
+   "2026-12-25-bulgaria",
+   "2026-12-25-france",
+   "2026-12-25-italy",
+   "2026-12-25-luxembourg",
+   "2026-12-25-poland",
+   "2026-12-25-romania",
+   "2026-12-25-spain"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 1,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "si-plezalni-center-prevalje",
+   "line": 1,
+   "name": "Plezalni center Prevalje",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-00bc5704b2"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "da44386c583d29232f16234e45315da19782132baf7bd2472622f913e533ba63"
+}

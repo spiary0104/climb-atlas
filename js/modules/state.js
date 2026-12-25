@@ -15,7 +15,7 @@ export const appState = {
   draftClimbs: [],   // climb rows being built in the currently-open "Log a session" modal, before save
 
   // --- Explore filters (DESIGN.md sec. 7.6); mirrored in the URL query (geo.js encodeExploreState) ---
-  activeTypes: new Set(['indoor-bouldering','top-rope','lead-climbing']),
+  activeTypes: new Set(['indoor-bouldering','top-rope','lead-climbing','board-room']),
   showClimbedOnly: false,
   showBookmarkedOnly: false,
   showPhotosOnly: false,

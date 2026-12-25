@@ -6,7 +6,7 @@ const path = require('path');
 const { pathToFileURL } = require('url');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..');
-const TYPES = ['indoor-bouldering', 'top-rope', 'lead-climbing'];   // tests/import-validate.test.js checks this against TYPE_LABELS
+const TYPES = ['indoor-bouldering', 'top-rope', 'lead-climbing', 'board-room'];   // tests/import-validate.test.js checks this against TYPE_LABELS
 const ID_NEW = /^g-[0-9a-f]{10,40}$/;
 const ID_LEGACY = /^(seed-\d+|community-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/;   // ids of gyms that already exist in production
 const ID_ANY = /^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$/;

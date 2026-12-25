@@ -148,6 +148,7 @@ export default {
   'type.indoorBouldering': '室内抱石',
   'type.topRope': '顶绳',
   'type.leadClimbing': '先锋攀登',
+  'type.boardRoom': '训练板馆',
   'continent.asia': '亚洲',
   'continent.europe': '欧洲',
   'continent.northAmerica': '北美洲',

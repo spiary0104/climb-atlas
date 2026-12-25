@@ -1,0 +1,33 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "OSM": {
+   "kind": "map-data",
+   "title": "OpenStreetMap (Overpass sweep of climbing features and Photon/Nominatim geocoding)",
+   "url": "https://www.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  },
+  "PHOTON": {
+   "kind": "map-data",
+   "title": "Nominatim and Photon geocoders over OpenStreetMap",
+   "url": "https://nominatim.openstreetmap.org/",
+   "language": "en",
+   "accessed": "2026-12-25"
+  },
+  "S1": {
+   "kind": "official-site",
+   "title": "Lezecká stena Pavúk: official website",
+   "url": "https://stena.horoklub.sk/",
+   "language": "sk",
+   "accessed": "2026-12-25"
+  },
+  "S2": {
+   "kind": "official-site",
+   "title": "Pavúčik (Relax Triblavinská): official website",
+   "url": "https://www.relaxtriblavinska.sk/lezecka-stena/",
+   "language": "sk",
+   "accessed": "2026-12-25"
+  }
+ }
+}

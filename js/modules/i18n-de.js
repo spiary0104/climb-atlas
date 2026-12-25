@@ -148,6 +148,7 @@ export default {
   'type.indoorBouldering': 'Indoor-Bouldern',
   'type.topRope': 'Toprope',
   'type.leadClimbing': 'Vorstiegsklettern',
+  'type.boardRoom': 'Boardroom',
   'continent.asia': 'Asien',
   'continent.europe': 'Europa',
   'continent.northAmerica': 'Nordamerika',

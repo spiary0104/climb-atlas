@@ -274,6 +274,7 @@ Climb types (never re-used for any UI meaning):
 --color-type-boulder        ember.5    --color-type-boulder-subtle ember.3
 --color-type-toprope        lake.5     --color-type-toprope-subtle lake.3
 --color-type-lead           plum.5     --color-type-lead-subtle    plum.3
+--color-type-board          rock.6     --color-type-board-subtle   paper.4   (board room: training boards only, 2026-12-25)
 ```
 
 Provenance (quiet by design; text-only roles, no fills):

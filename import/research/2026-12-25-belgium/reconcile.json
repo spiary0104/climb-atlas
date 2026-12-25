@@ -1,0 +1,77 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-belgium",
+ "inputs": {
+  "section_sha256": "6e38a642c45c8c98ea0bb7594618a9066e62980d7ae51d463027ea61c12914ba",
+  "sources_sha256": "d37931ab573601ba72af1805ffcc2e9a82111a2c4057b072a32306a7aa5c67b0",
+  "candidates_sha256": "e57f42ce2b402dd67063057def0098f0f0ad34b22a0c7220addf372c23276d24",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-06-belgium",
+    "candidates_sha256": "58634f23a4448ec4f73cedbb5cb540280ca46580c414e4e1c918b1a5f0eeb642"
+   },
+   {
+    "id": "2026-12-22-belgium",
+    "candidates_sha256": "e57d6cd2f1f7f479f474e72ca67ce34b664f45c2a7b6f161dc11c5f08afe5531"
+   },
+   {
+    "id": "2026-12-23-belgium",
+    "candidates_sha256": "f11f542a54f923c97507732505b5c777ef0030d5f0d15d733fd987bb31a4630c"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 2,
+  "ready": 1,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "be-citadel-boulder-diest",
+   "line": 1,
+   "name": "Citadel Boulder Diest",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-2d23252160"
+   },
+   "flags": [
+    {
+     "code": "single-source",
+     "detail": "all evidence comes from one source"
+    }
+   ],
+   "review_ids": []
+  },
+  {
+   "cid": "be-mammoet-boulder",
+   "line": 2,
+   "name": "Mammoet Boulder",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-c92648dc71"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "1205b91df3321ec918a2ac1f76ae78200ff44f308adba64442ee48cf52028842"
+}

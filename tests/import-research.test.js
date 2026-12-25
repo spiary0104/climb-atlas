@@ -305,3 +305,13 @@ test('research category: kids-only, members-only and appointment-only venues are
   for (const cid of ['au-040', 'au-041', 'au-042']) { assert.equal(byCid(rc, cid).class, 'blocked', cid); assert.ok(codes(byCid(rc, cid)).includes('not-public'), cid); }
   assert.ok(RS.REJECT_CODES.has('not-public'));
 });
+
+test('a board room (training boards only) can be listed, tagged board-room next to indoor-bouldering (owner decision 2026-12-25)', async () => {
+  const w = await world({ candidates: [
+    cand('au-043', { name: 'Board Room', suburb: 'Manly', lat: -33.8, lng: 151.28, types: ['indoor-bouldering', 'board-room'] }),
+    cand('au-044', { name: 'Other Boards', suburb: 'Hornsby', lat: -33.7, lng: 151.1, types: ['board-room'] }),
+  ] });
+  const rc = await reconcile(w);
+  assert.ok(!['blocked', 'invalid'].includes(byCid(rc, 'au-043').class), JSON.stringify(byCid(rc, 'au-043')));
+  assert.equal(byCid(rc, 'au-044').class, 'invalid', 'the bouldering tag is still required');
+});

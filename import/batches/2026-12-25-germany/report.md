@@ -1,0 +1,23 @@
+# Import dry-run: 2026-12-25-germany
+
+**Result: READY for review/import** — this report is a dry-run; nothing was written anywhere except this batch directory.
+
+| What would happen | Records |
+|---|---:|
+| Insert as NEW gyms | 2 |
+| Update existing gyms (explicit update records) | 0 |
+| Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
+| Probable duplicates — need a human decision | 0 |
+| Invalid — rejected | 0 |
+| Rejected by a human decision | 0 |
+| **Total records in batch** | 2 |
+
+Index: 4049 known gyms (sha256 64d6c26081e8…). Plan: bdb5f45e60ae… Also compared against staged batches: 2026-10-12-cn-beijing-chengdu, 2026-10-12-cn-kunming-changsha, 2026-12-25-belgium, 2026-12-25-bulgaria, 2026-12-25-czechia, 2026-12-25-france, 2026-12-25-hungary, 2026-12-25-italy, 2026-12-25-luxembourg, 2026-12-25-malaysia, 2026-12-25-new-zealand, 2026-12-25-poland, 2026-12-25-romania, 2026-12-25-slovakia, 2026-12-25-slovenia, 2026-12-25-spain, 2026-12-25-united-kingdom.
+
+## New gyms (2)
+
+By country: DE 2
+
+- line 1 `g-4b2290fc50` "DAV Kletterzentrum Berlin" (DE)
+- line 2 `g-ca07f42cb6` "Element Boulders Köln Deutz" (DE)
+

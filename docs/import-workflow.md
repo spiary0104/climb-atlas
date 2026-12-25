@@ -54,7 +54,7 @@ node scripts/gym-import.js freeze-ids <batch>     # once the report is clean; th
 
 **Record (new gym):** `name, suburb, state, country, lat, lng, types` required; `address, notes, photo` optional; `name_local, address_local` optional (see below); `id` only
 after `freeze-ids`; `source` (free text, not stored) recommended. `country` = 2-letter code; `state` must be a code from
-`js/modules/regions.js`; `types` ⊆ `indoor-bouldering | top-rope | lead-climbing`; `lat/lng` JSON numbers; `photo` a plain
+`js/modules/regions.js`; `types` ⊆ `indoor-bouldering | top-rope | lead-climbing | board-room` (`board-room`: training boards only, always with `indoor-bouldering`; owner decision 2026-12-25); `lat/lng` JSON numbers; `photo` a plain
 http(s) URL (same `safeUrl` rule as the app). Any other field (`status`, `community: true`, `edited`, typos…) is an error.
 **Record (update existing gym):** `{"intent":"update","id":"<existing id>","reason":"why","set":{"types":[...]}}` — only
 `name, suburb, state, lat, lng, types, address, notes, photo, website, hours, day_pass, facilities` may be set for *planning*; a full record that differs from an existing
@@ -408,7 +408,7 @@ Record: `{"intent":"update","id":"seed-884","expect_h":"<16 hex>","reason":"why 
 - `set` holds one or more of `name`, `suburb`, `types` and **nothing else** (an *identity update*): never mixed with location or information fields in one record (`mixed-families`). One record per gym, at most
   100 records; a batch may mix identity updates, location updates, information fills and retirements across **different** gyms. `expect_h` and `source` (the gym's official site) are required.
 - `name` and `suburb`: trimmed, single-line, non-empty text of at most 200 characters (`LIMITS` in `validate.js`), no control characters. `types`: a non-empty array of **unique** values from
-  `indoor-bouldering | top-rope | lead-climbing`, **listed in exactly that order** (so the stored `text[]` equals the record byte for byte; compared with deep equality). Anything else is invalid, never silently cleaned.
+  `indoor-bouldering | top-rope | lead-climbing | board-room`, **listed in exactly that order** (so the stored `text[]` equals the record byte for byte; compared with deep equality). Anything else is invalid, never silently cleaned.
 - A value equal to the gym's current one is refused as a **no-op** (`identity update changes every field it lists`, naming `<id>.<field>`); drop that field or gym from the batch. `types` are compared as a set (order is not a change).
 - Unlike gym information, these fields **are** part of the content hash and of the index, so the states come from the hash: **before** = approved and hash = `expect_h`; **after** = name/suburb/types hold exactly the
   record **and** the row with those fields put back to the researched values hashes to `expect_h` (i.e. the live hash equals the hash of the researched row with the set applied: every other compared field is

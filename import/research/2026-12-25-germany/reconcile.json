@@ -1,0 +1,130 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-germany",
+ "inputs": {
+  "section_sha256": "b83773bb41943e29320079c2ab1bae7fc3a4edd2e482541a3339732de9e2c566",
+  "sources_sha256": "e00c24a7c38acd2920bf743655d448e8ad943b6b727e2f1e66a5bcc5beb190d4",
+  "candidates_sha256": "3fa6bc662cb17ccc90e54d73d960bd769ee09c54202ddb643242d2b7672b0a14",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-25-belgium",
+   "2026-12-25-bulgaria",
+   "2026-12-25-czechia",
+   "2026-12-25-france",
+   "2026-12-25-italy",
+   "2026-12-25-luxembourg",
+   "2026-12-25-malaysia",
+   "2026-12-25-poland",
+   "2026-12-25-romania",
+   "2026-12-25-slovenia",
+   "2026-12-25-spain",
+   "2026-12-25-united-kingdom"
+  ],
+  "other_sections_compared": [
+   {
+    "id": "2026-10-05-germany-east-saar-berlin",
+    "candidates_sha256": "3d8ce4141e610ea206427a1828236611ca36c185fbdf09d67ae4878e05b099b6"
+   },
+   {
+    "id": "2026-10-05-germany-owner-checks",
+    "candidates_sha256": "64ec8550f0e70ea5f5165fbaa2d626aa9ab3a022e8af3416a618824d327bc522"
+   },
+   {
+    "id": "2026-10-06-de-south",
+    "candidates_sha256": "00dffa715cef4952b43dce13db790509b311b25d70752fdf02ad79944dfae6f9"
+   },
+   {
+    "id": "2026-10-06-de-west-north",
+    "candidates_sha256": "3dd2b35f5041c3ffcececf7fb4b5db8c4c4df09c57eac3401b9356b58cc023ae"
+   },
+   {
+    "id": "2026-10-06-germany-holds",
+    "candidates_sha256": "dbe14541976f26079126560fb8204597917ffe13fc44f8c3eac59718529ef314"
+   },
+   {
+    "id": "2026-12-22-germany",
+    "candidates_sha256": "bf3ed092871796d80f3d08628ef6c058bd2fdfcec13af3a312312c3c5ea64e09"
+   },
+   {
+    "id": "2026-12-23-germany",
+    "candidates_sha256": "4831336b8532182bd521261e9ccc89f0713d2d7380ecd69f8c7c06a14558890e"
+   },
+   {
+    "id": "2026-12-23-germany-2",
+    "candidates_sha256": "9f8f7f46e85c2b67bf0174d970c28510a32fefc5278d331e40b84e2a9cc66d3a"
+   }
+  ]
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 2,
+  "ready": 1,
+  "review": 1,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "de-dav-kletterzentrum-berlin",
+   "line": 2,
+   "name": "DAV Kletterzentrum Berlin",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-4b2290fc50"
+   },
+   "review_ids": []
+  },
+  {
+   "cid": "de-element-boulders-koln-deutz",
+   "line": 1,
+   "name": "Element Boulders Köln Deutz",
+   "class": "review",
+   "suggested": "review",
+   "importer": {
+    "class": "new",
+    "id": "g-ca07f42cb6"
+   },
+   "flags": [
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-west-north#dewn-element-koeln-city \"ELEMENT Boulders Köln City\": related-name-nearby related names \"Element Boulders Köln Deutz\" / \"ELEMENT Boulders Köln City\" 2386 m apart",
+     "ids": [
+      "2026-10-06-de-west-north#dewn-element-koeln-city"
+     ]
+    },
+    {
+     "code": "other-section",
+     "detail": "2026-10-06-de-west-north#dewn-element-koeln-deutz \"ELEMENT Boulders Köln Deutz\": name-match same-name (\"Element Boulders Köln Deutz\" / \"ELEMENT Boulders Köln Deutz\", 50 m)",
+     "ids": [
+      "2026-10-06-de-west-north#dewn-element-koeln-deutz"
+     ]
+    },
+    {
+     "code": "related-name-nearby",
+     "detail": "g-8a645656b6 \"ELEMENT Boulders Köln City\": related names \"Element Boulders Köln Deutz\" / \"ELEMENT Boulders Köln City\" 2386 m apart",
+     "ids": [
+      "g-8a645656b6"
+     ]
+    }
+   ],
+   "review_ids": [
+    "2026-10-06-de-west-north#dewn-element-koeln-city",
+    "2026-10-06-de-west-north#dewn-element-koeln-deutz",
+    "g-8a645656b6"
+   ]
+  }
+ ],
+ "reconcile_sha256": "3458b245618131e8e4a372f783abb3958155133e7f2deb0d82413fa6b3a311d2"
+}

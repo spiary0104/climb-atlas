@@ -8,7 +8,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 ## In progress
 ### Apply queue — owner runs scriptsapply-batch.ps1
 - Applied 2026-11-11 (36 batches, verified): Korea 8 sections, cn-shanghai, 14 cn 2026-11-08 cities, 12 China info fills, retire seed-713/499;
-  production then 3,612 gyms. Applied 2026-12-22 and 2026-12-23 (new-gym rounds, verified; last one 46 gyms in 15 countries): production 4,049 gyms (after the 2026-12-24 corrections). Open leads: `import/research/FOLLOW-UPS-2026-12-23-round-2.md`. Still held: 2026-10-12-cn-kunming-changsha and cn-beijing-chengdu (re-review: 3 gyms already exist).
+  production then 3,612 gyms. Applied 2026-12-22 and 2026-12-23 (new-gym rounds, verified; last one 46 gyms in 15 countries): production 4,049 gyms (after the 2026-12-24 corrections). Staged 2026-12-25, NOT applied: 31 new gyms in 19 countries (`2026-12-25-*`) and `2026-12-25-corrections` + `-corrections-2` (102 fixes, 8 closed/removed). Open leads: `import/research/FOLLOW-UPS-2026-12-25.md`, `FOLLOW-UPS-2026-12-23-round-2.md`. Still held: 2026-10-12-cn-kunming-changsha and cn-beijing-chengdu (re-review: 3 gyms already exist).
 - apply-batch.ps1 rebuilds the index and re-plans each batch itself, so committed plan.json files going stale is expected.
 ### China data
 - Chinese names worklist (`import/research/2026-11-22-cn-names-worklist.md`, Results section): 54 names applied 2026-11-22 (`2026-11-22-cn-names-amap-3`, verified 61/61);
@@ -27,7 +27,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Wave 3A: 17 gyms (`import/research/MANUAL-CHECKS-wave-3a.md`).
 - Follow-up 2026-11-11: 592 checks verified on public sources (42 resolved, 26 already resolved, 115 need a human, 393 open), index
   `import/research/MANUAL-CHECKS-followup-2026-11-11.md`. Later: the ~70 pin/entrance checks (owner, map inspection); Korea + small EU files not covered.
-- Owner policy 2026-11-11: RedNote visitor notes count (2+ authors, 12 months, + map listing; flagged); kids-only, members-only municipal and
+- Owner policy 2026-11-11: RedNote visitor notes count (2+ authors, 12 months, + map listing; flagged); rooms with training boards only are listed with the `board-room` tag (2026-12-25); kids-only, members-only municipal and
   appointment-only venues are not listed. Done 2026-11-22: 16 China kids-only venues retired (`not-public`); no other live venue matches.
 - Done: 8 gyms added, 1 tag fix, the rest declined (`import/research/MANUAL-CHECKS-2026-10-06.md`). Open: CAT Torino (own site shows lead and speed only; ask the venue);
   Kletterhütte Ilmenau (still "opening soon" 2026-12-03), Hwang Pyeong-ju (no page found; call the venue).

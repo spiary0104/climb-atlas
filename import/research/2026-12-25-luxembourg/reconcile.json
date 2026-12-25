@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "section_id": "2026-12-25-luxembourg",
+ "inputs": {
+  "section_sha256": "6a1064dd3f27a1221283b8f551533eb36c9b671107716542fcc026a4b220b94e",
+  "sources_sha256": "390e2810a821edcf598f35d49e6ab886240ad3133257f7b8160ae94f81c595d2",
+  "candidates_sha256": "9d7a7d59573355986ce490f46ad2af621e55b14f8a9e3a43f10118090f2e0a75",
+  "index": {
+   "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+   "count": 4049
+  },
+  "staged_batches_compared": [
+   "2026-10-12-cn-beijing-chengdu",
+   "2026-10-12-cn-kunming-changsha",
+   "2026-12-25-belgium",
+   "2026-12-25-france",
+   "2026-12-25-italy",
+   "2026-12-25-poland"
+  ],
+  "other_sections_compared": []
+ },
+ "review_radii_m": {
+  "NEARBY_ANY_M": 150,
+  "RELATED_NAME_M": 15000,
+  "OTHER_COUNTRY_M": 2000
+ },
+ "counts": {
+  "candidates": 1,
+  "ready": 1,
+  "review": 0,
+  "blocked": 0,
+  "existing": 0,
+  "invalid": 0
+ },
+ "candidates": [
+  {
+   "cid": "lu-boulderforest",
+   "line": 1,
+   "name": "BoulderForest",
+   "class": "ready",
+   "suggested": "accept",
+   "importer": {
+    "class": "new",
+    "id": "g-b9100953e7"
+   },
+   "review_ids": []
+  }
+ ],
+ "reconcile_sha256": "c4a871cbd5103befe8811a6fb9d39e0aa6a275815c81dc6ba2ad090022380ebb"
+}

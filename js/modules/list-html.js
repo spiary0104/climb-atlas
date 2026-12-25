@@ -10,7 +10,7 @@ import { icon } from './icons.js';
 import { currentLocale, pagePath, t, th } from './i18n.js';
 import { PROVENANCE_LABELS, publicNotes } from './provenance.js';
 
-const TYPE_CLASS = { 'indoor-bouldering': 'boulder', 'top-rope': 'toprope', 'lead-climbing': 'lead' };
+const TYPE_CLASS = { 'indoor-bouldering': 'boulder', 'top-rope': 'toprope', 'lead-climbing': 'lead', 'board-room': 'board' };
 const knownTypes = types => (Array.isArray(types) ? types : []).filter(t => TYPE_CLASS[t]);
 
 // The boulder placeholder: one shared symbol (the deer art's holds boulder) plus the gym's initial as text (sec. 13). Sits

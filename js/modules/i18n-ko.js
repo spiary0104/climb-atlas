@@ -149,6 +149,7 @@ export default {
   'type.indoorBouldering': '실내 볼더링',
   'type.topRope': '탑로프',
   'type.leadClimbing': '리드 클라이밍',
+  'type.boardRoom': '보드룸',
   'continent.asia': '아시아',
   'continent.europe': '유럽',
   'continent.northAmerica': '북아메리카',

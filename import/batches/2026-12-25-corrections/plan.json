@@ -1,0 +1,1503 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-25-corrections",
+ "index": {
+  "sha256": "64d6c26081e806494d1ff782d1c9fcffc2a97bfb8895d596b276fe15532977ab",
+  "count": 4049,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha",
+  "2026-12-25-belgium",
+  "2026-12-25-bulgaria",
+  "2026-12-25-czechia",
+  "2026-12-25-france",
+  "2026-12-25-germany",
+  "2026-12-25-hungary",
+  "2026-12-25-italy",
+  "2026-12-25-latvia",
+  "2026-12-25-luxembourg",
+  "2026-12-25-malaysia",
+  "2026-12-25-new-zealand",
+  "2026-12-25-poland",
+  "2026-12-25-romania",
+  "2026-12-25-slovakia",
+  "2026-12-25-slovenia",
+  "2026-12-25-spain",
+  "2026-12-25-switzerland",
+  "2026-12-25-ukraine",
+  "2026-12-25-united-kingdom"
+ ],
+ "counts": {
+  "records": 59,
+  "new": 0,
+  "existing": 0,
+  "update": 57,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "retire": 2,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 42
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "762b658f94abec4be66dec9775f7a1e7f34e25c2a2840270ad331a725575886a",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "seed-1695",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 13.6729067,
+     "after": 13.6639476
+    },
+    {
+     "field": "lng",
+     "before": 100.6071289,
+     "after": 100.6479003
+    }
+   ],
+   "expect_h": "797c849a6574b25b",
+   "update_reason": "The map pin is 4.5 km away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4516 m"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "seed-462",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 43.6629,
+     "after": 43.6670376
+    },
+    {
+     "field": "lng",
+     "before": -79.3957,
+     "after": -79.4492775
+    }
+   ],
+   "expect_h": "e722d237eb7f44c6",
+   "update_reason": "The map pin is 4.3 km away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4334 m"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "seed-306",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 42.4084,
+     "after": 42.4076681
+    },
+    {
+     "field": "lng",
+     "before": -71.0537,
+     "after": -71.0672409
+    }
+   ],
+   "expect_h": "1ffb33aa9156b51a",
+   "update_reason": "The map pin is 1.1 km away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1115 m"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "class": "update",
+   "id": "seed-370",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 38.5449,
+     "after": 38.538198
+    },
+    {
+     "field": "lng",
+     "before": -121.7405,
+     "after": -121.7387786
+    }
+   ],
+   "expect_h": "42283868f0966493",
+   "update_reason": "The map pin is 760 m away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 760 m"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "class": "update",
+   "id": "seed-246",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 34.027521399885,
+     "after": 34.0215565
+    },
+    {
+     "field": "lng",
+     "before": -84.568227755327,
+     "after": -84.5687559
+    }
+   ],
+   "expect_h": "c6b2fd7242b12cdb",
+   "update_reason": "The map pin is 665 m away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 665 m"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "seed-1736",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 44.770258,
+     "after": 44.7760175
+    },
+    {
+     "field": "lng",
+     "before": 17.2098952,
+     "after": 17.2104681
+    }
+   ],
+   "expect_h": "2741a6afea049f81",
+   "update_reason": "The map pin is 642 m away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 642 m"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "class": "update",
+   "id": "seed-1749",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 45.5603483,
+     "after": 45.5651915
+    },
+    {
+     "field": "lng",
+     "before": -73.6003551,
+     "after": -73.5962836
+    }
+   ],
+   "expect_h": "da1db6d3908c36be",
+   "update_reason": "The map pin is 625 m away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 625 m"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "class": "update",
+   "id": "seed-1346",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 60.1996696,
+     "after": 60.2038115
+    },
+    {
+     "field": "lng",
+     "before": 25.0414014,
+     "after": 25.0478039
+    }
+   ],
+   "expect_h": "adaa73f7571a6972",
+   "update_reason": "The map pin is 581 m away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 581 m"
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "class": "update",
+   "id": "g-c5e291d2dd",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 39.2619394,
+     "after": 39.2612959
+    },
+    {
+     "field": "lng",
+     "before": -84.3739042,
+     "after": -84.3705195
+    }
+   ],
+   "expect_h": "9e83442ad5b9868d",
+   "update_reason": "The map pin is 300 m away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged."
+  },
+  {
+   "line": 10,
+   "class": "update",
+   "id": "g-9e58ce39ed",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 45.625431,
+     "after": 45.6252454
+    },
+    {
+     "field": "lng",
+     "before": -73.832985,
+     "after": -73.8294924
+    }
+   ],
+   "expect_h": "04d5533c56dafc04",
+   "update_reason": "The map pin is 272 m away from the gym: the gym's own site prints the listed address and OpenStreetMap has the gym at that address. The address is unchanged."
+  },
+  {
+   "line": 11,
+   "class": "update",
+   "id": "seed-241",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 33.4479,
+     "after": 33.4811185
+    },
+    {
+     "field": "lng",
+     "before": -82.2018,
+     "after": -82.140159
+    }
+   ],
+   "expect_h": "1808e0a8640439bb",
+   "update_reason": "The map pin is 6.8 km away from the gym: the gym's own site gives coordinates that agree with the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 6807 m"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "class": "update",
+   "id": "seed-1655",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 21.060941,
+     "after": 21.0646106
+    },
+    {
+     "field": "lng",
+     "before": 105.8240684,
+     "after": 105.8338725
+    }
+   ],
+   "expect_h": "54eecc2bef75c3f4",
+   "update_reason": "The map pin is 1.1 km away from the gym: the gym's own site gives coordinates that agree with the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1096 m"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "class": "update",
+   "id": "seed-1433",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 47.4722,
+     "after": 47.4656509
+    },
+    {
+     "field": "lng",
+     "before": 18.8993,
+     "after": 18.8953799
+    }
+   ],
+   "expect_h": "8f97d9b28bbb7d7b",
+   "update_reason": "The map pin is 786 m away from the gym: the gym's own site gives coordinates that agree with the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 786 m"
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "class": "update",
+   "id": "seed-263",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 40.5590008,
+     "after": 40.5644408
+    },
+    {
+     "field": "lng",
+     "before": -111.8932736,
+     "after": -111.8979523
+    }
+   ],
+   "expect_h": "b90bc8c8c0b7a52f",
+   "update_reason": "The map pin is 723 m away from the gym: the gym's own site gives coordinates that agree with the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 723 m"
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "class": "update",
+   "id": "seed-264",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 40.3916,
+     "after": 40.3826503
+    },
+    {
+     "field": "lng",
+     "before": -111.8508,
+     "after": -111.8340765
+    }
+   ],
+   "expect_h": "efb4519e2fe4c7a8",
+   "update_reason": "The map pin is 1.7 km away from the gym: the gym's own site gives coordinates that agree with the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1731 m"
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "class": "update",
+   "id": "seed-1596",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 32.2801293,
+     "after": 32.2768687
+    },
+    {
+     "field": "lng",
+     "before": 34.8624999,
+     "after": 34.861596
+    }
+   ],
+   "expect_h": "51f61c2814c50356",
+   "update_reason": "The map pin is 372 m away from the gym: the gym's own site gives coordinates that agree with the gym on OpenStreetMap. The address is unchanged."
+  },
+  {
+   "line": 17,
+   "class": "update",
+   "id": "seed-1141",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 45.3834179,
+     "after": 45.4146674
+    },
+    {
+     "field": "lng",
+     "before": 9.0312842,
+     "after": 9.088671
+    }
+   ],
+   "expect_h": "4dac196f394038a5",
+   "update_reason": "The map pin is 5.7 km away from the gym: OpenStreetMap has the gym, by name, at the listed street and number. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 5670 m"
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "class": "update",
+   "id": "seed-1347",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 60.1615717,
+     "after": 60.1608275
+    },
+    {
+     "field": "lng",
+     "before": 24.8693855,
+     "after": 24.8880092
+    }
+   ],
+   "expect_h": "859f3788478fcdf5",
+   "update_reason": "The map pin is 1.0 km away from the gym: OpenStreetMap has the gym, by name, at the listed street and number. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1034 m"
+    }
+   ]
+  },
+  {
+   "line": 19,
+   "class": "update",
+   "id": "seed-1632",
+   "changes": [
+    {
+     "field": "lat",
+     "before": -33.9000279,
+     "after": -33.8988511
+    },
+    {
+     "field": "lng",
+     "before": 18.4785634,
+     "after": 18.4815242
+    }
+   ],
+   "expect_h": "de8dee93fa9eeaa2",
+   "update_reason": "The map pin is 303 m away from the gym: OpenStreetMap has the gym, by name, at the listed street and number. The address is unchanged."
+  },
+  {
+   "line": 20,
+   "class": "update",
+   "id": "seed-1445",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 38.0522668,
+     "after": 38.0609094
+    },
+    {
+     "field": "lng",
+     "before": 23.767152,
+     "after": 23.779851
+    }
+   ],
+   "expect_h": "6700b28bb8e9119e",
+   "update_reason": "The map pin is 1.5 km away from the gym: OpenStreetMap has the gym, by name, at the listed street and number. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1470 m"
+    }
+   ]
+  },
+  {
+   "line": 21,
+   "class": "update",
+   "id": "seed-1618",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 23.0138559,
+     "after": 23.011325
+    },
+    {
+     "field": "lng",
+     "before": 120.1999226,
+     "after": 120.1900737
+    }
+   ],
+   "expect_h": "89a161ce5649a356",
+   "update_reason": "The map pin is 1.0 km away from the gym: OpenStreetMap has the gym, by name, at the listed street and number. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1047 m"
+    }
+   ]
+  },
+  {
+   "line": 22,
+   "class": "update",
+   "id": "seed-454",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.7506445,
+     "after": 35.7562432
+    },
+    {
+     "field": "lng",
+     "before": 139.6162651,
+     "after": 139.6496744
+    }
+   ],
+   "expect_h": "049de61691d8a0d0",
+   "update_reason": "The map pin is 3.1 km away from the gym: the national address register puts the listed address at the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 3078 m"
+    }
+   ]
+  },
+  {
+   "line": 23,
+   "class": "update",
+   "id": "seed-411",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.7141,
+     "after": 35.7122855
+    },
+    {
+     "field": "lng",
+     "before": 139.7774,
+     "after": 139.7840386
+    }
+   ],
+   "expect_h": "5c231548f913b275",
+   "update_reason": "The map pin is 632 m away from the gym: the national address register puts the listed address at the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 632 m"
+    }
+   ]
+  },
+  {
+   "line": 24,
+   "class": "update",
+   "id": "seed-406",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.6984,
+     "after": 35.699909
+    },
+    {
+     "field": "lng",
+     "before": 139.7731,
+     "after": 139.768037
+    }
+   ],
+   "expect_h": "8da6e0e4a2e118f0",
+   "update_reason": "The map pin is 487 m away from the gym: the national address register puts the listed address at the gym on OpenStreetMap. The address is unchanged."
+  },
+  {
+   "line": 25,
+   "class": "update",
+   "id": "seed-427",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.163891,
+     "after": 35.1621855
+    },
+    {
+     "field": "lng",
+     "before": 136.9123899,
+     "after": 136.9143849
+    }
+   ],
+   "expect_h": "7e3b83569a7867b4",
+   "update_reason": "The map pin is 262 m away from the gym: the national address register puts the listed address at the gym on OpenStreetMap. The address is unchanged."
+  },
+  {
+   "line": 26,
+   "class": "update",
+   "id": "g-49235a35ae",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 61.45218,
+     "after": 61.4495457
+    },
+    {
+     "field": "lng",
+     "before": 5.85792,
+     "after": 5.9056319
+    }
+   ],
+   "expect_h": "856f7fd3979d1274",
+   "update_reason": "The map pin is 2.6 km away from the gym: the national address register puts the listed address at the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 2552 m"
+    }
+   ]
+  },
+  {
+   "line": 27,
+   "class": "update",
+   "id": "g-7c0a77d8de",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 62.47273,
+     "after": 62.4704
+    },
+    {
+     "field": "lng",
+     "before": 6.36191,
+     "after": 6.345967
+    }
+   ],
+   "expect_h": "4b9caf08af5b2a31",
+   "update_reason": "The map pin is 859 m away from the gym: the national address register puts the listed address at the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 859 m"
+    }
+   ]
+  },
+  {
+   "line": 28,
+   "class": "update",
+   "id": "g-456ad25d11",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 60.37941,
+     "after": 60.380081
+    },
+    {
+     "field": "lng",
+     "before": 5.31506,
+     "after": 5.3232027
+    }
+   ],
+   "expect_h": "b8965c4d79466490",
+   "update_reason": "The map pin is 454 m away from the gym: the national address register puts the listed address at the gym on OpenStreetMap. The address is unchanged."
+  },
+  {
+   "line": 29,
+   "class": "update",
+   "id": "seed-1087",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 45.7743168,
+     "after": 45.7725773
+    },
+    {
+     "field": "lng",
+     "before": 4.8043627,
+     "after": 4.7974085
+    }
+   ],
+   "expect_h": "96ef79e24854539d",
+   "update_reason": "The map pin is 573 m away from the gym: the national address register puts the listed address at the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 573 m"
+    }
+   ]
+  },
+  {
+   "line": 30,
+   "class": "update",
+   "id": "seed-176",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 46.6021,
+     "after": 46.610563
+    },
+    {
+     "field": "lng",
+     "before": -120.5059,
+     "after": -120.4935817
+    }
+   ],
+   "expect_h": "126cd18bc4d32225",
+   "update_reason": "The map pin is 1.3 km away from the gym: the US Census geocoder puts the listed address near the gym on OpenStreetMap. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1331 m"
+    }
+   ]
+  },
+  {
+   "line": 31,
+   "class": "update",
+   "id": "seed-280",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 35.8637508,
+     "after": 35.8660697
+    },
+    {
+     "field": "lng",
+     "before": -86.3898249,
+     "after": -86.386989
+    }
+   ],
+   "expect_h": "3a3f803a833b845f",
+   "update_reason": "The map pin is 363 m away from the gym: the US Census geocoder puts the listed address near the gym on OpenStreetMap. The address is unchanged."
+  },
+  {
+   "line": 32,
+   "class": "update",
+   "id": "seed-1060",
+   "changes": [
+    {
+     "field": "address",
+     "before": null,
+     "after": "Schanzenstraße 6-20, 51063 Köln, Germany"
+    },
+    {
+     "field": "lat",
+     "before": 50.9375,
+     "after": 50.9657075
+    },
+    {
+     "field": "lng",
+     "before": 6.9603,
+     "after": 7.0130676
+    }
+   ],
+   "expect_h": "67d50238131a8b8a",
+   "update_reason": "The gym's own site prints this address; the listing had none and its pin stood in the city centre. OpenStreetMap (or the national address service) has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4848 m"
+    }
+   ]
+  },
+  {
+   "line": 33,
+   "class": "update",
+   "id": "g-6d6338ee0c",
+   "changes": [
+    {
+     "field": "address",
+     "before": "4 Cataraqui St, Kingston, ON K7K 1Z7",
+     "after": "993 Princess St Unit 12, Kingston, ON K7L 1H3, Canada"
+    },
+    {
+     "field": "lat",
+     "before": 44.2422919,
+     "after": 44.2441537
+    },
+    {
+     "field": "lng",
+     "before": -76.4806392,
+     "after": -76.5141917
+    }
+   ],
+   "expect_h": "7eddff6bcfb2d480",
+   "update_reason": "The gym's own site prints this address, not 4 Cataraqui St. OpenStreetMap (or the national address service) has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 2681 m"
+    }
+   ]
+  },
+  {
+   "line": 34,
+   "class": "update",
+   "id": "seed-1363",
+   "changes": [
+    {
+     "field": "address",
+     "before": "North Rd, Finglas, Dublin, Ireland",
+     "after": "Unit 6, North Park, North Rd, Finglas, Dublin D11 YP40, Ireland"
+    },
+    {
+     "field": "lat",
+     "before": 53.3975968,
+     "after": 53.4016337
+    },
+    {
+     "field": "lng",
+     "before": -6.3059635,
+     "after": -6.3161516
+    }
+   ],
+   "expect_h": "973e65ba0f0719a5",
+   "update_reason": "The gym's own site prints this address. OpenStreetMap (or the national address service) has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 811 m"
+    }
+   ]
+  },
+  {
+   "line": 35,
+   "class": "update",
+   "id": "seed-1096",
+   "changes": [
+    {
+     "field": "address",
+     "before": "37 Avenue de Larrieu, 31120 Portet-sur-Garonne, France",
+     "after": "37 Avenue de Larrieu, 31100 Toulouse, France"
+    },
+    {
+     "field": "lat",
+     "before": 43.5479284,
+     "after": 43.551527
+    },
+    {
+     "field": "lng",
+     "before": 1.4158455,
+     "after": 1.4084432
+    }
+   ],
+   "expect_h": "f8d1678342504981",
+   "update_reason": "The French national address register has 37 Avenue de Larrieu in Toulouse (31100), not Portet-sur-Garonne, and OpenStreetMap has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 718 m"
+    }
+   ]
+  },
+  {
+   "line": 36,
+   "class": "update",
+   "id": "seed-1757",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Av. Rivadavia 1253, Buenos Aires, Argentina",
+     "after": "Av. Rivadavia 1255, Buenos Aires, Argentina"
+    },
+    {
+     "field": "lat",
+     "before": -34.6149474,
+     "after": -34.60864
+    },
+    {
+     "field": "lng",
+     "before": -58.4288896,
+     "after": -58.38424
+    }
+   ],
+   "expect_h": "d8748f25e141a5e0",
+   "update_reason": "The gym's own site prints this address (1255, not 1253). OpenStreetMap (or the national address service) has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4146 m"
+    }
+   ]
+  },
+  {
+   "line": 37,
+   "class": "update",
+   "id": "seed-1688",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Ujula 4, Tartu, Estonia",
+     "after": "Ihaste tee 9, 51011 Tartu, Estonia"
+    },
+    {
+     "field": "lat",
+     "before": 58.3883114,
+     "after": 58.36986
+    },
+    {
+     "field": "lng",
+     "before": 26.7219103,
+     "after": 26.75442
+    }
+   ],
+   "expect_h": "f6746fc8065f6dce",
+   "update_reason": "The gym's own site prints this address; the listing had Ujula 4. OpenStreetMap (or the national address service) has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 2793 m"
+    }
+   ]
+  },
+  {
+   "line": 38,
+   "class": "update",
+   "id": "seed-1425",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Budapest, Hungary",
+     "after": "Pesti határút 1, 1163 Budapest, Hungary"
+    },
+    {
+     "field": "lat",
+     "before": 47.481849,
+     "after": 47.50237
+    },
+    {
+     "field": "lng",
+     "before": 19.1449053,
+     "after": 19.17471
+    }
+   ],
+   "expect_h": "ea51fdaf31dea182",
+   "update_reason": "The gym's own site prints this address; the listing had only the city. OpenStreetMap (or the national address service) has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 3197 m"
+    }
+   ]
+  },
+  {
+   "line": 39,
+   "class": "update",
+   "id": "seed-1664",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Savanorių pr. 180, Vilnius, Lithuania",
+     "after": "Panerių g. 35, 03209 Vilnius, Lithuania"
+    },
+    {
+     "field": "lat",
+     "before": 54.6474974,
+     "after": 54.6698703
+    },
+    {
+     "field": "lng",
+     "before": 25.2139252,
+     "after": 25.2690384
+    }
+   ],
+   "expect_h": "d808e6a84bc8f7dc",
+   "update_reason": "The gym's own site prints this address; the listing had Savanorių pr. 180. OpenStreetMap (or the national address service) has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4331 m"
+    }
+   ]
+  },
+  {
+   "line": 40,
+   "class": "update",
+   "id": "seed-1369",
+   "changes": [
+    {
+     "field": "address",
+     "before": null,
+     "after": "Myrens Verksted 3K, 0476 Oslo, Norway"
+    },
+    {
+     "field": "lat",
+     "before": 59.9213301,
+     "after": 59.934862
+    },
+    {
+     "field": "lng",
+     "before": 10.7469701,
+     "after": 10.759447
+    }
+   ],
+   "expect_h": "f4a471b75c069e43",
+   "update_reason": "The gym's own site prints this address for the Torshov hall; the listing had none. OpenStreetMap (or the national address service) has the gym there.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1658 m"
+    }
+   ]
+  },
+  {
+   "line": 41,
+   "class": "update",
+   "id": "seed-1471",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Strada Sfântul Ioan, Târgu Mureș, Romania",
+     "after": "Strada Livezeni 69, Târgu Mureș, Romania"
+    },
+    {
+     "field": "lat",
+     "before": 46.5391922,
+     "after": 46.5392197
+    },
+    {
+     "field": "lng",
+     "before": 24.6008552,
+     "after": 24.5985042
+    }
+   ],
+   "expect_h": "14ff9aaaeb5e8f7e",
+   "update_reason": "The gym's own site prints this address and coordinates; the listing had another street."
+  },
+  {
+   "line": 42,
+   "class": "update",
+   "id": "seed-1637",
+   "changes": [
+    {
+     "field": "address",
+     "before": "10 Naaf Street, Strydompark, Randburg, South Africa",
+     "after": "304 Tungsten Road, Strydompark, Randburg, South Africa"
+    },
+    {
+     "field": "lat",
+     "before": -26.081555,
+     "after": -26.0881
+    },
+    {
+     "field": "lng",
+     "before": 27.9751672,
+     "after": 27.9712
+    }
+   ],
+   "expect_h": "11c822ee6609c083",
+   "update_reason": "The gym's own site prints this address and coordinates; the listing had 10 Naaf Street.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 829 m"
+    }
+   ]
+  },
+  {
+   "line": 43,
+   "class": "update",
+   "id": "seed-1046",
+   "changes": [
+    {
+     "field": "address",
+     "before": null,
+     "after": "Königsbrücker Str. 96, 01099 Dresden, Germany"
+    },
+    {
+     "field": "lat",
+     "before": 51.06,
+     "after": 51.0799639
+    },
+    {
+     "field": "lng",
+     "before": 13.745,
+     "after": 13.7601293
+    }
+   ],
+   "expect_h": "4c025ab0e4b855b4",
+   "update_reason": "The gym's own site prints this address; the listing had none. OpenStreetMap has the gym at this address (hall 8), 2.5 km from the old pin.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 2459 m"
+    }
+   ]
+  },
+  {
+   "line": 44,
+   "class": "update",
+   "id": "g-71c64e4c84",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Resthofstraße, 4400 Steyr, Austria",
+     "after": "Infangstraße 2a, 4400 Steyr, Austria"
+    }
+   ],
+   "expect_h": "19c86e604592c90e",
+   "update_reason": "The gym's own site prints this address."
+  },
+  {
+   "line": 45,
+   "class": "update",
+   "id": "g-b29d3b14e7",
+   "changes": [
+    {
+     "field": "address",
+     "before": "285 montée Masson, Mascouche, QC J7K 3B5, Canada",
+     "after": "285 montée Masson, suite 103, Mascouche, QC J7K 2L6, Canada"
+    }
+   ],
+   "expect_h": "fa98e68c1011e440",
+   "update_reason": "The gym's own site prints this address (suite and postcode)."
+  },
+  {
+   "line": 46,
+   "class": "update",
+   "id": "g-f36f99de0e",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Ola Setroms veg 17, 7340 Oppdal, Norway",
+     "after": "Ola Sætroms veg 17, 7340 Oppdal, Norway"
+    }
+   ],
+   "expect_h": "c506a777e286efa8",
+   "update_reason": "The gym's own site prints this address (spelling)."
+  },
+  {
+   "line": 47,
+   "class": "update",
+   "id": "g-dc80f0062e",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Calle Mexicaltzingo 1894, Col. Americana, 44140 Guadalajara, Mexico",
+     "after": "Calle Mexicaltzingo 1894, Col. Americana, 44160 Guadalajara, Mexico"
+    }
+   ],
+   "expect_h": "4f2849a552776403",
+   "update_reason": "The gym's own site prints this address (postcode)."
+  },
+  {
+   "line": 48,
+   "class": "update",
+   "id": "g-7d0ddd3318",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Avenue Jean Monnet 13, 1400 Nivelles, Belgium",
+     "after": "Avenue Jean Monnet 13, 1401 Nivelles, Belgium"
+    }
+   ],
+   "expect_h": "3d49f5dd9ad53dbb",
+   "update_reason": "The gym's own site prints this address (postcode)."
+  },
+  {
+   "line": 49,
+   "class": "update",
+   "id": "g-d52fede8e3",
+   "changes": [
+    {
+     "field": "address",
+     "before": "Sports and Wellness Hub, Leighfield Road, Coventry CV4 7SH, United Kingdom",
+     "after": "Sports and Wellness Hub, Coventry CV4 7EU, United Kingdom"
+    }
+   ],
+   "expect_h": "32cb4fdf8691667c",
+   "update_reason": "The gym's own site prints this address (postcode)."
+  },
+  {
+   "line": 50,
+   "class": "update",
+   "id": "seed-1703",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 50.4638466,
+     "after": 50.467335
+    },
+    {
+     "field": "lng",
+     "before": 30.6351093,
+     "after": 30.645463
+    }
+   ],
+   "expect_h": "0adbdf911fe82824",
+   "update_reason": "The map pin is in the wrong place: OpenStreetMap has the building with the listed street number there. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 829 m"
+    }
+   ]
+  },
+  {
+   "line": 51,
+   "class": "update",
+   "id": "seed-1334",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 55.6393904,
+     "after": 55.6193787
+    },
+    {
+     "field": "lng",
+     "before": 12.617722,
+     "after": 12.6305707
+    }
+   ],
+   "expect_h": "9c3d85e998ebc749",
+   "update_reason": "The map pin is in the wrong place: OpenStreetMap has the gym there, with its company number. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 2367 m"
+    }
+   ]
+  },
+  {
+   "line": 52,
+   "class": "update",
+   "id": "seed-274",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 33.42535,
+     "after": 33.4204417
+    },
+    {
+     "field": "lng",
+     "before": -86.704023,
+     "after": -86.6983389
+    }
+   ],
+   "expect_h": "037388dce28dbb87",
+   "update_reason": "The map pin is in the wrong place: OpenStreetMap has the gym there with the listed street number. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 759 m"
+    }
+   ]
+  },
+  {
+   "line": 53,
+   "class": "update",
+   "id": "seed-11",
+   "changes": [
+    {
+     "field": "lat",
+     "before": -33.8886,
+     "after": -33.8910382
+    },
+    {
+     "field": "lng",
+     "before": 151.1786,
+     "after": 151.1919507
+    }
+   ],
+   "expect_h": "1dbb357c11bbc78c",
+   "update_reason": "The map pin is in the wrong place: OpenStreetMap has the gym there with the listed A30 address. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1262 m"
+    }
+   ]
+  },
+  {
+   "line": 54,
+   "class": "update",
+   "id": "seed-1625",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 24.999397,
+     "after": 25.0062525
+    },
+    {
+     "field": "lng",
+     "before": 121.49898,
+     "after": 121.4860912
+    }
+   ],
+   "expect_h": "685cd82642fa8128",
+   "update_reason": "The map pin is in the wrong place: OpenStreetMap has the gym there with the listed street number. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1506 m"
+    }
+   ]
+  },
+  {
+   "line": 55,
+   "class": "update",
+   "id": "seed-1241",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 40.4467812,
+     "after": 40.4526659
+    },
+    {
+     "field": "lng",
+     "before": -3.7039643,
+     "after": -3.7075643
+    }
+   ],
+   "expect_h": "ac6c04460ad8440e",
+   "update_reason": "The map pin is in the wrong place: OpenStreetMap has the gym there with the listed street number. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 722 m"
+    }
+   ]
+  },
+  {
+   "line": 56,
+   "class": "update",
+   "id": "g-8d8de3d38c",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 58.93546,
+     "after": 58.9394025
+    },
+    {
+     "field": "lng",
+     "before": 5.72998,
+     "after": 5.7217805
+    }
+   ],
+   "expect_h": "2e61ee09cf3e39ef",
+   "update_reason": "The map pin is in the wrong place: OpenStreetMap has the arena building there. The address is unchanged.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 643 m"
+    }
+   ]
+  },
+  {
+   "line": 57,
+   "class": "update",
+   "id": "seed-1451",
+   "changes": [
+    {
+     "field": "name",
+     "before": "Boulder Bar",
+     "after": "Jungle Holešovice"
+    }
+   ],
+   "expect_h": "1cbef92e96c3e19c",
+   "update_reason": "The gym's own site now calls it Jungle Holešovice (formerly Boulder Bar).",
+   "warnings": [
+    {
+     "code": "rename",
+     "field": "name",
+     "message": "renames \"Boulder Bar\" -> \"Jungle Holešovice\""
+    }
+   ]
+  },
+  {
+   "line": 58,
+   "class": "retire",
+   "id": "seed-1685",
+   "name": "Ronimisministeerium",
+   "country": "EE",
+   "expect_h": "53c46d116da409a0",
+   "reason_code": "closed",
+   "retire_reason": "Closed: the Hipodroomi hall ended in September 2026 (own history page). The halls at T1 and Mustika are listed.",
+   "entry": {
+    "id": "seed-1685",
+    "name": "Ronimisministeerium",
+    "country": "EE",
+    "state": "HARJU",
+    "suburb": "Tallinn",
+    "lat": 59.4324384,
+    "lng": 24.7076349,
+    "address": "Hipodroomi tn 13, Tallinn, Estonia",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "53c46d116da409a0"
+   }
+  },
+  {
+   "line": 59,
+   "class": "retire",
+   "id": "seed-1478",
+   "name": "Climb Again Climbing Hall",
+   "country": "RO",
+   "expect_h": "69a80b7dcc02284e",
+   "reason_code": "closed",
+   "retire_reason": "Closed: the Bucium hall closed for good on 10 November 2026 (own site). The new hall at Calea Chișinăului 132 is listed.",
+   "entry": {
+    "id": "seed-1478",
+    "name": "Climb Again Climbing Hall",
+    "country": "RO",
+    "state": "IASI",
+    "suburb": "Iași",
+    "lat": 47.1232352,
+    "lng": 27.624265,
+    "address": "Stradela Plopii Fără Soț 18-22, Iași, Romania",
+    "types": [
+     "indoor-bouldering",
+     "top-rope"
+    ],
+    "h": "69a80b7dcc02284e"
+   }
+  }
+ ]
+}
