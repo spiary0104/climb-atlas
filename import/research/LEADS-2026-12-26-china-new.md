@@ -18,3 +18,10 @@
 - Nanjing, page 3 of the same list: 石刻 江浦城南茂馆; 麋鹿攀岩; 乐动力攀岩中心 (Lishui).
 - Wuhan: 香蕉 planned in Jiang'an and Hanyang (not open on 2026-10-30).
 - Xi'an: 西柚攀岩 (price list 2026-08-21, visitor 2026-11-08); 岩十三 长安店 (own account 2026-12-06).
+- Xi'an (三土爱攀岩 map, 2026-11-12, note 6af5787a000000002b01f5cb; not yet compared with the index): DC 高新店; 梦工厂 开元店 (opened Sep 2026); 岩十三 创意谷店; REDBOX 红盒子; 斑马 second gym (opening Dec 2026). From 攀搭攀岩, 2026-11-27: 岩峰攀岩馆 GTMALL.
+- Shaanxi (攀搭攀岩, note 6b08e660000000002b036fae): Spider攀岩馆 (Yulin); 我要攀岩IWGC (Yan'an); 羚羊攀岩 (Ankang); 红点 渭南吾悦 (Weinan); 顽石 三迪店 (Baoji).
+- Shenzhen (岩友 list, note 6b044706000000002a018e23, pages 1-4; not yet compared with the index): U+climbing 深圳之眼; Upper 深康 / 南光; StoneWave岩浪; 闪电 深圳湾; 博昇 粤海; 印加迷城 (Window of the World); 仙桐体育公园; CUBE有石 湖贝 and Bao'an; 岩上攀岩 梅沙; 垵小攀; 征岩 天安数码城; 山之巅 光明馆; 岩时 太子湾 (Dec 2026).
+- Shenzhen, page 5: Stokeup什拓 (Longhua); Upper 宝安 / 龙华 壹方城.
+- Smaller cities, seen in RedNote search titles on 2026-12-26 (not yet compared with the index): Wuxi 比卓体育; Foshan K2攀岩抱石馆 (opened 2026-12-22), a new gym in Chancheng (Aug 2026); Zhuhai 蓝天攀岩活动中心馆; Shenyang 24-hour gym; Ningbo 莱攀岩, ROCKFUTURE 未来攀岩公园, 岩序攀岩, 枫岩FontClimb; Changsha CAMP4, 伍鹏攀岩馆; Dalian 猛猛攀岩, a new gym in 华南 (Oct 2026); Xiamen 山海攀岩, 不吃饭攀岩; Harbin 龍攀 群力.
+- National round-ups by 攀搭运动 / 攀搭攀岩: "11月新开业攀岩馆盘点" (2026-11-29) and "近期新开业攀岩馆盘点" (2026-11-02).
+- More from titles on 2026-12-26 (not yet compared with the index): Changzhou 香蕉, 星空; Hefei 硬骨 third gym planned; Dongguan newbird (gym with a wall); Jinan 巅峰攀岩, 岩攀攀岩; Kunming TNS 大悦城, 小熊攀岩 云岭天骄; Nanning 云起 西大店; Taiyuan 同至人 (2025); Guiyang 嘻攀 (test opening, city not confirmed).
