@@ -28,3 +28,4 @@
 - Titles on 2026-12-26: Shijiazhuang 78抱石 裕华区店 and 78岩习室 (Dec 2026); Lanzhou Olympic centre gym (opening Jan 2027); Jiaxing 3A攀岩.
 - Wuxi 天宇世攀 大东方店 (opened Dec 2026).
 - Tianjin titles on 2026-12-26: Over Rock, CORE BOULDERING (2.0 opened Oct 2026), 天攀攀岩 (city not confirmed); a note of 2026-09-17 says a Tianjin gym closed (-ccc, not opened, gym unknown).
+- Nanchang: a large gym is being built at 万象天地 (note 2026-12-01).
