@@ -27,3 +27,4 @@
 - More from titles on 2026-12-26 (not yet compared with the index): Changzhou 香蕉, 星空; Hefei 硬骨 third gym planned; Dongguan newbird (gym with a wall); Jinan 巅峰攀岩, 岩攀攀岩; Kunming TNS 大悦城, 小熊攀岩 云岭天骄; Nanning 云起 西大店; Taiyuan 同至人 (2025); Guiyang 嘻攀 (test opening, city not confirmed).
 - Titles on 2026-12-26: Shijiazhuang 78抱石 裕华区店 and 78岩习室 (Dec 2026); Lanzhou Olympic centre gym (opening Jan 2027); Jiaxing 3A攀岩.
 - Wuxi 天宇世攀 大东方店 (opened Dec 2026).
+- Tianjin titles on 2026-12-26: Over Rock, CORE BOULDERING (2.0 opened Oct 2026), 天攀攀岩 (city not confirmed); a note of 2026-09-17 says a Tianjin gym closed (-ccc, not opened, gym unknown).
