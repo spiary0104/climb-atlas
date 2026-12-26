@@ -25,3 +25,5 @@
 - Smaller cities, seen in RedNote search titles on 2026-12-26 (not yet compared with the index): Wuxi 比卓体育; Foshan K2攀岩抱石馆 (opened 2026-12-22), a new gym in Chancheng (Aug 2026); Zhuhai 蓝天攀岩活动中心馆; Shenyang 24-hour gym; Ningbo 莱攀岩, ROCKFUTURE 未来攀岩公园, 岩序攀岩, 枫岩FontClimb; Changsha CAMP4, 伍鹏攀岩馆; Dalian 猛猛攀岩, a new gym in 华南 (Oct 2026); Xiamen 山海攀岩, 不吃饭攀岩; Harbin 龍攀 群力.
 - National round-ups by 攀搭运动 / 攀搭攀岩: "11月新开业攀岩馆盘点" (2026-11-29) and "近期新开业攀岩馆盘点" (2026-11-02).
 - More from titles on 2026-12-26 (not yet compared with the index): Changzhou 香蕉, 星空; Hefei 硬骨 third gym planned; Dongguan newbird (gym with a wall); Jinan 巅峰攀岩, 岩攀攀岩; Kunming TNS 大悦城, 小熊攀岩 云岭天骄; Nanning 云起 西大店; Taiyuan 同至人 (2025); Guiyang 嘻攀 (test opening, city not confirmed).
+- Titles on 2026-12-26: Shijiazhuang 78抱石 裕华区店 and 78岩习室 (Dec 2026); Lanzhou Olympic centre gym (opening Jan 2027); Jiaxing 3A攀岩.
+- Wuxi 天宇世攀 大东方店 (opened Dec 2026).
