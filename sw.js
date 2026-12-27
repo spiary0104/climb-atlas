@@ -59,7 +59,8 @@
 // v80: fonts and libraries are served from this site (css/fonts.css, assets/fonts, assets/vendor), so a blocked CDN can't
 //      blank the page. The CDN hosts stay below and in the CSP for tabs still open on the older shell; remove both later.
 // v81: Directions opens Amap for gyms in mainland China (utils.js, geo.js).
-const CACHE_VERSION = 'v81';
+// v82: the gym page shows where hours and prices came from and when they were checked (visit-html.js, page-html.js, page.css).
+const CACHE_VERSION = 'v82';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
