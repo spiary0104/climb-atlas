@@ -55,7 +55,8 @@
 // v74: the gym list carries the verified aliases, so search finds them (data-load.js, spots-prefetch.js).
 // v76: a quiet star field behind the globe (stars.js, map.js, tokens.css, explore.css).
 // v77: region labels readable on the dark map (tokens.css, explore.css).
-const CACHE_VERSION = 'v77';
+// v79: the offline gym list also covers a server that hangs, not only one that fails (data-load.js, main.js).
+const CACHE_VERSION = 'v79';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;

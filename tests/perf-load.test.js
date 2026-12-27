@@ -32,7 +32,7 @@ test('whole rows load on demand where they are shown or edited, cached per gym',
 
 test('boot renders the map and list before the contributor counts and the signed-in reads', () => {
   const main = read('js/main.js');
-  const i = main.indexOf('await loadSpots();');
+  const i = main.indexOf('await loadSpots(');
   const tail = main.slice(i);
   assert.ok(tail.indexOf('render();') < tail.indexOf('loadContributorCounts()'), 'first render precedes the counts');
   assert.ok(!/await loadContributorCounts\(\);\s*appState\.loaded = true;/.test(main));
@@ -81,7 +81,7 @@ test('index.html does not load MapLibre; map.js does, pinned to the stylesheet v
 test('boot starts the map after the first render, with a backstop for a slow read', () => {
   const main = read('js/main.js');
   const timer = main.indexOf('const mapTimer = setTimeout(startMap, 4000);');
-  assert.ok(timer >= 0 && timer < main.indexOf('await loadSpots();'), 'the backstop is armed before the read');
+  assert.ok(timer >= 0 && timer < main.indexOf('await loadSpots('), 'the backstop is armed before the read');
   const tail = main.slice(main.indexOf('applyLanding();'));
   assert.ok(tail.indexOf('render();') < tail.indexOf('startMap();'), 'MapLibre loads after the first render');
   assert.match(tail, /clearTimeout\(mapTimer\);\s*startMap\(\);/);
