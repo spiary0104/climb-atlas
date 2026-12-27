@@ -1,0 +1,660 @@
+{
+ "schema_version": 1,
+ "sources": {
+  "BANANA_LIST": {
+   "kind": "chain-store-list",
+   "title": "Banana Climbing: store list behind the official website (address, coordinates, facilities, closed flag per branch)",
+   "url": "https://www.bananaclimbing.com/api/v1/locations",
+   "language": "zh",
+   "accessed": "2026-12-27"
+  },
+  "WEEK_BJ": {
+   "kind": "visitor-note",
+   "title": "RedNote note by 墙上飞, 2026-12-15: table of Beijing climbing gyms operating that week",
+   "url": "https://www.rednote.com/explore/6b209e74000000001b0280a3",
+   "language": "zh",
+   "accessed": "2026-12-25",
+   "author": "墙上飞",
+   "posted": "2026-12-15"
+  },
+  "LIST_CD": {
+   "kind": "visitor-note",
+   "title": "RedNote note by 岩友, 2026-12-10: list of Chengdu climbing gyms",
+   "url": "https://www.rednote.com/explore/6b1acb1e0000000006025936",
+   "language": "zh",
+   "accessed": "2026-12-26",
+   "author": "岩友",
+   "posted": "2026-12-10"
+  },
+  "OSM_MOON": {
+   "kind": "map-data",
+   "title": "OpenStreetMap way 612147738: 瑞虹天地-月亮湾 (shopping centre building)",
+   "url": "https://www.openstreetmap.org/way/612147738",
+   "language": "zh",
+   "accessed": "2026-12-27"
+  },
+  "AMAP_B0L0HRRVDR": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): BLOC1 Climbing Gym 攀岩馆",
+   "url": "https://www.amap.com/place/B0L0HRRVDR",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_681c1223000000000e0126f9": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: Bloc1 Climbing (the gym's own account; bio: daily posts and beta on @Bloc1日记)",
+   "url": "https://www.rednote.com/user/profile/681c1223000000000e0126f9",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_68e60a51000000003702b2ed": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym or its brand: Bloc1日记 (the gym's own beta account)",
+   "url": "https://www.rednote.com/user/profile/68e60a51000000003702b2ed",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aca125c00000000140387c3": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account Bloc1 Climbing, 2026-10-10: Bloc1十月线路豪华阵容 (October routes, TNFC qualifier, zones A and D)",
+   "url": "https://www.rednote.com/explore/6aca125c00000000140387c3",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac329a9000000000a024451": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account Bloc1 Climbing, 2026-10-05: 扩馆剧透 (expansion preview, 2026-10-05)",
+   "url": "https://www.rednote.com/explore/6ac329a9000000000a024451",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac8c97e000000001303e7a1": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account Bloc1 Climbing, 2026-10-09: Bloc1返程复工报告",
+   "url": "https://www.rednote.com/explore/6ac8c97e000000001303e7a1",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a9e99b1000000002502dbb6": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account Bloc1日记, 2026-09-07: Bloc1 9月新线 V3 Beta合集",
+   "url": "https://www.rednote.com/explore/6a9e99b1000000002502dbb6",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aca5836000000001203d052": {
+   "kind": "other",
+   "title": "RedNote visitor note by Joey-z, 2026-10-10: BLOC1｜10月V3*24",
+   "url": "https://www.rednote.com/explore/6aca5836000000001203d052",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac9d456000000001b0329a1": {
+   "kind": "other",
+   "title": "RedNote visitor note by Xinyang, 2026-10-10: Bloc1 10月新线25条V3合集",
+   "url": "https://www.rednote.com/explore/6ac9d456000000001b0329a1",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0M6BRHW70": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): EDGE一直攀岩",
+   "url": "https://www.amap.com/place/B0M6BRHW70",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_5f3a5551000000000101ec58": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: EDGE一直攀岩 (the gym's own account)",
+   "url": "https://www.rednote.com/user/profile/5f3a5551000000000101ec58",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aca2c90000000001500bcc0": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account EDGE一直攀岩, 2026-10-10: EDGE 10月钻石屋换线完成啦！ (50 new routes V0 to V6)",
+   "url": "https://www.rednote.com/explore/6aca2c90000000001500bcc0",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac36d29000000001a02892b": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account EDGE一直攀岩, 2026-10-05: EDGE 10月前台屋换线完成啦！",
+   "url": "https://www.rednote.com/explore/6ac36d29000000001a02892b",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ab8e1ce00000000120384d7": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account EDGE一直攀岩, 2026-09-27: EDGE10月不闭馆换线通知",
+   "url": "https://www.rednote.com/explore/6ab8e1ce00000000120384d7",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0MUOA48BT": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): ZOO攀岩馆",
+   "url": "https://www.amap.com/place/B0MUOA48BT",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_6654838a000000000700606f": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: ZOO CLIMB 攀岩馆 (the gym's own account; bio: wall height 4.8 m, 220 m2, 70+ routes)",
+   "url": "https://www.rednote.com/user/profile/6654838a000000000700606f",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aca43610000000015009576": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account ZOO CLIMB 攀岩馆, 2026-10-10: ZOO攀岩馆十月一层V3合集",
+   "url": "https://www.rednote.com/explore/6aca43610000000015009576",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac89300000000000b004e17": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account ZOO CLIMB 攀岩馆, 2026-10-09: ZOO攀岩馆十月一层V2合集",
+   "url": "https://www.rednote.com/explore/6ac89300000000000b004e17",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac0a075000000001800785c": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account ZOO CLIMB 攀岩馆, 2026-10-03: ZOO不闭馆换线公告",
+   "url": "https://www.rednote.com/explore/6ac0a075000000001800785c",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a488b21000000001502555a": {
+   "kind": "other",
+   "title": "RedNote visitor note by 鱼罐头Sheryl, 2026-07-04: Zoo在北京薄荷色新馆爬一条v6",
+   "url": "https://www.rednote.com/explore/6a488b21000000001502555a",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0L3XA1IHU": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 青山攀石(魏公村店)",
+   "url": "https://www.amap.com/place/B0L3XA1IHU",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_69cce16e0000000033038004": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 青山攀石魏公村 (the gym's own account; bio: Qingshan 2.0, Weigongcun, bouldering gym)",
+   "url": "https://www.rednote.com/user/profile/69cce16e0000000033038004",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6abdbbbd000000000202a68f": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 青山攀石魏公村, 2026-10-01: 青山攀石魏公村店10月线来啦！",
+   "url": "https://www.rednote.com/explore/6abdbbbd000000000202a68f",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac8b059000000001a025bf5": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 青山攀石魏公村, 2026-10-09: 青山攀石魏公村店2.0周年庆活动来啦！",
+   "url": "https://www.rednote.com/explore/6ac8b059000000001a025bf5",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac8a717000000001c02f877": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 青山攀石魏公村, 2026-10-09: 青山攀石2.0过生日了，请你来参加攀石赛",
+   "url": "https://www.rednote.com/explore/6ac8a717000000001c02f877",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0LKGA1GHR": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 青藤攀岩",
+   "url": "https://www.amap.com/place/B0LKGA1GHR",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_69323b14000000003002bdc8": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 青藤攀岩 (the gym's own account)",
+   "url": "https://www.rednote.com/user/profile/69323b14000000003002bdc8",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac4a302000000001203fa77": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 青藤攀岩, 2026-10-06: 青藤攀石区换线时间安排 (bouldering area reset 2026-10-12/13)",
+   "url": "https://www.rednote.com/explore/6ac4a302000000001203fa77",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6acb863600000000150080fa": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 青藤攀岩, 2026-10-11: 青藤抱石区换线中，敬请期待 (2026-10-11)",
+   "url": "https://www.rednote.com/explore/6acb863600000000150080fa",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac4c553000000001c00c212": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 青藤攀岩, 2026-10-06: V2大会还有名额！",
+   "url": "https://www.rednote.com/explore/6ac4c553000000001c00c212",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac5f0170000000015001a0f": {
+   "kind": "other",
+   "title": "RedNote visitor note by 西瓜, 2026-10-07: 在青藤攀岩感受攀登的乐趣",
+   "url": "https://www.rednote.com/explore/6ac5f0170000000015001a0f",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0LKJU1VA6": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 飞猫攀岩(纪家庙店)",
+   "url": "https://www.amap.com/place/B0LKJU1VA6",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_6529154c000000002a0368c7": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 飞猫攀岩 (the gyms' own account; bio lists the Chaoyangmen and Jijiamiao stores)",
+   "url": "https://www.rednote.com/user/profile/6529154c000000002a0368c7",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac105f3000000001a02730f": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 飞猫攀岩, 2026-10-03: 飞猫攀岩纪家庙店10月线V2合集",
+   "url": "https://www.rednote.com/explore/6ac105f3000000001a02730f",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6abe689c000000000200cc52": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 飞猫攀岩, 2026-10-01: 飞猫攀岩纪家庙店10月线V3合集",
+   "url": "https://www.rednote.com/explore/6abe689c000000000200cc52",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6abb88e2000000001801be59": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 飞猫攀岩, 2026-09-29: 纪家庙店新线已Ready国庆假期来爽爬",
+   "url": "https://www.rednote.com/explore/6abb88e2000000001801be59",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0L2AD25IU": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): SOFA攀岩",
+   "url": "https://www.amap.com/place/B0L2AD25IU",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_67b80d63000000000a03eef7": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: SOFA攀岩 (the gym's own account)",
+   "url": "https://www.rednote.com/user/profile/67b80d63000000000a03eef7",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a994c81000000000d025501": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account SOFA攀岩, 2026-09-03: SOFA V2合集 (2026-09-03)",
+   "url": "https://www.rednote.com/explore/6a994c81000000000d025501",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a8e6aeb0000000025013743": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account SOFA攀岩, 2026-08-26: 新线来袭 (2026-08-26)",
+   "url": "https://www.rednote.com/explore/6a8e6aeb0000000025013743",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aa36b930000000011035fd3": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account SOFA攀岩, 2026-09-11: SOFA周年庆来了 (2026-09-11)",
+   "url": "https://www.rednote.com/explore/6aa36b930000000011035fd3",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a66ed7e000000000101e73f": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account SOFA攀岩, 2026-07-27: SOFA换线通知 (2026-07-27)",
+   "url": "https://www.rednote.com/explore/6a66ed7e000000000101e73f",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aab74e40000000026016c4e": {
+   "kind": "other",
+   "title": "RedNote visitor note by brid, 2026-09-17: SOFA V2合集 (2026-09-17)",
+   "url": "https://www.rednote.com/explore/6aab74e40000000026016c4e",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0LKV163SV": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): CAMP4岩肆",
+   "url": "https://www.amap.com/place/B0LKV163SV",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_695a16990000000019036ed3": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: CAMP4长沙 (CAMP4 Changsha, the gym's own account)",
+   "url": "https://www.rednote.com/user/profile/695a16990000000019036ed3",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ab143a8000000003501dd0f": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account CAMP4长沙, 2026-09-21: CAMP4长沙｜V2合集-抱石攀爬A-B-C区（共17条）",
+   "url": "https://www.rednote.com/explore/6ab143a8000000003501dd0f",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ab8da1d000000001b032d5c": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account CAMP4长沙, 2026-09-27: CAMP4长沙｜V3合集-抱石攀爬A-B-C区（共17条）",
+   "url": "https://www.rednote.com/explore/6ab8da1d000000001b032d5c",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac4d813000000000100a908": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account CAMP4长沙, 2026-10-06: CAMP4长沙｜10月换线安排-中岛&教学区",
+   "url": "https://www.rednote.com/explore/6ac4d813000000000100a908",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aa912cb000000002b01e89b": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account CAMP4长沙, 2026-09-15: CAMP4长沙｜抱石攀爬A-B-C区已开放攀爬",
+   "url": "https://www.rednote.com/explore/6aa912cb000000002b01e89b",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ab8f148000000001303f471": {
+   "kind": "other",
+   "title": "RedNote visitor note by 脚滑指无力, 2026-09-27: 咕蛹者｜Camp4长沙店探馆",
+   "url": "https://www.rednote.com/explore/6ab8f148000000001303f471",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ab1075d000000003501dec7": {
+   "kind": "other",
+   "title": "RedNote visitor note by 不知名希希希📷, 2026-09-21: 长沙camp4新线打卡！出现2条软v3",
+   "url": "https://www.rednote.com/explore/6ab1075d000000003501dec7",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0FFLKU6VK": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 昆明小熊攀岩俱乐部(云岭天骄馆)",
+   "url": "https://www.amap.com/place/B0FFLKU6VK",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_5fe197f20000000001007ff3": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 昆明小熊攀岩俱乐部 (Kunming Xiaoxiong climbing club, Yunling and Hailer branches)",
+   "url": "https://www.rednote.com/user/profile/5fe197f20000000001007ff3",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6abc616b000000001303f52a": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 昆明小熊攀岩俱乐部, 2026-09-30: 10月小熊攀岩云岭&海乐换线+营业时间调整",
+   "url": "https://www.rednote.com/explore/6abc616b000000001303f52a",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a373f42000000001102cd6e": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 昆明小熊攀岩俱乐部, 2026-06-21: 7月 | 小熊攀岩 云岭&海乐 双馆换线通知",
+   "url": "https://www.rednote.com/explore/6a373f42000000001102cd6e",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac28a6500000000140003f1": {
+   "kind": "other",
+   "title": "RedNote visitor note by 一颗杂草, 2026-10-04: 昆明抱石馆合集 (guide: Tuodong is a pure bouldering gym with no lead wall)",
+   "url": "https://www.rednote.com/explore/6ac28a6500000000140003f1",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0MRGDLZYB": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 攀羊岩馆",
+   "url": "https://www.amap.com/place/B0MRGDLZYB",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_57fe1ad150c4b47a9ed0d198": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 攀羊岩馆 (the gym's own account)",
+   "url": "https://www.rednote.com/user/profile/57fe1ad150c4b47a9ed0d198",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac20643000000000200ca2f": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 攀羊岩馆, 2026-10-04: 看看抱石区",
+   "url": "https://www.rednote.com/explore/6ac20643000000000200ca2f",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aaa587a000000000b000380": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 攀羊岩馆, 2026-09-16: 攀羊岩馆周四女生特惠、99元抱石区畅玩",
+   "url": "https://www.rednote.com/explore/6aaa587a000000000b000380",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac9e2400000000015000c6d": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 攀羊岩馆, 2026-10-10: 身体在攀岩，灵魂在看书",
+   "url": "https://www.rednote.com/explore/6ac9e2400000000015000c6d",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a3e84e5000000002103cd8a": {
+   "kind": "other",
+   "title": "RedNote visitor note by KIKI, 2026-06-26: 呈贡大学城攀岩",
+   "url": "https://www.rednote.com/explore/6a3e84e5000000002103cd8a",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0MAJD2UFO": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 我攀上海(月亮湾店)",
+   "url": "https://www.amap.com/place/B0MAJD2UFO",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_64677a440000000029012f3e": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 我攀上海 (the gym's own account)",
+   "url": "https://www.rednote.com/user/profile/64677a440000000029012f3e",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aa4d931000000002600ae1a": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 我攀上海, 2026-09-12: 跳跳推荐线路｜这条V3，动作挺全 (2026-09-12)",
+   "url": "https://www.rednote.com/explore/6aa4d931000000002600ae1a",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aaebbe70000000029015801": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 我攀上海, 2026-09-19: 临时闭店通知｜9月20-21日暂停营业",
+   "url": "https://www.rednote.com/explore/6aaebbe70000000029015801",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a9bfe4400000000280312db": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 我攀上海, 2026-09-05: 奥运定线员+国际L3｜我攀9月全馆换线阵容",
+   "url": "https://www.rednote.com/explore/6a9bfe4400000000280312db",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ab9ed5c000000001a020766": {
+   "kind": "other",
+   "title": "RedNote visitor note by 王先生, 2026-09-28: 我攀上海初体验",
+   "url": "https://www.rednote.com/explore/6ab9ed5c000000001a020766",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a952ee90000000020030dba": {
+   "kind": "other",
+   "title": "RedNote visitor note by 岩书（510hiangle版）, 2026-08-31: 我攀上海探馆",
+   "url": "https://www.rednote.com/explore/6a952ee90000000020030dba",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0M21RYHB6": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 香蕉攀岩(龙凤PRSCO店)",
+   "url": "https://www.amap.com/place/B0M21RYHB6",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_64dceae2000000000200f284": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 香蕉攀岩上海 (Banana Climbing Shanghai official account)",
+   "url": "https://www.rednote.com/user/profile/64dceae2000000000200f284",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ab50473000000001203dade": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩上海, 2026-09-24: 9.28蕉门开练！龙凤蕉开业招募中 (opening event 2026-09-28)",
+   "url": "https://www.rednote.com/explore/6ab50473000000001203dade",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6abb5ea9000000001500097d": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩上海, 2026-09-29: 蕉门练功局收功！龙凤蕉的Day1",
+   "url": "https://www.rednote.com/explore/6abb5ea9000000001500097d",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ab23bca000000003703bbf1": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩上海, 2026-09-22: 龙凤线路上新：藤脇祐二的美味日料 (hashtags 抱石 线路推荐 定线员)",
+   "url": "https://www.rednote.com/explore/6ab23bca000000003703bbf1",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aa374fc0000000027014dd9": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩上海, 2026-09-11: 淮海路新蕉，即将拥有SparyWall！",
+   "url": "https://www.rednote.com/explore/6aa374fc0000000027014dd9",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aba7ee7000000001303c6dd": {
+   "kind": "other",
+   "title": "RedNote visitor note by Rocky, 2026-09-28: 上海又双叒叕开新馆香蕉四4",
+   "url": "https://www.rednote.com/explore/6aba7ee7000000001303c6dd",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6abfa31200000000180119d4": {
+   "kind": "other",
+   "title": "RedNote visitor note by 混合精力人, 2026-10-02: 上海蕉4｜开业黄条来咯",
+   "url": "https://www.rednote.com/explore/6abfa31200000000180119d4",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0M2JDHFY8": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 香蕉攀岩(悠方店)",
+   "url": "https://www.amap.com/place/B0M2JDHFY8",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_66595342000000000d0248ff": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 香蕉攀岩成都 (Banana Climbing Chengdu official account)",
+   "url": "https://www.rednote.com/user/profile/66595342000000000d0248ff",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac1adc5000000000a025535": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩成都, 2026-10-04: 正式开爬！｜10.4 香蕉攀岩·悠方店开业 (high wall, bouldering, window-side climbing)",
+   "url": "https://www.rednote.com/explore/6ac1adc5000000000a025535",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6abb5578000000001a031bc1": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩成都, 2026-09-29: 香蕉攀岩成都第4店，悠方见！ (10 m difficulty wall, competition-grade bouldering wall, steep bouldering island)",
+   "url": "https://www.rednote.com/explore/6abb5578000000001a031bc1",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "AMAP_B0M165OIA4": {
+   "kind": "directory",
+   "title": "Amap listing (map-service POI): 香蕉攀岩(小月河店)",
+   "url": "https://www.amap.com/place/B0M165OIA4",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RNU_617be98d0000000002018492": {
+   "kind": "official-social",
+   "title": "RedNote account of the gym: 香蕉攀岩北京 (Banana Climbing Beijing official account)",
+   "url": "https://www.rednote.com/user/profile/617be98d0000000002018492",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a916b02000000000b0246f9": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩北京, 2026-08-28: 姐姐来了2026北京站 (bouldering contest on 2026-09-11 at the Xiaoyuehe store; hashtag 姐姐来了抱石赛)",
+   "url": "https://www.rednote.com/explore/6a916b02000000000b0246f9",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a7eb7ca00000000320220c4": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩北京, 2026-08-14: 小月河店：我们开业啦！ (opening 2026-08-14)",
+   "url": "https://www.rednote.com/explore/6a7eb7ca00000000320220c4",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6a7aedfe000000002800ad8b": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩北京, 2026-08-11: 帅线率先看！小月河线路推荐！",
+   "url": "https://www.rednote.com/explore/6a7aedfe000000002800ad8b",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6ac9e9aa0000000015004052": {
+   "kind": "official-social",
+   "title": "RedNote note by the gym's own account 香蕉攀岩北京, 2026-10-10: 北京的岩友，Lainy要来小月河了！ (2026-10-10)",
+   "url": "https://www.rednote.com/explore/6ac9e9aa0000000015004052",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aaebaed0000000012025a56": {
+   "kind": "other",
+   "title": "RedNote visitor note by Joey-z, 2026-09-19: 香蕉小月河 9月V2合集*24",
+   "url": "https://www.rednote.com/explore/6aaebaed0000000012025a56",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  },
+  "RN_6aae7c6c0000000025037092": {
+   "kind": "other",
+   "title": "RedNote visitor note by 下划线闪亮登场, 2026-09-19: 香蕉小月河v4*10",
+   "url": "https://www.rednote.com/explore/6aae7c6c0000000025037092",
+   "language": "zh",
+   "accessed": "2026-10-12"
+  }
+ }
+}
