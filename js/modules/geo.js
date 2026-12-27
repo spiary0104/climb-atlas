@@ -16,6 +16,20 @@ export function distanceKm(a, b){
   return 2 * R_KM * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
+// Mainland Chinese maps draw everything in GCJ-02, 100-700 m away from the WGS-84 we store. This is the widely published
+// approximation of that shift; tests/directions.test.js holds it to within 5 m of Amap's own conversion. China only.
+export function toGcj02(lat, lng){
+  const x = lng - 105, y = lat - 35, wave = v => Math.sin(v * Math.PI);
+  const shared = (20 * wave(6 * x) + 20 * wave(2 * x)) * 2 / 3;
+  const dLat = -100 + 2 * x + 3 * y + 0.2 * y * y + 0.1 * x * y + 0.2 * Math.sqrt(Math.abs(x)) + shared
+    + (20 * wave(y) + 40 * wave(y / 3)) * 2 / 3 + (160 * wave(y / 12) + 320 * wave(y / 30)) * 2 / 3;
+  const dLng = 300 + x + 2 * y + 0.1 * x * x + 0.1 * x * y + 0.1 * Math.sqrt(Math.abs(x)) + shared
+    + (20 * wave(x) + 40 * wave(x / 3)) * 2 / 3 + (150 * wave(x / 12) + 300 * wave(x / 30)) * 2 / 3;
+  const A = 6378245, EE = 0.00669342162296594323;    // the Krasovsky 1940 ellipsoid GCJ-02 is defined on
+  const w = 1 - EE * Math.sin(rad(lat)) ** 2, r = Math.sqrt(w);
+  return { lat: lat + dLat * 180 / (A * (1 - EE) / (w * r) * Math.PI), lng: lng + dLng * 180 / (A / r * Math.cos(rad(lat)) * Math.PI) };
+}
+
 // 0.35 -> "350 m", 4.26 -> "4.3 km", 12.7 -> "13 km", 1204 -> "1,204 km" (Chinese: 350 米, 4.3 公里)
 export function formatDistance(km){
   if(!Number.isFinite(km)) return '';

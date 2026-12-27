@@ -58,7 +58,8 @@
 // v79: the offline gym list also covers a server that hangs, not only one that fails (data-load.js, main.js).
 // v80: fonts and libraries are served from this site (css/fonts.css, assets/fonts, assets/vendor), so a blocked CDN can't
 //      blank the page. The CDN hosts stay below and in the CSP for tabs still open on the older shell; remove both later.
-const CACHE_VERSION = 'v80';
+// v81: Directions opens Amap for gyms in mainland China (utils.js, geo.js).
+const CACHE_VERSION = 'v81';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;

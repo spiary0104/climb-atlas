@@ -107,7 +107,7 @@ module.exports = {
       <li><strong>Vercel&nbsp;:</strong> héberge le site dans le monde entier et conserve des journaux de requêtes.</li>
       <li><strong>CARTO&nbsp;:</strong> images de carte, construites à partir des données d&rsquo;OpenStreetMap. Il raccourcit les adresses IP et conserve ses journaux 30&nbsp;jours aux États-Unis.</li>
       <li><strong>Google&nbsp;:</strong> connexion avec Google (uniquement si vous la choisissez), et Google Maps lorsque vous touchez Itinéraire.</li>
-      <li><strong>Amap&nbsp;:</strong> uniquement lorsque vous choisissez d&rsquo;ouvrir une adresse dans Amap.</li>
+      <li><strong>Amap&nbsp;:</strong> uniquement lorsque vous touchez Itinéraire pour une salle en Chine continentale ou choisissez d&rsquo;ouvrir une adresse dans Amap.</li>
       <li><strong>Hébergeurs de photos&nbsp;:</strong> les photos de salles sont des liens, votre navigateur les charge donc depuis le site qui les héberge.</li>
     </ul>
 

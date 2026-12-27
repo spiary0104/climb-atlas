@@ -107,7 +107,7 @@ module.exports = {
       <li><strong>Vercel：</strong>在全球托管本网站并保留请求日志。</li>
       <li><strong>CARTO：</strong>地图图片，基于 OpenStreetMap 数据。它会缩短 IP 地址，日志在美国保留 30 天。</li>
       <li><strong>Google：</strong>Google 登录（仅在你选择时使用），以及你点击导航时使用的 Google Maps。</li>
-      <li><strong>Amap（高德地图）：</strong>仅在你选择用 Amap 打开地址时使用。</li>
+      <li><strong>Amap（高德地图）：</strong>仅在你点击中国大陆岩馆的导航，或选择用 Amap 打开地址时使用。</li>
       <li><strong>图片托管网站：</strong>岩馆照片是链接，因此你的浏览器会从托管这些照片的网站加载它们。</li>
     </ul>
 

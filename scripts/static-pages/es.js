@@ -107,7 +107,7 @@ module.exports = {
       <li><strong>Vercel:</strong> aloja el sitio en todo el mundo y conserva registros de las solicitudes.</li>
       <li><strong>CARTO:</strong> imágenes de mapa, basadas en datos de OpenStreetMap. Acorta las direcciones IP y conserva sus registros 30 días en Estados Unidos.</li>
       <li><strong>Google:</strong> inicio de sesión con Google (solo si lo eliges) y Google Maps cuando tocas Cómo llegar.</li>
-      <li><strong>Amap:</strong> solo cuando eliges abrir una dirección en Amap.</li>
+      <li><strong>Amap:</strong> solo cuando tocas Cómo llegar en un rocódromo de China continental o eliges abrir una dirección en Amap.</li>
       <li><strong>Alojamientos de fotos:</strong> las fotos de los rocódromos son enlaces, así que tu navegador las carga desde el sitio que las aloja.</li>
     </ul>
 

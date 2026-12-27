@@ -1,11 +1,21 @@
 // Small shared helpers: HTML escaping, directions links, toast.
 // escapeHtml / safeUrl live in html-safe.js (pure, unit-tested); re-exported so existing imports keep working.
 export { escapeHtml, safeUrl } from './html-safe.js';
+import { toGcj02 } from './geo.js';
 
 // Deliberately just destination + lat/lng, no origin -- Google Maps fills
 // the origin in as the visitor's current location. Works off coordinates
 // alone so it doesn't depend on a spot having a verified street address.
+// Mainland China goes to Amap, because Google Maps is blocked there. Amap's route link has no coordinate setting (it ignores
+// coordinate=wgs84, unlike the marker link in visit-html.js), so the point is converted here. callnative=0: Amap's web page
+// works without its app and offers to open it. https://lbs.amap.com/api/uri-api/guide/travel/route
+// Hong Kong, Macau and Taiwan have their own country codes and keep Google Maps.
 export function directionsUrl(g){
+  if(g.country === 'CN' && Number.isFinite(g.lat) && Number.isFinite(g.lng)){
+    const p = toGcj02(g.lat, g.lng);
+    const name = String(g.name_local || g.name || '').replace(/[,，\s]+/g, ' ').trim();     // a comma separates the parts of `to`
+    return `https://uri.amap.com/navigation?to=${p.lng.toFixed(6)},${p.lat.toFixed(6)}${name ? ',' + encodeURIComponent(name) : ''}&mode=car&src=bouldeer&callnative=0`;
+  }
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(g.lat+','+g.lng)}`;
 }
 
