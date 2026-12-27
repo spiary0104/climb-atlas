@@ -109,9 +109,9 @@ test('gym page: hours and prices carry their source and check date once, under E
   assert.equal(V.essentialsSourceHtml({ ...src, day_pass: '¥1', info_source: 'javascript:alert(1)' }).includes('href'), false);
 });
 
-test('gym page: visitor info and the address actions sit in the page, and Directions is unchanged', async () => {
+test('gym page: visitor info and the address actions sit in the page, and Directions goes to Amap for a gym in China', async () => {
   const [, I, P] = await load(); await I.setLocale('en');
   const html = P.gymPageHtml({ ...gym, visitor: full }, {});
   assert.ok(html.includes('id="visitorTitle"') && html.includes('Copy address') && html.includes('Open in Amap'));
-  assert.ok(html.includes('https://www.google.com/maps/dir/?api=1&amp;destination='), 'directions link kept');
+  assert.ok(html.includes('https://uri.amap.com/navigation?to=') && !html.includes('google.com/maps'), 'Directions opens Amap');
 });

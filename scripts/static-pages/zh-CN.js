@@ -56,7 +56,7 @@ module.exports = {
     title: '隐私政策',
     metaTitle: '隐私政策 — Bouldeer',
     description: 'Bouldeer 会存储哪些信息、谁能看到、数据在哪里处理，以及如何删除你的账号。',
-    updated: '最后更新：2026年11月28日',
+    updated: '最后更新：2026年12月27日',
     body: `
     <p>Bouldeer 是一张小而免费的攀岩馆地图，为出门旅行的攀岩者而做，运营地在澳大利亚新南威尔士州。我们尽可能少地收集信息。我们不展示广告，不使用统计分析，也不会为了广告而出售或共享你的数据。</p>
 
@@ -106,9 +106,8 @@ module.exports = {
       <li><strong>Resend：</strong>发送登录邮件，因此能看到你的电子邮件地址。它在美国存储数据，邮件日志保留 30 天。</li>
       <li><strong>Vercel：</strong>在全球托管本网站并保留请求日志。</li>
       <li><strong>CARTO：</strong>地图图片，基于 OpenStreetMap 数据。它会缩短 IP 地址，日志在美国保留 30 天。</li>
-      <li><strong>Google：</strong>Google 登录（仅在你选择时使用）、Google Fonts，以及你点击导航时使用的 Google Maps。</li>
-      <li><strong>Amap（高德地图）：</strong>仅在你选择用 Amap 打开地址时使用。</li>
-      <li><strong>unpkg.com 和 cdn.jsdelivr.net：</strong>地图和数据库连接所用的代码库。</li>
+      <li><strong>Google：</strong>Google 登录（仅在你选择时使用），以及你点击导航时使用的 Google Maps。</li>
+      <li><strong>Amap（高德地图）：</strong>仅在你点击中国大陆岩馆的导航，或选择用 Amap 打开地址时使用。</li>
       <li><strong>图片托管网站：</strong>岩馆照片是链接，因此你的浏览器会从托管这些照片的网站加载它们。</li>
     </ul>
 

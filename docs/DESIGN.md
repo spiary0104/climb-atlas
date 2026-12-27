@@ -393,7 +393,7 @@ Component tokens (the short list that earns them):
 
 **SOFT axis:** Fraunces is loaded with its `SOFT` axis (50–100); display text uses SOFT 50 and the wordmark and seal lettering SOFT 100, so the serif's terminals round off to sit with the deer's shapes. The seal and stamp lettering (arched caps, sized in SVG units inside a mark of at least 88px) is the only serif below 18px.
 
-**Fallbacks:** Fraunces → Georgia → serif; Inter → system-ui stack. Fonts load via Google Fonts `css2` with `display=swap` and only the weights listed (Fraunces 500–600 with the `opsz` and `SOFT` axes: `Fraunces:opsz,wght,SOFT@9..144,500..600,50..100`; Inter 400/500/600). `font-synthesis: none`. For the native app the same two families are bundled.
+**Fallbacks:** Fraunces → Georgia → serif; Inter → system-ui stack. Fonts are self-hosted (`css/fonts.css`, copied from Google Fonts `css2`) with `display=swap` and only the weights listed (Fraunces 500–600 with the `opsz` and `SOFT` axes: `Fraunces:opsz,wght,SOFT@9..144,500..600,50..100`; Inter 400/500/600). `font-synthesis: none`. For the native app the same two families are bundled.
 
 **Retired:** Space Grotesk (all uses become Inter 600 or Fraunces per the rules above), Space Mono (all uses become Inter with tabular figures). `--font-mono` is deleted from the tokens.
 

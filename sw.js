@@ -55,8 +55,12 @@
 // v74: the gym list carries the verified aliases, so search finds them (data-load.js, spots-prefetch.js).
 // v76: a quiet star field behind the globe (stars.js, map.js, tokens.css, explore.css).
 // v77: region labels readable on the dark map (tokens.css, explore.css).
-// v78: the gym page shows where hours and prices came from and when they were checked (visit-html.js, page-html.js, page.css).
-const CACHE_VERSION = 'v78';
+// v79: the offline gym list also covers a server that hangs, not only one that fails (data-load.js, main.js).
+// v80: fonts and libraries are served from this site (css/fonts.css, assets/fonts, assets/vendor), so a blocked CDN can't
+//      blank the page. The CDN hosts stay below and in the CSP for tabs still open on the older shell; remove both later.
+// v81: Directions opens Amap for gyms in mainland China (utils.js, geo.js).
+// v82: the gym page shows where hours and prices came from and when they were checked (visit-html.js, page-html.js, page.css).
+const CACHE_VERSION = 'v82';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
@@ -71,6 +75,7 @@ const SHELL_FILES = [
   'delete-account.html',
   '404.html',
   'manifest.json',
+  'css/fonts.css',
   'css/tokens.css',
   'css/base.css',
   'css/components.css',
@@ -79,6 +84,11 @@ const SHELL_FILES = [
   'css/mod.css',
   'css/passport.css',
   'css/style.css',
+  'assets/vendor/supabase-js-2.117.2.min.js',
+  'assets/vendor/supercluster-8.0.1.min.js',
+  'assets/vendor/maplibre-gl-5.24.0.css',
+  'assets/fonts/fraunces-v40-latin.woff2',
+  'assets/fonts/inter-v21-latin.woff2',
   'assets/icons.svg',
   'assets/contour.svg',
   'assets/boulder.svg',
