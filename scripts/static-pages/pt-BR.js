@@ -56,7 +56,7 @@ module.exports = {
     title: 'Política de Privacidade',
     metaTitle: 'Política de Privacidade — Bouldeer',
     description: 'O que o Bouldeer armazena, quem pode ver, onde os dados são processados e como excluir sua conta.',
-    updated: 'Última atualização: 28 de novembro de 2026',
+    updated: 'Última atualização: 27 de dezembro de 2026',
     body: `
     <p>O Bouldeer é um mapa pequeno e gratuito de academias de escalada para escaladores que viajam, administrado a partir de Nova Gales do Sul, na Austrália. Coletamos o mínimo possível. Não exibimos anúncios, não usamos ferramentas de análise e não vendemos nem compartilhamos seus dados para fins de publicidade.</p>
 
@@ -106,9 +106,8 @@ module.exports = {
       <li><strong>Resend:</strong> envia os e-mails de login, então vê seu e-mail. Armazena dados nos Estados Unidos e mantém registros de e-mail por 30 dias.</li>
       <li><strong>Vercel:</strong> hospeda o site no mundo todo e mantém registros de requisições.</li>
       <li><strong>CARTO:</strong> imagens de mapa, baseadas em dados do OpenStreetMap. Encurta os endereços IP e mantém seus registros por 30 dias nos Estados Unidos.</li>
-      <li><strong>Google:</strong> login com o Google (somente se você escolher), Google Fonts e Google Maps quando você toca em Como chegar.</li>
+      <li><strong>Google:</strong> login com o Google (somente se você escolher) e Google Maps quando você toca em Como chegar.</li>
       <li><strong>Amap:</strong> somente quando você escolhe abrir um endereço no Amap.</li>
-      <li><strong>unpkg.com e cdn.jsdelivr.net:</strong> as bibliotecas de código do mapa e da conexão com o banco de dados.</li>
       <li><strong>Hospedagens de fotos:</strong> as fotos das academias são links, então seu navegador as carrega do site que as hospeda.</li>
     </ul>
 

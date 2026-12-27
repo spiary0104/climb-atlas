@@ -56,7 +56,7 @@ module.exports = {
     title: 'プライバシーポリシー',
     metaTitle: 'プライバシーポリシー — Bouldeer',
     description: 'Bouldeerが保存する情報、その情報を見られる人、処理される場所、アカウントの削除方法について説明します。',
-    updated: '最終更新日：2026年11月28日',
+    updated: '最終更新日：2026年12月27日',
     body: `
     <p>Bouldeerは、旅するクライマーのための、小さな無料のクライミングジム地図で、オーストラリアのニューサウスウェールズ州から運営されています。収集する情報は最小限にとどめます。広告は表示せず、分析ツールも使わず、お客様のデータを広告目的で販売・共有することもありません。</p>
 
@@ -106,9 +106,8 @@ module.exports = {
       <li><strong>Resend：</strong>サインイン用のメールを送信するため、メールアドレスを取得します。米国にデータを保存し、メールのログを30日間保持します。</li>
       <li><strong>Vercel：</strong>サイトを世界中でホスティングし、リクエストのログを保持します。</li>
       <li><strong>CARTO：</strong>地図画像。OpenStreetMapのデータに基づいています。IPアドレスを短縮し、ログを米国で30日間保持します。</li>
-      <li><strong>Google：</strong>Googleでのサインイン（お客様が選んだ場合のみ）、Google Fonts、そして「道順」をタップしたときのGoogle Maps。</li>
+      <li><strong>Google：</strong>Googleでのサインイン（お客様が選んだ場合のみ）、そして「道順」をタップしたときのGoogle Maps。</li>
       <li><strong>Amap：</strong>お客様がAmapで住所を開くことを選んだときのみ。</li>
-      <li><strong>unpkg.com と cdn.jsdelivr.net：</strong>地図とデータベース接続用のコードライブラリ。</li>
       <li><strong>写真の配信元：</strong>ジムの写真はリンクであるため、お客様のブラウザーが、その写真をホストしているサイトから直接読み込みます。</li>
     </ul>
 

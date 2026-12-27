@@ -7,8 +7,8 @@ Line refs drift: re-grep function names rather than trusting numbers.
 ## Stack
 - Plain static site: HTML + CSS + vanilla JS as native ES modules. No build
   step, no package.json. Must be served over HTTP (modules + fetch + Auth).
-- Map: MapLibre GL 5 (globe; loaded lazily by map.js after the first list render) + Supercluster, both from CDN.
-- Backend: Supabase (Postgres + Auth + RLS), client from CDN.
+- Map: MapLibre GL 5 (globe; loaded lazily by map.js after the first list render) + Supercluster, both in `assets/vendor/` (pinned copies; tests/vendor.test.js holds the hashes).
+- Backend: Supabase (Postgres + Auth + RLS), client in `assets/vendor/`.
 - Hosting: Vercel (`vercel.json`), www.bouldeer.com; `.vercelignore` keeps repo-only folders (design, docs, import, scripts, supabase, tests, data/reconciliation) out of every deployment (~4 MB instead of ~37 MB; free plan: 10 GB Deployment Storage, 30-day retention). The old climbatlas.org was detached from Vercel 2026-10-05 (redirects removed; Supabase/Google auth list bouldeer.com only). Sign-in test builds: preview.bouldeer.com = the `preview` branch, the only preview origin Supabase allows; noindex. Push a branch with an empty commit on top (Vercel skips a commit it already built, leaving "No Deployment"): PowerShell `$b="<branch>"; git fetch origin; $c = git commit-tree -p "origin/$b" -m "preview build" "origin/$b^{tree}"; git push -f origin "${c}:refs/heads/preview"`. PWA via `sw.js`.
 
 ## File map
@@ -61,7 +61,7 @@ Line refs drift: re-grep function names rather than trusting numbers.
 | `docs/TASKS.md` / `docs/archive/` | Open work only / old long-form docs (**never read**) |
 
 ## Load order (end of `index.html`)
-Supabase CDN → `supabase-init.js` → `auth.js` → `spots-prefetch.js` (gym-list read starts here; `loadSpots` takes it once) →
+supabase-js → `supabase-init.js` → `auth.js` → `spots-prefetch.js` (gym-list read starts here; `loadSpots` takes it once) →
 Supercluster → `modulepreload` of main.js's whole graph (`fetchpriority="low"` so the read goes first; a test keeps it in step) → `main.js` (module) → `sw-register.js`. MapLibre: `startMap()` after the first render (4 s backstop); mini maps / `/add` await `mapLibrary()`.
 
 ## Module conventions
@@ -129,8 +129,8 @@ Buttons: `.btn` + exactly one of `.btn-primary` (one per surface) / `-secondary`
 `ICON_NAMES`. After editing tokens.css run `node scripts/build-tokens-json.js`.
 
 ## Offline / PWA (`sw.js`, v39)
-Shell precached (`SHELL_FILES`). App routes (`mode: navigate`) share one cached shell (`/`); static pages per path. Tiles cache-first; other same-origin + CDN files stale-while-revalidate;
-CDN tags carry `crossorigin="anonymous"`. Supabase: ONLY the public `GET /rest/v1/spots?...status=eq.approved` read
+Shell precached (`SHELL_FILES`). App routes (`mode: navigate`) share one cached shell (`/`); static pages per path. Tiles cache-first; other same-origin files stale-while-revalidate;
+Fonts and libraries are self-hosted (`css/fonts.css`); old CDN hosts stay allowed only for tabs on an older shell. Supabase: ONLY the public `GET /rest/v1/spots?...status=eq.approved` read
 is cached (network-first); marks/sessions/moderator/pending/auth and every write are never intercepted (the Cache
 API ignores `Authorization`, so caching them would leak across users). Escape only clicks `[data-modal-close]`.
 

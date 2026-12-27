@@ -56,7 +56,7 @@ module.exports = {
     title: 'Datenschutzerklärung',
     metaTitle: 'Datenschutzerklärung — Bouldeer',
     description: 'Was Bouldeer speichert, wer es sehen kann, wo es verarbeitet wird und wie du dein Konto löschst.',
-    updated: 'Stand: 28. November 2026',
+    updated: 'Stand: 27. Dezember 2026',
     body: `
     <p>Bouldeer ist eine kleine, kostenlose Karte von Kletterhallen für Kletternde, die reisen, betrieben von New South Wales in Australien aus. Wir erheben so wenig wie möglich. Wir zeigen keine Werbung, nutzen keine Analysedienste und verkaufen oder teilen deine Daten nicht zu Werbezwecken.</p>
 
@@ -106,9 +106,8 @@ module.exports = {
       <li><strong>Resend:</strong> versendet Anmelde-E-Mails und sieht daher deine E-Mail-Adresse. Es speichert Daten in den USA und führt E-Mail-Protokolle über 30 Tage.</li>
       <li><strong>Vercel:</strong> hostet die Website weltweit und führt Anfrageprotokolle.</li>
       <li><strong>CARTO:</strong> Kartenbilder, basierend auf OpenStreetMap-Daten. Es kürzt IP-Adressen und bewahrt seine Protokolle 30 Tage lang in den USA auf.</li>
-      <li><strong>Google:</strong> Anmeldung mit Google (nur wenn du sie wählst), Google Fonts und Google Maps, wenn du auf Route tippst.</li>
+      <li><strong>Google:</strong> Anmeldung mit Google (nur wenn du sie wählst) und Google Maps, wenn du auf Route tippst.</li>
       <li><strong>Amap:</strong> nur wenn du dich entscheidest, eine Adresse in Amap zu öffnen.</li>
-      <li><strong>unpkg.com und cdn.jsdelivr.net:</strong> die Code-Bibliotheken für die Karte und die Datenbankverbindung.</li>
       <li><strong>Fotoanbieter:</strong> Hallenfotos sind Links, dein Browser lädt sie also von der Website, die sie hostet.</li>
     </ul>
 
