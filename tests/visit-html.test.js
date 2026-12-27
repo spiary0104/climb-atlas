@@ -88,6 +88,27 @@ test('Amap link: China only, WGS-84 coordinates flagged coordinate=wgs84 (no cli
   assert.match(html, /<a class="btn btn-secondary btn-sm" href="https:\/\/uri\.amap\.com\/marker\?[^"]*" target="_blank" rel="noopener noreferrer">/);
 });
 
+test('gym page: hours and prices carry their source and check date once, under Essentials, even with no visitor info', async () => {
+  const [V, I, P] = await load(); await I.setLocale('en');
+  const src = { ...gym, info_source: 'https://example.com/prices', info_source_kind: 'official-site', info_checked_on: '2026-11-22' };
+  const count = html => (html.match(/class="section-note visitor-source"/g) || []).length;
+  const essentials = html => html.slice(html.indexOf('id="essentialsTitle"'));
+  for(const facts of [{ day_pass: '¥2,200' }, { hours: { mon: '10:00-22:00' } }, { day_pass: '¥2,200', visitor: full }]){
+    const html = P.gymPageHtml({ ...src, ...facts }, {});
+    assert.equal(count(html), 1, JSON.stringify(facts));
+    assert.match(essentials(html), /href="https:\/\/example\.com\/prices"[^>]*>official site<\/a>, checked Nov 22, 2026/);
+  }
+  // visitor facts only: the line stays in Visitor info
+  const visitorOnly = P.gymPageHtml({ ...src, visitor: full }, {});
+  assert.equal(count(visitorOnly), 1); assert.equal(count(essentials(visitorOnly)), 0);
+  // an approved edit replaced the facts the source was checked for
+  assert.equal(count(P.gymPageHtml({ ...src, day_pass: '¥2,500', visitor: full, edited: true }, {})), 0);
+  // never a date without a recorded one, and never a date on a gym with no facts to date
+  assert.equal(count(P.gymPageHtml({ ...gym, day_pass: '¥2,200', hours: { mon: '10:00-22:00' } }, {})), 0);
+  assert.equal(count(P.gymPageHtml({ ...src, day_pass: ' ', hours: {} }, {})), 0);
+  assert.equal(V.essentialsSourceHtml({ ...src, day_pass: '¥1', info_source: 'javascript:alert(1)' }).includes('href'), false);
+});
+
 test('gym page: visitor info and the address actions sit in the page, and Directions is unchanged', async () => {
   const [, I, P] = await load(); await I.setLocale('en');
   const html = P.gymPageHtml({ ...gym, visitor: full }, {});
