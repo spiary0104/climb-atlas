@@ -35,7 +35,7 @@ Bouldering and open shown in October/November; the map listing has no entrance c
 - Others: Wuxi 比卓, 天宇 大东方; Foshan Chancheng; Ningbo 未来, 岩序, 枫岩; Changsha 伍鹏; Dalian 猛猛; Xiamen 山海, 不吃饭; Changzhou 香蕉 (not on the chain's own list); Dongguan newbird; Jinan 巅峰, 岩攀; Kunming TNS; Taiyuan 至人; Guiyang 嘻攀; Shijiazhuang 78 裕华, 78岩习室; Tianjin CORE, 天攀; Yulin, Yan'an, Ankang, Weinan, Baoji, Jiaxing
 
 ## Check of the wholly new gyms on RedNote (started 2026-12-27)
-Evidence per gym: `PROGRESS-2026-12-27-china-leads.ndjson` (note id, author, date; read from search titles, posts not opened). First day: 26 searches about a minute apart, no puzzle check.
+Evidence per gym: `PROGRESS-2026-12-27-china-leads.ndjson` (note id, author, date; read from search titles, posts not opened). First day: 25 searches about a minute apart, no puzzle check.
 - Open and bouldering shown by two or more visitors: Shanghai UROCK 2.0; Shenzhen StoneWave, CUBE Hubei; Guangzhou 東山, 黑松 (branch to settle); Chengdu 量子 天沐锦江. Shenzhen 岩时 太子湾 joins them once it opens formally on 2027-01-01.
 - Still needed before staging: an address and a reliable pin for each, from the gym's own post or OpenStreetMap.
 - 攀岩主义 静安 is probably the former name of seed-580 (the operator announced a new brand in October 2025).
