@@ -44,6 +44,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Wave 3C paused. Global gap ranking (58 countries, 2026-10-06): `docs/research/coverage-gap-2026-10/ranking-countries.md`.
 
 ## Product
+- **Product audit and roadmap (2026-12-27, for owner review):** `docs/product-audit-2026-12/README.md`. First PR: source and check date on gym pages.
 ### Gym aliases: live since 2026-12-24 (column applied, 136 checked names on 126 gyms, searchable)
 - Open: 353 names not confirmed on a gym's own site: `import/research/FOLLOW-UPS-2026-12-24-aliases.md`.
 - Import pipeline: write only verified aliases (own signage/site/social). Visitor i18n model: `visitor` stays the original; optional `visitor_lang`, `visitor_i18n` jsonb {en:{...}}.
