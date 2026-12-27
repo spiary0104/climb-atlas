@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-27-corrections-china",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "0f4ec208ef2a6b7d5535071cc57b8fa3f7ebf1c063312af1132819c515390357",
+  "payload_sha256": "8bcf0fa56a9680b28b39611208ca0e05a90b88059701ac616928832bfb9e947b",
+  "confirm_token": "58e948bf55d7c33d",
+  "live_state_sha256": "8faa75445184c07b3062eda3701316067dd56d5f5f9aa010c2408a055cd26c64",
+  "rows_updated": 1,
+  "approved_before": 4068,
+  "approved_after": 4063,
+  "changes": [
+    {
+      "id": "seed-583",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "43c6d0b783d3ee64",
+      "after_h": "9a19687116a8bc5b"
+    }
+  ],
+  "rows_retired": 5,
+  "retired": [
+    "seed-540",
+    "seed-577",
+    "seed-704",
+    "seed-849",
+    "seed-581"
+  ],
+  "retirements": [
+    {
+      "id": "seed-540",
+      "reason_code": "closed",
+      "reason": "Closed on 31 October 2026; the gym plans to reopen at a new site that has not been announced.",
+      "expect_h": "f400208fed3f67c0"
+    },
+    {
+      "id": "seed-577",
+      "reason_code": "closed",
+      "reason": "Closed in summer 2026: five visitors posted farewells from 16 July to 29 August, and it is missing from a December 2026 list of Shanghai gyms.",
+      "expect_h": "c28c4e8d76e23ad4"
+    },
+    {
+      "id": "seed-704",
+      "reason_code": "closed",
+      "reason": "Closed by August 2026: a visitor and the author of a Wuhan gym map both say so, and it is missing from a December 2026 list of Wuhan gyms.",
+      "expect_h": "9ff3945e160ed3b4"
+    },
+    {
+      "id": "seed-849",
+      "reason_code": "closed",
+      "reason": "Closes at the end of December 2026, according to several visitors in December 2026 (owner decision 2026-12-27).",
+      "expect_h": "b5de4ca8dc5a0863"
+    },
+    {
+      "id": "seed-581",
+      "reason_code": "duplicate",
+      "reason": "Duplicate of g-40c7268586 Infinite Climbing: same gym in the same building, KiNG88 at 88 Changning Road; this pin was 4.7 km off.",
+      "duplicate_of": "g-40c7268586",
+      "expect_h": "8e701a25e3a64380"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 6,
+    "problems": []
+  },
+  "started_at": "2026-12-27T08:36:57.964Z",
+  "finished_at": "2026-12-27T08:37:03.384Z",
+  "ids": [
+    "seed-540",
+    "seed-577",
+    "seed-704",
+    "seed-849",
+    "seed-581",
+    "seed-583"
+  ]
+}
