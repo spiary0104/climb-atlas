@@ -96,3 +96,15 @@ test('Regions search: a curated city links to its own page, not to /undefined', 
   assert.equal(metroPath({ country: e.country, state: e.state, slug: e.metro }), metroPath(metro));
   assert.match(fs.readFileSync(path.join(ROOT, 'js/modules/region-page.js'), 'utf8'), /e\.metro \? metroPath\(\{ country: e\.country, state: e\.state, slug: e\.metro \}\)/);
 });
+
+test('empty search: every suggested city exists in the gym list, and its own-script name finds it', async () => {
+  const { S, idx, q } = await mods;
+  const src = fs.readFileSync(path.join(ROOT, 'js/modules/search.js'), 'utf8');
+  const cities = [...src.matchAll(/\{ key: '([^']+)'(?:, local: '([^']+)')? \}/g)];
+  assert.equal(cities.length, 6);
+  for(const [, key, local] of cities){
+    const e = S.findPlace(idx, key);
+    assert.ok(e && e.count >= 20, key + ' has plenty of gyms');
+    if(local) assert.equal(q(local).exact, e, local);
+  }
+});

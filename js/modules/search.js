@@ -1,17 +1,23 @@
 // Search field + results (DESIGN.md sec. 9, basic): one combobox over gyms, cities, regions and countries.
 //   Desktop: in the top bar, results in a popover. Below 1024px: over the map; focusing it opens a full-height panel.
-//   Empty field: recent searches (up to 5, this device only) and the "Worth traveling for" destinations.
+//   Empty field: recent searches (up to 5, this device only), cities to try and the "Worth traveling for" countries.
 //   Browse (the Regions tab): every country with gyms, grouped by continent, so no place is reachable only by typing.
 //   Keyboard: arrows move, Enter selects (or applies the text as a list filter), Escape closes.
 import { COUNTRY_LABELS, COUNTRY_TO_REGION, REGION_LABELS, countryEnglish } from './constants.js';
 import { metroName, t, th } from './i18n.js';
 import { localFirst, searchGroupHtml, searchOptionHtml } from './list-html.js';
 import { stateLabel, stateLabelEn } from './map.js';
-import { buildSearchIndex, querySearchIndex } from './search-index.js';
+import { buildSearchIndex, findPlace, querySearchIndex } from './search-index.js';
 import { appState } from './state.js';
 
 export const RECENT_KEY = 'bouldeer_recent_searches';
 const FEATURED = ['CN', 'JP', 'KR', 'US', 'DE', 'GB'];      // "Worth traveling for" (kept at the owner's request)
+// Cities to try ("Try a city"): well-covered ones on three continents. local: the name in its own script, shown so people see
+// that they can type it.
+const SUGGESTED_CITIES = [
+  { key: 'JP:TOKYO:~tokyo', local: '東京' }, { key: 'KR:SEOUL:~seoul', local: '서울' }, { key: 'CN:CHENGDU:~chengdu', local: '成都' },
+  { key: 'FR:ILE_DE_FRANCE:~paris' }, { key: 'GB:ENGLAND:~london' }, { key: 'US:NY:~new-york' },
+];
 const $ = id => document.getElementById(id);
 let cb = {};
 let results = [];          // entries in display order; options refer to them by index
@@ -63,7 +69,7 @@ function renderGroups(groups){
   results = [];
   const html = groups.filter(g => g.items.length).map(g => searchGroupHtml(g.title, g.items.map(e => {
     results.push(e.entry || e);
-    return searchOptionHtml(e.entry || e, results.length - 1, { recent: !!e.recent });
+    return searchOptionHtml(e.entry || e, results.length - 1, { recent: !!e.recent, secondary: e.secondary });
   }).join(''))).join('');
   active = -1;
   input().removeAttribute('aria-activedescendant');
@@ -85,6 +91,12 @@ function render(){
         if(byRegion[r]) groups.push({ title: REGION_LABELS[r] || t('search.other'), items: byRegion[r].sort((a, b) => a.label.localeCompare(b.label)) });
       });
     } else {
+      const shown = new Set(groups[0].items.map(i => i.entry.key));
+      groups.push({ title: t('search.tryCity'), items: SUGGESTED_CITIES.filter(c => !shown.has(c.key)).map(c => {
+        const entry = findPlace(idx, c.key);       // null when the list has no gym there
+        const country = entry && countries.find(p => p.country === entry.country);
+        return entry && { entry, secondary: [c.local !== entry.label && c.local, country && country.label].filter(Boolean).join(' · ') };
+      }).filter(Boolean) });
       groups.push({ title: t('explore.worth'), items: FEATURED.map(code => countries.find(c => c.country === code)).filter(Boolean) });
     }
     panel().innerHTML = listbox(renderGroups(groups));

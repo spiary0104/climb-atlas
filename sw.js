@@ -60,7 +60,7 @@
 //      blank the page. The CDN hosts stay below and in the CSP for tabs still open on the older shell; remove both later.
 // v81: Directions opens Amap for gyms in mainland China (utils.js, geo.js).
 // v82: the gym page shows where hours and prices came from and when they were checked (visit-html.js, page-html.js, page.css).
-const CACHE_VERSION = 'v83';
+const CACHE_VERSION = 'v84';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;

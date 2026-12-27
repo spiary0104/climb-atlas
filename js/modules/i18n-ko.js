@@ -73,7 +73,7 @@ export default {
   'explore.locateError': '위치를 확인할 수 없어 이름순으로 정렬해요',
   'explore.offline': 'Bouldeer에 연결할 수 없어요. 저장된 클라이밍장 목록을 보여 드려요. 로그인, 저장, 체크인은 온라인이 되면 다시 사용할 수 있어요.',
   'explore.introTitle': '어디로 여행하든 클라이밍장을 찾아보세요',
-  'explore.intro': '{brand}는 80개국 이상의 볼더링장과 클라이밍장 수천 곳을 담은 지도예요. 클라이밍한 곳에서 체크인하고 패스포트 스탬프를 모아 보세요.',
+  'explore.intro': '{brand}는 80개국 이상의 클라이밍장 수천 곳을 담은 지도예요. 정보가 있는 곳은 영업시간과 요금도 보여요. 한국어나 현지어로 검색해 보세요.',
   'explore.whereClimbing': '어디서 클라이밍하세요?',
   'explore.searchCity': '도시 검색',
 
@@ -119,6 +119,7 @@ export default {
   'search.nothing': '“{term}” 검색 결과가 없어요. 도시나 국가로 검색해 보세요.',
   'search.results': '검색 결과',
   'search.recent': '최근 검색',
+  'search.tryCity': '도시로 찾아보기',
   'search.cities': '도시',
   'search.regions': '지역',
   'search.countries': '국가',

@@ -76,7 +76,7 @@ export default {
   'explore.locateError': 'Localização indisponível — ordenando por nome',
   'explore.offline': 'Não foi possível acessar o Bouldeer agora. Mostrando uma lista salva de academias; entrar, salvar e fazer check-in voltam quando você estiver online.',
   'explore.introTitle': 'Encontre uma academia de escalada onde quer que você viaje',
-  'explore.intro': '{brand} reúne no mapa milhares de academias de boulder e escalada em mais de 80 países. Faça check-in onde você escala e ganhe carimbos no passaporte.',
+  'explore.intro': '{brand} reúne milhares de academias de escalada em mais de 80 países, com horários e preços quando os conhecemos. Busque em português ou no idioma local.',
   'explore.whereClimbing': 'Onde você vai escalar?',
   'explore.searchCity': 'Buscar uma cidade',
 
@@ -122,6 +122,7 @@ export default {
   'search.nothing': 'Nada para “{term}” — tente uma cidade ou país.',
   'search.results': 'Resultados da busca',
   'search.recent': 'Recentes',
+  'search.tryCity': 'Experimente uma cidade',
   'search.cities': 'Cidades',
   'search.regions': 'Regiões',
   'search.countries': 'Países',

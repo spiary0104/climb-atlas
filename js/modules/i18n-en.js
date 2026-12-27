@@ -72,7 +72,7 @@ export default {
   'explore.locateError': 'Location unavailable — sorting by name',
   'explore.offline': 'Can’t reach Bouldeer right now. Showing a saved list of gyms; sign-in, saving and check-ins come back when you’re online.',
   'explore.introTitle': 'Find a climbing gym wherever you travel',
-  'explore.intro': '{brand} maps thousands of bouldering and climbing gyms in 80+ countries. Check in where you climb to collect passport stamps.',
+  'explore.intro': '{brand} maps thousands of climbing gyms in 80+ countries, with hours and prices where we know them. Search in English or the local language.',
   'explore.whereClimbing': 'Where are you climbing?',
   'explore.searchCity': 'Search a city',
 
@@ -118,6 +118,7 @@ export default {
   'search.nothing': 'Nothing for “{term}” — try a city or country.',
   'search.results': 'Search results',
   'search.recent': 'Recent',
+  'search.tryCity': 'Try a city',
   'search.cities': 'Cities',
   'search.regions': 'Regions',
   'search.countries': 'Countries',
