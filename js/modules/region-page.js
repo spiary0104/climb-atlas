@@ -164,7 +164,7 @@ function regionSearchItems(text){
   return [
     ...r.country.filter(known).map(e => ({ kind: 'country', label: e.label, secondary: '', href: countryPath(e.country), count: e.count })),
     ...r.region.filter(known).map(e => ({ kind: 'region', label: e.label, secondary: e.secondary, href: regionPath(e.country, e.state), count: e.count })),
-    ...r.city.filter(known).map(e => ({ kind: 'city', label: e.label, secondary: e.secondary, href: e.metro ? metroPath(e) : cityPath(e.country, e.state, e.label), count: e.count })),
+    ...r.city.filter(known).map(e => ({ kind: 'city', label: e.label, secondary: e.secondary, href: e.metro ? metroPath({ country: e.country, state: e.state, slug: e.metro }) : cityPath(e.country, e.state, e.label), count: e.count })),
     ...r.gym.map(e => byId.get(e.id)).filter(Boolean).map(g => ({ kind: 'gym', label: g.name, secondary: [g.suburb, stateLabel(g.country, g.state)].filter(Boolean).join(' · '), href: gymPath(g), count: 0 })),
   ];
 }
