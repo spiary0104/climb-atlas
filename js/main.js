@@ -59,8 +59,7 @@ document.addEventListener('click', (e) => {
 });
 window.addEventListener('bouldeer:locale', () => {
   syncLangPickers();
-  const banner = document.getElementById('offlineBanner');
-  if(appState.usingFallback && banner) banner.innerHTML = offlineBannerHtml();
+  syncOfflineBanner();
   renderAuthUI(window.auth && window.auth.user);
   if(appState.loaded) render();
   refreshPage();
@@ -87,8 +86,18 @@ initPassportPage();
 initNavigation();
 initRouter();          // after every view has registered: renders the page for the URL (a skeleton until data arrives)
 
+// The text lives here, not in the static shell: a crawler or reader mode must never pick up a warning that is not true.
+function syncOfflineBanner(){
+  const banner = document.getElementById('offlineBanner');
+  if(!banner) return;
+  banner.innerHTML = appState.usingFallback ? offlineBannerHtml() : '';
+  banner.classList.toggle('hidden', !appState.usingFallback);
+}
+
 async function init(){
-  await window.auth.init();
+  // Restoring an expired session asks the server for a new token, which can hang: give it 3 s, then carry on signed out.
+  // auth.init() keeps going, and the listener below hears the person when it answers.
+  await Promise.race([window.auth.init(), new Promise(resolve => setTimeout(resolve, 3000))]);
   window.auth.onChange(async (user)=>{
     appState.sessionsLoaded = false;   // the gym page refetches the logbook for whoever is signed in now
     appState.checkinsLoaded = false; appState.checkins = [];   // and the passport / check-in state
@@ -105,13 +114,17 @@ async function init(){
   // MapLibre (270 KB) loads after the first render, so on a slow phone it doesn't compete with the gym rows or the list.
   // A slow or failing read must not hold the map back: after 4 s it starts anyway.
   const mapTimer = setTimeout(startMap, 4000);
-  await loadSpots();
+  await loadSpots({ onLate(){                  // the live list answered after the offline one was shown
+    syncOfflineBanner();
+    render({ page: /^\/(gym|in|me)(\/|$)/.test(location.pathname) });   // never under someone filling in a form (/add, /log)
+  } });
   // The rows are usually here already (js/spots-prefetch.js): yield once so the shell paints before the first full
   // render instead of both running as one long task.
   await new Promise(resolve => setTimeout(resolve));
   appState.loaded = true;
   applyLanding();
   render();                                    // list (and pins, once the map is there) as soon as the gyms are in
+  syncOfflineBanner();                         // now, not after the reads below: they hang when the list did
   clearTimeout(mapTimer);
   startMap();
   const counts = loadContributorCounts();      // in parallel with the signed-in reads below
@@ -126,12 +139,6 @@ async function init(){
   // controls, or the contributor counts behind this gym's provenance mark (a re-render also rebuilds the mini map).
   const shown = document.querySelector('#view .gym-page [data-spot-id]');
   render({ page: !!window.auth.user || !shown || appState.contributorCounts.has(shown.dataset.spotId) });
-  if(appState.usingFallback){
-    // The text lives here, not in the static shell: a crawler or reader mode must never pick up a warning that is not true.
-    const banner = document.getElementById('offlineBanner');
-    banner.innerHTML = offlineBannerHtml();
-    banner.classList.remove('hidden');
-  }
 }
 
 init();

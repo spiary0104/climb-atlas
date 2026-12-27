@@ -85,7 +85,7 @@ Spot shape: `id` (`seed-N` legacy, `community-<uuid>`, or frozen `g-<hex>` for i
 countries — always key on `country:state`.
 
 ## Data flow (Explore, DESIGN.md sec. 7)
-1. `init()` → `auth.init()` → `loadSpots()`; unreachable Supabase → `data/spots-fallback.json` + offline banner.
+1. `init()` → `auth.init()` → `loadSpots()`; Supabase failing, or silent for 8 s (`LIVE_LIST_WAIT`) → `data/spots-fallback.json` + offline banner; a late live answer replaces it.
 2. `appState.loaded = true` → `applyLanding()`: URL `?c=` (left out while a located position is on screen: `viewShowsPosition`) → last camera (`bouldeer_last_camera`) → densest gym
    cluster of the home country (browser locale, supercluster r60 @ z7) → world view.
 3. `render()` (explore.js): rebuild search index + id map when spots change; apply URL filters once;
