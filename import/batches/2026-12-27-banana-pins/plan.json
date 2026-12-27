@@ -1,0 +1,145 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-27-banana-pins",
+ "index": {
+  "sha256": "f571f550b80ddf17c331b50b29cb57c417da1a1fd1c0cbd106cbee904a40449a",
+  "count": 4063,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-12-27-cn-held-and-banana"
+ ],
+ "counts": {
+  "records": 4,
+  "new": 0,
+  "existing": 0,
+  "update": 4,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 4
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "aa074f7733f2ec0a0ffa1dea16783c13020254b3bea4a07034b9669e8767090e",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "seed-488",
+   "changes": [
+    {
+     "field": "address",
+     "before": null,
+     "after": "4F, KALEDO Mall, Poly Cultural Plaza, Wenxin 6th Rd, Nanshan District, Shenzhen"
+    },
+    {
+     "field": "lat",
+     "before": 22.53,
+     "after": 22.519601
+    },
+    {
+     "field": "lng",
+     "before": 113.945,
+     "after": 113.932775
+    }
+   ],
+   "expect_h": "3f3407e42bab541b",
+   "update_reason": "Pin is about 1.7 km from the location the chain itself publishes for this branch.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1707 m"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "seed-490",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 22.539,
+     "after": 22.542101
+    },
+    {
+     "field": "lng",
+     "before": 114.049,
+     "after": 114.092675
+    }
+   ],
+   "expect_h": "e26020727069b8da",
+   "update_reason": "Pin is about 4.5 km from the location the chain itself publishes for this branch.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4499 m"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "seed-492",
+   "changes": [
+    {
+     "field": "lat",
+     "before": 22.528,
+     "after": 22.536453
+    },
+    {
+     "field": "lng",
+     "before": 113.935,
+     "after": 113.949977
+    }
+   ],
+   "expect_h": "ec6cfcba14921d3d",
+   "update_reason": "Pin is about 1.8 km from the location the chain itself publishes for this branch.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1803 m"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "class": "update",
+   "id": "seed-735",
+   "changes": [
+    {
+     "field": "address",
+     "before": null,
+     "after": "Grantral Centre, Guangzhou International Finance City, 652 Huangpu Middle Ave, Tianhe District, Guangzhou"
+    },
+    {
+     "field": "lat",
+     "before": 23.136,
+     "after": 23.1205
+    },
+    {
+     "field": "lng",
+     "before": 113.362,
+     "after": 113.371163
+    }
+   ],
+   "expect_h": "4cf45c6e51808d14",
+   "update_reason": "Pin is about 2.0 km from the location the chain itself publishes for this branch.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 1962 m"
+    }
+   ]
+  }
+ ]
+}
