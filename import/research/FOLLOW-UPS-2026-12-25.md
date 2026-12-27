@@ -242,7 +242,7 @@ Son Sang-won (3), Jungle Gym Miyama, CELL Setagaya, El Roko, Mountain Cliff and 
 All 450 listed gyms in China were looked up on RedNote (read-only). Evidence per gym: `PROGRESS-2026-12-25-round-6-china.ndjson`; short form:
 `CHECKED-2026-12-27-round-6-china.ndjson`. Open 348 (192 of them weak: one visitor, one author's city list, or branch not named), unclear 91,
 ropes only 3, closed / closing / moved / replaced / duplicate 8. "Unclear" is not "closed"; those gyms stay listed.
-Staged: `2026-12-27-corrections-china` (4 retired as closed, 1 duplicate, 1 moved). Possible new gyms: `LEADS-2026-12-26-china-new.md` (not compared with the index).
+Applied 2026-12-27: `2026-12-27-corrections-china` (4 retired as closed, 1 duplicate, 1 moved). Possible new gyms: `LEADS-2026-12-26-china-new.md` (not compared with the index).
 RedNote showed a puzzle check during a long run of searches roughly 40 seconds apart; about 15 at one a minute ran without one. Never solve the check.
 
 ### Check again
