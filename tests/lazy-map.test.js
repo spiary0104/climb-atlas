@@ -52,14 +52,13 @@ test('before MapLibre: the world view, a flat-map scope, camera moves report mov
   assert.equal(m.map.getContainer(), mapEl);
 });
 
-test('mapLibrary(): one pinned script with SRI, retried after a failed download', async () => {
+test('mapLibrary(): one pinned script from this site, retried after a failed download', async () => {
   const { m } = await mods;
   const first = m.mapLibrary();
   assert.equal(m.mapLibrary(), first, 'a second call shares the load');
   assert.equal(scripts.length, 1);
   const s = scripts[0];
-  assert.match(s.src, /^https:\/\/unpkg\.com\/maplibre-gl@[\d.]+\/dist\/maplibre-gl\.js$/);
-  assert.match(s.integrity, /^sha384-/); assert.equal(s.crossOrigin, 'anonymous');
+  assert.match(s.src, /^\/assets\/vendor\/maplibre-gl-[\d.]+\.js$/);
   s.onerror();
   await assert.rejects(first, /Could not download MapLibre/);
   assert.ok(s.removed, 'the failed tag is removed');

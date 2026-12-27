@@ -14,8 +14,7 @@ import { appState } from './state.js';
 export const LAST_CAMERA_KEY = 'bouldeer_last_camera';
 
 // Pinned like the stylesheet in index.html (same version; tests/perf-load.test.js checks both).
-const MAPLIBRE_SRC = 'https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js';
-const MAPLIBRE_SRI = 'sha384-5+cfbwT0iiub6VsQAdn6yz16nr6sDiQoHx6tm4O8OVYXHYOxcffFmCJBL0dgdvGp';
+const MAPLIBRE_SRC = '/assets/vendor/maplibre-gl-5.24.0.js';
 let libraryLoad = null;
 // The MapLibre library, loaded once on first use (Explore after the list, a page's mini map, /add). Rejects when it cannot
 // be downloaded (offline before it was ever cached); a later call tries again.
@@ -23,7 +22,7 @@ export function mapLibrary(){
   if(window.maplibregl) return Promise.resolve(window.maplibregl);
   if(!libraryLoad) libraryLoad = new Promise((resolve, reject) => {
     const s = document.createElement('script');
-    s.src = MAPLIBRE_SRC; s.integrity = MAPLIBRE_SRI; s.crossOrigin = 'anonymous';
+    s.src = MAPLIBRE_SRC;
     s.onload = () => window.maplibregl ? resolve(window.maplibregl) : reject(new Error('MapLibre did not define maplibregl'));
     s.onerror = () => { libraryLoad = null; s.remove(); reject(new Error('Could not download MapLibre')); };
     document.head.appendChild(s);

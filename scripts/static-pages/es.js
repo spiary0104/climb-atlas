@@ -56,7 +56,7 @@ module.exports = {
     title: 'Política de privacidad',
     metaTitle: 'Política de privacidad — Bouldeer',
     description: 'Qué guarda Bouldeer, quién puede verlo, dónde se procesa y cómo eliminar tu cuenta.',
-    updated: 'Última actualización: 28 de noviembre de 2026',
+    updated: 'Última actualización: 27 de diciembre de 2026',
     body: `
     <p>Bouldeer es un pequeño mapa gratuito de rocódromos para escaladores que viajan, gestionado desde Nueva Gales del Sur, Australia. Recopilamos lo mínimo posible. No mostramos publicidad, no usamos analítica y no vendemos ni compartimos tus datos con fines publicitarios.</p>
 
@@ -106,9 +106,8 @@ module.exports = {
       <li><strong>Resend:</strong> envía los correos de inicio de sesión, por lo que ve tu correo electrónico. Almacena datos en Estados Unidos y conserva los registros de correo 30 días.</li>
       <li><strong>Vercel:</strong> aloja el sitio en todo el mundo y conserva registros de las solicitudes.</li>
       <li><strong>CARTO:</strong> imágenes de mapa, basadas en datos de OpenStreetMap. Acorta las direcciones IP y conserva sus registros 30 días en Estados Unidos.</li>
-      <li><strong>Google:</strong> inicio de sesión con Google (solo si lo eliges), Google Fonts y Google Maps cuando tocas Cómo llegar.</li>
+      <li><strong>Google:</strong> inicio de sesión con Google (solo si lo eliges) y Google Maps cuando tocas Cómo llegar.</li>
       <li><strong>Amap:</strong> solo cuando eliges abrir una dirección en Amap.</li>
-      <li><strong>unpkg.com y cdn.jsdelivr.net:</strong> las bibliotecas de código para el mapa y la conexión con la base de datos.</li>
       <li><strong>Alojamientos de fotos:</strong> las fotos de los rocódromos son enlaces, así que tu navegador las carga desde el sitio que las aloja.</li>
     </ul>
 

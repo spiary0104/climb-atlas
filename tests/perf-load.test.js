@@ -65,15 +65,13 @@ const MODULE_GRAPH = () => {
   return seen;
 };
 
-test('index.html does not load MapLibre; map.js does, pinned to the stylesheet version with SRI', () => {
+test('index.html does not load MapLibre; map.js does, pinned to the stylesheet version', () => {
   const html = read('index.html');
   assert.ok(!/<script[^>]+maplibre-gl/.test(html), 'no MapLibre script tag in the shell');
-  const css = /unpkg\.com\/maplibre-gl@([\d.]+)\/dist\/maplibre-gl\.css/.exec(html);
+  const css = /assets\/vendor\/maplibre-gl-([\d.]+)\.css/.exec(html);
   assert.ok(css, 'the MapLibre stylesheet stays in the shell');
   const map = read('js/modules/map.js');
-  assert.ok(map.includes(`const MAPLIBRE_SRC = 'https://unpkg.com/maplibre-gl@${css[1]}/dist/maplibre-gl.js';`), 'same version as the stylesheet');
-  assert.match(map, /const MAPLIBRE_SRI = 'sha384-[A-Za-z0-9+/]{64}';/);
-  assert.match(map, /s\.integrity = MAPLIBRE_SRI; s\.crossOrigin = 'anonymous';/, 'SRI + CORS, as the script tag had (the service worker caches it)');
+  assert.ok(map.includes(`const MAPLIBRE_SRC = '/assets/vendor/maplibre-gl-${css[1]}.js';`), 'same version as the stylesheet');
   assert.ok(!/new maplibregl\.Map\(/.test(map.slice(0, map.indexOf('export function startMap'))), 'no map is made at import time');
   for (const f of ['js/modules/mini-map.js', 'js/modules/add-page.js']) assert.match(read(f), /mapLibrary\(\)\.then\(/, f + ' waits for the library');
 });

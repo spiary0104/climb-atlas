@@ -22,7 +22,7 @@ supabase/geocode.html    Maintenance tool — re-geocodes spot addresses against
                          Nominatim to fix inaccurate pin positions, see "Fixing pin positions" below
 ```
 
-Script load order in `index.html` matters: the Supabase JS CDN script, then
+Script load order in `index.html` matters: the Supabase JS script (`assets/vendor/`), then
 `supabase-init.js` (defines `window.sb`), then `auth.js` (defines `window.auth`), then
 `spots-prefetch.js` (starts the gym-list read early), then Supercluster, then
 `js/main.js` (an ES module, so the site must be served over HTTP). MapLibre loads lazily from `js/modules/map.js` after the first list render.
@@ -80,7 +80,7 @@ means the first request after a pause takes a few seconds to wake it back up).
 8. Open `index.html`. If it just shows a banner saying it's using offline data,
    something above didn't take — check the browser console for the actual error.
 
-Because the app fetches map tiles, fonts, and the Supabase/MapLibre CDN scripts over the
+Because the app fetches map tiles and the Supabase API over the
 network, just double-clicking `index.html` works in most browsers once configured. If
 sign-in redirects behave oddly, serve it over a local HTTP server instead (`npx serve .`
 or `python3 -m http.server 8000`) so the Site URL / Redirect URL you configured in Supabase
@@ -184,7 +184,7 @@ and add a custom domain from the host's dashboard once you've bought one.
   change, and `paintMarkers()` repaints whatever's in the viewport on every `moveend`,
   reusing markers/clusters that are already correctly painted instead of tearing
   everything down each time.
-  **The CDN pin must stay at `maplibre-gl@5` or later** — `@4` resolves to a 4.x release
+  **The MapLibre version (`assets/vendor/`) must stay at `maplibre-gl@5` or later** — `@4` resolves to a 4.x release
   whose bundle only lists `globe` in the style-spec schema (for validation) and has no
   actual globe rendering engine, so `setProjection({type:'globe'})` silently does nothing
   and the map stays flat. Real globe rendering isn't there until v5. Don't downgrade this

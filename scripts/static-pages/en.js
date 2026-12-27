@@ -59,7 +59,7 @@ module.exports = {
     title: 'Privacy Policy',
     metaTitle: 'Privacy Policy — Bouldeer',
     description: 'What Bouldeer stores, who can see it, where it is processed, and how to delete your account.',
-    updated: 'Last updated: 28 November 2026',
+    updated: 'Last updated: 27 December 2026',
     body: `
     <p>Bouldeer is a small, free map of climbing gyms for climbers who travel, run from New South Wales, Australia. We collect as little as we can. We don&rsquo;t show ads, we don&rsquo;t use analytics, and we don&rsquo;t sell or share your data for advertising.</p>
 
@@ -109,9 +109,8 @@ module.exports = {
       <li><strong>Resend:</strong> delivers sign-in emails, so it sees your email address. It stores data in the United States and keeps email logs for 30 days.</li>
       <li><strong>Vercel:</strong> hosts the site worldwide and keeps request logs.</li>
       <li><strong>CARTO:</strong> map images, built on OpenStreetMap data. It shortens IP addresses and keeps its logs for 30 days in the United States.</li>
-      <li><strong>Google:</strong> Google sign-in (only if you choose it), Google Fonts, and Google Maps when you tap Directions.</li>
+      <li><strong>Google:</strong> Google sign-in (only if you choose it), and Google Maps when you tap Directions.</li>
       <li><strong>Amap:</strong> only when you choose to open an address in Amap.</li>
-      <li><strong>unpkg.com and cdn.jsdelivr.net:</strong> the code libraries for the map and the database connection.</li>
       <li><strong>Photo hosts:</strong> gym photos are links, so your browser loads them from the site that hosts them.</li>
     </ul>
 

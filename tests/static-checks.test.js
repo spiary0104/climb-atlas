@@ -238,7 +238,7 @@ test('legal pages are real pages: dated, no "draft / not legal advice" banner, n
   for (const f of LEGAL_PAGES) {
     const html = read(f);
     assert.match(html, /<html lang="en">/, f);
-    assert.match(html, f === 'privacy.html' ? /Last updated: 28 November 2026/ : /Last updated: 26 November 2026/, f + ' carries the current date');
+    assert.match(html, f === 'privacy.html' ? /Last updated: 27 December 2026/ : /Last updated: 26 November 2026/, f + ' carries the current date');
     assert.ok(!/starting draft|not legal advice|legal-note/i.test(html), f + ' still presents itself as a draft');
     assert.match(html, /<h1[^>]*>(Privacy Policy|Terms of Service)<\/h1>/, f);
   }
@@ -252,7 +252,7 @@ test('legal pages are real pages: dated, no "draft / not legal advice" banner, n
 
 test('privacy policy names every service the app contacts and what the app stores in the browser', () => {
   const html = read('privacy.html');
-  for (const s of ['Supabase', 'Vercel', 'Google', 'unpkg.com', 'cdn.jsdelivr.net', 'CARTO', 'OpenStreetMap']) assert.ok(html.includes(s), 'privacy.html does not mention ' + s);
+  for (const s of ['Supabase', 'Vercel', 'Google', 'CARTO', 'OpenStreetMap']) assert.ok(html.includes(s), 'privacy.html does not mention ' + s);
   assert.match(html, /hello@bouldeer\.com/);
   assert.match(html, /30 days/);
   // The storage keys the app really uses, so the "Stored in your browser" list cannot drift from the code.

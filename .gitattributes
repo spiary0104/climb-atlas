@@ -6,3 +6,6 @@ import/batches/** -text
 design/tokens.json -text
 # Research sections (section/sources/candidates/reconcile/review) are hashed into staged batches; keep them byte-stable too.
 import/research/** -text
+# Third-party libraries and fonts: byte-identical to the published files (hashes in tests/vendor.test.js).
+assets/vendor/** -text
+assets/fonts/** -text
