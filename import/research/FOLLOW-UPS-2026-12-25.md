@@ -236,3 +236,22 @@ Staged: `2026-12-25-websites-3`, `-4` (161 websites), `2026-12-25-corrections-3`
 ### Site not readable (bot check, error or timeout), status unknown
 GOAT, Vertical Ventures, Indoorwall (Hospitalet, Manresa, Torrejón, Alicante), FormAT, KPI Kyiv, Montana Dnipro, Boulder Gym Labo, Schmölln, Urban Krag,
 Son Sang-won (3), Jungle Gym Miyama, CELL Setagaya, El Roko, Mountain Cliff and Cronico. Bot checks are not solved.
+
+## Sixth round: China (2026-12-25 to 12-27)
+
+All 450 listed gyms in China were looked up on RedNote (read-only). Evidence per gym: `PROGRESS-2026-12-25-round-6-china.ndjson`; short form:
+`CHECKED-2026-12-27-round-6-china.ndjson`. Open 348 (192 of them weak: one visitor, one author's city list, or branch not named), unclear 91,
+ropes only 3, closed / closing / moved / replaced / duplicate 8. "Unclear" is not "closed"; those gyms stay listed.
+Staged: `2026-12-27-corrections-china` (4 retired as closed, 1 duplicate, 1 moved). Possible new gyms: `LEADS-2026-12-26-china-new.md` (not compared with the index).
+RedNote showed a puzzle check during a long run of searches roughly 40 seconds apart; about 15 at one a minute ran without one. Never solve the check.
+
+### Check again
+- `seed-564` High Five, Shanghai: maybe at 116 Wenshui Rd now. `seed-536`: 128 Huayuan Rd is now called 啸岩攀岩馆.
+- `seed-647` Beijing: name of the Laiguangying gym, address of Poly Plaza. `seed-731` Dpump, Hangzhou: a list gives 288 Chunlan Rd (Powerlong), not Zhongda Intime.
+- `seed-684` Zhongpan Alps, Beijing: probably closed. `seed-785` Benpan, Tianjin: shut on 2026-09-17, one commenter calls it a children's wall.
+- Children only? seed-796, 800, 801, 802, 807, 808, 814 (Xi'an).
+- Same pin twice: seed-500/531, seed-624/631, seed-776/781/790.
+- `seed-540` Climbing Factory: add the new site once it is announced.
+
+### Unclear gyms (search by name)
+seed-543, seed-571, seed-582, seed-585, seed-590, seed-570, seed-575, seed-598, seed-547, seed-553, seed-578, seed-584, seed-587, seed-596, seed-597, seed-604, seed-684, seed-639, seed-643, seed-646, seed-659, seed-662, seed-664, seed-667, seed-670, seed-675, seed-680, seed-685, seed-688, seed-615, seed-624, seed-625, seed-626, seed-628, seed-630, seed-631, seed-632, seed-633, seed-635, seed-725, seed-728, seed-733, seed-734, seed-731, seed-791, seed-792, seed-795, seed-815, seed-818, seed-823, seed-824, seed-827, seed-829, seed-832, seed-833, seed-836, seed-837, seed-841, seed-842, seed-757, seed-761, seed-768, seed-697, seed-702, seed-703, seed-705, seed-706, seed-708, seed-709, seed-710, seed-846, seed-855, seed-814, seed-803, seed-811, seed-494, seed-498, seed-501, seed-502, seed-504, seed-508, seed-511, seed-520, seed-524, seed-531, g-b2ea05fd83, seed-785, seed-776, seed-778, seed-780, seed-782

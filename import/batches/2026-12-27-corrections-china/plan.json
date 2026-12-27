@@ -1,0 +1,196 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-27-corrections-china",
+ "index": {
+  "sha256": "8dd14e68ae864ddf0b028d79a21685cea186420c5deea88cc67b1a995fa43dc5",
+  "count": 4068,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-10-12-cn-beijing-chengdu",
+  "2026-10-12-cn-kunming-changsha"
+ ],
+ "counts": {
+  "records": 6,
+  "new": 0,
+  "existing": 0,
+  "update": 1,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "retire": 5,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 2
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "0f4ec208ef2a6b7d5535071cc57b8fa3f7ebf1c063312af1132819c515390357",
+ "records": [
+  {
+   "line": 1,
+   "class": "retire",
+   "id": "seed-540",
+   "name": "Climbing Factory",
+   "country": "CN",
+   "expect_h": "f400208fed3f67c0",
+   "reason_code": "closed",
+   "retire_reason": "Closed on 31 October 2026; the gym plans to reopen at a new site that has not been announced.",
+   "entry": {
+    "id": "seed-540",
+    "name": "Climbing Factory",
+    "country": "CN",
+    "state": "SHANGHAI",
+    "suburb": "Baoshan District, Shanghai",
+    "lat": 31.346315,
+    "lng": 121.465799,
+    "address": "855 West Changjiang Rd, Boxiuhui Creative Park Zone E, Baoshan District, Shanghai",
+    "types": [
+     "indoor-bouldering",
+     "top-rope"
+    ],
+    "h": "f400208fed3f67c0"
+   }
+  },
+  {
+   "line": 2,
+   "class": "retire",
+   "id": "seed-577",
+   "name": "Beta Boulders (Jing'an)",
+   "country": "CN",
+   "expect_h": "c28c4e8d76e23ad4",
+   "reason_code": "closed",
+   "retire_reason": "Closed in summer 2026: five visitors posted farewells from 16 July to 29 August, and it is missing from a December 2026 list of Shanghai gyms.",
+   "entry": {
+    "id": "seed-577",
+    "name": "Beta Boulders (Jing'an)",
+    "country": "CN",
+    "state": "SHANGHAI",
+    "suburb": "Jing'an District, Shanghai",
+    "lat": 31.243,
+    "lng": 121.4435,
+    "address": "Unit S1, 667 Changhua Rd, Jing'an District, Shanghai",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "c28c4e8d76e23ad4"
+   }
+  },
+  {
+   "line": 3,
+   "class": "retire",
+   "id": "seed-704",
+   "name": "K-PRO Climbing Center",
+   "country": "CN",
+   "expect_h": "9ff3945e160ed3b4",
+   "reason_code": "closed",
+   "retire_reason": "Closed by August 2026: a visitor and the author of a Wuhan gym map both say so, and it is missing from a December 2026 list of Wuhan gyms.",
+   "entry": {
+    "id": "seed-704",
+    "name": "K-PRO Climbing Center",
+    "country": "CN",
+    "state": "WUHAN",
+    "suburb": "Qiaokou District, Wuhan",
+    "lat": 30.58175,
+    "lng": 114.259799,
+    "address": "634 Jiefang Ave, Wuhan K11 Art Mall Floor 1, Qiaokou District, Wuhan",
+    "types": [
+     "indoor-bouldering",
+     "lead-climbing",
+     "top-rope"
+    ],
+    "h": "9ff3945e160ed3b4"
+   }
+  },
+  {
+   "line": 4,
+   "class": "retire",
+   "id": "seed-849",
+   "name": "Blue Whale Climbing (Jiqingmen)",
+   "country": "CN",
+   "expect_h": "b5de4ca8dc5a0863",
+   "reason_code": "closed",
+   "retire_reason": "Closes at the end of December 2026, according to several visitors in December 2026 (owner decision 2026-12-27).",
+   "entry": {
+    "id": "seed-849",
+    "name": "Blue Whale Climbing (Jiqingmen)",
+    "country": "CN",
+    "state": "NANJING",
+    "suburb": "Qinhuai District, Nanjing",
+    "lat": 32.017809,
+    "lng": 118.763733,
+    "address": "Bldg 16, Yuedong Xinmenxi, 52 Fengyousi Rd, Qinhuai District, Nanjing",
+    "types": [
+     "indoor-bouldering"
+    ],
+    "h": "b5de4ca8dc5a0863"
+   }
+  },
+  {
+   "line": 5,
+   "class": "retire",
+   "id": "seed-581",
+   "name": "Pake Climbing (Changning Rd)",
+   "country": "CN",
+   "expect_h": "8e701a25e3a64380",
+   "reason_code": "duplicate",
+   "retire_reason": "Duplicate of g-40c7268586 Infinite Climbing: same gym in the same building, KiNG88 at 88 Changning Road; this pin was 4.7 km off.",
+   "duplicate_of": "g-40c7268586",
+   "entry": {
+    "id": "seed-581",
+    "name": "Pake Climbing (Changning Rd)",
+    "country": "CN",
+    "state": "SHANGHAI",
+    "suburb": "Changning District, Shanghai",
+    "lat": 31.2214,
+    "lng": 121.3748,
+    "address": "88 Changning Rd, KiNG88 Smart Community Lifestyle Center, Changning District, Shanghai",
+    "types": [
+     "indoor-bouldering",
+     "top-rope"
+    ],
+    "h": "8e701a25e3a64380"
+   },
+   "warnings": [
+    {
+     "code": "duplicate-far-apart",
+     "field": "duplicate_of",
+     "message": "seed-581 and g-40c7268586 are 4680 m apart; check they are the same gym"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "seed-583",
+   "changes": [
+    {
+     "field": "address",
+     "before": "130m west of the south gate, Zhangmu Industrial Base, Chunshen area, Minhang District, Shanghai",
+     "after": "Lane 1899, Chunshen Rd, Minhang District, Shanghai"
+    },
+    {
+     "field": "lat",
+     "before": 31.1001,
+     "after": 31.114535
+    },
+    {
+     "field": "lng",
+     "before": 121.3812,
+     "after": 121.422346
+    }
+   ],
+   "expect_h": "43c6d0b783d3ee64",
+   "update_reason": "The gym moved in 2026 to Lane 1899, Chunshen Road (its own post); pin from its Amap listing at that number.",
+   "warnings": [
+    {
+     "code": "large-pin-move",
+     "field": "lat",
+     "message": "moves the pin by 4233 m"
+    }
+   ]
+  }
+ ]
+}
