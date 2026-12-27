@@ -265,11 +265,16 @@ function onGym(id){
   select(id, {fly: true});
 }
 
-function onText(text){
+// core: the text without words like "climbing gym" (search-index.js); used when the text as typed matches no gym.
+function onText(text, core = ''){
   if(!isExplore()) navigate(exploreUrl());
   setTextFilter(text);
   setPlaceFilter(null);
   applyFilters();
+  if(core && !appState.filtered.length){
+    setTextFilter(core); applyFilters();
+    if(!appState.filtered.length){ setTextFilter(text); applyFilters(); }
+  }
   const hits = appState.filtered;
   if(hits.length && hits.length <= 500){
     const lngs = hits.map(g => g.lng), lats = hits.map(g => g.lat);

@@ -75,8 +75,8 @@ test('START: a signed-out visitor is told what check-in is and offered sign-in; 
 
 test('search: Enter on a query that names a place exactly goes to that place; other text stays a name search', () => {
   const src = read('js/modules/search.js');
-  assert.match(src, /const exact = results\.find\(r => r && r\.kind && r\.kind !== 'gym' && fold\(r\.label \|\| ''\) === fold\(text\)\);/);
-  assert.match(src, /if\(exact\)\{ choose\(exact\); return; \}/);
+  assert.match(src, /if\(r && r\.exact\)\{ choose\(r\.exact\); return; \}/, 'which place: tests/search-phrases.test.js');
+  assert.match(src, /cb\.onText\(text, r \? r\.core : ''\)/);
   assert.match(src, /if\(mode === 'query'\) render\(\);/, 'results are current even when Enter beats the debounce');
 });
 

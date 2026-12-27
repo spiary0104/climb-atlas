@@ -32,6 +32,16 @@ export const COUNTRY_NAMES = Object.freeze({
   ME: ['Crna Gora', '黑山'], MN: ['Монгол', '蒙古'], OM: ['عُمان', '阿曼'], PY: ['巴拉圭'],
 });
 
+// Names of metros (metros.js, COUNTRY:slug) that no interface language has: the local script and the short forms people type.
+// The interface languages' own names are in search-names.js (generated).
+export const CITY_EXTRA_NAMES = Object.freeze({
+  'BG:sofia': ['София'], 'GR:athens': ['Αθήνα'], 'IL:tel-aviv': ['תל אביב'], 'RU:moscow': ['Москва'],
+  'RU:saint-petersburg': ['Санкт-Петербург', 'Питер'], 'TH:bangkok': ['กรุงเทพ', 'กรุงเทพมหานคร', 'Krung Thep'],
+  'MY:kuala-lumpur': ['KL'], 'MX:mexico-city': ['CDMX'],
+  'US:los-angeles': ['LA', 'L.A.'], 'US:new-york': ['NYC', 'New York City'],
+  'US:san-francisco-bay-area': ['SF', '旧金山', '舊金山', '三藩市', 'サンフランシスコ', '샌프란시스코'],
+});
+
 // China city regions (regions.js STATES_BY_COUNTRY.CN codes) in Simplified Chinese.
 export const CN_CITY_NAMES = Object.freeze({
   BEIJING: '北京', CHANGCHUN: '长春', CHANGSHA: '长沙', CHANGZHOU: '常州', CHENGDU: '成都', CHONGQING: '重庆', DALI: '大理',

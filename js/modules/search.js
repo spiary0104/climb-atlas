@@ -7,7 +7,6 @@ import { COUNTRY_LABELS, COUNTRY_TO_REGION, REGION_LABELS, countryEnglish } from
 import { metroName, t, th } from './i18n.js';
 import { localFirst, searchGroupHtml, searchOptionHtml } from './list-html.js';
 import { stateLabel, stateLabelEn } from './map.js';
-import { fold } from './geo.js';
 import { buildSearchIndex, querySearchIndex } from './search-index.js';
 import { appState } from './state.js';
 
@@ -150,11 +149,11 @@ export function initSearch(callbacks){
       else if(field.value.trim()){
         const text = field.value.trim();
         if(mode === 'query') render();            // results for exactly this text, even if typed faster than the debounce
-        // Enter on a query that names a place exactly ("Sydney", "Japan", "NSW") goes to that place; anything else stays a
-        // text search over gym names and areas (sec. 9.3).
-        const exact = results.find(r => r && r.kind && r.kind !== 'gym' && fold(r.label || '') === fold(text));
-        if(exact){ choose(exact); return; }
-        field.value = ''; setOpen(false); field.blur(); cb.onText(text);
+        // Enter on a query that names a place ("Sydney", "도쿄", "climbing gym chengdu") goes to that place; anything else
+        // stays a text search over gym names and areas (sec. 9.3).
+        const r = appState.searchIndex ? querySearchIndex(appState.searchIndex, text) : null;
+        if(r && r.exact){ choose(r.exact); return; }
+        field.value = ''; setOpen(false); field.blur(); cb.onText(text, r ? r.core : '');
       }
     } else if(e.key === 'Escape' && isSearchOpen()){
       e.preventDefault();          // tells explore.js's Escape handler this key is handled (the peek card stays open)
