@@ -88,9 +88,9 @@ test('Amap link: China only, WGS-84 coordinates flagged coordinate=wgs84 (no cli
   assert.match(html, /<a class="btn btn-secondary btn-sm" href="https:\/\/uri\.amap\.com\/marker\?[^"]*" target="_blank" rel="noopener noreferrer">/);
 });
 
-test('gym page: visitor info and the address actions sit in the page, and Directions is unchanged', async () => {
+test('gym page: visitor info and the address actions sit in the page, and Directions goes to Amap for a gym in China', async () => {
   const [, I, P] = await load(); await I.setLocale('en');
   const html = P.gymPageHtml({ ...gym, visitor: full }, {});
   assert.ok(html.includes('id="visitorTitle"') && html.includes('Copy address') && html.includes('Open in Amap'));
-  assert.ok(html.includes('https://www.google.com/maps/dir/?api=1&amp;destination='), 'directions link kept');
+  assert.ok(html.includes('https://uri.amap.com/navigation?to=') && !html.includes('google.com/maps'), 'Directions opens Amap');
 });
