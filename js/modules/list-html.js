@@ -190,13 +190,13 @@ export function appliedPillHtml(kind, label){
 // Search results (sec. 9.2): grouped listbox options. `index` is the position in search.js's own result array; the
 // option carries only that number, so nothing from the database is ever read back out of the DOM.
 const KIND_ICON = { city: 'buildings', region: 'map-trifold', country: 'globe-hemisphere-west', gym: 'map-pin', recent: 'clock-counter-clockwise' };
-export function searchOptionHtml(entry, index, { recent = false } = {}){
+export function searchOptionHtml(entry, index, { recent = false, secondary = entry.secondary } = {}){
   const kind = recent ? 'recent' : KIND_ICON[entry.kind] ? entry.kind : 'gym';
   const count = !recent && entry.kind !== 'gym' && entry.count ? `<span class="search-option-count tnum">${escapeHtml(t('common.gymCount', {count: entry.count}))}</span>` : '';
   return `<div class="search-option" role="option" id="search-opt-${Number(index)}" data-index="${Number(index)}" aria-selected="false">`
     + icon(KIND_ICON[kind], {size:'sm'})
     + `<span class="search-option-text"><span class="search-option-label">${escapeHtml(entry.label)}</span>`
-    + `${entry.secondary ? `<span class="search-option-secondary">${escapeHtml(entry.secondary)}</span>` : ''}</span>${count}</div>`;
+    + `${secondary ? `<span class="search-option-secondary">${escapeHtml(secondary)}</span>` : ''}</span>${count}</div>`;
 }
 export function searchGroupHtml(title, optionsHtml){
   return `<div class="search-group" role="group" aria-label="${escapeHtml(title)}"><div class="search-group-title" aria-hidden="true">${escapeHtml(title)}</div>${optionsHtml}</div>`;

@@ -72,7 +72,7 @@ export default {
   'explore.locateError': '无法获取位置，已改为按名称排序',
   'explore.offline': '暂时无法连接 Bouldeer，正在显示已保存的岩馆列表。联网后即可恢复登录、收藏和打卡。',
   'explore.introTitle': '无论去哪里旅行，都能找到攀岩馆',
-  'explore.intro': '{brand} 的地图收录 80 多个国家的数千家抱石馆和攀岩馆。在你攀岩的场馆打卡，为护照集印章。',
+  'explore.intro': '{brand} 的地图收录 80 多个国家的数千家攀岩馆，已知的营业时间和价格也会列出。可以用中文或当地语言搜索。',
   'explore.whereClimbing': '你想去哪里攀岩？',
   'explore.searchCity': '搜索城市',
 
@@ -118,6 +118,7 @@ export default {
   'search.nothing': '没有找到“{term}”，试试搜索城市或国家。',
   'search.results': '搜索结果',
   'search.recent': '最近搜索',
+  'search.tryCity': '试试搜索城市',
   'search.cities': '城市',
   'search.regions': '地区',
   'search.countries': '国家和地区',
