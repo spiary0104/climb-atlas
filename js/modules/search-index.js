@@ -26,6 +26,10 @@ export function cjkStarts(s){
   return out;
 }
 
+// A region's result only repeats its city ("Chengdu" twice) when the city holds all of the region's gyms, or has the same
+// name and at least this share of them. "Île-de-France" beside "Paris" is a bigger place and stays.
+export const SAME_PLACE_SHARE = 0.85;
+
 export const GROUP_LIMITS = Object.freeze({ city: 5, region: 3, country: 2, gym: 8 });
 
 function extend(b, g){
@@ -65,6 +69,7 @@ export function buildSearchIndex(spots, { countryLabels = {}, countryAlt = () =>
       if(!e) continue;
       e.count++; e.bounds = extend(e.bounds, g);
     }
+    if(metro && metro.state === g.state) metros.get(metro).inRegion = (metros.get(metro).inRegion || 0) + 1;
     // g.aliases (verified alternative names, migration 20261114000100) comes with the list query (LIST_COLUMNS).
     const aliases = Array.isArray(g.aliases) ? g.aliases.filter(a => typeof a === 'string').join(' ') : '';
     const other = g.name_local && String(g.name_local).trim() !== String(g.name || '').trim() ? String(g.name_local).trim() : '';
@@ -93,6 +98,11 @@ export function buildSearchIndex(spots, { countryLabels = {}, countryAlt = () =>
   for(const e of places){
     const around = e.kind === 'country' ? [] : [byKey.get(placeKey(e.country)), e.kind === 'city' && byKey.get(placeKey(e.country, e.state))].filter(Boolean);
     e.context = around.flatMap(a => [...a.codes, ...wordStarts(a.label), ...a.names.flatMap(n => n.split(' '))]);
+  }
+  for(const e of metros.values()){
+    const region = byKey.get(placeKey(e.country, e.state)), share = region ? (e.inRegion || 0) / region.count : 0;
+    delete e.inRegion;
+    if(share === 1 || (share >= SAME_PLACE_SHARE && region.names.some(n => e.names.includes(n)))) region.sameAs = e;
   }
   return { places, gyms };
 }
@@ -154,7 +164,9 @@ export function querySearchIndex(index, text){
   for(const kind of KINDS){
     const list = typed[kind].map(r => r[1]);
     if(found) for(const [, e] of found[kind]) if(!list.includes(e)) list.push(e);
-    out[kind] = list.slice(0, GROUP_LIMITS[kind]);
+    // a region is left out only beside the city that covers it: "WA" still finds Western Australia. Its key keeps working
+    // (findPlace), so links, recent searches and region pages are unchanged.
+    out[kind] = list.filter(e => !e.sameAs || !out.city.includes(e.sameAs)).slice(0, GROUP_LIMITS[kind]);
     out.total += out[kind].length;
   }
   const name = normalize(text);

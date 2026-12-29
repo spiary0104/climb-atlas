@@ -108,3 +108,26 @@ test('empty search: every suggested city exists in the gym list, and its own-scr
     if(local) assert.equal(q(local).exact, e, local);
   }
 });
+
+test('search: a region is left out beside the city that covers it, and only then', async () => {
+  const { S, idx, q } = await mods;
+  const regions = text => q(text).region.map(e => e.key);
+  // the city holds every gym of the region, or nearly every one under the same name
+  for(const [text, key] of [['chengdu', 'CN:CHENGDU'], ['成都', 'CN:CHENGDU'], ['climbing gym chengdu', 'CN:CHENGDU'], ['tokyo', 'JP:TOKYO'], ['shanghai', 'CN:SHANGHAI'], ['berlin', 'DE:BERLIN'], ['서울', 'KR:SEOUL']]){
+    assert.ok(q(text).city[0].metro, text + ': the city');
+    assert.ok(!regions(text).includes(key), text + ': no second row');
+    assert.ok(S.findPlace(idx, key), key + ': old links still open');
+  }
+  // a bigger place keeps its row, and so does a region typed by its own name
+  for(const [text, key] of [['paris', 'FR:ILE_DE_FRANCE'], ['new york', 'US:NY'], ['nsw', 'AU:NSW'], ['vic', 'AU:VIC'], ['wa', 'AU:WA'], ['東京都', 'JP:TOKYO'], ['yokohama', 'JP:KANAGAWA']])
+    assert.ok(regions(text).includes(key), text + ': keeps ' + key);
+});
+
+test('search: same name but clearly fewer gyms in the city: both are shown', async () => {
+  const { S } = await mods;
+  const at = (id, lat) => ({ id, name: 'Gym ' + id, country: 'CN', state: 'CHENGDU', suburb: '', lat, lng: 104.0668 });
+  const near = n => Array.from({ length: n }, (_, i) => at('n' + i, 30.5728)), far = n => Array.from({ length: n }, (_, i) => at('f' + i, 32.5));
+  const count = spots => S.querySearchIndex(S.buildSearchIndex(spots), 'chengdu').region.length;
+  assert.equal(count([...near(9), ...far(1)]), 0);
+  assert.equal(count([...near(8), ...far(2)]), 1);
+});
