@@ -619,7 +619,7 @@ One index over four entity types: gyms (name, suburb, address), cities (from `su
 
 ### 9.2 Results
 
-Grouped sections in fixed order with a maximum per group: **Cities** (5) · **Regions** (3) · **Countries** (2) · **Gyms** (8). Each row: an icon by type, primary label, secondary label (`Region · Country` for places; `Suburb · City` for gyms) and a count for places ("42 gyms"). Keyboard: arrow keys move, Enter selects, Esc closes. When the field is focused and empty: recent searches (up to 5, local), "Try a city" (six well-covered cities, `SUGGESTED_CITIES` in search.js, with the name in its own script: "東京 · Japan"), then "Worth traveling for" countries. No results: "Nothing for 'xyz' — try a city or country."
+Grouped sections in fixed order with a maximum per group: **Cities** (5) · **Regions** (3) · **Countries** (2) · **Gyms** (8). Each row: an icon by type, primary label, secondary label (`Region · Country` for places; `Suburb · City` for gyms) and a count for places ("42 gyms"). A region is left out beside a city that covers it (all of its gyms, or the same name and at least 85% of them, `SAME_PLACE_SHARE`), so "Chengdu" is one result; typed by its own name it still shows. Keyboard: arrow keys move, Enter selects, Esc closes. When the field is focused and empty: recent searches (up to 5, local), "Try a city" (six well-covered cities, `SUGGESTED_CITIES` in search.js, with the name in its own script: "東京 · Japan"), then "Worth traveling for" countries. No results: "Nothing for 'xyz' — try a city or country."
 
 ### 9.3 Behaviour
 
