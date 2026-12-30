@@ -1509,3 +1509,61 @@ test('target.js updateSpotInfo: the new fields pass the write gate exactly as ap
   await bad({ name_local: 'N', status: 'rejected' }, /only website\/hours/); await bad({ name_local: 'N', slug: 's' }, /only website\/hours/);
   assert.equal(sent.length, 1, 'nothing more was sent');
 });
+
+// ===== encoding repair ({"repair":"encoding"}) ===========================================================================
+const ENC = require('../scripts/lib/gym-import/encoding');
+const VAL = require('../scripts/lib/gym-import/validate');
+const GOOD = { hours: { mon: '10:00–14:00 / 17:00–21:00', sun: 'closed' }, day_pass: 'Entrada de día 10 €, niños 8 €' };
+const BAD = { hours: { mon: '10:00â€“14:00 / 17:00â€“21:00', sun: 'closed' }, day_pass: 'Entrada de dÃ­a 10 â‚¬, niÃ±os 8 â‚¬' };
+const fix = (ix, id, set = GOOD, over = {}) => info(ix, id, set, { repair: 'encoding', reason: 'repair broken characters (test)', ...over });
+const damagedBase = (over = {}) => infoBase2().map(r => (r.id === 'seed-100' ? { ...r, ...BAD, ...TRIO, ...over } : r));
+
+test('encoding: garble() reproduces the damage exactly; real text in many languages is not mistaken for it', () => {
+  assert.deepEqual({ hours: ENC.garbleValue(GOOD.hours), day_pass: ENC.garbleValue(GOOD.day_pass) }, BAD);
+  for (const s of ['–', '€', 'í', 'à', '香蕉攀岩', 'Łódź', 'Скала', '™', '😀']) assert.ok(ENC.looksGarbled(ENC.garble(s)), s);
+  for (const s of ['10:00–22:00', '€16 adult', 'SÃO PAULO', 'CAFÉ–BAR', '«CAFÉ»', 'Pâques 12 €', 'Kletterhütte', '90 Kč', '香蕉攀岩(上地店)', 'Đà Nẵng', 'ESPAÑA', '1250 ₽', 'plain']) assert.ok(!ENC.looksGarbled(s), s);
+});
+
+test('garbled text is refused in every kind of record, naming the field', async () => {
+  const codes = r => r.errors.filter(e => e.code === 'garbled-text').map(e => e.field);
+  assert.deepEqual(codes(await VAL.validateNewRecord(rec({ name: 'SesiÃ³n' }))), ['name']);
+  const u = { intent: 'update', id: 'seed-100', expect_h: '0'.repeat(16), reason: 'fill from the site', source: TRIO.info_source };
+  assert.deepEqual(codes(await VAL.validateUpdateRecord({ ...u, set: { ...BAD, ...TRIO } })), ['set.hours.mon', 'set.day_pass']);
+  assert.deepEqual((await VAL.validateUpdateRecord({ ...u, set: { ...GOOD, ...TRIO } })).errors, []);
+  assert.ok((await VAL.infoSetProblems({ ...BAD, ...TRIO })).some(m => /broken characters/.test(m)), 'the write gate refuses it too');
+});
+
+test('repair records: only hours / day pass, only "encoding", only values with something to repair', async () => {
+  const u = { intent: 'update', repair: 'encoding', id: 'seed-100', expect_h: '0'.repeat(16), reason: 'repair characters', source: TRIO.info_source };
+  const codes = async r => (await VAL.validateUpdateRecord(r)).errors.map(e => e.code);
+  assert.deepEqual(await codes({ ...u, set: { ...GOOD, ...TRIO } }), []);
+  assert.ok((await codes({ ...u, repair: 'anything', set: { ...GOOD, ...TRIO } })).includes('bad-repair'));
+  assert.ok((await codes({ ...u, set: { ...GOOD, ...TRIO, website: 'https://www.example.com/' } })).includes('bad-repair'));
+  assert.ok((await codes({ ...u, set: { day_pass: 'plain text', ...TRIO } })).includes('bad-repair'));
+  assert.ok((await codes({ ...u, set: { name: 'Café' } })).includes('bad-repair'));
+});
+
+test('repair: replaces exactly the damaged text behind the usual gates, verified, and a re-run writes nothing', async () => {
+  const w = await world({ records: ix => [fix(ix, 'seed-100')], approved: damagedBase(), id: '2026-12-30-repair' });
+  assert.equal(w.plan.importable, true, w.plan.blockers.join());
+  assert.deepEqual(w.plan.records[0].changes.slice(0, 2), [{ field: 'hours', before: BAD.hours, after: GOOD.hours }, { field: 'day_pass', before: BAD.day_pass, after: GOOD.day_pass }]);
+  const { renderReport } = require('../scripts/lib/gym-import/report');
+  assert.match(renderReport(w.plan), /REPAIRS broken characters in day_pass/); assert.doesNotMatch(renderReport(w.plan), /FILLS/);
+  const dry = await runImport({ ...w.base }); assert.equal(dry.exit, 0, dry.report);
+  assert.match(dry.report, /Would repair broken characters \(1 gym/); assert.equal(w.fake.state.infoPatches.length, 0);
+  const ok = await runImport({ ...w.base, mode: 'apply', confirm: dry.token, productionFlag: true }); assert.equal(ok.exit, 0, ok.report);
+  assert.deepEqual(row(w, 'seed-100').hours, GOOD.hours); assert.equal(row(w, 'seed-100').day_pass, GOOD.day_pass); assert.equal(row(w, 'seed-100').info_checked_on, TRIO.info_checked_on);
+  const again = await runImport({ ...w.base, mode: 'apply', confirm: dry.token, productionFlag: true });
+  assert.equal(again.exit, 0, again.report); assert.equal(w.fake.state.infoPatches.length, 1);
+});
+
+test('repair: anything other than the damaged form (an edit, an empty field, another source) is refused and nothing is written', async () => {
+  for (const over of [{ day_pass: '12 €' }, { day_pass: null }, { hours: { ...BAD.hours, tue: '9-5' } }, { info_checked_on: '2026-11-03' }]) {
+    const w = await world({ records: ix => [fix(ix, 'seed-100')], approved: damagedBase(over), id: '2026-12-30-repair' });
+    const r = await runImport({ ...w.base });
+    assert.equal(r.exit, 2, r.report); assert.ok(failing(r).includes('encoding repair: production holds exactly the damaged text'), failing(r).join());
+    assert.equal(w.fake.state.infoPatches.length, 0);
+  }
+  const plain = await world({ records: ix => [fix(ix, 'seed-100', GOOD, { repair: undefined })], approved: damagedBase(), id: '2026-12-30-fill' });
+  const r = await runImport({ ...plain.base }); assert.equal(r.exit, 2, 'without "repair" a held value is still never overwritten');
+});

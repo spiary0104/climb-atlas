@@ -400,6 +400,13 @@ node scripts/gym-import.js import <batch> --apply --confirm <token> --i-understa
 node scripts/gym-import.js import <batch> --verify     # afterwards; then build-index --live and commit the manifest
 ```
 
+### Repairing broken characters (`"repair":"encoding"`)
+Text damaged by a wrong decoding (UTF-8 read as Windows-1252: `10 â‚¬` for `10 €`) is refused by `validate` in every field of every record (`garbled-text`, `scripts/lib/gym-import/encoding.js`), and again at the write.
+Write record files as UTF-8; in Windows PowerShell 5.1, `Get-Content` without `-Encoding UTF8` produces exactly this damage. Two batches of November 2026 (`2026-11-23-es-info`, `2026-11-27-us-east-info`) were staged with it.
+
+An information update with `"repair":"encoding"` is the one exception to fill-only: `set` holds the readable `hours` and/or `day_pass` plus the gym's **existing** provenance trio, unchanged. It is accepted only while
+production holds exactly the damaged form of the recorded text, character for character, and the same trio; an edited, empty or differently damaged value refuses the whole batch. Same gates, token, write and verification as a fill.
+
 ### Correcting gym identity (name, suburb, type tags)
 A maintenance batch can **correct** the `name`, `suburb` and `types` of existing approved gyms (a wrong or outdated name, a mistyped suburb, missing/extra type tags) through the same updater, gates, pin and
 verification as a location update. Before this, these fields could only be changed in the app's edit form. Replacing a value is allowed; clearing one is not.

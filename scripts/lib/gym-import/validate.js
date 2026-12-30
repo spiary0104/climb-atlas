@@ -6,6 +6,7 @@ const path = require('path');
 const { pathToFileURL } = require('url');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..');
+const { garbledPaths } = require('./encoding');
 const TYPES = ['indoor-bouldering', 'top-rope', 'lead-climbing', 'board-room'];   // tests/import-validate.test.js checks this against TYPE_LABELS
 const ID_NEW = /^g-[0-9a-f]{10,40}$/;
 const ID_LEGACY = /^(seed-\d+|community-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/;   // ids of gyms that already exist in production
@@ -48,7 +49,7 @@ const isIdentitySet = set => !!set && typeof set === 'object' && !Array.isArray(
 const typesOutOfOrder = v => Array.isArray(v) && v.some((t, i) => t !== TYPES.filter(x => v.includes(x))[i]);
 // Does `v` equal the gym's current value of `field`? (types: as a set, because the index stores them sorted and the content hash ignores their order)
 const sameIdentityValue = (field, v, cur) => (field === 'types' ? JSON.stringify([...(v || [])].sort()) === JSON.stringify([...(cur || [])].sort()) : v === cur);
-const UPDATE_KEYS = new Set(['id', 'intent', 'set', 'reason', 'source', 'expect_h']);
+const UPDATE_KEYS = new Set(['id', 'intent', 'set', 'reason', 'source', 'expect_h', 'repair']);
 // expect_h: the gym's content hash (index-store h) when the update was researched; the plan and the updater refuse the update
 // if the gym no longer has exactly that content.
 const EXPECT_H = /^[0-9a-f]{16}$/;
@@ -252,6 +253,20 @@ const checkUpdateField = (field, v, full, d, out) => {
   return checkField(field, v, full, d, out);
 };
 
+// Text whose characters were damaged by a wrong decoding (encoding.js) never enters a batch, in any field.
+const garbledErrors = v => garbledPaths(v).map(p => ({ code: 'garbled-text', field: p, message: `${p} contains broken characters (UTF-8 read as Windows-1252, like "â‚¬" for "€"); write the record file as UTF-8 and stage it again` }));
+// {"repair":"encoding"} on an information update: production holds exactly the damaged form of these values (updater.js proves it) and they are
+// replaced by the readable ones. Only hours / day_pass, only values that have a damaged form, and with the gym's existing provenance unchanged.
+const REPAIR_FIELDS = Object.freeze(['hours', 'day_pass']);
+function repairErrors(rec) {
+  if (rec.repair === undefined) return [];
+  const err = message => ({ code: 'bad-repair', field: 'repair', message });
+  if (rec.repair !== 'encoding') return [err('repair may only be "encoding"')];
+  const set = rec.set && typeof rec.set === 'object' && !Array.isArray(rec.set) ? rec.set : {}, facts = Object.keys(set).filter(k => !PROVENANCE_FIELDS.includes(k));
+  if (!facts.length || facts.some(k => !REPAIR_FIELDS.includes(k))) return [err(`an encoding repair sets only ${REPAIR_FIELDS.join(' / ')} plus the gym's existing ${PROVENANCE_FIELDS.join(' + ')}`)];
+  return facts.filter(k => !set[k] || !['string', 'object'].includes(typeof set[k]) || !/[^\u0000-\u007f]/.test(JSON.stringify(set[k]))).map(k => err(`${k} has only plain characters, so there is nothing to repair`));
+}
+
 // Validate a "new gym" record (intent omitted or "new").
 async function validateNewRecord(rec) {
   const d = await deps(), errors = [], warnings = [];
@@ -271,6 +286,7 @@ async function validateNewRecord(rec) {
     if (!list) warnings.push({ code: 'unsupported-country', field: 'country', message: `country ${rec.country} has no entry in js/modules/regions.js STATES_BY_COUNTRY; the app needs country support (constants.js, regions.js, css/chips.css) before these gyms show correctly` });
     else if (!list.some(([code]) => code === rec.state)) errors.push({ code: 'bad-state', field: 'state', message: `state ${JSON.stringify(rec.state)} is not a known ${rec.country} region code (js/modules/regions.js)` });
   }
+  errors.push(...garbledErrors(rec));
   if (isStr(rec.address) && rec.address && !rec.address.trim()) warnings.push({ code: 'blank-address', field: 'address', message: 'address is only whitespace' });
   if (Number.isFinite(rec.lat) && Number.isFinite(rec.lng) && (String(rec.lat).split('.')[1] || '').length < 3 && (String(rec.lng).split('.')[1] || '').length < 3) warnings.push({ code: 'coarse-coordinate', field: 'lat', message: 'coordinates have fewer than 3 decimals (>100 m precision loss) -- probably a city centre, not the gym' });
   return { errors, warnings };
@@ -282,6 +298,7 @@ async function validateUpdateRecord(rec) {
   for (const k of Object.keys(rec)) if (!UPDATE_KEYS.has(k)) errors.push({ code: 'unknown-field', field: k, message: `unknown field "${k}" in an update record (allowed: ${[...UPDATE_KEYS].join(', ')}); put changed fields under "set"` });
   if (!isStr(rec.id) || !ID_ANY.test(rec.id)) errors.push({ code: 'bad-id', field: 'id', message: 'an update must name the existing gym id' });
   if (rec.expect_h !== undefined && (!isStr(rec.expect_h) || !EXPECT_H.test(rec.expect_h))) errors.push({ code: 'bad-expect-h', field: 'expect_h', message: 'expect_h must be the 16-hex content hash of the gym when the update was researched' });
+  errors.push(...garbledErrors(rec), ...repairErrors(rec));
   if (!isStr(rec.reason) || rec.reason.trim().length < 8) errors.push({ code: 'reason-required', field: 'reason', message: 'an update needs a reason (>= 8 chars) explaining why the existing data is being changed' });
   if (!rec.set || typeof rec.set !== 'object' || Array.isArray(rec.set) || !Object.keys(rec.set).length) errors.push({ code: 'empty-update', field: 'set', message: '"set" must be an object with at least one changed field' });
   else {
@@ -324,7 +341,7 @@ async function infoSetProblems(set) {
   if (!set || typeof set !== 'object' || Array.isArray(set) || !Object.keys(set).length) return [`"set" must list gym-information fields (${INFO_FIELDS.join(', ')})`];
   const d = await deps(), errs = [];
   for (const k of Object.keys(set)) { if (INFO_FIELDS.includes(k)) checkUpdateField(k, set[k], set, d, errs); else errs.push({ message: `${k} is not a gym-information field` }); }
-  errs.push(...provenanceProblems(set));
+  errs.push(...provenanceProblems(set), ...garbledErrors(set));
   return errs.map(e => e.message);
 }
 
