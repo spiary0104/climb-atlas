@@ -318,7 +318,7 @@ export default {
   'place.areas': '구역',
   'place.otherAreas': '기타 구역',
   'place.gyms': '클라이밍장',
-  'place.browseMap': '지도에서 보기',
+  'place.browseMap': '지도에서 보기', 'place.openFirst': '영업 중인 암장 먼저',
   'place.cityCount': { one: '도시 {count}곳', other: '도시 {count}곳' },
   'place.regionCount': { one: '지역 {count}곳', other: '지역 {count}곳' },
   'place.areaCount': { one: '구역 {count}곳', other: '구역 {count}곳' },

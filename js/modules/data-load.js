@@ -85,6 +85,27 @@ export function loadFullSpot(g){
   }
   return fullLoads.get(g);
 }
+// Day pass prices for the place pages' lists: one small read per country (US: about 4 KB), kept for the visit, so the list
+// every visitor downloads stays as it is. Resolves to Map(gym id -> the gym's own text); empty when it cannot be read.
+const dayPasses = new Map();       // country -> promise
+export function loadDayPasses(country){
+  if(!window.sb) return Promise.resolve(new Map());
+  if(!dayPasses.has(country)){
+    const PAGE = 1000;
+    const read = async () => {
+      const found = new Map();
+      for(let from = 0; ; from += PAGE){
+        const { data, error } = await window.sb.from('spots').select('id,day_pass').eq('status', 'approved').eq('country', country)
+          .not('day_pass', 'is', null).order('id').range(from, from + PAGE - 1);
+        if(error) throw error;
+        for(const r of data || []) found.set(r.id, r.day_pass);
+        if((data || []).length < PAGE) return found;
+      }
+    };
+    dayPasses.set(country, read().catch(err => { dayPasses.delete(country); console.error('Failed to load day pass prices', err); return new Map(); }));
+  }
+  return dayPasses.get(country);
+}
 // Several at once (moderation: the live rows behind pending edits, so the diff compares whole rows).
 export async function loadFullSpots(ids){
   const want = [...new Set(ids)].map(id => appState.spots.find(s => s.id === id)).filter(g => g && !g._full);

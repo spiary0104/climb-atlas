@@ -4,11 +4,15 @@
 // place applied: the non-map browse path the accessibility contract asks for (sec. 15).
 import { COUNTRY_LABELS, COUNTRY_TO_REGION, REGION_LABELS, countryEnglish } from './constants.js';
 import { encodeExploreState, fitCamera } from './geo.js';
+import { loadDayPasses } from './data-load.js';
+import { listDayPass } from './gym-info.js';
+import { hoursLine } from './hours.js';
+import { refreshHoursText } from './list.js';
 import { localFirst } from './list-html.js';
 import { stateLabel, stateLabelEn } from './map.js';
 import { destroyMiniMaps, mountMiniMaps } from './mini-map.js';
 import { metroByPath, metroKey, metroOf, metrosForRegion } from './metros.js';
-import { notFoundHtml, pageSkeletonHtml, placePageHtml, regionMeta, regionSearchResultsHtml, regionsIndexHtml } from './page-html.js';
+import { notFoundHtml, openFirst, pageSkeletonHtml, passText, placePageHtml, regionMeta, regionSearchResultsHtml, regionsIndexHtml } from './page-html.js';
 import { metroName, t } from './i18n.js';
 import { registerView, setPageTitle } from './router.js';
 import { regionCanonicalPath } from './place-canonical.js';
@@ -43,12 +47,27 @@ function groupTiles(gyms, keyOf, labelOf, hrefOf){
   return [...groups.values()].sort((a, b) => b.count - a.count || byName(a, b));
 }
 
-const gymItems = gyms => gyms.slice().sort((a, b) => a.name.localeCompare(b.name))
-  .map(g => ({ g, ctx: { region: stateLabel(g.country, g.state), href: gymPath(g) } }));
+let passes = new Map();                          // gym id -> day pass text, for every country opened so far
+const passOf = g => listDayPass(g._full ? g.day_pass : passes.get(g.id));
+const gymItems = gyms => openFirst(gyms.slice().sort((a, b) => a.name.localeCompare(b.name))
+  .map(g => ({ g, ctx: { region: stateLabel(g.country, g.state), href: gymPath(g), facts: true, hours: hoursLine(g), pass: passOf(g) } })));
+
+// Prices come with their own small read, started while the gym list still loads, and are filled in place when they arrive.
+async function fillPasses(country, view){
+  const found = await loadDayPasses(country);
+  passes = new Map([...passes, ...found]);
+  const byId = new Map(appState.spots.map(g => [g.id, g]));
+  view.querySelectorAll('[data-pass-id]:empty').forEach(el => { const g = byId.get(el.dataset.passId); if(g) el.innerHTML = passText(passOf(g)); });
+}
+
+// Open/closed stays right while a page is left open: the text once a minute; the order only when the page is next opened.
+let clock = null;
+function leave(){ clearInterval(clock); clock = null; destroyMiniMaps(); }
 
 function render(view, html, gyms, title, canonicalPath){
-  destroyMiniMaps();
+  leave();
   view.innerHTML = html;
+  clock = setInterval(() => { if(!document.hidden) refreshHoursText(); }, 60000);
   setPageTitle(title, canonicalPath);
   mountMiniMaps(view, { points: gyms.map(g => ({ lat: g.lat, lng: g.lng, types: g.types })) });
 }
@@ -75,8 +94,9 @@ function regionsView(params, view){
 }
 
 function countryView({ country }, view){
-  if(pending(view)) return;
   const cc = country.toUpperCase();
+  fillPasses(cc, view);
+  if(pending(view)) return;
   const gyms = appState.spots.filter(g => g.country === cc);
   if(!gyms.length || !COUNTRY_LABELS[cc]) return notFound(view);
   const name = COUNTRY_LABELS[cc];
@@ -98,8 +118,9 @@ function regionGyms(country, region){
 }
 
 function regionView({ country, region }, view){
-  if(pending(view)) return;
   const cc = country.toUpperCase();
+  fillPasses(cc, view);
+  if(pending(view)) return;
   const gyms = regionGyms(country, region);
   if(!gyms.length || !COUNTRY_LABELS[cc]) return notFound(view);
   const state = gyms[0].state, name = stateLabel(cc, state);
@@ -138,8 +159,9 @@ function metroView(metro, view){
 }
 
 function cityView({ country, region, city }, view){
-  if(pending(view)) return;
   const cc = country.toUpperCase();
+  fillPasses(cc, view);
+  if(pending(view)) return;
   const metro = metroByPath(country, encodeURIComponent(region), city);      // a metro slug wins; anything else is a suburb
   if(metro && COUNTRY_LABELS[cc] && metroView(metro, view)) return;
   const gyms = regionGyms(country, region).filter(g => citySegment(g.suburb) === encodeURIComponent(city) || citySegment(g.suburb) === city);
@@ -184,7 +206,7 @@ export function initRegionPages(){
     if(first) first.click();
   });
   registerView('regions', { enter: regionsView, leave: destroyMiniMaps });
-  registerView('country', { enter: countryView, leave: destroyMiniMaps });
-  registerView('region', { enter: regionView, leave: destroyMiniMaps });
-  registerView('city', { enter: cityView, leave: destroyMiniMaps });
+  registerView('country', { enter: countryView, leave });
+  registerView('region', { enter: regionView, leave });
+  registerView('city', { enter: cityView, leave });
 }

@@ -108,6 +108,8 @@ const SAFE_EXPR = [
   // page-html.js region builders: the tile template escapes href/label/count; the rest compose reviewed builders
   /^items\.map\(t => `<li><a class="place-tile" href="\$\{escapeHtml\(t\.href\)\}" data-link>` \+ `<span class="place-tile-name">\$\{escapeHtml\(t\.label\)\}<\/span><span class="place-tile-count tnum">\$\{escapeHtml\(countLabel\(t\.count\)\)\}<\/span><\/a><\/li>`\)\.join\(''\)$/,
   /^items\.map\(i => page(Row|Card)Html\(i\.g, i\.ctx\)\)\.join\(''\)$/,
+  // place pages: the price slot (escaped in passText), the facts line and the order note are built from escaped parts
+  /^(passSlotHtml\(g, ctx\)|passText\(ctx\.pass\)|facts|orderNote)$/,
   /^(tileGridHtml\((g\.items|p\.tiles|s\.tiles)\)|gymCollectionHtml\(p\.gyms\)|breadcrumbHtml\(p\.crumbs \|\| \[\]\))$/,
   /^(dims|gyms)$/, /^mapThumbHtml\(\{ \.\.\.p\.map, wide: true, points: true \}\)$/,
   // calendar/log/me: assembled in the same builder from numbers, fixed names and escaped labels; p.sessions is

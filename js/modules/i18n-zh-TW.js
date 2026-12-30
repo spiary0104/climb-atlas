@@ -317,7 +317,7 @@ export default {
   'place.areas': '區域',
   'place.otherAreas': '其他區域',
   'place.gyms': '攀岩館',
-  'place.browseMap': '在地圖上瀏覽',
+  'place.browseMap': '在地圖上瀏覽', 'place.openFirst': '營業中的岩館優先',
   'place.cityCount': { one: '{count} 個城市', other: '{count} 個城市' },
   'place.regionCount': { one: '{count} 個地區', other: '{count} 個地區' },
   'place.areaCount': { one: '{count} 個區域', other: '{count} 個區域' },

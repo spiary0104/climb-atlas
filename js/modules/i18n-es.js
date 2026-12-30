@@ -320,7 +320,7 @@ export default {
   'place.areas': 'Zonas',
   'place.otherAreas': 'Otras zonas',
   'place.gyms': 'Rocódromos',
-  'place.browseMap': 'Ver en el mapa',
+  'place.browseMap': 'Ver en el mapa', 'place.openFirst': 'Primero los abiertos ahora',
   'place.cityCount': { one: '{count} ciudad', many: '{count} ciudades', other: '{count} ciudades' },
   'place.regionCount': { one: '{count} región', many: '{count} regiones', other: '{count} regiones' },
   'place.areaCount': { one: '{count} zona', many: '{count} zonas', other: '{count} zonas' },

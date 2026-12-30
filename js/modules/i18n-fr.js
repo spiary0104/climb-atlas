@@ -318,7 +318,7 @@ export default {
   'place.areas': 'Zones',
   'place.otherAreas': 'Autres zones',
   'place.gyms': 'Salles',
-  'place.browseMap': 'Parcourir sur la carte',
+  'place.browseMap': 'Parcourir sur la carte', 'place.openFirst': 'Salles ouvertes en premier',
   'place.cityCount': { one: '{count} ville', many: '{count} villes', other: '{count} villes' },
   'place.regionCount': { one: '{count} région', many: '{count} régions', other: '{count} régions' },
   'place.areaCount': { one: '{count} zone', many: '{count} zones', other: '{count} zones' },

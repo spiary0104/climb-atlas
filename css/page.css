@@ -109,6 +109,16 @@
 }
 .page-row:hover{background:var(--color-surface-raised);text-decoration:none;}
 .page-row .gym-row-meta{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+/* Place pages: the row also carries open/closed, type tags and the day pass, so it grows past 56px. The price wraps to two
+   lines at most, then ends in an ellipsis (the gym page has all of it). An empty price slot takes no room. */
+.page-row--facts{align-items:flex-start;}
+.page-row--facts .gym-row-meta{display:flex;}
+.page-row--facts .gym-row-place{margin-left:0;}
+.page-row-facts{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-1);margin-top:var(--space-1);}
+.gym-pass{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:var(--type-text-sm-size);line-height:var(--type-text-sm-line);color:var(--color-text-primary);}
+.gym-pass:empty{display:none;}
+.gym-card-tags + .gym-pass{margin-top:var(--space-2);}
+.place-order{margin:0 0 var(--space-2);font-size:var(--type-text-sm-size);line-height:var(--type-text-sm-line);color:var(--color-text-secondary);}
 
 /* ===== Regions: index, country, region and city pages (sec. 14: 3-col grid + map / 2-col + map below / 1-col + 200px map) */
 .place-header{margin-bottom:var(--space-2);}

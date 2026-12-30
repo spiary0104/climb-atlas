@@ -3,7 +3,7 @@
 // selection and passes callbacks in initList().
 import { COUNTRY_FLY_TARGETS, COUNTRY_LABELS, LIST_CAP } from './constants.js';
 import { distanceKm, formatDistance, inBounds } from './geo.js';
-import { capRowHtml, carouselCardHtml, cardHtml, emptyHtml, introHtml, rowHtml, skeletonHtml } from './list-html.js';
+import { capRowHtml, carouselCardHtml, cardHtml, emptyHtml, hoursParts, introHtml, rowHtml, skeletonHtml } from './list-html.js';
 import { stateLabel } from './map.js';
 import { metroOf } from './metros.js';
 import { gymPath } from './slug.js';
@@ -31,6 +31,19 @@ export function gymCtx(g){
     provenance: provenanceState(g, appState.contributorCounts.get(g.id)),
     hours: statusLine(status(g)),      // null when unknown: nothing renders
   };
+}
+
+// Rewrites every open/closed text on screen in place, so scroll and focus stay (once a minute: Explore and the place pages).
+export function refreshHoursText(){
+  const byId = new Map(appState.spots.map(g => [g.id, g]));
+  document.querySelectorAll('[data-hours-id]').forEach(el => {
+    const g = byId.get(el.dataset.hoursId), line = g && statusLine(status(g));
+    if(!line){ el.remove(); return; }
+    const { word, detail } = hoursParts(line.state, line.text);   // same split as list-html.js hoursHtml
+    el.textContent = word;
+    if(detail){ const d = document.createElement('span'); d.className = 'hours-detail'; d.textContent = detail; el.append(d); }
+    el.className = el.className.replace(/hours-state--\w+/, 'hours-state--' + line.state);
+  });
 }
 
 // Nearest first by default (final-stage audit): to the visitor once located, otherwise to the centre of the area the list

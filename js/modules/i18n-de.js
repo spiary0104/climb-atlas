@@ -317,7 +317,7 @@ export default {
   'place.areas': 'Gebiete',
   'place.otherAreas': 'Weitere Gebiete',
   'place.gyms': 'Hallen',
-  'place.browseMap': 'In der Karte ansehen',
+  'place.browseMap': 'In der Karte ansehen', 'place.openFirst': 'Jetzt geöffnete zuerst',
   'place.cityCount': { one: '{count} Stadt', other: '{count} Städte' },
   'place.regionCount': { one: '{count} Region', other: '{count} Regionen' },
   'place.areaCount': { one: '{count} Gebiet', other: '{count} Gebiete' },

@@ -317,7 +317,7 @@ export default {
   'place.areas': '区域',
   'place.otherAreas': '其他区域',
   'place.gyms': '攀岩馆',
-  'place.browseMap': '在地图上浏览',
+  'place.browseMap': '在地图上浏览', 'place.openFirst': '营业中的岩馆优先',
   'place.cityCount': { other: '{count} 个城市' },
   'place.regionCount': { other: '{count} 个地区' },
   'place.areaCount': { other: '{count} 个区域' },

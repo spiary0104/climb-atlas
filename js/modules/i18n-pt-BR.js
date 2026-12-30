@@ -321,7 +321,7 @@ export default {
   'place.areas': 'Áreas',
   'place.otherAreas': 'Outras áreas',
   'place.gyms': 'Academias',
-  'place.browseMap': 'Ver no mapa',
+  'place.browseMap': 'Ver no mapa', 'place.openFirst': 'Abertos agora primeiro',
   'place.cityCount': { one: '{count} cidade', many: '{count} cidades', other: '{count} cidades' },
   'place.regionCount': { one: '{count} região', many: '{count} regiões', other: '{count} regiões' },
   'place.areaCount': { one: '{count} área', many: '{count} áreas', other: '{count} áreas' },
