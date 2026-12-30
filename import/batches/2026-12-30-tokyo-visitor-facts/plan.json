@@ -1,0 +1,2448 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-30-tokyo-visitor-facts",
+ "index": {
+  "sha256": "f571f550b80ddf17c331b50b29cb57c417da1a1fd1c0cbd106cbee904a40449a",
+  "count": 4063,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-12-27-cn-held-and-banana"
+ ],
+ "counts": {
+  "records": 64,
+  "new": 0,
+  "existing": 0,
+  "update": 64,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "8fc2c49decd7812574a2c5ef5314f7d62df31318f969cde35aa6244fec83879b",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "g-ce178e385e",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "1pm–11pm",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm",
+      "thu": "1pm–11pm",
+      "fri": "1pm–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,200 adult, ¥1,980 student"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Walk-ins accepted; booking recommended for a first trial or lesson",
+      "shoe_hire": "¥440",
+      "note": "First visit: ¥1,100 registration, or a ¥2,920 two-hour pack with registration, lesson, shoes and chalk"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://beborn.boy.jp/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "aa9157d362f0fa06",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "g-ee0dd4f008",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm",
+      "thu": "10am–10:30pm",
+      "fri": "10am–10:30pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥1,800 adult weekday, ¥2,200 weekend/holiday"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "First visit by reservation",
+      "payment": "Cash or PayPay",
+      "shoe_hire": "¥300",
+      "note": "First visit: ¥1,100 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbing-maru.com/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "ed02ab9016cfdccd",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "g-d155b43ca0",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "Closed",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm",
+      "thu": "1pm–11pm",
+      "fri": "1pm–11pm",
+      "sat": "10am–11pm",
+      "sun": "10am–10pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,700 adult all day, ¥1,800 for 2 hours; under 18 ¥2,100 / ¥1,400"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash, cards, QR payment and e-money",
+      "shoe_hire": "¥400",
+      "note": "First visit: ¥1,300 registration and a signed form"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://q-roche.com/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "a6421c9d8258fa92",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 4,
+   "class": "update",
+   "id": "g-a171039626",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "Closed",
+      "tue": "1pm–10pm",
+      "wed": "1pm–10pm",
+      "thu": "1pm–10pm",
+      "fri": "1pm–10pm",
+      "sat": "11am–8pm",
+      "sun": "11am–8pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,310 adult, ¥2,090 student"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; booking ahead is recommended for a first visit",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration. Last entry one hour before closing"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/adachi-hokima/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "11a8781bb843958d",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 5,
+   "class": "update",
+   "id": "g-67bc972191",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "1pm–10:30pm",
+      "tue": "Closed",
+      "wed": "1pm–10:30pm",
+      "thu": "1pm–10:30pm",
+      "fri": "1pm–10:30pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥1,800 adult weekday, ¥2,000 weekend/holiday; ¥2,300 / ¥2,500 visitor without registration"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "shoe_hire": "¥300; included on the day you register",
+      "note": "First visit: ¥1,000 registration and a signed waiver. Also closed every other Friday"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://grimrock-climbing.com/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "898d19359836dc47",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "g-dffcff5a6c",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "6pm–9pm",
+      "tue": "Closed",
+      "wed": "6pm–9pm",
+      "thu": "Closed",
+      "fri": "6pm–9pm",
+      "sat": "11am–6pm",
+      "sun": "10am–6pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,000 adult, ¥1,600 for 3 hours"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "shoe_hire": "¥300",
+      "note": "Hours are the staffed times open to visitors. First visit: ¥2,500 for 2 hours with registration and rental. Last entry one hour before closing"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.hann-hann2.com/hann%EF%BC%92-%E6%96%BD%E8%A8%AD%E5%88%A9%E7%94%A8%E6%96%99/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "436a86d7deca211c",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 7,
+   "class": "update",
+   "id": "g-2c709d5290",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "2pm–11pm",
+      "tue": "2pm–11pm",
+      "wed": "2pm–11pm",
+      "thu": "2pm–11pm",
+      "fri": "2pm–11pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥1,870 adult weekday, ¥2,200 weekend; student ¥1,540 / ¥1,870"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://xn--xckbj6a9jra6a4gy403a4b6j.com/page-2668"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "084a424b092e8541",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 8,
+   "class": "update",
+   "id": "g-2370a85fa3",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "Closed",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm",
+      "thu": "1pm–11pm",
+      "fri": "1pm–11pm",
+      "sat": "11am–9pm",
+      "sun": "10am–8pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,000 adult weekday, ¥2,400 weekend/holiday; ¥3,500 visitor without registration (18+, experienced)"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Walk in or call ahead",
+      "note": "First visit: ¥1,100 registration, with a lesson and rental set included"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.limestone.jp/price"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "fbd83cc20a6de333",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 9,
+   "class": "update",
+   "id": "g-29586badd9",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,200 adult, ¥1,870 for 2 hours, ¥1,540 for 1 hour"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥220",
+      "note": "First visit: registration form and fee. Late evenings are unstaffed and only for members registered for them"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://mitakagym.com/price-2/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "cd27fb4dffe81b71",
+   "update_reason": "Fill day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 10,
+   "class": "update",
+   "id": "g-e68ff30606",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "1:30pm–10:30pm",
+      "tue": "1:30pm–10:30pm",
+      "wed": "1:30pm–10:30pm",
+      "thu": "1:30pm–10:30pm",
+      "fri": "1:30pm–10:30pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,580 adult, ¥2,280 student"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Booking recommended for a first visit",
+      "payment": "PayPay, Visa, Mastercard and Amex accepted",
+      "note": "First visit: ¥1,100 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.boulderinggym.jp/%E6%96%99%E9%87%91"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "a43315aae8265c6d",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 11,
+   "class": "update",
+   "id": "g-6d0f4a0dc5",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm",
+      "thu": "10am–10pm",
+      "fri": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,310 adult, ¥1,980 university student, ¥1,760 high school and under"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration and a consent form. Closing days vary"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://okkurock-koumuten.com/climbinghouse-okkurock/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "364b2715eedb9d8e",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 12,
+   "class": "update",
+   "id": "g-1ca71a08ef",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "2pm–11pm",
+      "tue": "2pm–11pm",
+      "wed": "2pm–11pm",
+      "thu": "2pm–11pm",
+      "fri": "2pm–11pm",
+      "sat": "1pm–9pm",
+      "sun": "1pm–9pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥1,800 adult weekday, ¥2,100 weekend; first visit ¥3,100 / ¥3,400"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cards and electronic payment accepted",
+      "note": "Bring socks for the rental shoes. Closing days vary"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://piglet-climb.com/top-2/prices/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "8a1bc26a165fe38b",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 13,
+   "class": "update",
+   "id": "g-1d32bd8573",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "Closed",
+      "tue": "2pm–10pm",
+      "wed": "2pm–10pm",
+      "thu": "2pm–10pm",
+      "fri": "2pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥1,800 adult weekday, ¥1,980 weekend/holiday"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥440",
+      "note": "First visit: ¥1,100 registration. Closed Tuesday instead when Monday is a holiday"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://rockcube.net/rock-cube-climbing-gym/%EF%BC%9C%E6%96%99%E9%87%91%E8%A1%A8%EF%BC%9E/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "a19004f6bf0ee469",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 14,
+   "class": "update",
+   "id": "g-d0c21b435e",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "5:30pm–10pm",
+      "tue": "5:30pm–10pm",
+      "wed": "5:30pm–10pm",
+      "thu": "5:30pm–10pm",
+      "fri": "5:30pm–10pm",
+      "sat": "1pm–8pm",
+      "sun": "1pm–6pm"
+     }
+    },
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥1,500 adult, ¥1,000 student"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥300",
+      "note": "First visit: ¥1,540 registration, or a ¥2,400 one-day trial pack with shoes and chalk and no registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://xn--rlsr11attnfmy.com/Fee_List.html"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "8fe86c759e4dbe86",
+   "update_reason": "Fill opening hours, day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 15,
+   "class": "update",
+   "id": "g-4e4422310f",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,090 adult weekday, ¥2,420 weekend/holiday; student ¥1,650 / ¥1,870"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash, cards, PayPay and e-money",
+      "shoe_hire": "¥330; free on the day you register",
+      "note": "First visit: ¥1,100 registration, valid at all Base Camp gyms"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://b-camp.jp/higashimurayama/charge/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "7923df9510d21aae",
+   "update_reason": "Fill day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 16,
+   "class": "update",
+   "id": "g-9f83e6bb99",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,420 adult, ¥1,870 student; part-day weekday ¥2,090 / ¥1,650"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330; free on the day you register",
+      "note": "First visit: ¥1,100 registration, valid at all Base Camp gyms"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://b-camp.jp/iruma/charge/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "3559d66e85480b55",
+   "update_reason": "Fill day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 17,
+   "class": "update",
+   "id": "seed-432",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥2,200 adult, ¥1,900 student, senior or woman; ¥3,500 / ¥3,000 without registration"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "note": "First visit: ¥1,800 registration for the member price, or pay the visitor price without registering"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbingbum.jp/price-yokohama/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "f8bc884cfc24f69a",
+   "update_reason": "Fill day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 18,
+   "class": "update",
+   "id": "seed-459",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": null,
+     "after": "¥1,980 adult weekday, ¥2,200 weekend/holiday; 3 hours or after 6pm on weekdays ¥1,650"
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cards accepted",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://fish-bird.co.jp/fishandbird/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "6d4f5255c2d463d6",
+   "update_reason": "Fill day pass price, visitor facts from the gym's own site"
+  },
+  {
+   "line": 19,
+   "class": "update",
+   "id": "g-cce5eb239a",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "2pm–10pm",
+      "tue": "2pm–10pm",
+      "wed": "2pm–10pm",
+      "thu": "2pm–10pm",
+      "fri": "2pm–10pm",
+      "sat": "6am–7pm",
+      "sun": "10am–7pm"
+     }
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration. After 6pm on weekdays and 5pm at weekends ¥1,650. Closing days vary"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbing-spider.com/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "264bc89ac9de8500",
+   "update_reason": "Fill opening hours, visitor facts from the gym's own site"
+  },
+  {
+   "line": 20,
+   "class": "update",
+   "id": "seed-460",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "Closed",
+      "tue": "9am–9pm",
+      "wed": "Closed",
+      "thu": "9am–9pm",
+      "fri": "Closed",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm"
+     }
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed for individual use",
+      "shoe_hire": "¥100; socks required",
+      "note": "Individual use only on the days shown, and on Mon, Wed and Fri when they are public holidays. Last entry 8:15pm"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://spo.katsushika-web.net/personal_guide/higashikanamachi-climbing/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "b3a6180895c73acc",
+   "update_reason": "Fill opening hours, visitor facts from the gym's own site"
+  },
+  {
+   "line": 21,
+   "class": "update",
+   "id": "g-6416915691",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "Closed",
+      "tue": "6pm–11pm",
+      "wed": "6pm–11pm",
+      "thu": "6pm–11pm",
+      "fri": "6pm–11pm",
+      "sat": "12pm–9pm",
+      "sun": "12pm–6pm"
+     }
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed during staffed hours",
+      "note": "Hours are the usual staffed times in the monthly schedule (January 2027). First visit ¥2,800 weekday, ¥3,000 weekend"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbing-hangout.com/prices/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "ea1a6a3ceb947d70",
+   "update_reason": "Fill opening hours, visitor facts from the gym's own site"
+  },
+  {
+   "line": 22,
+   "class": "update",
+   "id": "g-08c7cff32d",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cashless only: online payment on your phone",
+      "id_required": "Yes, when you register",
+      "shoe_hire": "¥300; socks required",
+      "note": "Register by scanning the QR code at the gym. Aged 18 or under needs a guardian signature"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://noborock-climbing.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%B8/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "c7e39ccb145d4962",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 23,
+   "class": "update",
+   "id": "g-510f6bfacd",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cashless only: online payment on your phone",
+      "id_required": "Yes, when you register",
+      "shoe_hire": "¥300; socks required",
+      "note": "Register by scanning the QR code at the gym. Aged 18 or under needs a guardian signature"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://noborock-climbing.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%B8/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "0ad160f7deedd5cf",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 24,
+   "class": "update",
+   "id": "g-708f28b761",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cashless only: online payment on your phone",
+      "id_required": "Yes, when you register",
+      "shoe_hire": "¥300; socks required",
+      "note": "Register by scanning the QR code at the gym. Aged 18 or under needs a guardian signature"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://noborock-climbing.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%B8/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "e2cb2e63760e0b93",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 25,
+   "class": "update",
+   "id": "g-adea093719",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cashless only: online payment on your phone",
+      "id_required": "Yes, when you register",
+      "shoe_hire": "¥300; socks required",
+      "note": "Register by scanning the QR code at the gym. Aged 18 or under needs a guardian signature"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://noborock-climbing.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%B8/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "ec710818842ab703",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 26,
+   "class": "update",
+   "id": "g-d5c04e7c5b",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cashless only: online payment on your phone",
+      "id_required": "Yes, when you register",
+      "shoe_hire": "¥300; socks required",
+      "note": "Register by scanning the QR code at the gym. Aged 18 or under needs a guardian signature"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://noborock-climbing.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%B8/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "28121ac1b6f64523",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 27,
+   "class": "update",
+   "id": "g-e5ab905c5c",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cashless only: online payment on your phone",
+      "id_required": "Yes, when you register",
+      "shoe_hire": "¥300; socks required",
+      "note": "Register by scanning the QR code at the gym. Aged 18 or under needs a guardian signature"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://noborock-climbing.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%B8/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "662c6e4b878c65f1",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 28,
+   "class": "update",
+   "id": "seed-409",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cashless only: online payment on your phone",
+      "id_required": "Yes, when you register",
+      "shoe_hire": "¥300; socks required",
+      "note": "Register by scanning the QR code at the gym. Aged 18 or under needs a guardian signature"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://noborock-climbing.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%B8/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "864eb546c59f5abb",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 29,
+   "class": "update",
+   "id": "seed-450",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cashless only: online payment on your phone",
+      "id_required": "Yes, when you register",
+      "shoe_hire": "¥300; socks required",
+      "note": "Register by scanning the QR code at the gym. Aged 18 or under needs a guardian signature"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://noborock-climbing.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%B8/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "b824925af29f9404",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 30,
+   "class": "update",
+   "id": "g-04c4db247b",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥300; first rental free",
+      "note": "First visit: ¥1,100 registration, valid at all ROCKY gyms (¥500 yearly renewal)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockyclimbing.com/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "220f4e46234f541a",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 31,
+   "class": "update",
+   "id": "g-13fabcbebc",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥300; first rental free",
+      "note": "First visit: ¥1,100 registration, valid at all ROCKY gyms (¥500 yearly renewal)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockyclimbing.com/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "be01cba36238e752",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 32,
+   "class": "update",
+   "id": "g-df232e8416",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥300; first rental free",
+      "note": "First visit: ¥1,100 registration, valid at all ROCKY gyms (¥500 yearly renewal)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockyclimbing.com/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "7bbf68a904ab2f1b",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 33,
+   "class": "update",
+   "id": "g-e883807567",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥300; first rental free",
+      "note": "First visit: ¥1,100 registration, valid at all ROCKY gyms (¥500 yearly renewal)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockyclimbing.com/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "7455a9fed4d36d95",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 34,
+   "class": "update",
+   "id": "seed-410",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥300; first rental free",
+      "note": "First visit: ¥1,100 registration, valid at all ROCKY gyms (¥500 yearly renewal)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockyclimbing.com/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "fcd197f970b95f95",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 35,
+   "class": "update",
+   "id": "g-016cfa0379",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330; free on the day you register",
+      "note": "First visit: ¥1,100 registration, valid at all Base Camp gyms"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://b-camp.jp/hanno/charge/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "f5d5eab04ae3694e",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 36,
+   "class": "update",
+   "id": "g-027d4e2c8f",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330; free on the day you register",
+      "note": "First visit: ¥1,100 registration, valid at all Base Camp gyms"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://b-camp.jp/shinjuku/charge/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "36b4ec6985841f62",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 37,
+   "class": "update",
+   "id": "g-150d4e4fca",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash, cards, e-money and PayPay",
+      "shoe_hire": "¥330; free on the day you register",
+      "note": "First visit: ¥1,100 registration, valid at all Base Camp gyms"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://b-camp.jp/edogawabashi/charge/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "7ca280f340d25962",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 38,
+   "class": "update",
+   "id": "g-845f52bdde",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash, cards, e-money and PayPay",
+      "shoe_hire": "¥330; free on the day you register",
+      "note": "First visit: ¥1,100 registration, valid at all Base Camp gyms"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://b-camp.jp/kawagoe/charge/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "c329428b85992134",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 39,
+   "class": "update",
+   "id": "g-e2864a4de4",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330; free on the day you register",
+      "note": "The gym says it will close for good on 25 July 2027. First visit: ¥1,100 registration, valid at all Base Camp gyms"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://b-camp.jp/shinbashi/charge/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "81856e5475d490a4",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 40,
+   "class": "update",
+   "id": "g-271ed72c15",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330; free on the day you register",
+      "note": "First visit: ¥2,200 registration (¥1,100 if registered at another PUMP gym)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://pump-climbing.com/gym/pump1/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "1f7b7526c3ce265f",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 41,
+   "class": "update",
+   "id": "g-f0c935db39",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330; first time free",
+      "note": "First visit: ¥2,200 registration (¥1,100 if registered at another PUMP gym)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://pump-climbing.com/gym/pump2/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "6b6a4ed2f7aa1ec9",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 42,
+   "class": "update",
+   "id": "g-9d6058b392",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "shoe_hire": "¥220; first time free",
+      "note": "First visit: ¥2,200 registration (¥1,100 if registered at another PUMP gym)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://pump-climbing.com/gym/bpump2/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "1d60d171224021f4",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 43,
+   "class": "update",
+   "id": "seed-406",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330; first time free",
+      "note": "First visit: ¥2,200 registration (¥1,100 if registered at another PUMP gym)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://pump-climbing.com/gym/akiba/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "d2387aa2a87bd986",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 44,
+   "class": "update",
+   "id": "seed-407",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "shoe_hire": "¥220; first time free",
+      "note": "First visit: ¥2,200 registration (¥1,100 if registered at another PUMP gym)"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://pump-climbing.com/gym/bpump/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "b89c054e7dfcd69a",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 45,
+   "class": "update",
+   "id": "g-4b4a986251",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; booking ahead is recommended for a first visit",
+      "payment": "Cash or PayPay",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/funabashi/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "33501f96b492d46d",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 46,
+   "class": "update",
+   "id": "g-b6c0194546",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; booking ahead is recommended for a first visit",
+      "payment": "Cash or PayPay",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/tsudanuma/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "180812d06935b532",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 47,
+   "class": "update",
+   "id": "g-f1ff2432cb",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; booking ahead is recommended for a first visit",
+      "payment": "Cash, cards, e-money and QR payment",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/kaihin-makuhari/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "23d45f554e1b1007",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 48,
+   "class": "update",
+   "id": "g-f277b39f92",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; booking ahead is recommended for a first visit",
+      "payment": "Cash or PayPay",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/kawasaki/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "b8bd43101bc0c9eb",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 49,
+   "class": "update",
+   "id": "g-f2796e3f1f",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; booking ahead is recommended for a first visit",
+      "payment": "Cash or PayPay",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/soga/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "c6ff0138452e77d1",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 50,
+   "class": "update",
+   "id": "g-f99ce5762c",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; booking ahead is recommended for a first visit",
+      "payment": "Cash or PayPay",
+      "shoe_hire": "¥440",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/tamachi/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "a77ad3668d4dbb61",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 51,
+   "class": "update",
+   "id": "g-0a82f7a1b0",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/honatsugi/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "3a3eeea2e904cac3",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 52,
+   "class": "update",
+   "id": "seed-431",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Booking recommended for a first visit",
+      "note": "First visit: ¥1,650 registration. Last entry 30 minutes before closing"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/tsunashima/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "20647c92192ef1aa",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 53,
+   "class": "update",
+   "id": "g-040cb8f7bc",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed, but new visitors must arrive while reception is staffed",
+      "english_help": "English page on the website",
+      "shoe_hire": "¥400",
+      "note": "Reception is unstaffed at times: Mon and Fri 10am–5pm, Tue to Thu 10am–2:30pm. First visit: ¥1,500 registration with shoes and a lesson"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://primeclimbing.com/price2/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "8a7e653134cb1fb6",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 54,
+   "class": "update",
+   "id": "g-2648503cd3",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cards, e-money and PayPay accepted",
+      "shoe_hire": "¥300",
+      "note": "First visit: ¥1,100 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://underground-climb.com/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "3cd6a88b5e766122",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 55,
+   "class": "update",
+   "id": "g-5a3527de6f",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cash, cards and electronic payment",
+      "shoe_hire": "¥300",
+      "note": "First visit: ¥1,000 registration, or ¥2,500 as an experienced visitor without registering"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://bouldering-bleau.com/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "cad60fd2725a4e36",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 56,
+   "class": "update",
+   "id": "g-90fa0f29e1",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; booking a first visit gives a two-hour discount",
+      "payment": "Cash, cards and PayPay; no debit cards or e-money",
+      "english_help": "English guide on the website",
+      "shoe_hire": "¥330; socks required",
+      "note": "First visit: ¥980 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://everfree-climbing.com/price/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "f7bff38e72114300",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 57,
+   "class": "update",
+   "id": "g-bf2121f388",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cash only",
+      "english_help": "English pages on the website",
+      "shoe_hire": "¥300; socks required",
+      "note": "Junior high school age and up. Members (¥1,000 registration) pay ¥300 less a day"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://runout.info/fee/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "9a1683d2ee4d89a1",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 58,
+   "class": "update",
+   "id": "g-d105c76f01",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cash, cards, PayPay and transit IC cards",
+      "shoe_hire": "¥300; free on a first visit",
+      "note": "First visit: ¥1,000 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://camelopardalis-tokyo.com/about-us/time-price.html"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "b14d6dfa39e79ada",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 59,
+   "class": "update",
+   "id": "seed-429",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash or PayPay",
+      "english_help": "Waiver available in English on the website",
+      "shoe_hire": "¥550",
+      "note": "First visit: ¥550 registration and a signed waiver"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://big-rock.jp/hiyoshi"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "190cab9f892597c7",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 60,
+   "class": "update",
+   "id": "seed-451",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "note": "First visit: ¥1,100 registration, rental included. Students bring ID; under 18 comes with a guardian"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://penguin-climb.com/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "aab50876b76ccbd7",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 61,
+   "class": "update",
+   "id": "seed-453",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Required for a first visit",
+      "payment": "Cards, QR payment, transit IC cards and cash",
+      "shoe_hire": "¥500",
+      "note": "Often unstaffed; add the gym on LINE to receive the door code"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://exciting-sancha.com/fee/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "60aed16cc2091634",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 62,
+   "class": "update",
+   "id": "seed-455",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cash only",
+      "note": "The visitor price needs your own gear; the one-hour pack includes rental and a first lesson"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://jandsnakano.wixsite.com/jandsnakano/q-a"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "37e0762cd71183ac",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 63,
+   "class": "update",
+   "id": "seed-456",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash, cards and e-money",
+      "shoe_hire": "Free, chalk included",
+      "note": "First visit: ¥1,000 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://thefactory-climbing.com/"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "03c7d8c3cf2a14d7",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  },
+  {
+   "line": 64,
+   "class": "update",
+   "id": "seed-413",
+   "changes": [
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed; you can register online beforehand",
+      "shoe_hire": "Free on a first visit",
+      "note": "First visit: ¥1,650 registration"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rocklands.tokyo/pricelist"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30"
+    }
+   ],
+   "expect_h": "5df91e8cd9433adc",
+   "update_reason": "Fill visitor facts from the gym's own site"
+  }
+ ]
+}

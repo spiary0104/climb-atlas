@@ -19,7 +19,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Network: no mainland hosting now (Supabase ~28% reachable on mainland networks; ICP needs a Chinese entity); roaming/eSIM
   guidance + a minimal offline "download a city" mode later. Plan: https://claude.ai/artifact/GVHNLJWVT6gdQyQCVSM4Lm
 - name_local (lists, leads in a matching UI language), address_local + Amap (gym page) shown; visitor info: shown when filled.
-  Visitor info: WeChat checks by someone with WeChat (owner note 2026-11-01).
+  Visitor info: WeChat checks by someone with WeChat (owner note 2026-11-01). Tokyo: batch 2026-12-30-tokyo-visitor-facts (64 gyms, owner applies); 9 gyms with outdated stored values are in its notes.md.
 - Map tiles: CARTO keyless under its non-commercial terms (owner 2026-11-01); if use turns commercial, fall back to OpenFreeMap.
 
 ## Gym data
