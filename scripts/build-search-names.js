@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Writes js/modules/search-names.js: every metro (metros.js) and every CN/JP/KR/TW region (regions.js) in each interface
+// Writes js/modules/search-names.js: every metro (metros.js) and every AU/CN/JP/KR/TW region (regions.js) in each interface
 // language, taken from the place labels the app already shows (js/modules/places-<code>.js), so "도쿄", "Londres" or "名古屋"
 // is found whatever the interface language. Run it after changing metros.js or a places file:  node scripts/build-search-names.js
 // tests/search-phrases.test.js fails when the file is out of date.
@@ -11,7 +11,7 @@ const { pathToFileURL } = require('url');
 const MODULES = path.join(__dirname, '..', 'js', 'modules');
 const OUT = path.join(MODULES, 'search-names.js');
 const LOCALES = ['zh-CN', 'zh-TW', 'ja', 'ko', 'de', 'fr', 'es', 'pt-BR'];
-const REGION_COUNTRIES = ['CN', 'JP', 'KR', 'TW'];      // where a region is, or is named after, its city
+const REGION_COUNTRIES = ['AU', 'CN', 'JP', 'KR', 'TW'];      // where a region is, or is named after, its city; AU: only abbreviations in regions.js
 const load = f => import(pathToFileURL(path.join(MODULES, f)).href);
 
 // "神奈川県（横浜）" -> 神奈川県, 神奈川, 横浜. "Aichi (Nagoya)" -> Aichi, Nagoya. In China the brackets hold the province

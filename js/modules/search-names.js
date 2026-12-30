@@ -106,6 +106,14 @@ export const METRO_NAMES = Object.freeze({
 });
 
 export const REGION_NAMES = Object.freeze({
+  'AU:NSW': "新南威尔士州|新南威爾斯州|ニューサウスウェールズ州|뉴사우스웨일스주|Neusüdwales|Nouvelle-Galles du Sud|Nueva Gales del Sur|Nova Gales do Sul",
+  'AU:VIC': "维多利亚州|維多利亞州|ビクトリア州|빅토리아주|Victoria",
+  'AU:QLD': "昆士兰州|昆士蘭州|クイーンズランド州|퀸즐랜드주|Queensland",
+  'AU:WA': "西澳大利亚州|西澳大利亞州|西オーストラリア州|서오스트레일리아주|Westaustralien|Australie-Occidentale|Australia Occidental|Austrália Ocidental",
+  'AU:SA': "南澳大利亚州|南澳大利亞州|南オーストラリア州|사우스오스트레일리아주|Südaustralien|Australie-Méridionale|Australia Meridional",
+  'AU:ACT': "首都领地|首都特區|首都特別地域|오스트레일리아 수도 준주|Australisches Hauptstadtterritorium|Territoire de la capitale australienne|Territorio de la Capital Australiana|Território da Capital Australiana",
+  'AU:TAS': "塔斯马尼亚州|塔斯馬尼亞州|タスマニア州|태즈메이니아주|Tasmanien|Tasmanie|Tasmania",
+  'AU:NT': "北领地|北領地|ノーザンテリトリー|노던 준주|Nordterritorium|Territoire du Nord|Territorio del Norte|Território do Norte",
   'CN:BEIJING': "北京|베이징|Peking|Pékin|Pequim",
   'CN:BENGBU': "蚌埠|벙부",
   'CN:CHANGCHUN': "长春|長春|창춘",

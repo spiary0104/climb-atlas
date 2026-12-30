@@ -9,7 +9,7 @@
 //   (search-phrases.js); a place may be followed by where it is ("paris france").
 import { fold, wordStarts } from './geo.js';
 import { isMetroName, metroKey, metroOf } from './metros.js';
-import { CITY_EXTRA_NAMES, CN_CITY_NAMES, COUNTRY_NAMES } from './place-names.js';
+import { CITY_EXTRA_NAMES, CN_CITY_NAMES, COUNTRY_NAMES, REGION_FULL_NAMES } from './place-names.js';
 import { METRO_NAMES, REGION_NAMES } from './search-names.js';
 import { normalize, phraseCores } from './search-phrases.js';
 
@@ -81,8 +81,11 @@ export function buildSearchIndex(spots, { countryLabels = {}, countryAlt = () =>
   const places = [...metros.values(), ...cities.values(), ...regions.values(), ...countries.values()];
   for(const e of places){
     // Native and Chinese names (place-names.js): a country by its own-language and Chinese names, a China city region by its
-    // Chinese name. Exact match ranks like a code; CJK prefixes match at every character like gym names.
-    const extra = e.kind === 'country' ? COUNTRY_NAMES[e.country] : e.kind === 'region' && e.country === 'CN' && CN_CITY_NAMES[e.state] ? [CN_CITY_NAMES[e.state]] : null;
+    // Chinese name, an Australian state by its full name. Exact match ranks like a code; CJK prefixes match at every character like gym names.
+    const full = e.kind === 'region' ? REGION_FULL_NAMES[e.key] : null;
+    if(full && e.label === e.state) e.secondary = full[0] + ' · ' + e.secondary;      // "NSW": New South Wales · Australia
+    const extra = e.kind === 'country' ? COUNTRY_NAMES[e.country] : full ? full
+      : e.kind === 'region' && e.country === 'CN' && CN_CITY_NAMES[e.state] ? [CN_CITY_NAMES[e.state]] : null;
     if(extra) for(const n of extra) e.codes.push(fold(n));
     const metroId = e.country + ':' + e.metro;
     const foreign = (e.metro ? [METRO_NAMES[metroId], ...(CITY_EXTRA_NAMES[metroId] || [])] : e.kind === 'region' ? [REGION_NAMES[e.key]] : [])

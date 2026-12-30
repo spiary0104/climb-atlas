@@ -42,6 +42,13 @@ export const CITY_EXTRA_NAMES = Object.freeze({
   'US:san-francisco-bay-area': ['SF', '旧金山', '舊金山', '三藩市', 'サンフランシスコ', '샌프란시스코'],
 });
 
+// Regions the map labels by abbreviation (regions.js has only "NSW"): the full name first (shown in
+// results), then other names people type. The ACT's gyms are all in Canberra.
+export const REGION_FULL_NAMES = Object.freeze({
+  'AU:NSW': ['New South Wales'], 'AU:VIC': ['Victoria'], 'AU:QLD': ['Queensland'], 'AU:WA': ['Western Australia'], 'AU:SA': ['South Australia'],
+  'AU:ACT': ['Australian Capital Territory', 'Canberra'], 'AU:TAS': ['Tasmania'], 'AU:NT': ['Northern Territory'],
+});
+
 // China city regions (regions.js STATES_BY_COUNTRY.CN codes) in Simplified Chinese.
 export const CN_CITY_NAMES = Object.freeze({
   BEIJING: '北京', CHANGCHUN: '长春', CHANGSHA: '长沙', CHANGZHOU: '常州', CHENGDU: '成都', CHONGQING: '重庆', DALI: '大理',
