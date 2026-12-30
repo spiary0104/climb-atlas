@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-30-tokyo-corrections",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "2826b55e4602bd87ac9af050f9be33d26ecc78fc1d140ffc1cb0f35b2d37e6d9",
+  "payload_sha256": "44d932ac5805fdaac1ed82904ebb30d6c0001320c110bd088b823258c555f7fe",
+  "confirm_token": "35530dae1bce5aab",
+  "live_state_sha256": "85ec3b03397e73ad9bea0daacf7ab8f0f37b55d3c6b68619aa6d21af8d790e7f",
+  "rows_updated": 0,
+  "approved_before": 4063,
+  "approved_after": 4063,
+  "changes": [],
+  "rows_info_filled": 8,
+  "info_filled": [
+    {
+      "id": "g-64d95e6af3",
+      "fields": [
+        "hours",
+        "day_pass",
+        "visitor",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "1pm–11pm",
+          "mon": "1pm–11pm",
+          "sat": "10am–10pm",
+          "sun": "10am–9pm",
+          "thu": "1pm–11pm",
+          "tue": "1pm–11pm",
+          "wed": "1pm–11pm"
+        },
+        "day_pass": "¥1,760 adult weekday, ¥1,980 weekend/holiday (tax incl.)",
+        "visitor": null,
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "c850f17325ab4401",
+      "after_h": "c850f17325ab4401"
+    },
+    {
+      "id": "g-e7a431952a",
+      "fields": [
+        "hours",
+        "day_pass",
+        "visitor",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "1pm–11pm",
+          "mon": "1pm–11pm",
+          "sat": "10am–10pm",
+          "sun": "10am–9pm",
+          "thu": "1pm–11pm",
+          "tue": "1pm–11pm",
+          "wed": "1pm–11pm"
+        },
+        "day_pass": "¥1,760 adult weekday, ¥1,980 weekend/holiday (tax incl.)",
+        "visitor": null,
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "10223d718c1f2ad0",
+      "after_h": "10223d718c1f2ad0"
+    },
+    {
+      "id": "g-478f41fdba",
+      "fields": [
+        "hours",
+        "day_pass",
+        "visitor",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–11pm",
+          "mon": "10am–11pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "10am–11pm",
+          "tue": "10am–11pm",
+          "wed": "10am–11pm"
+        },
+        "day_pass": "¥2,200 adult, ¥1,650 student",
+        "visitor": null,
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b24b6306b7b6ee69",
+      "after_h": "b24b6306b7b6ee69"
+    },
+    {
+      "id": "g-6419a4e7b5",
+      "fields": [
+        "hours",
+        "day_pass",
+        "visitor",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "2pm–10pm",
+          "mon": "2pm–10pm",
+          "sat": "9am–6pm",
+          "sun": "9am–6pm",
+          "thu": "2pm–10pm",
+          "tue": "2pm–10pm",
+          "wed": "2pm–10pm"
+        },
+        "day_pass": "¥2,300 men / ¥1,700 women and student (weekday rate)",
+        "visitor": null,
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "cf4ef8d1dd97ca26",
+      "after_h": "cf4ef8d1dd97ca26"
+    },
+    {
+      "id": "g-4847fac950",
+      "fields": [
+        "hours",
+        "day_pass",
+        "visitor",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "¥2,300 men / ¥1,700 women, student weekday; ¥2,400 / ¥1,800 weekend",
+        "visitor": null,
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "addc72814f23d496",
+      "after_h": "addc72814f23d496"
+    },
+    {
+      "id": "seed-449",
+      "fields": [
+        "hours",
+        "day_pass",
+        "visitor",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10:30am–10:30pm",
+          "mon": "Closed",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "10:30am–10:30pm",
+          "tue": "10:30am–10:30pm",
+          "wed": "10:30am–10:30pm"
+        },
+        "day_pass": "¥1,980 adult weekday, ¥2,310 weekend/holiday",
+        "visitor": null,
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "989d97516a8fc58e",
+      "after_h": "989d97516a8fc58e"
+    },
+    {
+      "id": "seed-408",
+      "fields": [
+        "hours",
+        "day_pass",
+        "visitor",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–11pm",
+          "mon": "10am–11pm",
+          "sat": "8am–11pm",
+          "sun": "8am–11pm",
+          "thu": "10am–11pm",
+          "tue": "10am–11pm",
+          "wed": "10am–11pm"
+        },
+        "day_pass": "¥2,200 adult, ¥1,650 student/senior",
+        "visitor": null,
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "9a7b99c4f5cbe4ad",
+      "after_h": "9a7b99c4f5cbe4ad"
+    },
+    {
+      "id": "g-d4f4c087b5",
+      "fields": [
+        "hours",
+        "day_pass",
+        "visitor",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–11pm",
+          "mon": "7am–11pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–11pm"
+        },
+        "day_pass": "¥1,760–¥2,200 adult weekday, ¥1,980–¥2,420 weekend (door price by entry time)",
+        "visitor": null,
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "c632c678f6c0f7f3",
+      "after_h": "c632c678f6c0f7f3"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 8,
+    "problems": []
+  },
+  "started_at": "2026-12-30T13:29:06.499Z",
+  "finished_at": "2026-12-30T13:29:13.034Z",
+  "ids": [
+    "g-64d95e6af3",
+    "g-e7a431952a",
+    "g-478f41fdba",
+    "g-6419a4e7b5",
+    "g-4847fac950",
+    "seed-449",
+    "seed-408",
+    "g-d4f4c087b5"
+  ]
+}
