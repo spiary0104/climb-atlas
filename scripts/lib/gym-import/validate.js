@@ -6,6 +6,7 @@ const path = require('path');
 const { pathToFileURL } = require('url');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..');
+const { isDeepStrictEqual } = require('util');
 const { garbledPaths } = require('./encoding');
 const TYPES = ['indoor-bouldering', 'top-rope', 'lead-climbing', 'board-room'];   // tests/import-validate.test.js checks this against TYPE_LABELS
 const ID_NEW = /^g-[0-9a-f]{10,40}$/;
@@ -49,7 +50,7 @@ const isIdentitySet = set => !!set && typeof set === 'object' && !Array.isArray(
 const typesOutOfOrder = v => Array.isArray(v) && v.some((t, i) => t !== TYPES.filter(x => v.includes(x))[i]);
 // Does `v` equal the gym's current value of `field`? (types: as a set, because the index stores them sorted and the content hash ignores their order)
 const sameIdentityValue = (field, v, cur) => (field === 'types' ? JSON.stringify([...(v || [])].sort()) === JSON.stringify([...(cur || [])].sort()) : v === cur);
-const UPDATE_KEYS = new Set(['id', 'intent', 'set', 'reason', 'source', 'expect_h', 'repair']);
+const UPDATE_KEYS = new Set(['id', 'intent', 'set', 'reason', 'source', 'expect_h', 'repair', 'replaces']);
 // expect_h: the gym's content hash (index-store h) when the update was researched; the plan and the updater refuse the update
 // if the gym no longer has exactly that content.
 const EXPECT_H = /^[0-9a-f]{16}$/;
@@ -267,6 +268,31 @@ function repairErrors(rec) {
   return facts.filter(k => !set[k] || !['string', 'object'].includes(typeof set[k]) || !/[^\u0000-\u007f]/.test(JSON.stringify(set[k]))).map(k => err(`${k} has only plain characters, so there is nothing to repair`));
 }
 
+// {"replaces":{...}} on an information update (a correction): the exact production value of every field in "set" when the gym was researched (null = empty).
+// updater.js writes only while production still holds exactly those values. Only the sourced facts and their provenance trio; a value can be replaced or
+// restated, never cleared, and the new check date is never older than the one it replaces.
+const CORRECTABLE = Object.freeze([...NEEDS_PROVENANCE, ...PROVENANCE_FIELDS]);
+function replacesErrors(rec) {
+  if (rec.replaces === undefined) return [];
+  const err = message => ({ code: 'bad-replaces', field: 'replaces', message }), obj = v => !!v && typeof v === 'object' && !Array.isArray(v);
+  if (rec.repair !== undefined) return [err('a record is either a correction ("replaces") or an encoding repair ("repair"), never both')];
+  if (!obj(rec.replaces)) return [err('replaces must be an object with the current production value of every field in "set"')];
+  const set = obj(rec.set) ? rec.set : {}, old = rec.replaces, out = [], held = k => old[k] !== null;
+  const bad = Object.keys(set).filter(k => !CORRECTABLE.includes(k));
+  if (bad.length) out.push(err(`a correction sets only ${CORRECTABLE.join(' / ')} (not ${bad.join(', ')})`));
+  const missing = Object.keys(set).filter(k => old[k] === undefined), extra = Object.keys(old).filter(k => set[k] === undefined);
+  if (missing.length) out.push(err(`replaces must state the current value of ${missing.join(', ')} (null if it is empty)`));
+  if (extra.length) out.push(err(`replaces names ${extra.join(', ')}, which "set" does not change`));
+  if (out.length) return out;
+  if (!Object.keys(old).some(held)) out.push(err('every replaced value is null, so this is a plain fill: leave "replaces" out'));
+  if (Object.keys(set).every(k => isDeepStrictEqual(set[k], old[k]))) out.push(err('the new values equal the current ones, so there is nothing to correct'));
+  const trio = PROVENANCE_FIELDS.filter(held).length;
+  if (trio && trio < PROVENANCE_FIELDS.length) out.push(err(`${PROVENANCE_FIELDS.join(' + ')} are held together or not at all`));
+  if (trio && !(isStr(old.info_checked_on) && isRealDate(old.info_checked_on))) out.push(err('replaces.info_checked_on must be the stored date, YYYY-MM-DD'));
+  else if (trio && isStr(set.info_checked_on) && set.info_checked_on < old.info_checked_on) out.push(err(`info_checked_on ${set.info_checked_on} is older than the stored ${old.info_checked_on}; a correction needs a check at least as recent`));
+  return out;
+}
+
 // Validate a "new gym" record (intent omitted or "new").
 async function validateNewRecord(rec) {
   const d = await deps(), errors = [], warnings = [];
@@ -298,7 +324,7 @@ async function validateUpdateRecord(rec) {
   for (const k of Object.keys(rec)) if (!UPDATE_KEYS.has(k)) errors.push({ code: 'unknown-field', field: k, message: `unknown field "${k}" in an update record (allowed: ${[...UPDATE_KEYS].join(', ')}); put changed fields under "set"` });
   if (!isStr(rec.id) || !ID_ANY.test(rec.id)) errors.push({ code: 'bad-id', field: 'id', message: 'an update must name the existing gym id' });
   if (rec.expect_h !== undefined && (!isStr(rec.expect_h) || !EXPECT_H.test(rec.expect_h))) errors.push({ code: 'bad-expect-h', field: 'expect_h', message: 'expect_h must be the 16-hex content hash of the gym when the update was researched' });
-  errors.push(...garbledErrors(rec), ...repairErrors(rec));
+  errors.push(...garbledErrors(rec), ...repairErrors(rec), ...replacesErrors(rec));
   if (!isStr(rec.reason) || rec.reason.trim().length < 8) errors.push({ code: 'reason-required', field: 'reason', message: 'an update needs a reason (>= 8 chars) explaining why the existing data is being changed' });
   if (!rec.set || typeof rec.set !== 'object' || Array.isArray(rec.set) || !Object.keys(rec.set).length) errors.push({ code: 'empty-update', field: 'set', message: '"set" must be an object with at least one changed field' });
   else {
