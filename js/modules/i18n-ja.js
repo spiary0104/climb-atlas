@@ -315,7 +315,7 @@ export default {
   'place.areas': 'エリア',
   'place.otherAreas': 'その他のエリア',
   'place.gyms': 'ジム',
-  'place.browseMap': '地図で見る',
+  'place.browseMap': '地図で見る', 'place.openFirst': '営業中のジムを先に表示',
   'place.cityCount': { one: '{count}都市', other: '{count}都市' },
   'place.regionCount': { one: '{count}地域', other: '{count}地域' },
   'place.areaCount': { one: '{count}エリア', other: '{count}エリア' },

@@ -317,7 +317,7 @@ export default {
   'place.areas': 'Areas',
   'place.otherAreas': 'Other areas',
   'place.gyms': 'Gyms',
-  'place.browseMap': 'Browse on the map',
+  'place.browseMap': 'Browse on the map', 'place.openFirst': 'Open now first',
   'place.cityCount': { one: '{count} city', other: '{count} cities' },
   'place.regionCount': { one: '{count} region', other: '{count} regions' },
   'place.areaCount': { one: '{count} area', other: '{count} areas' },

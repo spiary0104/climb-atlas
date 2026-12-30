@@ -44,6 +44,8 @@ export function websiteLabel(url){
 // Monday-first weekday key for a date (the visitor's own day; gyms carry no time zone).
 export const todayKey = (date = new Date()) => DAY_KEYS[(date.getDay() + 6) % 7];
 // The practical facts the contribution prompt asks for (sec. 8.2): when none is known, the prompt shows.
+// The day pass text for a list: the gym's own words, or '' when unknown or stored with broken characters ("10 â‚¬").
+export const listDayPass = v => { const s = str(v); return /[ÃÂ][\u0080-\u00bf]|â[‚€]/.test(s) ? '' : s; };
 export const hasPracticalInfo = g => !!(g && (websiteLabel(g.website) || cleanHours(g.hours) || str(g.day_pass)));
 
 // ===== Gym page ======================================================================================================
