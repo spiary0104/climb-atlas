@@ -24,6 +24,8 @@
 //   after    approved, hash = expect_h, and every field in `set` equals the record (hours / facilities: deep equality; facilities are
 //            compared in order, which is why validate.js requires the record in the canonical FACILITIES order)
 //   changed  anything else (a field already holds another value, e.g. a community edit approved since the research) -> refused
+// The one exception to fill-only is {"repair":"encoding"} (hours / day_pass): before = production holds exactly the damaged form (UTF-8 read as Windows-1252,
+// encoding.js) of the recorded value and the identical provenance trio. Any other value is "changed" and refused, so only broken characters can be replaced.
 // All before = a fresh update; all after = already applied (nothing to write); a mix = refused (never merged).
 //
 // The same path also runs RETIRE records ({"intent":"retire"}: an approved gym that is closed or a confirmed duplicate becomes
@@ -45,6 +47,7 @@ const P = require('./plan');
 const S = require('./index-store');
 const T = require('./target');
 const MF = require('./manifest');
+const { garbleValue } = require('./encoding');
 const { liveStateSha, drift } = require('./importer');
 
 const UPDATER_VERSION = 1;
@@ -106,6 +109,11 @@ function stateOfInfo(live, rec) {
   const h = S.toEntry(live).h, fields = Object.keys(rec.set), hashOk = (fields.includes('notes') ? S.toEntry({ ...live, notes: null }).h : h) === rec.expect_h;
   if (hashOk && fields.every(f => isDeepStrictEqual(live[f], rec.set[f]))) return { state: 'after', h, updatedAt: live.updated_at };
   // The provenance trio is fill-only too: a held trio is accepted only when it is exactly the record's (another fill of the same source), never replaced.
+  // An encoding repair replaces a value, so its before state is exact: the live value is the damaged form of the record's, character for character.
+  if (rec.repair === 'encoding') {
+    const damaged = f => (V.PROVENANCE_FIELDS.includes(f) ? isDeepStrictEqual(live[f], rec.set[f]) : isDeepStrictEqual(live[f], garbleValue(rec.set[f])));
+    return hashOk && fields.every(damaged) ? { state: 'before', h, updatedAt: live.updated_at } : { state: 'changed', h, notDamaged: fields.filter(f => !damaged(f)) };
+  }
   const free = f => emptyInfo(f, live[f]) || (V.PROVENANCE_FIELDS.includes(f) && isDeepStrictEqual(live[f], rec.set[f]));
   if (hashOk && fields.every(free)) return { state: 'before', h, updatedAt: live.updated_at };
   return { state: 'changed', h, filled: fields.filter(f => !free(f) && !isDeepStrictEqual(live[f], rec.set[f])) };
@@ -206,7 +214,7 @@ async function runUpdate(opts) {
     add('PASS', 'batch valid', `${recs.length - nr} update(s) (${recs.length - nr - ni - nd} location, ${ni} gym information${nd ? `, ${nd} identity` : ''}) and ${nr} retirement(s): location updates change only ${T.LOCATION_FIELDS.join('/')} (lat+lng together, addresses non-empty); information updates only fill ${T.INFO_FIELDS.join('/')}${nd ? `; identity updates only correct ${T.IDENTITY_FIELDS.join('/')} (trimmed single-line text, types from the allowed list in canonical order)` : ''}, one family per record; retirements only set status rejected + the reason; expect_h and source on every record, one per gym`);
   }
   if (fails().length) return refuse();
-  res.updates = recs.filter(x => x.rec.intent === 'update').map(x => ({ id: x.rec.id, set: x.rec.set, expect_h: x.rec.expect_h }));
+  res.updates = recs.filter(x => x.rec.intent === 'update').map(x => ({ id: x.rec.id, set: x.rec.set, expect_h: x.rec.expect_h, ...(x.rec.repair ? { repair: x.rec.repair } : {}) }));
   res.retires = recs.filter(x => x.rec.intent === 'retire').map(x => ({ id: x.rec.id, reason_code: x.rec.reason_code, reason: x.rec.reason, ...(x.rec.duplicate_of ? { duplicate_of: x.rec.duplicate_of } : {}), expect_h: x.rec.expect_h }));
   res.payloadSha = sha256(JSON.stringify(T.opsPayload(res.updates, res.retires)));   // update-only batches: unchanged (the updates alone)
   const ids = recs.map(x => x.rec.id);                            // every target, in record order
@@ -293,7 +301,9 @@ async function runUpdate(opts) {
       // Fill-only: a gym-information field that already holds a value (e.g. a community edit approved since the research) is never overwritten.
       const filled = changed.filter(x => x.filled && x.filled.length);
       if (filled.length) add('FAIL', 'fill-only: gym information already set in production', `${sample(filled.map(x => `${x.id} "${res.names[x.id]}": ${x.filled.join(' + ')} already ${x.filled.length > 1 ? 'have values' : 'has a value'}`), 4)}. Gym information is only ever filled in, never overwritten; drop these gyms/fields from the batch. Nothing was written.`);
-      const rest = changed.filter(x => !(x.filled && x.filled.length));
+      const other = changed.filter(x => x.notDamaged && x.notDamaged.length);
+      if (other.length) add('FAIL', 'encoding repair: production holds exactly the damaged text', `${sample(other.map(x => `${x.id} "${res.names[x.id]}": ${x.notDamaged.join(' + ')}`), 4)} is not the damaged form of the recorded value (edited since?); drop these gyms from the batch. Nothing was written.`);
+      const rest = changed.filter(x => !(x.filled && x.filled.length) && !(x.notDamaged && x.notDamaged.length));
       if (rest.length) add('FAIL', 'production still has the researched content (expect_h)', `${rest.length} gym(s) changed in production since the research and are not in the updated state either: ${sample(rest.map(x => x.id))}. Nothing will be overwritten; re-research them.`);
       return refuse();
     }
@@ -469,9 +479,14 @@ function renderUpdateReport(res) {
     L.push('', `## ${res.mode === 'apply' ? 'Updated' : 'Would update'} (${locUpdates.length} gyms, ${fields} field changes; nothing else changes)`, '');
     locUpdates.forEach((u, i) => L.push(`${String(i + 1).padStart(3)}. ${u.id}  ${res.names[u.id]}  ${Object.keys(u.set).join('+')}${res.moves[u.id] !== undefined ? `  pin moves ${res.moves[u.id]} m` : ''}`));
   }
-  if (infoUpdates.length && res.state === 'fresh' && res.names) {
-    L.push('', `## ${res.mode === 'apply' ? 'Filled' : 'Would fill'} gym information (${infoUpdates.length} gyms; only fields that are empty in production are filled, nothing is overwritten, nothing else changes)`, '');
-    infoUpdates.forEach((u, i) => L.push(`${String(i + 1).padStart(3)}. ${u.id}  ${res.names[u.id]}  ${V.describeInfoSet(u.set)}`));
+  const fills = infoUpdates.filter(u => !u.repair), repairs = infoUpdates.filter(u => u.repair);
+  if (fills.length && res.state === 'fresh' && res.names) {
+    L.push('', `## ${res.mode === 'apply' ? 'Filled' : 'Would fill'} gym information (${fills.length} gyms; only fields that are empty in production are filled, nothing is overwritten, nothing else changes)`, '');
+    fills.forEach((u, i) => L.push(`${String(i + 1).padStart(3)}. ${u.id}  ${res.names[u.id]}  ${V.describeInfoSet(u.set)}`));
+  }
+  if (repairs.length && res.state === 'fresh' && res.names) {
+    L.push('', `## ${res.mode === 'apply' ? 'Repaired' : 'Would repair'} broken characters (${repairs.length} gym${repairs.length === 1 ? '' : 's'}; production holds exactly the damaged form of each text, nothing else changes)`, '');
+    repairs.forEach((u, i) => L.push(`${String(i + 1).padStart(3)}. ${u.id}  ${res.names[u.id]}  ${V.INFO_FIELDS.filter(f => f in u.set && !V.PROVENANCE_FIELDS.includes(f)).join(' + ')}`));
   }
   if (idUpdates.length && res.state === 'fresh' && res.names && res.identityBefore) {
     const show = v => (Array.isArray(v) ? v.join('+') : String(v));
