@@ -94,3 +94,17 @@ test('About video: plays muted once in view; never for reduced motion or data sa
   assert.equal(runVideo({ refuse: true }).plays, 1, 'a refused autoplay is caught');
   assert.equal(runVideo({ reduce: true }).plays, 0); assert.equal(runVideo({ saveData: true }).plays, 0);
 });
+
+test('side wall: a small seamless tile beside Regions, Log and Me only, on wide screens (DESIGN.md 13C)', () => {
+  const svg = read('assets/art/side-wall.svg');
+  assert.match(svg, /^<svg[^>]*viewBox="0 0 900 900"/);
+  assert.ok(!/<script|href=|<image|<foreignObject/i.test(svg) && svg.length < 60000);
+  const css = read('css/page.css');
+  const block = /@media \(min-width:1280px\)\{\n([\s\S]*?)\n\}/.exec(css.split('\r\n').join('\n'));
+  assert.ok(block, 'the wall is limited to wide screens');
+  const [wall, column] = block[1].split('\n');
+  for (const r of [wall, column]) assert.deepEqual(r.match(/data-area="[a-z]+"/g), ['data-area="regions"', 'data-area="log"', 'data-area="me"']);
+  assert.match(wall, /\.page-view\{background:[^}]*assets\/art\/side-wall\.svg/);
+  assert.match(column, /\.page-view > \.page\{min-height:100%;background:var\(--color-surface-canvas\)/, 'text sits on plain paper');
+  assert.match(read('js/modules/router.js'), /dataset\.area = AREA\[current\.name\] \|\| ''/);
+});

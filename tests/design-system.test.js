@@ -289,9 +289,9 @@ test('mascot: brand marks only where sec. 12.2 allows (START, wordmark lockup, d
   assert.match(read('css/components.css'), /\.mascot--spot\{width:var\(--size-mascot-spot\)/);
 });
 
-test('page header art (sec. 13A): three decorative scenes, plain vector shapes, no character, only on Regions and signed-out Log/Me', async () => {
+test('page header art (sec. 13A): three decorative scenes and the side wall, plain vector shapes, no character, only on Regions and signed-out Log/Me', async () => {
   const art = fs.readdirSync(path.join(ROOT, 'assets/art')).filter(n => n.endsWith('.svg')).sort();
-  assert.deepEqual(art, ['log-still-life.svg', 'me-shelf.svg', 'regions-wall.svg']);
+  assert.deepEqual(art, ['log-still-life.svg', 'me-shelf.svg', 'regions-wall.svg', 'side-wall.svg']);   // side-wall: sec. 13C
   for (const n of art) {
     const svg = read('assets/art/' + n);
     assert.ok(!/<script|\son[a-z]+=|javascript:|href=|<image|<foreignObject|gradient|<filter/i.test(svg), n + ': plain flat vector shapes');
