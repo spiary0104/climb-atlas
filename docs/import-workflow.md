@@ -340,7 +340,7 @@ first reads production (`select=name_local,...&limit=1`, GET only) and is refuse
 
 ### Filling gym information (website, hours, day pass, facilities, notes)
 A maintenance batch can also **fill** the public gym-information fields `website`, `hours`, `day_pass`, `facilities` (migration `20261004000100`) and `notes` on existing approved gyms, through the
-same updater, gates and verification as a location update. It only ever fills empty fields; nothing is overwritten.
+same updater, gates and verification as a location update. It only ever fills empty fields; nothing is overwritten (to change a stored value, see "Correcting outdated hours, prices and visitor facts").
 
 Record: `{"intent":"update","id":"seed-884","expect_h":"<16 hex>","reason":"why (>= 8 chars)","source":"<official URL>","set":{"website":"https://…","hours":{"mon":"6am–10pm","sat":"8am–6pm"},"day_pass":"A$28 adult, A$22 concession","facilities":["cafe","shoe-hire","parking"]}}`
 - `set` holds any of `website`, `hours`, `day_pass`, `facilities`, `notes`, `name_local`, `address_local`, `visitor`, `info_source`, `info_source_kind`, `info_checked_on`, `aliases` (an *info update*) **or** `address/lat/lng` (a location update), never both families in one record; one record per gym (so a gym
@@ -404,8 +404,23 @@ node scripts/gym-import.js import <batch> --verify     # afterwards; then build-
 Text damaged by a wrong decoding (UTF-8 read as Windows-1252: `10 â‚¬` for `10 €`) is refused by `validate` in every field of every record (`garbled-text`, `scripts/lib/gym-import/encoding.js`), and again at the write.
 Write record files as UTF-8; in Windows PowerShell 5.1, `Get-Content` without `-Encoding UTF8` produces exactly this damage. Two batches of November 2026 (`2026-11-23-es-info`, `2026-11-27-us-east-info`) were staged with it.
 
-An information update with `"repair":"encoding"` is the one exception to fill-only: `set` holds the readable `hours` and/or `day_pass` plus the gym's **existing** provenance trio, unchanged. It is accepted only while
+An information update with `"repair":"encoding"` is an exception to fill-only: `set` holds the readable `hours` and/or `day_pass` plus the gym's **existing** provenance trio, unchanged. It is accepted only while
 production holds exactly the damaged form of the recorded text, character for character, and the same trio; an edited, empty or differently damaged value refuses the whole batch. Same gates, token, write and verification as a fill.
+
+### Correcting outdated hours, prices and visitor facts (`"replaces"`)
+When a gym's own site now says something else, an information update with `replaces` changes the stored value. `replaces` states the **exact current production value** of every field in `set` (`null` if empty):
+```
+{"intent":"update","id":"g-…","expect_h":"<16 hex>","reason":"price changed on the gym's site","source":"https://gym.example/price",
+ "set":{"day_pass":"¥1,870 adult","hours":{"mon":"1pm–11pm"},"info_source":"https://gym.example/price","info_source_kind":"official-site","info_checked_on":"2026-12-30"},
+ "replaces":{"day_pass":"¥1,760 adult","hours":{"mon":"1pm–11pm"},"info_source":null,"info_source_kind":null,"info_checked_on":null}}
+```
+- `set` holds only `hours`, `day_pass`, `visitor` and the provenance trio (required, official sources only, as for a fill). Each value is replaced whole (all days, the whole `visitor` object); nothing can be cleared.
+- The source and date on the page cover hours, price and visitor facts together. So **every one of them that production holds must be in the record**, checked on the source; repeat an unchanged value in both `set` and `replaces`.
+  A stored fact that is left out refuses the batch (`correction: every stored fact is restated`).
+- `info_checked_on` may not be older than the stored date. A record that changes nothing, or replaces only empty fields, is invalid.
+- If production holds any other value (an edit since the research), the whole batch is refused. Same gates, token, write and verification as a fill; `report.md` and the dry run show old → new, and `manifest.json` keeps the old
+  values (`info_filled[].replaced`). To undo one, stage a correction with the values swapped and a current check of the source.
+- Not with `repair` in one record; text with broken characters needs the encoding repair first.
 
 ### Correcting gym identity (name, suburb, type tags)
 A maintenance batch can **correct** the `name`, `suburb` and `types` of existing approved gyms (a wrong or outdated name, a mistyped suburb, missing/extra type tags) through the same updater, gates, pin and
