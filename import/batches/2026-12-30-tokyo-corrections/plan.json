@@ -1,0 +1,549 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-30-tokyo-corrections",
+ "index": {
+  "sha256": "f571f550b80ddf17c331b50b29cb57c417da1a1fd1c0cbd106cbee904a40449a",
+  "count": 4063,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [
+  "2026-12-27-cn-held-and-banana"
+ ],
+ "counts": {
+  "records": 8,
+  "new": 0,
+  "existing": 0,
+  "update": 8,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "2826b55e4602bd87ac9af050f9be33d26ecc78fc1d140ffc1cb0f35b2d37e6d9",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "g-64d95e6af3",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "1pm–11pm",
+      "mon": "1pm–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–9pm",
+      "thu": "1pm–11pm",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm"
+     },
+     "after": {
+      "mon": "1pm–11pm",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm",
+      "thu": "1pm–11pm",
+      "fri": "1pm–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥1,760 adult weekday, ¥1,980 weekend/holiday (tax incl.)",
+     "after": "¥1,870 adult weekday, ¥2,090 weekend/holiday (tax incl.)",
+     "corrects": true
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash only",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,320 registration, valid at both WESTROCK gyms"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.westrock-climbing.com/hours_price/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c850f17325ab4401",
+   "update_reason": "Correct outdated day pass price, and add visitor facts, from the gym's own site"
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "g-e7a431952a",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "1pm–11pm",
+      "mon": "1pm–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–9pm",
+      "thu": "1pm–11pm",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm"
+     },
+     "after": {
+      "mon": "1pm–11pm",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm",
+      "thu": "1pm–11pm",
+      "fri": "1pm–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥1,760 adult weekday, ¥1,980 weekend/holiday (tax incl.)",
+     "after": "¥1,870 adult weekday, ¥2,090 weekend/holiday (tax incl.)",
+     "corrects": true
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash only",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,320 registration, valid at both WESTROCK gyms"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.westrock-climbing.com/hours_price/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30",
+     "corrects": true
+    }
+   ],
+   "expect_h": "10223d718c1f2ad0",
+   "update_reason": "Correct outdated day pass price, and add visitor facts, from the gym's own site"
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "g-478f41fdba",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "mon": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm",
+      "thu": "10am–11pm",
+      "fri": "10am–11pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥2,200 adult, ¥1,650 student",
+     "after": "¥2,420 adult, ¥2,200 for 2 hours, ¥1,870 student",
+     "corrects": true
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "payment": "Cash or PayPay",
+      "note": "First visit: ¥1,650 registration. Unstaffed 6am–10am and until 2am: only age 18+ with own shoes, after signing up with staff"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/yokohama/price/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30",
+     "corrects": true
+    }
+   ],
+   "expect_h": "b24b6306b7b6ee69",
+   "update_reason": "Correct outdated day pass price, and add visitor facts, from the gym's own site"
+  },
+  {
+   "line": 4,
+   "class": "update",
+   "id": "g-6419a4e7b5",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "2pm–10pm",
+      "mon": "2pm–10pm",
+      "sat": "9am–6pm",
+      "sun": "9am–6pm",
+      "thu": "2pm–10pm",
+      "tue": "2pm–10pm",
+      "wed": "2pm–10pm"
+     },
+     "after": {
+      "mon": "2pm–10pm",
+      "tue": "2pm–10pm",
+      "wed": "2pm–10pm",
+      "thu": "2pm–10pm",
+      "fri": "2pm–10pm",
+      "sat": "9am–6pm",
+      "sun": "9am–6pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥2,300 men / ¥1,700 women and student (weekday rate)",
+     "after": "¥2,400 men, ¥1,800 women and student",
+     "corrects": true
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration. Last entry one hour before closing"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/kasukabe/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cf4ef8d1dd97ca26",
+   "update_reason": "Correct outdated day pass price, and add visitor facts, from the gym's own site"
+  },
+  {
+   "line": 5,
+   "class": "update",
+   "id": "g-4847fac950",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "mon": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "3pm–10pm",
+      "thu": "3pm–10pm",
+      "fri": "3pm–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥2,300 men / ¥1,700 women, student weekday; ¥2,400 / ¥1,800 weekend",
+     "after": "¥2,400 men, ¥1,800 women and student",
+     "corrects": true
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Not needed",
+      "shoe_hire": "¥330",
+      "note": "Hours are the staffed times; come then for a first visit. Climbers already registered with D.Bouldering can enter 24 hours"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.d-b-c.jp/top/tachikawa/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30",
+     "corrects": true
+    }
+   ],
+   "expect_h": "addc72814f23d496",
+   "update_reason": "Correct outdated opening hours and day pass price, and add visitor facts, from the gym's own site"
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "seed-449",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10:30am–10:30pm",
+      "mon": "Closed",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10:30am–10:30pm",
+      "tue": "10:30am–10:30pm",
+      "wed": "10:30am–10:30pm"
+     },
+     "after": {
+      "mon": "Closed",
+      "tue": "10:30am–10:30pm",
+      "wed": "10:30am–10:30pm",
+      "thu": "10:30am–10:30pm",
+      "fri": "10:30am–10:30pm",
+      "sat": "10am–8:30pm",
+      "sun": "10am–8:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥1,980 adult weekday, ¥2,310 weekend/holiday",
+     "after": "¥2,090 adult weekday, ¥2,420 weekend/holiday; student ¥1,650 / ¥1,870",
+     "corrects": true
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥1,650 registration. If Monday is a holiday, closed on Tuesday instead"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://energy-climbing.co.jp/urawa/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30",
+     "corrects": true
+    }
+   ],
+   "expect_h": "989d97516a8fc58e",
+   "update_reason": "Correct outdated opening hours and day pass price, and add visitor facts, from the gym's own site"
+  },
+  {
+   "line": 7,
+   "class": "update",
+   "id": "seed-408",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "mon": "24 hours",
+      "tue": "24 hours",
+      "wed": "24 hours",
+      "thu": "24 hours",
+      "fri": "24 hours",
+      "sat": "24 hours",
+      "sun": "24 hours"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥2,200 adult, ¥1,650 student/senior",
+     "after": "¥2,200 adult, ¥1,650 student/senior",
+     "corrects": true
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "payment": "Cash, cards, QR and IC payments",
+      "shoe_hire": "¥330",
+      "note": "First visit: ¥550 registration, in staffed hours (weekdays 2pm–9pm, weekends 10am–9pm). Unstaffed times need prior sign-up"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://beta-climbing.com/price",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30",
+     "corrects": true
+    }
+   ],
+   "expect_h": "9a7b99c4f5cbe4ad",
+   "update_reason": "Correct outdated opening hours, and add visitor facts, from the gym's own site"
+  },
+  {
+   "line": 8,
+   "class": "update",
+   "id": "g-d4f4c087b5",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "after": {
+      "mon": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm",
+      "thu": "7am–11pm",
+      "fri": "7am–11pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥1,760–¥2,200 adult weekday, ¥1,980–¥2,420 weekend (door price by entry time)",
+     "after": "First visit ¥2,980; then ¥1,870–¥2,200 weekday, ¥2,200–¥2,420 weekend (door price by entry time)",
+     "corrects": true
+    },
+    {
+     "field": "visitor",
+     "before": null,
+     "after": {
+      "booking": "Book online before the first visit",
+      "payment": "Online in advance (cheaper) or at the desk",
+      "shoe_hire": "¥440"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://boulcom.jp/tokyo/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-30",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c632c678f6c0f7f3",
+   "update_reason": "Correct outdated day pass price, and add visitor facts, from the gym's own site"
+  }
+ ]
+}
