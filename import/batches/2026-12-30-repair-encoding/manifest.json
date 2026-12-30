@@ -1,0 +1,905 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-30-repair-encoding",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "3caf62a51662979185f824409bf9058f7266e6be5dd22ecbdfe5817e4e45a7fd",
+  "payload_sha256": "5acaf927b9c1f08b99d4e3af37d3f24383a6babc1ed273b14e4224c4546a8bf7",
+  "confirm_token": "c067da1d7e63214d",
+  "live_state_sha256": "85ec3b03397e73ad9bea0daacf7ab8f0f37b55d3c6b68619aa6d21af8d790e7f",
+  "rows_updated": 0,
+  "approved_before": 4063,
+  "approved_after": 4063,
+  "changes": [],
+  "rows_info_filled": 71,
+  "info_filled": [
+    {
+      "id": "g-02fee2d4b4",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "e1d091dcb7c9dd46",
+      "after_h": "e1d091dcb7c9dd46"
+    },
+    {
+      "id": "g-042e011bc3",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "680f414fc50ce203",
+      "after_h": "680f414fc50ce203"
+    },
+    {
+      "id": "g-05e0c1e557",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "ce021cef9c1047c6",
+      "after_h": "ce021cef9c1047c6"
+    },
+    {
+      "id": "g-0ba439ce08",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "6763f4712f89f3da",
+      "after_h": "6763f4712f89f3da"
+    },
+    {
+      "id": "g-1a7e5322bb",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "6c154a0f430e9668",
+      "after_h": "6c154a0f430e9668"
+    },
+    {
+      "id": "g-1e1e481950",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "8111d32ae8159390",
+      "after_h": "8111d32ae8159390"
+    },
+    {
+      "id": "g-1e95dd9047",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "556b4d553e0db9f7",
+      "after_h": "556b4d553e0db9f7"
+    },
+    {
+      "id": "g-214f78f469",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "71ab9822338b743b",
+      "after_h": "71ab9822338b743b"
+    },
+    {
+      "id": "g-23e95b8848",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "50d0d6a2a34e6262",
+      "after_h": "50d0d6a2a34e6262"
+    },
+    {
+      "id": "g-23f097018a",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "182f13e56f7d7b1d",
+      "after_h": "182f13e56f7d7b1d"
+    },
+    {
+      "id": "g-259c7bfcc9",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "68a2e09ba407269f",
+      "after_h": "68a2e09ba407269f"
+    },
+    {
+      "id": "g-29bd2c8625",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "4e3753723b000a20",
+      "after_h": "4e3753723b000a20"
+    },
+    {
+      "id": "g-2fe637b486",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "7c9f9ba913b67dff",
+      "after_h": "7c9f9ba913b67dff"
+    },
+    {
+      "id": "g-2fed1e9638",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "92d175c096249c70",
+      "after_h": "92d175c096249c70"
+    },
+    {
+      "id": "g-38c15fa8d0",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "95cdac0b028e3fab",
+      "after_h": "95cdac0b028e3fab"
+    },
+    {
+      "id": "g-3b3d7d1cef",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "f4584ac0239a01cf",
+      "after_h": "f4584ac0239a01cf"
+    },
+    {
+      "id": "g-3e1daf2704",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "f044b4e4a35d9bc8",
+      "after_h": "f044b4e4a35d9bc8"
+    },
+    {
+      "id": "g-3f9337be1c",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "30cd0a096d4772cb",
+      "after_h": "30cd0a096d4772cb"
+    },
+    {
+      "id": "g-4215c8d0a9",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "cfea0e9072492cdf",
+      "after_h": "cfea0e9072492cdf"
+    },
+    {
+      "id": "g-42f8062a7f",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "908167038595f204",
+      "after_h": "908167038595f204"
+    },
+    {
+      "id": "g-467aeb2a5b",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "f2fe2f5db2fd8f17",
+      "after_h": "f2fe2f5db2fd8f17"
+    },
+    {
+      "id": "g-48b09ffb21",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "69b63c1545eacdb4",
+      "after_h": "69b63c1545eacdb4"
+    },
+    {
+      "id": "g-51c4fb316f",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "395e7a0652b706d1",
+      "after_h": "395e7a0652b706d1"
+    },
+    {
+      "id": "g-51de64e903",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "63fceb1c0fb3a037",
+      "after_h": "63fceb1c0fb3a037"
+    },
+    {
+      "id": "g-524594bd39",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "aa672d6cfd4526d9",
+      "after_h": "aa672d6cfd4526d9"
+    },
+    {
+      "id": "g-554d9d9f07",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "85d936c1b14f9a3f",
+      "after_h": "85d936c1b14f9a3f"
+    },
+    {
+      "id": "g-58c3ca0ce2",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "5af34ef31bc4dd8f",
+      "after_h": "5af34ef31bc4dd8f"
+    },
+    {
+      "id": "g-5e5bc8e1ac",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "9fd22c98dd44bc98",
+      "after_h": "9fd22c98dd44bc98"
+    },
+    {
+      "id": "g-5fcefcf39d",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "6071a9779b2eb273",
+      "after_h": "6071a9779b2eb273"
+    },
+    {
+      "id": "g-67b9785683",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "310a744e2ed712fa",
+      "after_h": "310a744e2ed712fa"
+    },
+    {
+      "id": "g-7a32b4535f",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "3fad4488ef18974f",
+      "after_h": "3fad4488ef18974f"
+    },
+    {
+      "id": "g-895a437e1b",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "174b1661b258e47e",
+      "after_h": "174b1661b258e47e"
+    },
+    {
+      "id": "g-8a8b76ad8a",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "1de267d7c32be1c7",
+      "after_h": "1de267d7c32be1c7"
+    },
+    {
+      "id": "g-8ac1bedb31",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "e6015d342f685a55",
+      "after_h": "e6015d342f685a55"
+    },
+    {
+      "id": "g-91d3229d69",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "0c68849f7debaa03",
+      "after_h": "0c68849f7debaa03"
+    },
+    {
+      "id": "g-947f369511",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "7736217f7bd17a53",
+      "after_h": "7736217f7bd17a53"
+    },
+    {
+      "id": "g-98833b356d",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "c7fb2affc0e4f7af",
+      "after_h": "c7fb2affc0e4f7af"
+    },
+    {
+      "id": "g-9a7e582e35",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "07173bf21c35a32e",
+      "after_h": "07173bf21c35a32e"
+    },
+    {
+      "id": "g-9aafcd8425",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "934cc99ac5d2043c",
+      "after_h": "934cc99ac5d2043c"
+    },
+    {
+      "id": "g-9b06dd1215",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "8fb22f7bccc1d425",
+      "after_h": "8fb22f7bccc1d425"
+    },
+    {
+      "id": "g-9b0e7cca6f",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "9b2d163e803e1e5f",
+      "after_h": "9b2d163e803e1e5f"
+    },
+    {
+      "id": "g-9ea0a82eb4",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "885b587a8e440165",
+      "after_h": "885b587a8e440165"
+    },
+    {
+      "id": "g-a21e09684e",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "5d89464e255b7ced",
+      "after_h": "5d89464e255b7ced"
+    },
+    {
+      "id": "g-a6c9db394f",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "5315f489e0193fd1",
+      "after_h": "5315f489e0193fd1"
+    },
+    {
+      "id": "g-a8270660d0",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "e85862aee64f6105",
+      "after_h": "e85862aee64f6105"
+    },
+    {
+      "id": "g-ab41a4bb5c",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "3e7bde23971d2bf5",
+      "after_h": "3e7bde23971d2bf5"
+    },
+    {
+      "id": "g-b356d3dd64",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "239a7dd372433053",
+      "after_h": "239a7dd372433053"
+    },
+    {
+      "id": "g-b3eb9516e2",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "6601c892ade83a41",
+      "after_h": "6601c892ade83a41"
+    },
+    {
+      "id": "g-b5f67ffe7a",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "4eaa6e9845041a32",
+      "after_h": "4eaa6e9845041a32"
+    },
+    {
+      "id": "g-bc3a64a8c9",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "0fc71629bdb1ffea",
+      "after_h": "0fc71629bdb1ffea"
+    },
+    {
+      "id": "g-c2853cbb56",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "dc6d37d76fbbd6ac",
+      "after_h": "dc6d37d76fbbd6ac"
+    },
+    {
+      "id": "g-c73223d617",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "f21c69d682ce88c9",
+      "after_h": "f21c69d682ce88c9"
+    },
+    {
+      "id": "g-c794c4cc80",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "91db30044fa073d7",
+      "after_h": "91db30044fa073d7"
+    },
+    {
+      "id": "g-c91e7bd02c",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "766f297eecf11c10",
+      "after_h": "766f297eecf11c10"
+    },
+    {
+      "id": "g-cfe126372f",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "9a3f46446fa0a58a",
+      "after_h": "9a3f46446fa0a58a"
+    },
+    {
+      "id": "g-d3910c2fc0",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "5d7a27ccfb6ecc90",
+      "after_h": "5d7a27ccfb6ecc90"
+    },
+    {
+      "id": "g-d5687a4991",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "25c4bb050d8f7e31",
+      "after_h": "25c4bb050d8f7e31"
+    },
+    {
+      "id": "g-de4c11e36c",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "dad959cc7f69f281",
+      "after_h": "dad959cc7f69f281"
+    },
+    {
+      "id": "g-dfe1048b5c",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "fe596e523078a7e5",
+      "after_h": "fe596e523078a7e5"
+    },
+    {
+      "id": "g-e058446ef8",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "576af9050f6d23d8",
+      "after_h": "576af9050f6d23d8"
+    },
+    {
+      "id": "g-e79b16a506",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "ff29c6814b2cbd18",
+      "after_h": "ff29c6814b2cbd18"
+    },
+    {
+      "id": "g-ea022bf312",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "dffc54dd730d36e3",
+      "after_h": "dffc54dd730d36e3"
+    },
+    {
+      "id": "g-eaf38da56c",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "34d7a7fa5946beda",
+      "after_h": "34d7a7fa5946beda"
+    },
+    {
+      "id": "g-ebb5c15528",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "50635810605183ae",
+      "after_h": "50635810605183ae"
+    },
+    {
+      "id": "g-ed5d308462",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "2d6472942ce50e66",
+      "after_h": "2d6472942ce50e66"
+    },
+    {
+      "id": "g-f5adc554a0",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "266168dda2fa5e39",
+      "after_h": "266168dda2fa5e39"
+    },
+    {
+      "id": "g-f791b814cd",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "f89aa327d1680691",
+      "after_h": "f89aa327d1680691"
+    },
+    {
+      "id": "g-fa2e83643f",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "7ebdebb4ef2b299d",
+      "after_h": "7ebdebb4ef2b299d"
+    },
+    {
+      "id": "g-fd52b20bc5",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "0e1baec74b02af16",
+      "after_h": "0e1baec74b02af16"
+    },
+    {
+      "id": "g-fd63e4c7cc",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "76af1df3cc0be0cd",
+      "after_h": "76af1df3cc0be0cd"
+    },
+    {
+      "id": "g-fdcaf7d815",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "f6309a7b2de76f16",
+      "after_h": "f6309a7b2de76f16"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 71,
+    "problems": []
+  },
+  "started_at": "2026-12-30T23:41:30.524Z",
+  "finished_at": "2026-12-30T23:41:51.445Z",
+  "ids": [
+    "g-02fee2d4b4",
+    "g-042e011bc3",
+    "g-05e0c1e557",
+    "g-0ba439ce08",
+    "g-1a7e5322bb",
+    "g-1e1e481950",
+    "g-1e95dd9047",
+    "g-214f78f469",
+    "g-23e95b8848",
+    "g-23f097018a",
+    "g-259c7bfcc9",
+    "g-29bd2c8625",
+    "g-2fe637b486",
+    "g-2fed1e9638",
+    "g-38c15fa8d0",
+    "g-3b3d7d1cef",
+    "g-3e1daf2704",
+    "g-3f9337be1c",
+    "g-4215c8d0a9",
+    "g-42f8062a7f",
+    "g-467aeb2a5b",
+    "g-48b09ffb21",
+    "g-51c4fb316f",
+    "g-51de64e903",
+    "g-524594bd39",
+    "g-554d9d9f07",
+    "g-58c3ca0ce2",
+    "g-5e5bc8e1ac",
+    "g-5fcefcf39d",
+    "g-67b9785683",
+    "g-7a32b4535f",
+    "g-895a437e1b",
+    "g-8a8b76ad8a",
+    "g-8ac1bedb31",
+    "g-91d3229d69",
+    "g-947f369511",
+    "g-98833b356d",
+    "g-9a7e582e35",
+    "g-9aafcd8425",
+    "g-9b06dd1215",
+    "g-9b0e7cca6f",
+    "g-9ea0a82eb4",
+    "g-a21e09684e",
+    "g-a6c9db394f",
+    "g-a8270660d0",
+    "g-ab41a4bb5c",
+    "g-b356d3dd64",
+    "g-b3eb9516e2",
+    "g-b5f67ffe7a",
+    "g-bc3a64a8c9",
+    "g-c2853cbb56",
+    "g-c73223d617",
+    "g-c794c4cc80",
+    "g-c91e7bd02c",
+    "g-cfe126372f",
+    "g-d3910c2fc0",
+    "g-d5687a4991",
+    "g-de4c11e36c",
+    "g-dfe1048b5c",
+    "g-e058446ef8",
+    "g-e79b16a506",
+    "g-ea022bf312",
+    "g-eaf38da56c",
+    "g-ebb5c15528",
+    "g-ed5d308462",
+    "g-f5adc554a0",
+    "g-f791b814cd",
+    "g-fa2e83643f",
+    "g-fd52b20bc5",
+    "g-fd63e4c7cc",
+    "g-fdcaf7d815"
+  ]
+}
