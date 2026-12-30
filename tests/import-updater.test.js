@@ -1626,7 +1626,8 @@ test('correction: a stored fact the record leaves out is refused, because the ne
   const pick = (o, ks) => Object.fromEntries(ks.map(k => [k, o[k]])), ks = ['day_pass', ...Object.keys(TRIO)];
   const w = await correctionWorld({}, pick(NEW, ks), pick(HELD, ks)), r = await runImport({ ...w.base });
   assert.equal(r.exit, 2, r.report); assert.ok(failing(r).includes('correction: every stored fact is restated'), failing(r).join()); assert.match(r.report, /hours already stored/);
-  const same = await correctionWorld({}, { ...NEW, hours: HELD.hours }), ok = await runImport({ ...same.base });
+  const week = { mon: '10am–10pm', fri: '10am–9pm' }, sameWeek = { fri: '10am–9pm', mon: '10am–10pm' };   // the database returns the days in another order
+  const same = await correctionWorld({ hours: week }, { ...NEW, hours: sameWeek }, { ...HELD, hours: week }), ok = await runImport({ ...same.base });
   assert.equal(ok.exit, 0, ok.report);
   assert.match(require('../scripts/lib/gym-import/report').renderReport(same.plan), /hours: confirmed, stays/);
 });
