@@ -1,6 +1,7 @@
-"""Page header art (docs/DESIGN.md sec. 13A): three flat-vector scenes for the Regions, Log and Me pages.
+"""Page header art (docs/DESIGN.md sec. 13A): three flat-vector scenes for the Regions, Log and Me pages, and the quiet
+climbing-wall tile beside their column on wide screens (sec. 13C).
 
-Dev-only, like trace_mascot.py: writes assets/art/{regions-wall,log-still-life,me-shelf}.svg byte for byte (seeded).
+Dev-only, like trace_mascot.py: writes assets/art/{regions-wall,log-still-life,me-shelf,side-wall}.svg byte for byte (seeded).
 Same drawing rules as the deer derivatives (sec. 12.0): one even ink outline, flat fills with at most one shade step,
 the character palette only, no gradients or texture. No character in these scenes (sec. 12.2: one character per screen,
 never in region page bodies). Canvas 1260 x 540 (21:9); everything that matters sits inside the central 960 x 420 so the
@@ -298,10 +299,46 @@ def me_shelf():
     return svg('A climber pegboard and shelf: a pinned map, postcards of walls, hanging shoes and a stamped passport', out)
 
 
+def side_wall():
+    """A seamless 900 x 900 tile: plywood with bolt holes and pale holds, for the sides of the wide-screen pages (sec. 13C).
+
+    Quieter than the header scenes on purpose: the palette's light steps and a fawn line instead of ink, so it never
+    competes with the page. Holds that cross an edge are drawn again on the opposite side, which makes the tile seamless.
+    """
+    rng = random.Random(31)
+    size, step = 900, 45
+    tint = {'paper': '#FFFCF4', 'forest': '#C3D4C7', 'mustard': '#EFD290', 'fawn': '#F2DFC0'}
+    edge = '#EBC596'
+    out = [rect(0, 0, size, size, '#F9EEDB', 0, False)]
+    for gx in range(step // 2, size, step):
+        for gy in range(step // 2, size, step):
+            out.append(circle(gx, gy, 2.4, edge, False))
+    placed = []
+    names = ['forest', 'paper', 'mustard', 'fawn']
+    tries = 0
+    while len(placed) < 38 and tries < 6000:
+        tries += 1
+        x, y = rng.uniform(0, size), rng.uniform(0, size)
+        r = rng.uniform(28, 44) if len(placed) < 12 else rng.uniform(11, 22)
+        gap = 30
+        if any(math.hypot(min(abs(x - px), size - abs(x - px)), min(abs(y - py), size - abs(y - py))) < r + pr + gap for px, py, pr in placed):
+            continue
+        shape = (path(blob_path(x, y, r, rng, n=rng.choice([6, 7, 8]), squash=rng.uniform(0.75, 1)), tint[names[len(placed) % 4]], True, f' stroke="{edge}"')
+                 + circle(x + r * 0.12, y - r * 0.08, max(3, r * 0.12), edge, False))
+        placed.append((x, y, r))
+        reach = r * 1.35
+        for dx in (-size, 0, size):
+            for dy in (-size, 0, size):
+                if -reach < x + dx < size + reach and -reach < y + dy < size + reach:
+                    out.append(shape if not (dx or dy) else f'<g transform="translate({dx} {dy})">{shape}</g>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {size} {size}" width="{size}" height="{size}" role="img">'
+            f'<title>A pale climbing wall</title><g stroke-linejoin="round" stroke-linecap="round">' + ''.join(out) + '</g></svg>\n')
+
+
 def main():
     out_dir = os.path.join(ROOT, 'assets', 'art')
     os.makedirs(out_dir, exist_ok=True)
-    for name, fn in (('regions-wall', regions_wall), ('log-still-life', log_still_life), ('me-shelf', me_shelf)):
+    for name, fn in (('regions-wall', regions_wall), ('log-still-life', log_still_life), ('me-shelf', me_shelf), ('side-wall', side_wall)):
         data = fn()
         with open(os.path.join(out_dir, name + '.svg'), 'w', encoding='utf-8', newline='\n') as fh:
             fh.write(data)
