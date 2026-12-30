@@ -131,3 +131,23 @@ test('search: same name but clearly fewer gyms in the city: both are shown', asy
   assert.equal(count([...near(9), ...far(1)]), 0);
   assert.equal(count([...near(8), ...far(2)]), 1);
 });
+
+test('search: Australian states are found by their full name, and no region is left with only an abbreviation', async () => {
+  const { q } = await mods;
+  const { REGION_FULL_NAMES } = await import('../js/modules/place-names.js');
+  const { STATES_BY_COUNTRY } = await import('../js/modules/regions.js');
+  for(const [c, list] of Object.entries(STATES_BY_COUNTRY)) for(const [code, label] of list)
+    if(label === code && /^[A-Z]{2,4}$/.test(code)) assert.ok(REGION_FULL_NAMES[c + ':' + code], c + ':' + code + ' needs a full name');
+  for(const [text, key] of [['New South Wales', 'AU:NSW'], ['climbing gyms in queensland', 'AU:QLD'], ['western australia', 'AU:WA'], ['south australia', 'AU:SA'], ['victoria', 'AU:VIC'], ['Neusüdwales', 'AU:NSW'], ['climbing gym canberra', 'AU:ACT']]){
+    const r = q(text);
+    assert.equal(r.exact && r.exact.key, key, text);
+    assert.ok(r.region.some(e => e.key === key), text);
+  }
+  assert.equal(q('new south wales').region[0].label, 'NSW');
+  assert.equal(q('new south wales').region[0].secondary, 'New South Wales · Australia');
+  assert.equal(q('sydney new south wales').exact.metro, 'sydney');
+  // the abbreviations, and places whose name is part of a state's, are as before
+  assert.ok(q('nsw').region.some(e => e.key === 'AU:NSW'));
+  assert.equal(q('wales').exact.key, 'GB:WALES'); assert.equal(q('wales').region[0].key, 'GB:WALES');
+  assert.equal(q('australia').exact.key, 'AU');
+});
