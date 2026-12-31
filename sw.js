@@ -61,7 +61,8 @@
 // v81: Directions opens Amap for gyms in mainland China (utils.js, geo.js).
 // v82: the gym page shows where hours and prices came from and when they were checked (visit-html.js, page-html.js, page.css).
 // v88: a quiet climbing wall beside Regions, Log and Me on wide screens (page.css, router.js, assets/art/side-wall.svg).
-const CACHE_VERSION = 'v88';
+// v89: the no-photo placeholder is a picture of a climbing wall (explore.css, list-html.js, assets/art/no-photo.webp).
+const CACHE_VERSION = 'v89';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
@@ -92,7 +93,7 @@ const SHELL_FILES = [
   'assets/fonts/inter-v21-latin.woff2',
   'assets/icons.svg',
   'assets/contour.svg',
-  'assets/boulder.svg',
+  'assets/art/no-photo.webp',
   'assets/mascot/head.svg',
   'assets/mascot/stamp-head.svg',
   'assets/mascot/empty-offline.svg',

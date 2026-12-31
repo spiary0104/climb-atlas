@@ -40,7 +40,7 @@ test('gym: no photo keeps the site image; unknown slug is a 404 with the shell; 
   try {
     stubSpots([{ name: 'Plain', suburb: 'S', state: 'NSW', country: 'AU', types: [], slug: 'plain', photo: 'http://insecure.example/p.jpg' }]);
     let r = await get('slug=plain');
-    assert.equal(tag(r.html, /<meta property="og:image" content="([^"]*)">/), 'https://www.bouldeer.com/icons/icon-512.png', 'http photos are never used');
+    assert.equal(tag(r.html, /<meta property="og:image" content="([^"]*)">/), 'https://www.bouldeer.com/assets/brand/link-preview.jpg', 'http photos are never used');
     stubSpots([]); r = await get('slug=nope');
     assert.equal(r.status, 404); assert.match(r.html, /<title>Bouldeer — climbing gyms wherever you travel<\/title>/);
     stubSpots([], { throws: true }); r = await get('slug=plain');

@@ -193,13 +193,10 @@
   --card-photo-ratio:4 / 3; --hero-photo-ratio:16 / 9;
   --placeholder-contour:var(--palette-paper-6);   /* contour lines (passport and travel only, sec. 13) */
   --placeholder-contour-width:1.4px;
-  /* Photo placeholder: a cream boulder with forest/mustard holds (the deer art's boulder), quiet enough for forty in a grid */
+  /* Photo placeholder: ground colour under assets/art/no-photo.webp, its fawn line, and the gym's initial */
   --placeholder-ground:var(--palette-fawn-1);
   --page-art-ground:var(--palette-fawn-2);   /* page header art backdrop while the scene loads (sec. 13A) */
-  --placeholder-boulder:var(--palette-paper-0);
   --placeholder-line:var(--palette-fawn-3);
-  --placeholder-hold-a:var(--palette-forest-3);
-  --placeholder-hold-b:var(--palette-mustard-3);
   --placeholder-letter:var(--palette-bark-5);
 
   --map-canvas:var(--palette-paper-4);      /* the light map: globe space and tile gaps */

@@ -16,9 +16,9 @@ module.exports = {
     videoLabel: 'Bouldeer en 25 segundos: busca una ciudad, elige un rocódromo y a escalar.',
     title: 'Acerca de Bouldeer',
     metaTitle: 'Acerca de — Bouldeer',
-    description: 'Bouldeer es un mapa gratuito de rocódromos para escaladores que viajan: más de 3600 rocódromos de búlder, top rope y de primero en más de 80 países, en 9 idiomas.',
+    description: 'Bouldeer es un mapa gratuito de rocódromos para escaladores que viajan: más de 4000 rocódromos de búlder, top rope y de primero en más de 80 países, en 9 idiomas.',
     body: `
-    <p class="lede t-text-lg">Bouldeer es un mapa gratuito de rocódromos para escaladores que viajan. Allí donde aterrices, te muestra los muros de búlder, top rope y de primero cercanos: más de 3600 rocódromos en más de 80 países, cada uno con su dirección, sus tipos de escalada y cómo llegar, además de los precios de la entrada de día y los horarios cuando los hemos confirmado.</p>
+    <p class="lede t-text-lg">Bouldeer es un mapa gratuito de rocódromos para escaladores que viajan. Allí donde aterrices, te muestra los muros de búlder, top rope y de primero cercanos: más de 4000 rocódromos en más de 80 países, cada uno con su dirección, sus tipos de escalada y cómo llegar, además de los precios de la entrada de día y los horarios cuando los hemos confirmado.</p>
 
     <h2>Pensado para escalar de viaje</h2>
     <ul>
@@ -37,7 +37,7 @@ module.exports = {
 `,
     faqTitle: 'Preguntas',
     faq: [
-      ['¿Qué es Bouldeer?', 'Bouldeer es un sitio web y una aplicación web gratuitos que mapean rocódromos de todo el mundo, pensados para escaladores que viajan. Incluye más de 3600 rocódromos de búlder, top rope y de primero en más de 80 países.'],
+      ['¿Qué es Bouldeer?', 'Bouldeer es un sitio web y una aplicación web gratuitos que mapean rocódromos de todo el mundo, pensados para escaladores que viajan. Incluye más de 4000 rocódromos de búlder, top rope y de primero en más de 80 países.'],
       ['¿Cómo encuentro un rocódromo de búlder cuando viajo?', 'Abre www.bouldeer.com, busca la ciudad que visitas (en inglés o en la escritura local) o usa tu ubicación, y filtra por búlder. Cada página de rocódromo muestra la dirección, cómo llegar y, cuando están confirmados, los precios de la entrada de día y los horarios.'],
       ['¿Bouldeer es gratis?', 'Sí. Bouldeer es gratis, no muestra anuncios y no necesita cuenta para usar el mapa. Solo hace falta una cuenta para guardar rocódromos, hacer check-in y llevar un diario.'],
       ['¿Qué países cubre Bouldeer?', 'Más de 80 países de todos los continentes, con más rocódromos en Estados Unidos, China, Japón, Alemania, Francia, Reino Unido, Corea del Sur, Canadá, España y Australia.'],

@@ -95,7 +95,11 @@ ${alternates}
 <meta property="og:description" content="${esc(p.description)}">
 <meta property="og:url" content="${SITE + urlPath(lang, page)}">
 <meta property="og:locale" content="${lang.og}">
-<meta property="og:image" content="${SITE}/icons/icon-512.png">
+<meta property="og:image" content="${SITE}/assets/brand/link-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bouldeer: find the wall wherever you land. 4,000+ gyms in 80+ countries">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">

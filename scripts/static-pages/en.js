@@ -19,9 +19,9 @@ module.exports = {
     videoLabel: 'Bouldeer in 25 seconds: search a city, pick a gym, go climb.',
     title: 'About Bouldeer',
     metaTitle: 'About — Bouldeer',
-    description: 'Bouldeer is a free map of indoor climbing gyms for climbers who travel: 3,600+ bouldering, top rope and lead gyms in 80+ countries, in 9 languages.',
+    description: 'Bouldeer is a free map of indoor climbing gyms for climbers who travel: 4,000+ bouldering, top rope and lead gyms in 80+ countries, in 9 languages.',
     body: `
-    <p class="lede t-text-lg">Bouldeer is a free map of indoor climbing gyms for climbers who travel. Wherever you land, it shows the bouldering, top rope and lead walls nearby: more than 3,600 gyms in over 80 countries, each with its address, climbing types and directions, plus day-pass prices and opening hours where we have confirmed them.</p>
+    <p class="lede t-text-lg">Bouldeer is a free map of indoor climbing gyms for climbers who travel. Wherever you land, it shows the bouldering, top rope and lead walls nearby: more than 4,000 gyms in over 80 countries, each with its address, climbing types and directions, plus day-pass prices and opening hours where we have confirmed them.</p>
 
     <h2>Built for climbing on the road</h2>
     <ul>
@@ -40,7 +40,7 @@ module.exports = {
 `,
     faqTitle: 'Questions',
     faq: [
-      ['What is Bouldeer?', 'Bouldeer is a free website and web app that maps indoor climbing gyms worldwide, made for climbers who travel. It lists more than 3,600 bouldering, top rope and lead climbing gyms in over 80 countries.'],
+      ['What is Bouldeer?', 'Bouldeer is a free website and web app that maps indoor climbing gyms worldwide, made for climbers who travel. It lists more than 4,000 bouldering, top rope and lead climbing gyms in over 80 countries.'],
       ['How do I find a bouldering gym when I travel?', 'Open www.bouldeer.com, search for the city you are visiting (in English or the local script) or use your location, and filter by bouldering. Each gym page has the address, directions and, where confirmed, day-pass prices and opening hours.'],
       ['Is Bouldeer free?', 'Yes. Bouldeer is free, shows no ads and needs no account to use the map. An account is only needed to save gyms, check in and keep a logbook.'],
       ['Which countries does Bouldeer cover?', 'Over 80 countries on every continent, with the most gyms in the United States, China, Japan, Germany, France, the United Kingdom, South Korea, Canada, Spain and Australia.'],

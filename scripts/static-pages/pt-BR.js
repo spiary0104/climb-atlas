@@ -16,9 +16,9 @@ module.exports = {
     videoLabel: 'Bouldeer em 25 segundos: busque uma cidade, escolha uma academia e vá escalar.',
     title: 'Sobre o Bouldeer',
     metaTitle: 'Sobre — Bouldeer',
-    description: 'O Bouldeer é um mapa gratuito de academias de escalada indoor para escaladores que viajam: mais de 3600 academias de boulder, top rope e guiada em mais de 80 países, em 9 idiomas.',
+    description: 'O Bouldeer é um mapa gratuito de academias de escalada indoor para escaladores que viajam: mais de 4000 academias de boulder, top rope e guiada em mais de 80 países, em 9 idiomas.',
     body: `
-    <p class="lede t-text-lg">O Bouldeer é um mapa gratuito de academias de escalada indoor para escaladores que viajam. Onde quer que você chegue, ele mostra os muros de boulder, top rope e guiada por perto: mais de 3600 academias em mais de 80 países, cada uma com endereço, tipos de escalada e como chegar, além de preços da diária e horários de funcionamento quando os confirmamos.</p>
+    <p class="lede t-text-lg">O Bouldeer é um mapa gratuito de academias de escalada indoor para escaladores que viajam. Onde quer que você chegue, ele mostra os muros de boulder, top rope e guiada por perto: mais de 4000 academias em mais de 80 países, cada uma com endereço, tipos de escalada e como chegar, além de preços da diária e horários de funcionamento quando os confirmamos.</p>
 
     <h2>Feito para escalar na estrada</h2>
     <ul>
@@ -37,7 +37,7 @@ module.exports = {
 `,
     faqTitle: 'Perguntas',
     faq: [
-      ['O que é o Bouldeer?', 'O Bouldeer é um site e aplicativo web gratuito que mapeia academias de escalada indoor no mundo todo, feito para escaladores que viajam. Ele lista mais de 3600 academias de boulder, top rope e guiada em mais de 80 países.'],
+      ['O que é o Bouldeer?', 'O Bouldeer é um site e aplicativo web gratuito que mapeia academias de escalada indoor no mundo todo, feito para escaladores que viajam. Ele lista mais de 4000 academias de boulder, top rope e guiada em mais de 80 países.'],
       ['Como encontro uma academia de boulder quando viajo?', 'Abra www.bouldeer.com, busque a cidade que você vai visitar (em inglês ou na escrita local) ou use sua localização, e filtre por boulder. A página de cada academia mostra o endereço, como chegar e, quando confirmados, os preços da diária e os horários de funcionamento.'],
       ['O Bouldeer é gratuito?', 'Sim. O Bouldeer é gratuito, não exibe anúncios e não exige conta para usar o mapa. Só é preciso ter uma conta para salvar academias, fazer check-in e manter um diário.'],
       ['Quais países o Bouldeer cobre?', 'Mais de 80 países em todos os continentes, com mais academias nos Estados Unidos, na China, no Japão, na Alemanha, na França, no Reino Unido, na Coreia do Sul, no Canadá, na Espanha e na Austrália.'],

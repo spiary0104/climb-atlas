@@ -16,9 +16,9 @@ module.exports = {
     videoLabel: 'Bouldeer in 25 Sekunden: Stadt suchen, Halle auswählen, klettern gehen.',
     title: 'Über Bouldeer',
     metaTitle: 'Über uns — Bouldeer',
-    description: 'Bouldeer ist eine kostenlose Karte für Kletterhallen, gemacht für Kletternde, die reisen: über 3.600 Boulder-, Toprope- und Vorstieghallen in über 80 Ländern, in 9 Sprachen.',
+    description: 'Bouldeer ist eine kostenlose Karte für Kletterhallen, gemacht für Kletternde, die reisen: über 4.000 Boulder-, Toprope- und Vorstieghallen in über 80 Ländern, in 9 Sprachen.',
     body: `
-    <p class="lede t-text-lg">Bouldeer ist eine kostenlose Karte für Kletterhallen, gemacht für Kletternde, die reisen. Wo immer du landest, zeigt sie dir die Boulder-, Toprope- und Vorstiegwände in der Nähe: mehr als 3.600 Hallen in über 80 Ländern, jeweils mit Adresse, Kletterarten und Wegbeschreibung, dazu Tageseintrittspreise und Öffnungszeiten, wo wir sie bestätigt haben.</p>
+    <p class="lede t-text-lg">Bouldeer ist eine kostenlose Karte für Kletterhallen, gemacht für Kletternde, die reisen. Wo immer du landest, zeigt sie dir die Boulder-, Toprope- und Vorstiegwände in der Nähe: mehr als 4.000 Hallen in über 80 Ländern, jeweils mit Adresse, Kletterarten und Wegbeschreibung, dazu Tageseintrittspreise und Öffnungszeiten, wo wir sie bestätigt haben.</p>
 
     <h2>Gemacht fürs Klettern unterwegs</h2>
     <ul>
@@ -37,7 +37,7 @@ module.exports = {
 `,
     faqTitle: 'Fragen',
     faq: [
-      ['Was ist Bouldeer?', 'Bouldeer ist eine kostenlose Website und Web-App, die Kletterhallen weltweit auf einer Karte zeigt, gemacht für Kletternde, die reisen. Sie listet mehr als 3.600 Boulder-, Toprope- und Vorstieghallen in über 80 Ländern.'],
+      ['Was ist Bouldeer?', 'Bouldeer ist eine kostenlose Website und Web-App, die Kletterhallen weltweit auf einer Karte zeigt, gemacht für Kletternde, die reisen. Sie listet mehr als 4.000 Boulder-, Toprope- und Vorstieghallen in über 80 Ländern.'],
       ['Wie finde ich auf Reisen eine Boulderhalle?', 'Öffne www.bouldeer.com, suche nach der Stadt, die du besuchst (auf Englisch oder in der Landesschrift) oder nutze deinen Standort, und filtere nach Bouldern. Jede Hallenseite zeigt Adresse, Wegbeschreibung und, wo bestätigt, Tageseintrittspreise und Öffnungszeiten.'],
       ['Ist Bouldeer kostenlos?', 'Ja. Bouldeer ist kostenlos, zeigt keine Werbung und braucht kein Konto, um die Karte zu nutzen. Ein Konto brauchst du nur, um Hallen zu speichern, einzuchecken und ein Logbuch zu führen.'],
       ['Welche Länder deckt Bouldeer ab?', 'Über 80 Länder auf allen Kontinenten, die meisten Hallen gibt es in den USA, China, Japan, Deutschland, Frankreich, im Vereinigten Königreich, in Südkorea, Kanada, Spanien und Australien.'],

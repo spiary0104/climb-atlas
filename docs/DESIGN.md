@@ -753,9 +753,9 @@ A bottom sheet (dialog on desktop) over a dimmed page: the milestone's badge bre
 
 - **Crops are fixed.** Cards 4:3, hero 16:9, dense-row thumbnail 1:1, avatar 1:1. `object-fit: cover`, never stretched, never letterboxed.
 - **No full-bleed hero cards.** Photos sit inside the card's radius with the card's own padding rules (the concept boards' 8px inset is not used; the photo meets the card edge at the top with the card radius, then content below).
-- **Boulder placeholder** for any gym without a photo (Brand Pass): the deer art's cream holds boulder as a quiet motif, `assets/boulder.svg` (one shared symbol; colours from the `--placeholder-*` tokens: fawn-cream ground, paper boulder, fawn line, sage and mustard holds), and the gym's initial in Fraunces 600 bark at the bottom-left (18px in rows, 28px in cards, absent in the hero). Forty of these in a grid must read as a system, so nothing varies between them except the letter. The contour symbol (`assets/contour.svg`) is kept for the passport and travel moments. SVG assets must be well-formed XML (no "--" inside comments), or `<use>` renders nothing: v1.0's contour placeholder never showed for that reason.
+- **No-photo placeholder** for any gym without a photo (owner's choice 2026-12-31, replaces the boulder motif): a pale climbing wall corner, `assets/art/no-photo.webp` (640 x 480, the background of `.thumb`; fawn line, sage and mustard holds, lower-left kept clear), and the gym's initial in Fraunces 600 bark at the bottom-left (18px in rows, 28px in cards, absent in the hero). It is generated art and must never pass for a photo of the gym. Forty of these in a grid must read as a system, so nothing varies between them except the letter. The contour symbol (`assets/contour.svg`) is kept for the passport and travel moments. SVG assets must be well-formed XML (no "--" inside comments), or `<use>` renders nothing: v1.0's contour placeholder never showed for that reason.
 - **Gym-first imagery.** Where a photo is chosen for a region page or marketing, it shows walls, holds, chalk, people climbing indoors. No landscapes as identity imagery; no stock climbing photography anywhere.
-- **No grain or texture on ordinary surfaces** (the side wall, sec. 13C, sits beside the page column, never under text). Contours appear only on the passport page and travel moments; the boulder motif only in placeholders.
+- **No grain or texture on ordinary surfaces** (the side wall, sec. 13C, sits beside the page column, never under text). Contours appear only on the passport page and travel moments; the wall picture only in placeholders.
 - **Community photos** are validated as `https://` URLs, lazy-loaded, and shown at fixed crops; a broken URL falls back to the placeholder.
 
 ### 13A. Page header art (2026-10-03)
@@ -775,6 +775,10 @@ Three flat-vector scenes give the sparse non-map pages a large, warm opening ima
 ### 13C. Side wall (2026-12-31)
 
 Regions (and its country, region and city pages), Log and Me (and Passport, Review) show a climbing wall on both sides of their column from 1280px up; below that the column fills the screen. `assets/art/side-wall.svg` is one seamless 900 x 900 tile from `design/tools/page_art.py`: plywood, bolt holes and holds in the palette's light steps with a fawn line, no ink outline, so it stays behind the header scenes and the text. The column itself stays plain paper with a hairline edge; the wall does not move while the page scrolls. Not on Explore, gym pages, the add form or the static pages.
+
+### 13D. Link preview (2026-12-31)
+
+`assets/brand/link-preview.jpg` (1200 x 630, forest, the deer on its boulder) is the share image of the shell and the static pages; a gym with an https photo uses that photo instead (`api/seo.mjs`). Source and the cream alternative: `design/variations-2026-12-31/2-link-preview/`.
 
 ### 13B. Promo video (2026-12-24)
 
