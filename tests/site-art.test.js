@@ -17,8 +17,8 @@ test('every art name builds a path to a file that exists; unknown names never do
     .concat(['first', 'abroad', 'country', 'grade', 'gyms-bronze', 'gyms-silver', 'gyms-gold'].map(milestoneArt), companionArt('highfive'))
     .map(h => /src="(assets\/mascot\/[a-z-]+\.svg)" alt=""/.exec(h)[1]);
   const { METROS } = await import('../js/modules/metros.js');
-  const cities = METROS.map(m => [m, cityStamp(m.country + ':' + m.slug)]).filter(x => x[1]);
-  assert.equal(cities.length, 7, 'all seven stamps are keyed to a real metro');
+  const cities = METROS.map(m => [m, cityStamp(m.country + ':' + m.slug)]).concat([['HK', cityStamp('HK:hong-kong')]]).filter(x => x[1]);
+  assert.equal(cities.length, 13, 'all stamps are keyed to a real metro (Hong Kong to its country)');
   for (const f of files.concat(cities.map(([, c]) => `assets/mascot/${c.file}.svg`))) {
     const svg = read(f);
     assert.match(svg, /^<svg[^>]*viewBox="[-0-9. ]+"/, f);
@@ -46,10 +46,10 @@ test('city stamps: metro suburbs get the art, everyone else the ring stamp; name
   const { stamps } = await import('../js/modules/passport.js');
   const { cityStampSvg } = await import('../js/modules/stamp-html.js');
   const gym = (id, country, state, suburb, lat, lng) => [id, { id, name: id, country, state, suburb, lat, lng }];
-  const byId = new Map([gym('a', 'JP', 'TOKYO', 'Shinjuku', 35.69, 139.70), gym('b', 'AU', 'VIC', 'Melbourne', -37.81, 144.96), gym('c', 'CA', 'ON', 'London', 42.98, -81.25)]);
+  const byId = new Map([gym('a', 'JP', 'TOKYO', 'Shinjuku', 35.69, 139.70), gym('b', 'AU', 'VIC', 'Melbourne', -37.81, 144.96), gym('c', 'CA', 'ON', 'London', 42.98, -81.25), gym('d', 'HK', 'HONG_KONG', 'Kwun Tong', 22.31, 114.22)]);
   const got = stamps([...byId.keys()].map((id, i) => ({ id: 'k' + i, spot_id: id, checked_at: `2026-12-0${i + 1}T00:00:00Z` })), byId);
   const by = Object.fromEntries(got.map(s => [s.city, s.metro]));
-  assert.equal(by.Shinjuku, 'JP:tokyo'); assert.notEqual(by.London, 'GB:london', 'London, Ontario is not London');
+  assert.equal(by.Shinjuku, 'JP:tokyo'); assert.equal(by['Kwun Tong'], 'HK:hong-kong'); assert.notEqual(by.London, 'GB:london', 'London, Ontario is not London');
   const art = cityStampSvg({ title: 'Shinjuku', date: '2026-12-01', seed: 'x', metro: 'JP:tokyo' });
   assert.match(art, /stamp-tokyo\.svg/); assert.match(art, />SHINJUKU</); assert.match(art, /role="img" aria-label="[^"]*Shinjuku/);
   assert.match(cityStampSvg({ title: 'Melbourne', date: '2026-12-01', seed: 'x', metro: by.Melbourne }), /stamp-head\.svg/);

@@ -62,7 +62,8 @@
 // v82: the gym page shows where hours and prices came from and when they were checked (visit-html.js, page-html.js, page.css).
 // v88: a quiet climbing wall beside Regions, Log and Me on wide screens (page.css, router.js, assets/art/side-wall.svg).
 // v89: the no-photo placeholder is a picture of a climbing wall (explore.css, list-html.js, assets/art/no-photo.webp).
-const CACHE_VERSION = 'v89';
+// v90: six more city stamps in the passport (brand.js, passport.js).
+const CACHE_VERSION = 'v90';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;
