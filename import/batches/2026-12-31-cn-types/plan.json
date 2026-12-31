@@ -1,0 +1,48 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-31-cn-types",
+ "index": {
+  "sha256": "81b98d38f0c46d7504a6c7355355b27e581679cb1ceb66836cb78dca01647d2f",
+  "count": 4086,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [],
+ "counts": {
+  "records": 1,
+  "new": 0,
+  "existing": 0,
+  "update": 1,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "4b27e967dc658d1831642218ba5cc89d62b80233f09943d9e0c9feafa84c1f33",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "g-272caf2d6f",
+   "changes": [
+    {
+     "field": "types",
+     "before": [
+      "indoor-bouldering"
+     ],
+     "after": [
+      "indoor-bouldering",
+      "top-rope"
+     ]
+    }
+   ],
+   "expect_h": "6de09936187c33c0",
+   "update_reason": "Adds top rope: the club's own RedNote visitor guide (both Kunming branches, edited 2026-06-25) says the gym uses automatic belay devices and sends beginners to the high wall first"
+  }
+ ]
+}
