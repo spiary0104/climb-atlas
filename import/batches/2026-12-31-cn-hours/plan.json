@@ -1,0 +1,103 @@
+{
+ "plan_version": 1,
+ "batch_id": "2026-12-31-cn-hours",
+ "index": {
+  "sha256": "ac5d2921918e7e91a039616da4fa17701a8f92ae72deb791b40ac9f4a3c8b5f2",
+  "count": 4080,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [],
+ "counts": {
+  "records": 2,
+  "new": 0,
+  "existing": 0,
+  "update": 2,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "cbd18c0577a6311276700af925f6b0c46d5ec458614024947ecd6ccff13f0c1e",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "g-d3bfaa9430",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "12pm–12am",
+      "tue": "12pm–12am",
+      "wed": "12pm–12am",
+      "thu": "12pm–12am",
+      "fri": "12pm–12am",
+      "sat": "10am–12am",
+      "sun": "10am–12am"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.xiaohongshu.com/explore/699d318f000000002801e311"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-social"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-31"
+    }
+   ],
+   "expect_h": "caa22f3ff3b6bd6d",
+   "update_reason": "Hours from the gym's own RedNote post of 2026-02-24 (weekdays 12:00-24:00, weekend 10:00-24:00); the later posts that were read name no other regular hours, and its map listing agrees"
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "g-272caf2d6f",
+   "changes": [
+    {
+     "field": "hours",
+     "before": null,
+     "after": {
+      "mon": "1pm–10pm",
+      "tue": "1pm–10pm",
+      "wed": "1pm–10pm",
+      "thu": "1pm–10pm",
+      "fri": "1pm–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm"
+     }
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.xiaohongshu.com/explore/6abc616b000000001303f52a"
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-social"
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-12-31"
+    }
+   ],
+   "expect_h": "6de09936187c33c0",
+   "update_reason": "Hours from the club's own RedNote notice of 2026-09-30, valid from 1 October 2026, for this branch (Mon-Fri 13:00-22:00, Sat-Sun 10:00-22:00)"
+  }
+ ]
+}
