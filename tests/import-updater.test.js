@@ -1509,3 +1509,134 @@ test('target.js updateSpotInfo: the new fields pass the write gate exactly as ap
   await bad({ name_local: 'N', status: 'rejected' }, /only website\/hours/); await bad({ name_local: 'N', slug: 's' }, /only website\/hours/);
   assert.equal(sent.length, 1, 'nothing more was sent');
 });
+
+// ===== encoding repair ({"repair":"encoding"}) ===========================================================================
+const ENC = require('../scripts/lib/gym-import/encoding');
+const VAL = require('../scripts/lib/gym-import/validate');
+const GOOD = { hours: { mon: '10:00–14:00 / 17:00–21:00', sun: 'closed' }, day_pass: 'Entrada de día 10 €, niños 8 €' };
+const BAD = { hours: { mon: '10:00â€“14:00 / 17:00â€“21:00', sun: 'closed' }, day_pass: 'Entrada de dÃ­a 10 â‚¬, niÃ±os 8 â‚¬' };
+const fix = (ix, id, set = GOOD, over = {}) => info(ix, id, set, { repair: 'encoding', reason: 'repair broken characters (test)', ...over });
+const damagedBase = (over = {}) => infoBase2().map(r => (r.id === 'seed-100' ? { ...r, ...BAD, ...TRIO, ...over } : r));
+
+test('encoding: garble() reproduces the damage exactly; real text in many languages is not mistaken for it', () => {
+  assert.deepEqual({ hours: ENC.garbleValue(GOOD.hours), day_pass: ENC.garbleValue(GOOD.day_pass) }, BAD);
+  for (const s of ['–', '€', 'í', 'à', '香蕉攀岩', 'Łódź', 'Скала', '™', '😀']) assert.ok(ENC.looksGarbled(ENC.garble(s)), s);
+  for (const s of ['10:00–22:00', '€16 adult', 'SÃO PAULO', 'CAFÉ–BAR', '«CAFÉ»', 'Pâques 12 €', 'Kletterhütte', '90 Kč', '香蕉攀岩(上地店)', 'Đà Nẵng', 'ESPAÑA', '1250 ₽', 'plain']) assert.ok(!ENC.looksGarbled(s), s);
+});
+
+test('garbled text is refused in every kind of record, naming the field', async () => {
+  const codes = r => r.errors.filter(e => e.code === 'garbled-text').map(e => e.field);
+  assert.deepEqual(codes(await VAL.validateNewRecord(rec({ name: 'SesiÃ³n' }))), ['name']);
+  const u = { intent: 'update', id: 'seed-100', expect_h: '0'.repeat(16), reason: 'fill from the site', source: TRIO.info_source };
+  assert.deepEqual(codes(await VAL.validateUpdateRecord({ ...u, set: { ...BAD, ...TRIO } })), ['set.hours.mon', 'set.day_pass']);
+  assert.deepEqual((await VAL.validateUpdateRecord({ ...u, set: { ...GOOD, ...TRIO } })).errors, []);
+  assert.ok((await VAL.infoSetProblems({ ...BAD, ...TRIO })).some(m => /broken characters/.test(m)), 'the write gate refuses it too');
+});
+
+test('repair records: only hours / day pass, only "encoding", only values with something to repair', async () => {
+  const u = { intent: 'update', repair: 'encoding', id: 'seed-100', expect_h: '0'.repeat(16), reason: 'repair characters', source: TRIO.info_source };
+  const codes = async r => (await VAL.validateUpdateRecord(r)).errors.map(e => e.code);
+  assert.deepEqual(await codes({ ...u, set: { ...GOOD, ...TRIO } }), []);
+  assert.ok((await codes({ ...u, repair: 'anything', set: { ...GOOD, ...TRIO } })).includes('bad-repair'));
+  assert.ok((await codes({ ...u, set: { ...GOOD, ...TRIO, website: 'https://www.example.com/' } })).includes('bad-repair'));
+  assert.ok((await codes({ ...u, set: { day_pass: 'plain text', ...TRIO } })).includes('bad-repair'));
+  assert.ok((await codes({ ...u, set: { name: 'Café' } })).includes('bad-repair'));
+});
+
+test('repair: replaces exactly the damaged text behind the usual gates, verified, and a re-run writes nothing', async () => {
+  const w = await world({ records: ix => [fix(ix, 'seed-100')], approved: damagedBase(), id: '2026-12-30-repair' });
+  assert.equal(w.plan.importable, true, w.plan.blockers.join());
+  assert.deepEqual(w.plan.records[0].changes.slice(0, 2), [{ field: 'hours', before: BAD.hours, after: GOOD.hours }, { field: 'day_pass', before: BAD.day_pass, after: GOOD.day_pass }]);
+  const { renderReport } = require('../scripts/lib/gym-import/report');
+  assert.match(renderReport(w.plan), /REPAIRS broken characters in day_pass/); assert.doesNotMatch(renderReport(w.plan), /FILLS/);
+  const dry = await runImport({ ...w.base }); assert.equal(dry.exit, 0, dry.report);
+  assert.match(dry.report, /Would repair broken characters \(1 gym/); assert.equal(w.fake.state.infoPatches.length, 0);
+  const ok = await runImport({ ...w.base, mode: 'apply', confirm: dry.token, productionFlag: true }); assert.equal(ok.exit, 0, ok.report);
+  assert.deepEqual(row(w, 'seed-100').hours, GOOD.hours); assert.equal(row(w, 'seed-100').day_pass, GOOD.day_pass); assert.equal(row(w, 'seed-100').info_checked_on, TRIO.info_checked_on);
+  const again = await runImport({ ...w.base, mode: 'apply', confirm: dry.token, productionFlag: true });
+  assert.equal(again.exit, 0, again.report); assert.equal(w.fake.state.infoPatches.length, 1);
+});
+
+test('repair: anything other than the damaged form (an edit, an empty field, another source) is refused and nothing is written', async () => {
+  for (const over of [{ day_pass: '12 €' }, { day_pass: null }, { hours: { ...BAD.hours, tue: '9-5' } }, { info_checked_on: '2026-11-03' }]) {
+    const w = await world({ records: ix => [fix(ix, 'seed-100')], approved: damagedBase(over), id: '2026-12-30-repair' });
+    const r = await runImport({ ...w.base });
+    assert.equal(r.exit, 2, r.report); assert.ok(failing(r).includes('encoding repair: production holds exactly the damaged text'), failing(r).join());
+    assert.equal(w.fake.state.infoPatches.length, 0);
+  }
+  const plain = await world({ records: ix => [fix(ix, 'seed-100', GOOD, { repair: undefined })], approved: damagedBase(), id: '2026-12-30-fill' });
+  const r = await runImport({ ...plain.base }); assert.equal(r.exit, 2, 'without "repair" a held value is still never overwritten');
+});
+
+// ===== corrections ({"replaces":{...}}) ==================================================================================
+const HELD = { hours: { mon: '10am–10pm' }, day_pass: '¥1,760 adult', ...TRIO };
+const NEWER = { ...TRIO, info_checked_on: '2026-12-20' };
+const NEW = { hours: { mon: '10am–9pm', sun: 'Closed' }, day_pass: '¥1,870 adult', ...NEWER };
+const heldBase = (over = {}) => infoBase2().map(r => (r.id === 'seed-100' ? { ...r, ...HELD, ...over } : r));
+const correct = (ix, set = NEW, replaces = HELD, over = {}) => info(ix, 'seed-100', set, { replaces, reason: 'correct outdated price and hours (test)', source: set.info_source, ...over });
+const correctionWorld = (over, set, replaces, extra) => world({ records: ix => [correct(ix, set, replaces, extra)], approved: heldBase(over), id: '2026-12-31-correct' });
+
+test('correction records: every old value is stated, only sourced facts, nothing cleared, never an older check date', async () => {
+  const u = { intent: 'update', id: 'seed-100', expect_h: '0'.repeat(16), reason: 'correct the price', source: TRIO.info_source };
+  const errs = async (set, replaces, over = {}) => (await VAL.validateUpdateRecord({ ...u, set, replaces, ...over })).errors;
+  const refused = async (re, ...a) => assert.ok((await errs(...a)).some(e => re.test(e.message)), re + ' ' + JSON.stringify(await errs(...a)));
+  assert.deepEqual(await errs(NEW, HELD), []);
+  assert.deepEqual(await errs({ ...NEW, info_checked_on: TRIO.info_checked_on }, HELD), [], 'a same-day correction is allowed');
+  assert.deepEqual(await errs({ day_pass: '¥1 adult', ...NEWER }, { day_pass: '¥2 adult', info_source: null, info_source_kind: null, info_checked_on: null }), [], 'a value without a source gets one');
+  const { day_pass, ...noPrice } = HELD;
+  await refused(/must state the current value of day_pass/, NEW, noPrice);
+  await refused(/names visitor, which "set" does not change/, NEW, { ...HELD, visitor: { note: 'x' } });
+  await refused(/sets only hours \/ day_pass \/ visitor/, { ...NEW, website: 'https://www.example.com/' }, { ...HELD, website: null });
+  await refused(/older than the stored/, { ...NEW, info_checked_on: '2026-11-01' }, HELD);
+  await refused(/nothing to correct/, HELD, HELD);
+  await refused(/plain fill/, NEW, Object.fromEntries(Object.keys(NEW).map(k => [k, null])));
+  await refused(/held together or not at all/, NEW, { ...HELD, info_source: null });
+  await refused(/never both/, NEW, HELD, { repair: 'encoding' });
+  await refused(/must be an object/, NEW, null); await refused(/must be an object/, NEW, []);
+  assert.ok((await errs({ ...NEW, day_pass: null }, HELD)).length, 'a value cannot be cleared');
+  assert.ok((await errs({ hours: NEW.hours, day_pass: NEW.day_pass }, { hours: HELD.hours, day_pass: HELD.day_pass })).some(e => e.code === 'provenance-required'));
+});
+
+test('correction: old values shown for review, replaced behind the usual gates, verified, and a re-run writes nothing', async () => {
+  const w = await correctionWorld();
+  assert.equal(w.plan.importable, true, w.plan.blockers.join());
+  assert.deepEqual(w.plan.records[0].changes[1], { field: 'day_pass', before: HELD.day_pass, after: NEW.day_pass, corrects: true });
+  const rep = require('../scripts/lib/gym-import/report').renderReport(w.plan);
+  assert.match(rep, /CORRECTS gym information/); assert.match(rep, /day_pass: .*1,760 adult.* → .*1,870 adult/); assert.match(rep, /info_source: confirmed, stays/); assert.doesNotMatch(rep, /FILLS|REPAIRS/);
+  const dry = await runImport({ ...w.base }); assert.equal(dry.exit, 0, dry.report);
+  assert.match(dry.report, /Would correct gym information \(1 gym;/); assert.match(dry.report, /day_pass: "¥1,760 adult" -> "¥1,870 adult"/); assert.doesNotMatch(dry.report, /Would fill/);
+  assert.equal(w.fake.state.infoPatches.length, 0);
+  const noToken = await runImport({ ...w.base, mode: 'apply', productionFlag: true }); assert.equal(noToken.exit, 2); assert.equal(w.fake.state.infoPatches.length, 0);
+  const ok = await runImport({ ...w.base, mode: 'apply', confirm: dry.token, productionFlag: true }); assert.equal(ok.exit, 0, ok.report);
+  for (const [k, v] of Object.entries(NEW)) assert.deepEqual(row(w, 'seed-100')[k], v, k);
+  assert.deepEqual(ok.manifest.info_filled[0].replaced, HELD);
+  const again = await runImport({ ...w.base, mode: 'apply', confirm: dry.token, productionFlag: true });
+  assert.equal(again.exit, 0, again.report); assert.equal(w.fake.state.infoPatches.length, 1);
+});
+
+test('correction: any other live value (an edit, an empty field, another source) is refused and nothing is written', async () => {
+  for (const over of [{ day_pass: '¥1,800 adult' }, { day_pass: null }, { hours: { mon: '10am–10pm', tue: '9am–5pm' } }, { info_checked_on: '2026-11-03' }]) {
+    const w = await correctionWorld(over), r = await runImport({ ...w.base });
+    assert.equal(r.exit, 2, r.report); assert.ok(failing(r).includes('correction: production holds exactly the values to be replaced'), failing(r).join());
+    assert.equal(w.fake.state.infoPatches.length, 0);
+  }
+});
+
+test('correction: a stored fact the record leaves out is refused, because the new source and date would vouch for it; restating it is accepted', async () => {
+  const pick = (o, ks) => Object.fromEntries(ks.map(k => [k, o[k]])), ks = ['day_pass', ...Object.keys(TRIO)];
+  const w = await correctionWorld({}, pick(NEW, ks), pick(HELD, ks)), r = await runImport({ ...w.base });
+  assert.equal(r.exit, 2, r.report); assert.ok(failing(r).includes('correction: every stored fact is restated'), failing(r).join()); assert.match(r.report, /hours already stored/);
+  const week = { mon: '10am–10pm', fri: '10am–9pm' }, sameWeek = { fri: '10am–9pm', mon: '10am–10pm' };   // the database returns the days in another order
+  const same = await correctionWorld({ hours: week }, { ...NEW, hours: sameWeek }, { ...HELD, hours: week }), ok = await runImport({ ...same.base });
+  assert.equal(ok.exit, 0, ok.report);
+  assert.match(require('../scripts/lib/gym-import/report').renderReport(same.plan), /hours: confirmed, stays/);
+});
+
+test('correction: an edit after the dry run is refused at apply; without "replaces" a held value is still refused', async () => {
+  const w = await correctionWorld({}, NEW, HELD, { replaces: undefined }), r = await runImport({ ...w.base });
+  assert.equal(r.exit, 2); assert.ok(failing(r).includes('fill-only: gym information already set in production'));
+  const c = await correctionWorld(), dry = await runImport({ ...c.base });
+  row(c, 'seed-100').day_pass = '¥9 adult';   // edited after the dry run
+  const late = await runImport({ ...c.base, mode: 'apply', confirm: dry.token, productionFlag: true });
+  assert.equal(late.exit, 2, late.report); assert.equal(c.fake.state.infoPatches.length, 0); assert.equal(row(c, 'seed-100').day_pass, '¥9 adult');
+});

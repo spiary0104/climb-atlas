@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-27-banana-pins",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "d59131048b94ec9eb42e813b9d003210afc9545623f652f48bc6950dc2224f47",
+  "payload_sha256": "6436ad1ea2fe0f5a882537e6390ae6ffeff9696248a3df4aeb734e9112cfcc5e",
+  "confirm_token": "65684e6347451d17",
+  "live_state_sha256": "6b1ca56faa8bf9e88ea46e4b156f453a0322d9fb883b9fbfd52484498084de1b",
+  "rows_updated": 4,
+  "approved_before": 4080,
+  "approved_after": 4080,
+  "changes": [
+    {
+      "id": "seed-488",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "3f3407e42bab541b",
+      "after_h": "f402ef12523b5170"
+    },
+    {
+      "id": "seed-490",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "e26020727069b8da",
+      "after_h": "41d652c368423f30"
+    },
+    {
+      "id": "seed-492",
+      "fields": [
+        "lat",
+        "lng"
+      ],
+      "expect_h": "ec6cfcba14921d3d",
+      "after_h": "c35cc6b9491beda6"
+    },
+    {
+      "id": "seed-735",
+      "fields": [
+        "address",
+        "lat",
+        "lng"
+      ],
+      "expect_h": "4cf45c6e51808d14",
+      "after_h": "c746a91282135d1f"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 4,
+    "problems": []
+  },
+  "started_at": "2026-12-30T23:54:58.399Z",
+  "finished_at": "2026-12-30T23:55:03.664Z",
+  "ids": [
+    "seed-488",
+    "seed-490",
+    "seed-492",
+    "seed-735"
+  ]
+}

@@ -56,7 +56,7 @@ module.exports = {
     title: '개인정보 처리방침',
     metaTitle: '개인정보 처리방침 — Bouldeer',
     description: 'Bouldeer가 저장하는 정보, 그 정보를 볼 수 있는 사람, 처리되는 장소, 계정 삭제 방법을 설명합니다.',
-    updated: '최종 업데이트: 2026년 11월 28일',
+    updated: '최종 업데이트: 2026년 12월 27일',
     body: `
     <p>Bouldeer는 여행하는 클라이머를 위한 작고 무료인 클라이밍장 지도로, 호주 뉴사우스웨일스주에서 운영됩니다. 수집하는 정보는 최소한으로 합니다. 광고를 표시하지 않고, 분석 도구를 사용하지 않으며, 이용자의 데이터를 광고 목적으로 판매하거나 공유하지 않습니다.</p>
 
@@ -106,9 +106,8 @@ module.exports = {
       <li><strong>Resend:</strong> 로그인 이메일을 보내므로 이용자의 이메일 주소를 확인합니다. 데이터를 미국에 저장하며 이메일 로그를 30일간 보관합니다.</li>
       <li><strong>Vercel:</strong> 사이트를 전 세계에서 호스팅하며 요청 로그를 보관합니다.</li>
       <li><strong>CARTO:</strong> 지도 이미지. OpenStreetMap 데이터를 기반으로 합니다. IP 주소를 단축하며, 로그를 미국에서 30일간 보관합니다.</li>
-      <li><strong>Google:</strong> Google 로그인(이용자가 선택한 경우에만), Google Fonts, 그리고 길찾기를 누를 때의 Google Maps.</li>
-      <li><strong>Amap:</strong> 이용자가 Amap에서 주소를 열기로 선택한 경우에만.</li>
-      <li><strong>unpkg.com 및 cdn.jsdelivr.net:</strong> 지도와 데이터베이스 연결에 쓰이는 코드 라이브러리.</li>
+      <li><strong>Google:</strong> Google 로그인(이용자가 선택한 경우에만), 그리고 길찾기를 누를 때의 Google Maps.</li>
+      <li><strong>Amap:</strong> 이용자가 중국 본토 클라이밍장에서 길찾기를 누르거나 Amap에서 주소를 열기로 선택한 경우에만.</li>
       <li><strong>사진 호스트:</strong> 클라이밍장 사진은 링크이므로, 이용자의 브라우저가 해당 사진을 호스팅하는 사이트에서 직접 불러옵니다.</li>
     </ul>
 

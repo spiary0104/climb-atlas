@@ -393,7 +393,7 @@ Component tokens (the short list that earns them):
 
 **SOFT axis:** Fraunces is loaded with its `SOFT` axis (50–100); display text uses SOFT 50 and the wordmark and seal lettering SOFT 100, so the serif's terminals round off to sit with the deer's shapes. The seal and stamp lettering (arched caps, sized in SVG units inside a mark of at least 88px) is the only serif below 18px.
 
-**Fallbacks:** Fraunces → Georgia → serif; Inter → system-ui stack. Fonts load via Google Fonts `css2` with `display=swap` and only the weights listed (Fraunces 500–600 with the `opsz` and `SOFT` axes: `Fraunces:opsz,wght,SOFT@9..144,500..600,50..100`; Inter 400/500/600). `font-synthesis: none`. For the native app the same two families are bundled.
+**Fallbacks:** Fraunces → Georgia → serif; Inter → system-ui stack. Fonts are self-hosted (`css/fonts.css`, copied from Google Fonts `css2`) with `display=swap` and only the weights listed (Fraunces 500–600 with the `opsz` and `SOFT` axes: `Fraunces:opsz,wght,SOFT@9..144,500..600,50..100`; Inter 400/500/600). `font-synthesis: none`. For the native app the same two families are bundled.
 
 **Retired:** Space Grotesk (all uses become Inter 600 or Fraunces per the rules above), Space Mono (all uses become Inter with tabular figures). `--font-mono` is deleted from the tokens.
 
@@ -579,7 +579,7 @@ Loading: six skeleton rows (or three skeleton cards in card mode) mirroring the 
 
 Empty in viewport: "No gyms in this area yet" + two secondary buttons, "Zoom out" and "Add a gym". Empty from filters: "No gyms match" + "Clear filters". Empty from search: "Nothing for 'xyz'" + "Search a city instead". Each carries its deer (§12.2 tier 4b, 2026-12-24), left out while the first-run backpacker or the offline banner shows. First-ever visit with no home area (no camera in the URL or on this device, and the browser locale's country has no gyms): the character (backpacker pose, 96px) with "Where are you climbing?" and a "Search a city" button above "Worth traveling for", at world/continent zoom only; on desktop the search field is focused (on phones the button opens search, since focusing would cover the map). It ends for good once the person zooms past continent level, picks a place or searches; the camera saved on the first move means the next visit is not a first run. The other first-run empties: Log with no sessions (chalking-up) and /me Saved when nothing is saved or climbed (field-notes); the one-time welcome sheet after a new account's first sign-in (wave-badge, `welcome.js`, 2026-11-23); see §12.2.
 
-First visit on a device (2026-12-24): a card in the list pane, in the sheet on phones, above the rows: the waving deer (72px), "Find a climbing gym wherever you travel", one sentence with the About link, the primary "Search a city" (left out on phones under 700px tall, where it would push the gyms off screen) and a close button. Rendered before the data (no layout shift), shown once, never over the map. The deer and button step aside for the first-run backpacker, the deer for the offline banner; while the card is open the list empties carry no deer.
+First visit on a device (2026-12-24): a card in the list pane, in the sheet on phones, above the rows: the waving deer (72px), "Find a climbing gym wherever you travel", two sentences with the About link (what the map has, hours and prices "where we know them", search in the local language; no stamps), the primary "Search a city" (left out on phones under 700px tall, where it would push the gyms off screen) and a close button. Rendered before the data (no layout shift), shown once, never over the map. The deer and button step aside for the first-run backpacker, the deer for the offline banner; while the card is open the list empties carry no deer.
 
 No photo: the boulder placeholder (§13).
 
@@ -619,7 +619,7 @@ One index over four entity types: gyms (name, suburb, address), cities (from `su
 
 ### 9.2 Results
 
-Grouped sections in fixed order with a maximum per group: **Cities** (5) · **Regions** (3) · **Countries** (2) · **Gyms** (8). Each row: an icon by type, primary label, secondary label (`Region · Country` for places; `Suburb · City` for gyms) and a count for places ("42 gyms"). Keyboard: arrow keys move, Enter selects, Esc closes. Recent searches (up to 5, local) show when the field is focused and empty. No results: "Nothing for 'xyz' — try a city or country."
+Grouped sections in fixed order with a maximum per group: **Cities** (5) · **Regions** (3) · **Countries** (2) · **Gyms** (8). Each row: an icon by type, primary label, secondary label (`Region · Country` for places; `Suburb · City` for gyms) and a count for places ("42 gyms"). A region is left out beside a city that covers it (all of its gyms, or the same name and at least 85% of them, `SAME_PLACE_SHARE`), so "Chengdu" is one result; typed by its own name it still shows. Keyboard: arrow keys move, Enter selects, Esc closes. When the field is focused and empty: recent searches (up to 5, local), "Try a city" (six well-covered cities, `SUGGESTED_CITIES` in search.js, with the name in its own script: "東京 · Japan"), then "Worth traveling for" countries. No results: "Nothing for 'xyz' — try a city or country."
 
 ### 9.3 Behaviour
 
@@ -755,7 +755,7 @@ A bottom sheet (dialog on desktop) over a dimmed page: the milestone's badge bre
 - **No full-bleed hero cards.** Photos sit inside the card's radius with the card's own padding rules (the concept boards' 8px inset is not used; the photo meets the card edge at the top with the card radius, then content below).
 - **Boulder placeholder** for any gym without a photo (Brand Pass): the deer art's cream holds boulder as a quiet motif, `assets/boulder.svg` (one shared symbol; colours from the `--placeholder-*` tokens: fawn-cream ground, paper boulder, fawn line, sage and mustard holds), and the gym's initial in Fraunces 600 bark at the bottom-left (18px in rows, 28px in cards, absent in the hero). Forty of these in a grid must read as a system, so nothing varies between them except the letter. The contour symbol (`assets/contour.svg`) is kept for the passport and travel moments. SVG assets must be well-formed XML (no "--" inside comments), or `<use>` renders nothing: v1.0's contour placeholder never showed for that reason.
 - **Gym-first imagery.** Where a photo is chosen for a region page or marketing, it shows walls, holds, chalk, people climbing indoors. No landscapes as identity imagery; no stock climbing photography anywhere.
-- **No grain or texture on ordinary surfaces.** Contours appear only on the passport page and travel moments; the boulder motif only in placeholders.
+- **No grain or texture on ordinary surfaces** (the side wall, sec. 13C, sits beside the page column, never under text). Contours appear only on the passport page and travel moments; the boulder motif only in placeholders.
 - **Community photos** are validated as `https://` URLs, lazy-loaded, and shown at fixed crops; a broken URL falls back to the placeholder.
 
 ### 13A. Page header art (2026-10-03)
@@ -771,6 +771,10 @@ Three flat-vector scenes give the sparse non-map pages a large, warm opening ima
 - **Same drawing rules as the deer (sec. 12.0):** one ink outline, flat fills, character palette, no gradients or texture; generated by `design/tools/page_art.py` (seeded, byte for byte), not hand-edited.
 - **No character in them:** the deer stays at spot size where sec. 12.2 allows it (one character per screen; never in region page bodies). Signed-in Log and Me keep their content and first-run art instead.
 - **Crop:** 1260 x 540 artboard, subject inside the central 960 x 420; shown at 3:1 from tablet up and 16:9 on phones (`.page-art`, `object-fit: cover`), radius lg (md on phones), on `--page-art-ground` while loading. Decorative (`aria-hidden`, empty alt): the page title carries the meaning.
+
+### 13C. Side wall (2026-12-31)
+
+Regions (and its country, region and city pages), Log and Me (and Passport, Review) show a climbing wall on both sides of their column from 1280px up; below that the column fills the screen. `assets/art/side-wall.svg` is one seamless 900 x 900 tile from `design/tools/page_art.py`: plywood, bolt holes and holds in the palette's light steps with a fawn line, no ink outline, so it stays behind the header scenes and the text. The column itself stays plain paper with a hairline edge; the wall does not move while the page scrolls. Not on Explore, gym pages, the add form or the static pages.
 
 ### 13B. Promo video (2026-12-24)
 
@@ -997,6 +1001,7 @@ Run after every phase. Each line is pass/fail.
 - *Gym page:* per sec. 8 with the data that exists (no hours/price/facilities: those rows never render); Check in omitted until Phase 5 (preferred option). The static map thumbnail is a small non-interactive MapLibre map of the same warmed basemap, because CARTO's raster tiles now require an API key; it carries a visible OpenStreetMap/CARTO credit.
 - *Mobile peek:* retired. On phones a row or a carousel card opens the gym page (sec. 7.9); the desktop peek card gains "Open gym page".
 - *Region pages:* `/in` (countries by continent), `/in/{cc}` (region tiles; countries with at most 60 gyms also list them), `/in/{cc}/{region}` (city tiles only when a city has more than one gym, then the gyms), `/in/{cc}/{region}/{city}`. "Cities" are suburbs until a city field exists (sec. 9.1). The embedded map is a mini map of the place's gyms with "Browse on the map" (Explore with the place pill), not a second full map.
+- *Place page lists (2026-12-30):* gyms on country, region and city pages say open or closed, the climbing types as text tags and the day pass in the gym's own words (two lines at most), so these rows grow past 56px. Gyms open now come first, the rest A to Z; closed and unknown are not separated, because unknown hours do not mean closed. "Open now first" appears only when that changes the order. The text refreshes every minute; the order only when the page is opened again. Prices stored with broken characters are left out. Saved, climbed and nearby lists keep the plain row.
 - *Log and Me:* `/log` (month calendar of session days + the re-skinned session list; "Log a session" keeps its dialog) and `/me` (Saved / Climbed tabs, Add a gym, Pending review for moderators, Sign out, About / Privacy / Terms) replace the Logbook dialog and the Me menu. `/me` shows no email address (closes the Phase 1 open item). Passport and Settings sections arrive with Phases 5/4.
 - *Higgsfield assets (owner request):* reference-image models need a paid Higgsfield plan, so the five images (app-icon options sunset and badge, single-ink head, stamp concept, share banner) were generated text-only with z_image from a written description of the character; they are references for Phase 5 redraws (owner picked the sunset app icon, to install in Phase 5).
 

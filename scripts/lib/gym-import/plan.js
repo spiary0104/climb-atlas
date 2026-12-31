@@ -9,6 +9,7 @@ const crypto = require('crypto');
 const N = require('./normalize');
 const V = require('./validate');
 const M = require('./match');
+const { garbleValue } = require('./encoding');
 const store = require('./index-store');
 const { isImported } = require('./manifest');
 
@@ -242,8 +243,9 @@ async function planBatch({ dir, index, batchesDir, includeStaged = true }) {
     let noop = 0;
     for (const [f, v] of Object.entries(it.rec.set)) {
       // website/hours/day_pass/facilities are not in the index (nor in the content hash): the plan can only say they are FILLED; updater.js refuses the batch
-      // if production already holds a value (fill-only). `before: null` is therefore the only state an applied update can start from.
-      if (V.INFO_FIELDS.includes(f)) changes.push({ field: f, before: null, after: v });
+      // if production already holds a value (fill-only). `before: null` is therefore the only state an applied
+      // fill can start from. A correction ("replaces") states the exact value it starts from.
+      if (V.INFO_FIELDS.includes(f)) changes.push(it.rec.replaces ? { field: f, before: it.rec.replaces[f], after: v, corrects: true } : { field: f, before: it.rec.repair !== 'encoding' ? null : V.PROVENANCE_FIELDS.includes(f) ? v : garbleValue(v), after: v });
       else if (VISIBLE.includes(f)) {
         const before = e[f];
         const same = JSON.stringify(f === 'types' ? [...v].sort() : (f === 'address' ? N.emptyToNull(v) : v)) === JSON.stringify(f === 'types' ? [...before].sort() : (f === 'address' ? N.emptyToNull(before) : before));

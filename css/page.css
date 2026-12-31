@@ -4,6 +4,12 @@
 /* Explore and the page view swap with the hidden attribute (base.css makes [hidden] win over their own display). */
 .page-view{flex:1;min-height:0;overflow-y:auto;background:var(--color-surface-canvas);}
 .page-view:focus{outline:none;}
+/* Regions, Log and Me on wide screens: a quiet climbing wall on both sides of the plain paper column (DESIGN.md 13C). It is the
+   background of the scroll container, so it stays put while the column scrolls over it. */
+@media (min-width:1280px){
+  body:is([data-area="regions"],[data-area="log"],[data-area="me"]) .page-view{background:var(--placeholder-ground) url("../assets/art/side-wall.svg") center top / var(--size-side-wall) auto;}
+  body:is([data-area="regions"],[data-area="log"],[data-area="me"]) .page-view > .page{min-height:100%;background:var(--color-surface-canvas);border:solid var(--placeholder-line);border-width:0 var(--border-width);}
+}
 
 .page{max-width:var(--size-page-max);margin:0 auto;padding:var(--space-5) var(--space-7) var(--space-8);}
 .page-title{
@@ -109,6 +115,16 @@
 }
 .page-row:hover{background:var(--color-surface-raised);text-decoration:none;}
 .page-row .gym-row-meta{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+/* Place pages: the row also carries open/closed, type tags and the day pass, so it grows past 56px. The price wraps to two
+   lines at most, then ends in an ellipsis (the gym page has all of it). An empty price slot takes no room. */
+.page-row--facts{align-items:flex-start;}
+.page-row--facts .gym-row-meta{display:flex;}
+.page-row--facts .gym-row-place{margin-left:0;}
+.page-row-facts{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-1);margin-top:var(--space-1);}
+.gym-pass{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:var(--type-text-sm-size);line-height:var(--type-text-sm-line);color:var(--color-text-primary);}
+.gym-pass:empty{display:none;}
+.gym-card-tags + .gym-pass{margin-top:var(--space-2);}
+.place-order{margin:0 0 var(--space-2);font-size:var(--type-text-sm-size);line-height:var(--type-text-sm-line);color:var(--color-text-secondary);}
 
 /* ===== Regions: index, country, region and city pages (sec. 14: 3-col grid + map / 2-col + map below / 1-col + 200px map) */
 .place-header{margin-bottom:var(--space-2);}
@@ -280,3 +296,4 @@
 .visitor-row{padding-bottom:var(--space-3);margin-bottom:var(--space-3);border-bottom:var(--border-width) solid var(--color-border-divider);overflow-wrap:anywhere;}
 .visitor-label{margin:0 0 var(--space-1);font-size:var(--type-text-sm-size);line-height:var(--type-text-sm-line);font-weight:var(--font-weight-medium);color:var(--color-text-secondary);}
 .visitor-list dd{margin:0;}
+.essentials .visitor-source{font-size:var(--type-text-sm-size);line-height:var(--type-text-sm-line);}   /* one step below the hours and price it dates */

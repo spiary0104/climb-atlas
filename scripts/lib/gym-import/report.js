@@ -1,5 +1,6 @@
 // Human-readable dry-run report. Deterministic (no timestamps), size-capped, so it is cheap to read and to diff.
 'use strict';
+const { isDeepStrictEqual } = require('util');
 const V = require('./validate');
 
 const CAP = 25;
@@ -52,7 +53,12 @@ function renderReport(plan) {
     shown.forEach(r => {
       L.push(`- line ${r.line} \`${r.id}\` — ${esc(r.update_reason)}`);
       const info = r.changes.filter(ch => V.INFO_FIELDS.includes(ch.field));
-      if (info.length) L.push(`  - FILLS gym information (only if empty in production; never overwrites): ${esc(V.describeInfoSet(Object.fromEntries(info.map(ch => [ch.field, ch.after]))))}`);
+      const repairs = info.filter(ch => ch.before !== null), line = v => esc(JSON.stringify(v));
+      if (info.some(ch => ch.corrects)) {
+        L.push('  - CORRECTS gym information (only while production holds exactly the old values):');
+        info.forEach(ch => L.push(isDeepStrictEqual(ch.before, ch.after) ? `    - ${ch.field}: confirmed, stays ${line(ch.after)}` : `    - ${ch.field}: ${ch.before === null ? '(empty)' : line(ch.before)} → ${line(ch.after)}`));
+      } else if (repairs.length) repairs.filter(ch => !V.PROVENANCE_FIELDS.includes(ch.field)).forEach(ch => L.push(`  - REPAIRS broken characters in ${ch.field}: ${esc(JSON.stringify(ch.before))} → ${esc(JSON.stringify(ch.after))}`));
+      else if (info.length) L.push(`  - FILLS gym information (only if empty in production; never overwrites): ${esc(V.describeInfoSet(Object.fromEntries(info.map(ch => [ch.field, ch.after]))))}`);
       if (r.changes.some(ch => V.IDENTITY_FIELDS.includes(ch.field))) L.push(`  - CORRECTS identity (${r.changes.map(ch => ch.field).join(' + ')}; the stored slug and every other field stay as they are):`);
       r.changes.filter(ch => !V.INFO_FIELDS.includes(ch.field)).forEach(ch => L.push(`  - ${ch.field}: ${esc(JSON.stringify(ch.before))} → ${esc(JSON.stringify(ch.after))}`.slice(0, 300)));
     });

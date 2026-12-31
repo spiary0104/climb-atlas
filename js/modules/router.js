@@ -80,6 +80,7 @@ export function route({ focus = true } = {}){
   const view = document.getElementById('view');
   view.hidden = explore;
   markNav(AREA[current.name]);
+  document.body.dataset.area = AREA[current.name] || '';   // page.css: the wall beside Regions, Log and Me
   if(prev && prev.name !== current.name && views[prev.name] && views[prev.name].leave) views[prev.name].leave();
   if(explore){
     lastExploreUrl = location.pathname + location.search;

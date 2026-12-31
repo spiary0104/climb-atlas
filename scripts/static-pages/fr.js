@@ -56,7 +56,7 @@ module.exports = {
     title: 'Politique de confidentialité',
     metaTitle: 'Politique de confidentialité — Bouldeer',
     description: 'Ce que Bouldeer enregistre, qui peut le voir, où cela est traité et comment supprimer votre compte.',
-    updated: 'Dernière mise à jour : 28 novembre 2026',
+    updated: 'Dernière mise à jour : 27 décembre 2026',
     body: `
     <p>Bouldeer est une petite carte gratuite des salles d&rsquo;escalade pour les grimpeurs qui voyagent, gérée depuis la Nouvelle-Galles du Sud, en Australie. Nous collectons le moins possible. Nous n&rsquo;affichons pas de publicité, nous n&rsquo;utilisons pas d&rsquo;outil d&rsquo;analyse, et nous ne vendons ni ne partageons vos données à des fins publicitaires.</p>
 
@@ -106,9 +106,8 @@ module.exports = {
       <li><strong>Resend&nbsp;:</strong> envoie les e-mails de connexion, et voit donc votre adresse e-mail. Il stocke des données aux États-Unis et conserve les journaux d&rsquo;e-mails 30&nbsp;jours.</li>
       <li><strong>Vercel&nbsp;:</strong> héberge le site dans le monde entier et conserve des journaux de requêtes.</li>
       <li><strong>CARTO&nbsp;:</strong> images de carte, construites à partir des données d&rsquo;OpenStreetMap. Il raccourcit les adresses IP et conserve ses journaux 30&nbsp;jours aux États-Unis.</li>
-      <li><strong>Google&nbsp;:</strong> connexion avec Google (uniquement si vous la choisissez), Google Fonts, et Google Maps lorsque vous touchez Itinéraire.</li>
-      <li><strong>Amap&nbsp;:</strong> uniquement lorsque vous choisissez d&rsquo;ouvrir une adresse dans Amap.</li>
-      <li><strong>unpkg.com et cdn.jsdelivr.net&nbsp;:</strong> les bibliothèques de code pour la carte et la connexion à la base de données.</li>
+      <li><strong>Google&nbsp;:</strong> connexion avec Google (uniquement si vous la choisissez), et Google Maps lorsque vous touchez Itinéraire.</li>
+      <li><strong>Amap&nbsp;:</strong> uniquement lorsque vous touchez Itinéraire pour une salle en Chine continentale ou choisissez d&rsquo;ouvrir une adresse dans Amap.</li>
       <li><strong>Hébergeurs de photos&nbsp;:</strong> les photos de salles sont des liens, votre navigateur les charge donc depuis le site qui les héberge.</li>
     </ul>
 

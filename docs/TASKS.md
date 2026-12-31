@@ -8,7 +8,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 ## In progress
 ### Apply queue — owner runs `scripts\apply-batch.ps1`
 - Applied 2026-11-11 (36 batches, verified): Korea 8 sections, cn-shanghai, 14 cn 2026-11-08 cities, 12 China info fills, retire seed-713/499;
-  production then 3,612 gyms. Applied 2026-12-22 and 2026-12-23 (new-gym rounds, verified; last one 46 gyms in 15 countries): applied 2026-12-25 (22 batches, verified): 31 new gyms in 19 countries, 102 fixes, 8 retired: production 4,072 gyms. Applied 2026-12-25 later: `2026-12-25-websites-1` and `-2` (150 websites, verified); then `2026-12-25-corrections-3` (4 retired incl. Dyno-Rock, 1 moved), `2026-12-25-websites-3` and `-4` (161 websites), verified: production 4,068 gyms; applied 2026-12-27: `2026-12-27-corrections-china` (5 retired, 1 moved), verified: production 4,063 gyms. Staged, waiting for the owner: `2026-12-27-cn-held-and-banana` (17 new Chinese gyms; replaces the two held October batches) and `2026-12-27-banana-pins` (4 pin fixes). China checked on RedNote (450; 91 unclear); 491 listed gyms elsewhere not yet checked (Korea 134). Open leads: `import/research/FOLLOW-UPS-2026-12-25.md`, `FOLLOW-UPS-2026-12-23-round-2.md`. Chinese leads compared: `import/research/2026-12-27-china-leads-comparison.md`.
+  production then 3,612 gyms. Applied 2026-12-22 and 2026-12-23 (new-gym rounds, verified; last one 46 gyms in 15 countries): applied 2026-12-25 (22 batches, verified): 31 new gyms in 19 countries, 102 fixes, 8 retired: production 4,072 gyms. Applied 2026-12-25 later: `2026-12-25-websites-1` and `-2` (150 websites, verified); then `2026-12-25-corrections-3` (4 retired incl. Dyno-Rock, 1 moved), `2026-12-25-websites-3` and `-4` (161 websites), verified: production 4,068 gyms; applied 2026-12-27: `2026-12-27-corrections-china` (5 retired, 1 moved), verified: production 4,063 gyms. Applied 2026-12-31: `2026-12-27-cn-held-and-banana` (17 new Chinese gyms) and `2026-12-27-banana-pins` (4 pins moved), verified: production 4,080 gyms. Nothing staged is waiting. China checked on RedNote (450; 91 unclear); 491 listed gyms elsewhere not yet checked (Korea 134). Open leads: `import/research/FOLLOW-UPS-2026-12-25.md`, `FOLLOW-UPS-2026-12-23-round-2.md`. Chinese leads compared: `import/research/2026-12-27-china-leads-comparison.md`.
 - apply-batch.ps1 rebuilds the index and re-plans each batch itself, so committed plan.json files going stale is expected.
 ### China data
 - Chinese names worklist (`import/research/2026-11-22-cn-names-worklist.md`, Results section): 54 names applied 2026-11-22 (`2026-11-22-cn-names-amap-3`, verified 61/61);
@@ -19,7 +19,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Network: no mainland hosting now (Supabase ~28% reachable on mainland networks; ICP needs a Chinese entity); roaming/eSIM
   guidance + a minimal offline "download a city" mode later. Plan: https://claude.ai/artifact/GVHNLJWVT6gdQyQCVSM4Lm
 - name_local (lists, leads in a matching UI language), address_local + Amap (gym page) shown; visitor info: shown when filled.
-  Visitor info: WeChat checks by someone with WeChat (owner note 2026-11-01).
+  Visitor info: WeChat checks by someone with WeChat (owner note 2026-11-01). Tokyo: batch 2026-12-30-tokyo-visitor-facts (64 gyms, owner applies); 9 gyms with outdated stored values are in its notes.md.
 - Map tiles: CARTO keyless under its non-commercial terms (owner 2026-11-01); if use turns commercial, fall back to OpenFreeMap.
 
 ## Gym data
@@ -44,6 +44,7 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Wave 3C paused. Global gap ranking (58 countries, 2026-10-06): `docs/research/coverage-gap-2026-10/ranking-countries.md`.
 
 ## Product
+- **Product audit and roadmap (2026-12-27, for owner review):** `docs/product-audit-2026-12/README.md`. First PR: source and check date on gym pages.
 ### Gym aliases: live since 2026-12-24 (column applied, 136 checked names on 126 gyms, searchable)
 - Open: 353 names not confirmed on a gym's own site: `import/research/FOLLOW-UPS-2026-12-24-aliases.md`.
 - Import pipeline: write only verified aliases (own signage/site/social). Visitor i18n model: `visitor` stays the original; optional `visitor_lang`, `visitor_i18n` jsonb {en:{...}}.

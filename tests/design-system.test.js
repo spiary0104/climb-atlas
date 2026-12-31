@@ -99,14 +99,11 @@ test('climb-type colours appear only through the type roles (pins, type dots/tag
 });
 
 // ===== typography ==================================================================================================
-test('typography: Fraunces + Inter only; no Space Grotesk / Space Mono / Fredoka; exact Google Fonts request with crossorigin', () => {
+test('typography: Fraunces + Inter only; no Space Grotesk / Space Mono / Fredoka; served from this site by one css/fonts.css link', () => {
   const served = [...COMPONENT_CSS, 'css/tokens.css', ...PAGES, ...JS, 'manifest.json'].map(read).join('\n');
   assert.ok(!/Space Grotesk|Space\+Grotesk|Space Mono|Space\+Mono|Fredoka|--font-mono|--font-body/.test(served), 'retired font or token present');
   for (const f of PAGES) {
-    const links = [...read(f).matchAll(/<link rel="stylesheet" href="(https:\/\/fonts\.googleapis\.com[^"]+)"([^>]*)>/g)];
-    assert.equal(links.length, 1, f + ': one Google Fonts stylesheet');
-    assert.equal(links[0][1], 'https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..600,50..100&family=Inter:wght@400;500;600&display=swap', f);
-    assert.match(links[0][2], /crossorigin="anonymous"/, f);
+    assert.equal((read(f).match(/<link rel="stylesheet" href="\/?css\/fonts\.css">/g) || []).length, 1, f);
   }
   assert.match(tokens.base['--font-display'], /^"Fraunces", Georgia/); assert.match(tokens.base['--font-text'], /^"Inter", system-ui/);
 });
@@ -292,9 +289,9 @@ test('mascot: brand marks only where sec. 12.2 allows (START, wordmark lockup, d
   assert.match(read('css/components.css'), /\.mascot--spot\{width:var\(--size-mascot-spot\)/);
 });
 
-test('page header art (sec. 13A): three decorative scenes, plain vector shapes, no character, only on Regions and signed-out Log/Me', async () => {
+test('page header art (sec. 13A): three decorative scenes and the side wall, plain vector shapes, no character, only on Regions and signed-out Log/Me', async () => {
   const art = fs.readdirSync(path.join(ROOT, 'assets/art')).filter(n => n.endsWith('.svg')).sort();
-  assert.deepEqual(art, ['log-still-life.svg', 'me-shelf.svg', 'regions-wall.svg']);
+  assert.deepEqual(art, ['log-still-life.svg', 'me-shelf.svg', 'regions-wall.svg', 'side-wall.svg']);   // side-wall: sec. 13C
   for (const n of art) {
     const svg = read('assets/art/' + n);
     assert.ok(!/<script|\son[a-z]+=|javascript:|href=|<image|<foreignObject|gradient|<filter/i.test(svg), n + ': plain flat vector shapes');

@@ -9,10 +9,10 @@ import { escapeHtml, safeUrl } from './html-safe.js';
 import { formatDate, formatNumber, languageOptionsHtml, pagePath, t, th } from './i18n.js';
 import { directionsUrl } from './utils.js';
 import { icon } from './icons.js';
-import { localLang, localNameHtml, primaryName, primaryNameHtml, provenanceMarkHtml, thumbHtml, typeTagsHtml } from './list-html.js';
+import { hoursHtml, localLang, localNameHtml, primaryName, primaryNameHtml, provenanceMarkHtml, thumbHtml, typeTagsHtml } from './list-html.js';
 import { pinSvg } from './pin-html.js';
 import { publicNotes } from './provenance.js';
-import { addressActionsHtml, visitorHtml } from './visit-html.js';
+import { addressActionsHtml, essentialsSourceHtml, visitorHtml } from './visit-html.js';
 
 // The address in the local script (address_local) above the English one, on the gym page only (the list read does not carry it).
 const localAddressHtml = g => {
@@ -50,14 +50,26 @@ export function pageCardHtml(g, ctx = {}){
   const meta = [[g.suburb, ctx.region].filter(Boolean).join(', '), ctx.distance].filter(Boolean).join(' · ');
   return `<a class="gym-card page-card" href="${escapeHtml(ctx.href)}" data-link>${thumbHtml(g, 'card')}`
     + `<span class="gym-card-body"><span class="gym-card-name">${primaryNameHtml(g)}</span>${localNameHtml(g, 'local-name--block')}`
-    + `<span class="gym-card-meta tnum">${escapeHtml(meta)}</span><span class="gym-card-tags">${typeTagsHtml(g.types)}</span></span></a>`;
+    + `<span class="gym-card-meta tnum">${escapeHtml(meta)}</span>${hoursHtml(g, ctx, 'span', 'gym-card-hours')}<span class="gym-card-tags">${typeTagsHtml(g.types)}</span>${passSlotHtml(g, ctx)}</span></a>`;
 }
 
-// Page row: the dense row as a link (long lists on region/city pages, Me > Saved/Climbed).
+// Place pages (ctx.facts): the day pass price, in the gym's own words. The slot is there from the start and stays empty
+// (and takes no room) until the prices arrive; region-page.js fills it.
+export const passText = text => text ? `<span class="visually-hidden">${th('gym.dayPass')}: </span>${escapeHtml(text)}` : '';
+const passSlotHtml = (g, ctx) => ctx.facts ? `<span class="gym-pass tnum" data-pass-id="${escapeHtml(g.id)}">${passText(ctx.pass)}</span>` : '';
+
+// Open gyms first, the rest after them in the same order. Closed and unknown stay mixed: unknown hours are not "closed".
+const isOpen = i => !!(i.ctx.hours && i.ctx.hours.state === 'open');
+export const openFirst = items => [...items.filter(isOpen), ...items.filter(i => !isOpen(i))];
+
+// Page row: the dense row as a link (long lists on region/city pages, Me > Saved/Climbed). With ctx.facts it is taller and
+// also says open or closed, the climbing types and the day pass price.
 export function pageRowHtml(g, ctx = {}){
   const place = [g.suburb, ctx.region].filter(Boolean).join(' · ');
-  return `<a class="page-row" href="${escapeHtml(ctx.href)}" data-link>${thumbHtml(g, 'row')}`
-    + `<span class="gym-row-text"><span class="gym-row-name"><span class="gym-row-title">${primaryNameHtml(g)}</span>${localNameHtml(g, 'local-name--inline')}</span><span class="gym-row-meta">${escapeHtml(place)}</span></span>`
+  const facts = ctx.facts ? `<span class="page-row-facts">${typeTagsHtml(g.types)}${passSlotHtml(g, ctx)}</span>` : '';
+  return `<a class="page-row${ctx.facts ? ' page-row--facts' : ''}" href="${escapeHtml(ctx.href)}" data-link>${thumbHtml(g, 'row')}`
+    + `<span class="gym-row-text"><span class="gym-row-name"><span class="gym-row-title">${primaryNameHtml(g)}</span>${localNameHtml(g, 'local-name--inline')}</span><span class="gym-row-meta">`
+    + (ctx.facts ? `<span class="gym-row-place">${escapeHtml(place)}</span>${hoursHtml(g, ctx, 'span', 'gym-row-hours')}` : escapeHtml(place)) + `</span>${facts}</span>`
     + `${ctx.distance ? `<span class="gym-row-distance tnum">${escapeHtml(ctx.distance)}</span>` : ''}</a>`;
 }
 
@@ -118,7 +130,7 @@ export function gymPageHtml(g, ctx = {}){
     // Moderators only: "Verified" = confirmed by a moderator (sec. 10.1). RLS enforces it; this only shows the control.
     + `${ctx.isModerator ? `<button type="button" class="btn btn-tertiary btn-sm" data-page-action="${g.verified_at ? 'unverify' : 'verify'}" data-spot-id="${id}">${icon('check-circle', {size:'sm'})}${escapeHtml(t(g.verified_at ? 'gym.unverify' : 'gym.verify'))}</button>` : ''}</div></section>`
     + `</div><aside class="gym-aside"><section class="panel essentials" aria-labelledby="essentialsTitle"><h2 class="panel-title" id="essentialsTitle">${th('gym.essentials')}</h2>`
-    + essentialsRowsHtml(g, ctx.hours || {})
+    + essentialsRowsHtml(g, ctx.hours || {}) + essentialsSourceHtml(g)
     + `<div class="essentials-address"><div class="essentials-address-text">${localAddressHtml(g)}<p class="panel-row">${escapeHtml(g.address || where)}</p>${addressActionsHtml(g)}</div>`
     + mapThumbHtml({ lat: g.lat, lng: g.lng, zoom: 14, size: 120, href: ctx.exploreHref || '/', label: t('map.showOn', { name: g.name || t('map.thisGym') }), types: g.types })
     + `</div></section>${history}</aside></div>${actions}</article>`;   // actions last: beside the title on desktop, sticky at the bottom on phones
@@ -201,7 +213,10 @@ export function placePageHtml(p){
     const id = escapeHtml('tilesTitle' + (i || ''));
     return `<section class="page-section" aria-labelledby="${id}"><h2 class="section-title" id="${id}">${escapeHtml(s.title)}</h2>${tileGridHtml(s.tiles)}</section>`;
   }).join('');
-  const gyms = p.gyms && p.gyms.length ? `<section class="page-section" aria-labelledby="gymsTitle"><h2 class="section-title" id="gymsTitle">${escapeHtml(p.gymsTitle || t('place.gyms'))}</h2>${gymCollectionHtml(p.gyms)}</section>` : '';
+  // Says why the order is not alphabetical; only when some gyms are open and some are not (or not known).
+  const open = (p.gyms || []).filter(isOpen).length;
+  const orderNote = open && open < p.gyms.length ? `<p class="place-order">${th('place.openFirst')}</p>` : '';
+  const gyms = p.gyms && p.gyms.length ? `<section class="page-section" aria-labelledby="gymsTitle"><h2 class="section-title" id="gymsTitle">${escapeHtml(p.gymsTitle || t('place.gyms'))}</h2>${orderNote}${gymCollectionHtml(p.gyms)}</section>` : '';
   return `<article class="page place-page">${breadcrumbHtml(p.crumbs || [])}`
     + `<header class="place-header"><h1 class="page-title">${escapeHtml(p.title)}</h1><p class="place-meta tnum">${escapeHtml(p.meta)}</p></header>`
     + `<div class="place-layout"><div class="place-main">${tiles}${gyms}</div>`

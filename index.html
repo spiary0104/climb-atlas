@@ -21,14 +21,10 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
 <link rel="canonical" href="https://www.bouldeer.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://unpkg.com">
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="preconnect" href="https://basemaps.cartocdn.com">
 <link rel="preconnect" href="https://thayxaampaelvntoaido.supabase.co" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..600,50..100&family=Inter:wght@400;500;600&display=swap" crossorigin="anonymous">
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="assets/vendor/maplibre-gl-5.24.0.css">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/components.css">
@@ -501,12 +497,12 @@
   </div>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.min.js" integrity="sha384-WgXwGL6fUsYJWNaKJgVbrJKGRQwc1vieh2oy4kw9nXqpNDz3tdSsqEYUgeHD/NuF" crossorigin="anonymous"></script>
+<script src="assets/vendor/supabase-js-2.117.2.min.js"></script>
 <script src="js/supabase-init.js"></script>
 <script src="js/auth.js"></script>
 <script src="js/spots-prefetch.js"></script>
 <!-- MapLibre (maplibre-gl.js) is not loaded here: js/modules/map.js loads it after the first list render. -->
-<script src="https://unpkg.com/supercluster@8.0.1/dist/supercluster.min.js" integrity="sha384-HkQmq7PC2BUVUkCsRUnOyzpliMb5M4pVPnjEiyI92tdS8buRHN6ZnehP1n1Acj84" crossorigin="anonymous"></script>
+<script src="assets/vendor/supercluster-8.0.1.min.js"></script>
 <!-- data/spots-fallback.json (the offline list, exported from production) is fetched on demand by
      js/modules/data-load.js (ensureFallbackData), only when Supabase is unreachable. -->
 <!-- The app's whole module graph, fetched in parallel instead of one import level at a time. After the classic scripts
@@ -560,6 +556,8 @@
 <link rel="modulepreload" href="js/modules/moderation.js" fetchpriority="low">
 <link rel="modulepreload" href="js/modules/page-html.js" fetchpriority="low">
 <link rel="modulepreload" href="js/modules/place-names.js" fetchpriority="low">
+<link rel="modulepreload" href="js/modules/search-names.js" fetchpriority="low">
+<link rel="modulepreload" href="js/modules/search-phrases.js" fetchpriority="low">
 <link rel="modulepreload" href="js/modules/visit-html.js" fetchpriority="low">
 <link rel="modulepreload" href="js/modules/seo-meta.js" fetchpriority="low">
 <link rel="modulepreload" href="js/modules/share.js" fetchpriority="low">

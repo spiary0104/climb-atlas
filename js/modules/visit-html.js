@@ -1,6 +1,7 @@
 // Gym page: visitor info (migration 20261101000100: spots.visitor, info_source*) and the address actions (copy, Amap).
 // Pure (no DOM, no appState). Everything here comes from the database: text is escaped, the source link goes through safeUrl.
 // Visitor text is shown exactly as stored, never translated or invented; only the labels are interface text.
+import { cleanHours } from './gym-info.js';
 import { escapeHtml, safeUrl } from './html-safe.js';
 import { formatDate, t, th } from './i18n.js';
 import { icon } from './icons.js';
@@ -23,17 +24,23 @@ export function cleanVisitor(v){
 }
 
 // "Source: official site, checked 1 Nov 2026" with the source name linked. The sentence comes from one translated string so
-// each language keeps its own word order; the marker stands where the link goes. '' when the provenance is incomplete.
+// each language keeps its own word order; the marker stands where the link goes. '' when the provenance is incomplete, and for an
+// edited gym: approving an edit (moderation.js approveEdit) replaces the hours and price but leaves the old source and date.
 const MARK = '';
 const SOURCE_KINDS = { 'official-site': 'gym.visitor.sourceSite', 'official-social': 'gym.visitor.sourceSocial' };
 export function sourceLineHtml(g){
   const kindKey = SOURCE_KINDS[g.info_source_kind];
   const date = g.info_checked_on ? formatDate(g.info_checked_on, { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }) : '';
-  if(!kindKey || !date) return '';
+  if(!kindKey || !date || g.edited) return '';
   const href = safeUrl(g.info_source), kind = escapeHtml(t(kindKey));
   const link = href ? `<a class="link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${kind}</a>` : kind;
   return `<p class="section-note visitor-source">${escapeHtml(t('gym.visitor.source', { source: MARK, date })).replace(MARK, link)}</p>`;
 }
+
+// The source and check date cover the hours, day pass and visitor facts together (the importer writes them in one update). They
+// are shown once: under Essentials when it has hours or a day pass, else under Visitor info. Never for a gym with none of them.
+const essentialsDated = g => !!(cleanHours(g.hours) || str(g.day_pass));
+export const essentialsSourceHtml = g => (essentialsDated(g) ? sourceLineHtml(g) : '');
 
 export function visitorHtml(g){
   const v = cleanVisitor(g.visitor), lang = localLang(g);
@@ -48,7 +55,7 @@ export function visitorHtml(g){
   const partial = FACTS.some(k => !v[k]);
   return head + `<dl class="visitor-list">${rows.join('')}</dl>`
     + (partial ? `<p class="section-note essentials-unknown">${th('gym.visitor.otherUnconfirmed')}</p>` : '')
-    + sourceLineHtml(g) + `</section>`;
+    + (essentialsDated(g) ? '' : sourceLineHtml(g)) + `</section>`;
 }
 
 // What "Copy address" copies: the local-script address when there is one (for a taxi driver), else the address.
