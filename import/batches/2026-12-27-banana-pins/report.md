@@ -12,7 +12,7 @@
 | Rejected by a human decision | 0 |
 | **Total records in batch** | 4 |
 
-Index: 4063 known gyms (sha256 f571f550b80d…). Plan: aa074f7733f2… Also compared against staged batches: 2026-12-27-cn-held-and-banana.
+Index: 4080 known gyms (sha256 758aedcd9bad…). Plan: d59131048b94…
 
 ## Updates to existing gyms (4)
 
