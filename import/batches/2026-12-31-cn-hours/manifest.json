@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-31-cn-hours",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "cbd18c0577a6311276700af925f6b0c46d5ec458614024947ecd6ccff13f0c1e",
+  "payload_sha256": "279375832d89733248e5f124753d376a8e2f5f4d2df0e497e211a6ca2e2f1772",
+  "confirm_token": "f68762f8da745220",
+  "live_state_sha256": "17a76ce006f6c64db9b2312fb54a166188436ee9f97c8456c4e5569e0a726107",
+  "rows_updated": 0,
+  "approved_before": 4080,
+  "approved_after": 4080,
+  "changes": [],
+  "rows_info_filled": 2,
+  "info_filled": [
+    {
+      "id": "g-d3bfaa9430",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "caa22f3ff3b6bd6d",
+      "after_h": "caa22f3ff3b6bd6d"
+    },
+    {
+      "id": "g-272caf2d6f",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "expect_h": "6de09936187c33c0",
+      "after_h": "6de09936187c33c0"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 2,
+    "problems": []
+  },
+  "started_at": "2026-12-31T00:55:03.743Z",
+  "finished_at": "2026-12-31T00:55:09.155Z",
+  "ids": [
+    "g-d3bfaa9430",
+    "g-272caf2d6f"
+  ]
+}
