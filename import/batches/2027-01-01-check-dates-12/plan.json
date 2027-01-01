@@ -1,0 +1,111 @@
+{
+ "plan_version": 1,
+ "batch_id": "2027-01-01-check-dates-12",
+ "index": {
+  "sha256": "81b98d38f0c46d7504a6c7355355b27e581679cb1ceb66836cb78dca01647d2f",
+  "count": 4086,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [],
+ "counts": {
+  "records": 2,
+  "new": 0,
+  "existing": 0,
+  "update": 2,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "eb55607d0d804872202cd8d4cd1e7129da4e62870b88ca0dcd6003ecac4281b8",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "seed-998",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€15 adult guest, €11.50 DAV member, €8 Hersbruck section member",
+     "after": "€15 adult guest, €11.50 DAV member, €8 Hersbruck section member",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.raiffeisenbank-kletterwelt.de/info-und-service/eintrittspreise",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e240db1ffe376c78",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "seed-999",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "2pm–10:30pm",
+      "mon": "2pm–10:30pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "2pm–10:30pm",
+      "tue": "2pm–10:30pm",
+      "wed": "2pm–10:30pm"
+     },
+     "after": {
+      "fri": "2pm–10:30pm",
+      "mon": "2pm–10:30pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "2pm–10:30pm",
+      "tue": "2pm–10:30pm",
+      "wed": "2pm–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://hiclimb.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "42a57e800bd07203",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  }
+ ]
+}

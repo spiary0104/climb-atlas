@@ -1,0 +1,5243 @@
+{
+ "plan_version": 1,
+ "batch_id": "2027-01-01-check-dates-10",
+ "index": {
+  "sha256": "81b98d38f0c46d7504a6c7355355b27e581679cb1ceb66836cb78dca01647d2f",
+  "count": 4086,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [],
+ "counts": {
+  "records": 100,
+  "new": 0,
+  "existing": 0,
+  "update": 100,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "7b8adce08ce4bf76b447eac9d5ec06153d5e2ffe1a4db017618f69d429cee5a6",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "seed-424",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "Closed",
+      "mon": "1pm–11pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "1pm–11pm",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm"
+     },
+     "after": {
+      "fri": "Closed",
+      "mon": "1pm–11pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "1pm–11pm",
+      "tue": "1pm–11pm",
+      "wed": "1pm–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥2,100 adult, ¥1,650 high school/university student",
+     "after": "¥2,100 adult, ¥1,650 high school/university student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://barehands.biz/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "0117abcf0458c4df",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "seed-426",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10:30pm",
+      "mon": "10am–10:30pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "after": {
+      "fri": "10am–10:30pm",
+      "mon": "10am–10:30pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥1,900 adult weekday, ¥2,200 weekends/holidays (all day)",
+     "after": "¥1,900 adult weekday, ¥2,200 weekends/holidays (all day)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://colorfulrock.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f1b428948eb6848a",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "seed-427",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "9am–10pm"
+     },
+     "after": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "9am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥1,900 adult weekday, ¥2,300 weekends/holidays (free time)",
+     "after": "¥1,900 adult weekday, ¥2,300 weekends/holidays (free time)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://pinna2.com/sakae.html",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "d2b4ff23311b029f",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 4,
+   "class": "update",
+   "id": "seed-43",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "4pm–10pm",
+      "mon": "4pm–10pm",
+      "sat": "11am–7pm",
+      "sun": "11am–7pm",
+      "thu": "4pm–10pm",
+      "tue": "4pm–10pm",
+      "wed": "4pm–10pm"
+     },
+     "after": {
+      "fri": "4pm–10pm",
+      "mon": "4pm–10pm",
+      "sat": "11am–7pm",
+      "sun": "11am–7pm",
+      "thu": "4pm–10pm",
+      "tue": "4pm–10pm",
+      "wed": "4pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://cliffhanger.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cb56b4654b1f71f7",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 5,
+   "class": "update",
+   "id": "seed-436",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "¥2,100 adult all-day, ¥1,800 for 120 min",
+     "after": "¥2,100 adult all-day, ¥1,800 for 120 min",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.gravity-research.jp/shop/mintkobe/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "54d3c6720055cf8a",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-8"
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "seed-437",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10:30pm",
+      "mon": "10am–10:30pm",
+      "sat": "6am–10:30pm",
+      "sun": "6am–9:30pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "after": {
+      "fri": "10am–10:30pm",
+      "mon": "10am–10:30pm",
+      "sat": "6am–10:30pm",
+      "sun": "6am–9:30pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://outdoorlab.happy-osekkai.com/wagomu",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "4ebbbfe8a0fd6973",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-8"
+  },
+  {
+   "line": 7,
+   "class": "update",
+   "id": "seed-438",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥2,400 adult, ¥2,000 student",
+     "after": "¥2,400 adult, ¥2,000 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.stonergym-sendai.jp/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "d4c8a58e7e0c4ba2",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-8"
+  },
+  {
+   "line": 8,
+   "class": "update",
+   "id": "seed-44",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "11am–10pm",
+      "mon": "6:30am–10pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "11am–10pm",
+      "tue": "11am–10pm",
+      "wed": "6:30am–10pm"
+     },
+     "after": {
+      "fri": "11am–10pm",
+      "mon": "6:30am–10pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "11am–10pm",
+      "tue": "11am–10pm",
+      "wed": "6:30am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rocket-climbing.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c4038650f8b5322b",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 9,
+   "class": "update",
+   "id": "seed-440",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "2pm–10pm",
+      "mon": "2pm–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–6pm",
+      "thu": "2pm–10pm",
+      "tue": "2pm–10pm",
+      "wed": "Closed"
+     },
+     "after": {
+      "fri": "2pm–10pm",
+      "mon": "2pm–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–6pm",
+      "thu": "2pm–10pm",
+      "tue": "2pm–10pm",
+      "wed": "Closed"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥2,000 adult weekday, ¥2,500 weekends/holidays",
+     "after": "¥2,000 adult weekday, ¥2,500 weekends/holidays",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://bolz-climb.com/price/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "4fa7bda91f396dd5",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-8"
+  },
+  {
+   "line": 10,
+   "class": "update",
+   "id": "seed-445",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "1pm–10pm",
+      "mon": "Closed",
+      "sat": "10am–7pm",
+      "sun": "10am–5pm",
+      "thu": "1pm–10pm",
+      "tue": "1pm–10pm",
+      "wed": "1pm–10pm"
+     },
+     "after": {
+      "fri": "1pm–10pm",
+      "mon": "Closed",
+      "sat": "10am–7pm",
+      "sun": "10am–5pm",
+      "thu": "1pm–10pm",
+      "tue": "1pm–10pm",
+      "wed": "1pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbinggympuregreen.jimdofree.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ea58be2c77a821ea",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 11,
+   "class": "update",
+   "id": "seed-448",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–9pm",
+      "mon": "9am–9pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "9am–9pm",
+      "tue": "Closed",
+      "wed": "9am–9pm"
+     },
+     "after": {
+      "fri": "9am–9pm",
+      "mon": "9am–9pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "9am–9pm",
+      "tue": "Closed",
+      "wed": "9am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "¥240 adult/student per 2 hours, ¥130 child/senior (65+)",
+     "after": "¥240 adult/student per 2 hours, ¥130 child/senior (65+)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.ounoyama.jp/each-facility-guidance/budokan/educate-traning-hall/climbing-and-sumo-hall/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "4128163ebd164dd6",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 12,
+   "class": "update",
+   "id": "seed-45",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "9am–10pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "9am–10pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$26 adult, A$24 student",
+     "after": "A$26 adult, A$24 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.9degrees.com.au/info",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "62e3ce21e88d4a8f",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 13,
+   "class": "update",
+   "id": "seed-46",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$26 adult, A$24 student",
+     "after": "A$26 adult, A$24 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://urbanclimb.com.au/locations/milton/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f4dd61079a965a75",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 14,
+   "class": "update",
+   "id": "seed-462",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$28 + tax",
+     "after": "C$28 + tax",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://boulderzclimbing.com/the-junction-toronto-location/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "480067a6e407d8d2",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 15,
+   "class": "update",
+   "id": "seed-463",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$28 adult + HST, C$25 youth (22 and under)",
+     "after": "C$28 adult + HST, C$25 youth (22 and under)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockoasis.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cc7f874ddbfe2bad",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 16,
+   "class": "update",
+   "id": "seed-464",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$28 adult, C$25 student/youth/senior",
+     "after": "C$28 adult, C$25 student/youth/senior",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://basecampclimbing.ca/bloor/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "7c74597e3375d0ed",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 17,
+   "class": "update",
+   "id": "seed-465",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "C$28 adult + HST, C$25 22 and under",
+     "after": "C$28 adult + HST, C$25 22 and under",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.joerockheads.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "325ee775a5cc3dc2",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 18,
+   "class": "update",
+   "id": "seed-466",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "12pm–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "7am–11pm",
+      "tue": "12pm–11pm",
+      "wed": "7am–11pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "12pm–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "7am–11pm",
+      "tue": "12pm–11pm",
+      "wed": "7am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$32 adult, C$24 student",
+     "after": "C$32 adult, C$24 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.hiveclimbing.com/locations/vancouver-boulder",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5f0b61eafba1b558",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15"
+  },
+  {
+   "line": 19,
+   "class": "update",
+   "id": "seed-467",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "7am–10pm",
+      "sat": "9am–11pm",
+      "sun": "9am–10pm",
+      "thu": "7am–11pm",
+      "tue": "7am–10pm",
+      "wed": "7am–10pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "7am–10pm",
+      "sat": "9am–11pm",
+      "sun": "9am–10pm",
+      "thu": "7am–11pm",
+      "tue": "7am–10pm",
+      "wed": "7am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$30.50 adult (19+), C$25 youth/student",
+     "after": "C$30.50 adult (19+), C$25 youth/student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://progressionbouldering.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "fe9d704b74bc4352",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15"
+  },
+  {
+   "line": 20,
+   "class": "update",
+   "id": "seed-468",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "C$31 adult, C$23 youth (14-18)",
+     "after": "C$31 adult, C$23 youth (14-18)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbbase5.com/climb/memberships-passes/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cc1a8faf903e69aa",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15"
+  },
+  {
+   "line": 21,
+   "class": "update",
+   "id": "seed-469",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–10pm",
+      "mon": "9am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "2pm–11pm",
+      "tue": "9am–11pm",
+      "wed": "2pm–11pm"
+     },
+     "after": {
+      "fri": "9am–10pm",
+      "mon": "9am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "2pm–11pm",
+      "tue": "9am–11pm",
+      "wed": "2pm–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$32 adult, C$24 student",
+     "after": "C$32 adult, C$24 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.hiveclimbing.com/locations/vancouver-heights",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "8102cf04eedbde9d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15"
+  },
+  {
+   "line": 22,
+   "class": "update",
+   "id": "seed-47",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$26 adult, A$24 student",
+     "after": "A$26 adult, A$24 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://urbanclimb.com.au/locations/newstead/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "92577288ae0f13d9",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 23,
+   "class": "update",
+   "id": "seed-470",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$19 adult, C$10 age 18 and under",
+     "after": "C$19 adult, C$10 age 18 and under",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://blocshop.com/chabanel/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "1809ce5f040cc844",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 24,
+   "class": "update",
+   "id": "seed-471",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6:30am–11pm",
+      "mon": "6:30am–11pm",
+      "sat": "8:30am–10pm",
+      "sun": "8:30am–10pm",
+      "thu": "6:30am–11pm",
+      "tue": "6:30am–11pm",
+      "wed": "6:30am–11pm"
+     },
+     "after": {
+      "fri": "6:30am–11pm",
+      "mon": "6:30am–11pm",
+      "sat": "8:30am–10pm",
+      "sun": "8:30am–10pm",
+      "thu": "6:30am–11pm",
+      "tue": "6:30am–11pm",
+      "wed": "6:30am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$23.75 adult",
+     "after": "C$23.75 adult",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://allezup.com/en/pointe_saint_charles/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "80a4fe0d534cd8e0",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 25,
+   "class": "update",
+   "id": "seed-472",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$25.95 adult, C$19 child 2-12",
+     "after": "C$25.95 adult, C$19 child 2-12",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://cafebloc.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "63ce69ca6f5f9708",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 26,
+   "class": "update",
+   "id": "seed-474",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$23 adult, C$20 student",
+     "after": "C$23 adult, C$20 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://bolderclimbing.com/bolder-climbing-community/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e504e77a3969c38e",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15"
+  },
+  {
+   "line": 27,
+   "class": "update",
+   "id": "seed-475",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "after": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$24 adult + GST, C$19 youth (9-17)",
+     "after": "C$24 adult + GST, C$19 youth (9-17)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.calgaryclimbing.com/locations/chinook/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e046cbebb5616f48",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15"
+  },
+  {
+   "line": 28,
+   "class": "update",
+   "id": "seed-476",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "after": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "C$24 adult + GST, C$19 youth (9-17)",
+     "after": "C$24 adult + GST, C$19 youth (9-17)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.calgaryclimbing.com/locations/socal-south-calgary/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e6f8c2b1c4c95eaa",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15"
+  },
+  {
+   "line": 29,
+   "class": "update",
+   "id": "seed-48",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$26 adult, A$24 student",
+     "after": "A$26 adult, A$24 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://urbanclimb.com.au/locations/west-end/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "1d980fdb37dd8ba2",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 30,
+   "class": "update",
+   "id": "seed-488",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–11pm",
+      "mon": "8am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "8am–11pm",
+      "tue": "8am–11pm",
+      "wed": "8am–11pm"
+     },
+     "after": {
+      "fri": "8am–11pm",
+      "mon": "8am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "8am–11pm",
+      "tue": "8am–11pm",
+      "wed": "8am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bananaclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f402ef12523b5170",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-11"
+  },
+  {
+   "line": 31,
+   "class": "update",
+   "id": "seed-490",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–11pm",
+      "sun": "10am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–11pm",
+      "sun": "10am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bananaclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "41d652c368423f30",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-11"
+  },
+  {
+   "line": 32,
+   "class": "update",
+   "id": "seed-492",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "11am–10pm",
+      "mon": "2pm–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "11am–10pm",
+      "tue": "11am–10pm",
+      "wed": "11am–10pm"
+     },
+     "after": {
+      "fri": "11am–10pm",
+      "mon": "2pm–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "11am–10pm",
+      "tue": "11am–10pm",
+      "wed": "11am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bananaclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c35cc6b9491beda6",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-11"
+  },
+  {
+   "line": 33,
+   "class": "update",
+   "id": "seed-5",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "8am–9:30pm",
+      "sun": "8am–9:30pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "9am–10pm"
+     },
+     "after": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "8am–9:30pm",
+      "sun": "8am–9:30pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "9am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.nomadbouldering.com.au/locations/gladesville",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "d704e994a79e3bf6",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 34,
+   "class": "update",
+   "id": "seed-50",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–9pm",
+      "mon": "9am–9pm",
+      "sat": "8am–6pm",
+      "sun": "8am–6pm",
+      "thu": "9am–9pm",
+      "tue": "9am–9pm",
+      "wed": "9am–9pm"
+     },
+     "after": {
+      "fri": "9am–9pm",
+      "mon": "9am–9pm",
+      "sat": "8am–6pm",
+      "sun": "8am–6pm",
+      "thu": "9am–9pm",
+      "tue": "9am–9pm",
+      "wed": "9am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$27 adult (top rope + boulder), A$23 boulder-only adult",
+     "after": "A$27 adult (top rope + boulder), A$23 boulder-only adult",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockitclimbinggym.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e5bccfe908236fdf",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 35,
+   "class": "update",
+   "id": "seed-51",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "12pm–10pm",
+      "mon": "12pm–10pm",
+      "sat": "8am–8pm",
+      "sun": "10am–8pm",
+      "thu": "6pm–10pm",
+      "tue": "6pm–10pm",
+      "wed": "12pm–10pm"
+     },
+     "after": {
+      "fri": "12pm–10pm",
+      "mon": "12pm–10pm",
+      "sat": "8am–8pm",
+      "sun": "10am–8pm",
+      "thu": "6pm–10pm",
+      "tue": "6pm–10pm",
+      "wed": "12pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$27 adult, A$25 student",
+     "after": "A$27 adult, A$25 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.coreclimbing.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f536760bfdd0149b",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 36,
+   "class": "update",
+   "id": "seed-52",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "5am–9pm",
+      "mon": "5am–9pm",
+      "sat": "9am–7pm",
+      "sun": "9am–7pm",
+      "thu": "5am–9pm",
+      "tue": "5am–9pm",
+      "wed": "5am–9pm"
+     },
+     "after": {
+      "fri": "5am–9pm",
+      "mon": "5am–9pm",
+      "sat": "9am–7pm",
+      "sun": "9am–7pm",
+      "thu": "5am–9pm",
+      "tue": "5am–9pm",
+      "wed": "5am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$26 adult (16+), A$22 youth",
+     "after": "A$26 adult (16+), A$22 youth",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://bouldmove.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "fbb34d3e192b7d15",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 37,
+   "class": "update",
+   "id": "seed-53",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–9pm",
+      "mon": "9am–9pm",
+      "sat": "9am–6pm",
+      "sun": "9am–6pm",
+      "thu": "2pm–9pm",
+      "tue": "6am–9pm",
+      "wed": "9am–9pm"
+     },
+     "after": {
+      "fri": "6am–9pm",
+      "mon": "9am–9pm",
+      "sat": "9am–6pm",
+      "sun": "9am–6pm",
+      "thu": "2pm–9pm",
+      "tue": "6am–9pm",
+      "wed": "9am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$25 adult (Robina and Currumbin), A$23 student",
+     "after": "A$25 adult (Robina and Currumbin), A$23 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://alpineindoorclimbing.com/locations/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e565382baba787d5",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 38,
+   "class": "update",
+   "id": "seed-533",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bananaclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c46d8b7947496f79",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-11"
+  },
+  {
+   "line": 39,
+   "class": "update",
+   "id": "seed-54",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "2pm–9pm",
+      "mon": "2pm–9pm",
+      "sat": "8am–8pm",
+      "sun": "10am–4pm",
+      "thu": "3pm–9pm",
+      "tue": "2pm–9pm",
+      "wed": "2pm–9pm"
+     },
+     "after": {
+      "fri": "2pm–9pm",
+      "mon": "2pm–9pm",
+      "sat": "8am–8pm",
+      "sun": "10am–4pm",
+      "thu": "3pm–9pm",
+      "tue": "2pm–9pm",
+      "wed": "2pm–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$26 adult, A$24 concession",
+     "after": "A$26 adult, A$24 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climb-australia.com.au/toowoomba-pricing/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "02ada412814d879e",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 40,
+   "class": "update",
+   "id": "seed-55",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–9:30pm",
+      "mon": "9am–9:30pm",
+      "sat": "8am–8pm",
+      "sun": "9am–6pm",
+      "thu": "9am–9:30pm",
+      "tue": "9am–9:30pm",
+      "wed": "9am–9:30pm"
+     },
+     "after": {
+      "fri": "9am–9:30pm",
+      "mon": "9am–9:30pm",
+      "sat": "8am–8pm",
+      "sun": "9am–6pm",
+      "thu": "9am–9:30pm",
+      "tue": "9am–9:30pm",
+      "wed": "9am–9:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$27 adult, A$25 student, A$22 youth",
+     "after": "A$27 adult, A$25 student, A$22 youth",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.crankclimbing.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e44dbf1691713a61",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 41,
+   "class": "update",
+   "id": "seed-56",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–9pm",
+      "mon": "10am–9pm",
+      "sat": "10am–6pm",
+      "sun": "10am–6pm",
+      "thu": "10am–9pm",
+      "tue": "10am–9pm",
+      "wed": "10am–9pm"
+     },
+     "after": {
+      "fri": "10am–9pm",
+      "mon": "10am–9pm",
+      "sat": "10am–6pm",
+      "sun": "10am–6pm",
+      "thu": "10am–9pm",
+      "tue": "10am–9pm",
+      "wed": "10am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$22 adult, A$18 student",
+     "after": "A$22 adult, A$18 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rocksports.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "10b9a6a01d6e1b41",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 42,
+   "class": "update",
+   "id": "seed-57",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–8pm",
+      "mon": "8am–8pm",
+      "sat": "8am–8pm",
+      "sun": "8am–5pm",
+      "thu": "8am–8pm",
+      "tue": "8am–8pm",
+      "wed": "8am–8pm"
+     },
+     "after": {
+      "fri": "8am–8pm",
+      "mon": "8am–8pm",
+      "sat": "8am–8pm",
+      "sun": "8am–5pm",
+      "thu": "8am–8pm",
+      "tue": "8am–8pm",
+      "wed": "8am–8pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$25 adult, A$20 concession",
+     "after": "A$25 adult, A$20 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockyclimb.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e9f3d2cfc137292d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 43,
+   "class": "update",
+   "id": "seed-59",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–7pm",
+      "sun": "8am–7pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–7pm",
+      "sun": "8am–7pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$26 adult, A$24 concession",
+     "after": "A$26 adult, A$24 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://adrenalinevault.com.au/locations/belmont/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "86e8e3e83f1017e9",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 44,
+   "class": "update",
+   "id": "seed-6",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9:30am–10pm",
+      "mon": "9:30am–10pm",
+      "sat": "9:30am–9pm",
+      "sun": "9:30am–9pm",
+      "thu": "9:30am–11pm",
+      "tue": "9:30am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "9:30am–10pm",
+      "mon": "9:30am–10pm",
+      "sat": "9:30am–9pm",
+      "sun": "9:30am–9pm",
+      "thu": "9:30am–11pm",
+      "tue": "9:30am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://indoorclimbing.com.au/stpeters/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "616643e5e8f019df",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 45,
+   "class": "update",
+   "id": "seed-61",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–7pm",
+      "sun": "8am–7pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–7pm",
+      "sun": "8am–7pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$25 adult, A$22.50 concession",
+     "after": "A$25 adult, A$22.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.portsideboulders.com.au/locations/oconnor",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "3725b3e063df89bc",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 46,
+   "class": "update",
+   "id": "seed-62",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–7pm",
+      "sun": "8am–7pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–7pm",
+      "sun": "8am–7pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$25 adult, A$22.50 concession",
+     "after": "A$25 adult, A$22.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.portsideboulders.com.au/locations/osborne-park",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c5d4d03a0325d290",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 47,
+   "class": "update",
+   "id": "seed-637",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–11pm",
+      "sun": "10am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–11pm",
+      "sun": "10am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bananaclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "b83bc9d332adce8e",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-11"
+  },
+  {
+   "line": 48,
+   "class": "update",
+   "id": "seed-64",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "3pm–10pm",
+      "mon": "3pm–10pm",
+      "sat": "10am–6pm",
+      "sun": "10am–6pm",
+      "thu": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "3pm–10pm"
+     },
+     "after": {
+      "fri": "3pm–10pm",
+      "mon": "3pm–10pm",
+      "sat": "10am–6pm",
+      "sun": "10am–6pm",
+      "thu": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "3pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$23 adult, A$20 student",
+     "after": "A$23 adult, A$20 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://theboulderhub.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "3a97a0ab1c85dadc",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 49,
+   "class": "update",
+   "id": "seed-65",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "A$24 adult, A$20 concession, A$18 child",
+     "after": "A$24 adult, A$20 concession, A$18 child",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.urbanjungleirc.com/pricing",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f2c88d56565e20d6",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 50,
+   "class": "update",
+   "id": "seed-67",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$25 adult, A$23 student",
+     "after": "A$25 adult, A$23 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://beyondbouldering.com.au/kenttown/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "6b941d75580d2bb1",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 51,
+   "class": "update",
+   "id": "seed-68",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "3pm–10pm",
+      "mon": "6am–10pm",
+      "sat": "12pm–8pm",
+      "sun": "8am–8pm",
+      "thu": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "3pm–10pm",
+      "mon": "6am–10pm",
+      "sat": "12pm–8pm",
+      "sun": "8am–8pm",
+      "thu": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$25 adult, A$23 student",
+     "after": "A$25 adult, A$23 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://beyondbouldering.com.au/keswick/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ea4280224e192777",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 52,
+   "class": "update",
+   "id": "seed-693",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bananaclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "19f9eafe77ac3c06",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-11"
+  },
+  {
+   "line": 53,
+   "class": "update",
+   "id": "seed-694",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bananaclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ac8f7d67989c4d02",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-11"
+  },
+  {
+   "line": 54,
+   "class": "update",
+   "id": "seed-7",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10:30am–10pm",
+      "mon": "10:30am–10pm",
+      "sat": "9:30am–9pm",
+      "sun": "9:30am–9pm",
+      "thu": "10:30am–10pm",
+      "tue": "10:30am–10pm",
+      "wed": "10:30am–10pm"
+     },
+     "after": {
+      "fri": "10:30am–10pm",
+      "mon": "10:30am–10pm",
+      "sat": "9:30am–9pm",
+      "sun": "9:30am–9pm",
+      "thu": "10:30am–10pm",
+      "tue": "10:30am–10pm",
+      "wed": "10:30am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.elevateclimbing.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "1915f020e1d2bcf8",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 55,
+   "class": "update",
+   "id": "seed-70",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–6pm",
+      "sun": "10am–6pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–6pm",
+      "sun": "10am–6pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$23 adult, A$20 student, A$18 bouldering only",
+     "after": "A$23 adult, A$20 student, A$18 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.verticalrealityclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cdaa2e0e609dd9ec",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 56,
+   "class": "update",
+   "id": "seed-72",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–10pm",
+      "mon": "7am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "7am–10pm",
+      "tue": "7am–10pm",
+      "wed": "7am–10pm"
+     },
+     "after": {
+      "fri": "7am–10pm",
+      "mon": "7am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "7am–10pm",
+      "tue": "7am–10pm",
+      "wed": "7am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$23 adult, A$21 student",
+     "after": "A$23 adult, A$21 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://betapark.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f5f3746689317725",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 57,
+   "class": "update",
+   "id": "seed-73",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–9pm",
+      "mon": "8am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "8am–10pm"
+     },
+     "after": {
+      "fri": "8am–9pm",
+      "mon": "8am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "8am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "A$20 adult, A$18 student (12-18)",
+     "after": "A$20 adult, A$18 student (12-18)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rockitclimbing.com.au/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "78368b3e08bd0a5c",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 58,
+   "class": "update",
+   "id": "seed-74",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10:30pm",
+      "mon": "6am–10:30pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10:30pm",
+      "tue": "6am–10:30pm",
+      "wed": "6am–10:30pm"
+     },
+     "after": {
+      "fri": "6am–10:30pm",
+      "mon": "6am–10:30pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10:30pm",
+      "tue": "6am–10:30pm",
+      "wed": "6am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://movementgyms.com/boulder/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "124de98b7e25b215",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 59,
+   "class": "update",
+   "id": "seed-75",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–8pm",
+      "sun": "8am–6pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "after": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–8pm",
+      "sun": "8am–6pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://movementgyms.com/baker/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "d3feb28e348ce618",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 60,
+   "class": "update",
+   "id": "seed-77",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "$25 adult, $21 student/discounted",
+     "after": "$25 adult, $21 student/discounted",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://ascentstudio.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "b918caf268c9a223",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 61,
+   "class": "update",
+   "id": "seed-79",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://boulderrockclub.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "b5e78ea42696e7ef",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 62,
+   "class": "update",
+   "id": "seed-8",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.climbfit.com.au/location/climbfit-st-leonards/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "df96c79859a3234e",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 63,
+   "class": "update",
+   "id": "seed-80",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "11am–8pm",
+      "sun": "11am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "11am–8pm",
+      "sun": "11am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "$25 adult",
+     "after": "$25 adult",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbcityrock.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "635d7c11f927785f",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 64,
+   "class": "update",
+   "id": "seed-84",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–8pm",
+      "mon": "8am–9pm",
+      "sat": "11am–7pm",
+      "sun": "10am–7pm",
+      "thu": "6:30am–9pm",
+      "tue": "6:30am–9pm",
+      "wed": "6:30am–9pm"
+     },
+     "after": {
+      "fri": "8am–8pm",
+      "mon": "8am–9pm",
+      "sat": "11am–7pm",
+      "sun": "10am–7pm",
+      "thu": "6:30am–9pm",
+      "tue": "6:30am–9pm",
+      "wed": "6:30am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://eagleclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "755bc49d615cb81a",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 65,
+   "class": "update",
+   "id": "seed-85",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–8pm",
+      "mon": "8am–8pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–8pm",
+      "tue": "8am–8pm",
+      "wed": "8am–8pm"
+     },
+     "after": {
+      "fri": "8am–8pm",
+      "mon": "8am–8pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–8pm",
+      "tue": "8am–8pm",
+      "wed": "8am–8pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "$15 adult, $7 kids",
+     "after": "$15 adult, $7 kids",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.estesparkmountainshop.com/indoor-climbing-gym",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f9cd6e5d4815b2c1",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 66,
+   "class": "update",
+   "id": "seed-86",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://g1climbing.com/hours-location/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "3590553be2d6b379",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 67,
+   "class": "update",
+   "id": "seed-860",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14.80 adult, £13 concession, £11.30 under 18",
+     "after": "£14.80 adult, £13 concession, £11.30 under 18",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bigrockclimbing.com/centre/using-big-rock-bond/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "b089210e932640b0",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 68,
+   "class": "update",
+   "id": "seed-861",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "2:30pm–10pm",
+      "mon": "2:30pm–10pm",
+      "sat": "9am–6pm",
+      "sun": "9am–6pm",
+      "thu": "2:30pm–10pm",
+      "tue": "2:30pm–10pm",
+      "wed": "11am–10pm"
+     },
+     "after": {
+      "fri": "2:30pm–10pm",
+      "mon": "2:30pm–10pm",
+      "sat": "9am–6pm",
+      "sun": "9am–6pm",
+      "thu": "2:30pm–10pm",
+      "tue": "2:30pm–10pm",
+      "wed": "11am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14.80 adult, £13 concession, £11.30 under 18",
+     "after": "£14.80 adult, £13 concession, £11.30 under 18",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.bigrockclimbing.com/centre/using-big-rock-hub/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "9fdc3ac62f0fd4bf",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 69,
+   "class": "update",
+   "id": "seed-862",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–10:15pm",
+      "mon": "7am–10:15pm",
+      "sat": "9:30am–8:30pm",
+      "sun": "9:30am–8:30pm",
+      "thu": "10am–10:15pm",
+      "tue": "10am–10:15pm",
+      "wed": "7am–10:15pm"
+     },
+     "after": {
+      "fri": "7am–10:15pm",
+      "mon": "7am–10:15pm",
+      "sat": "9:30am–8:30pm",
+      "sun": "9:30am–8:30pm",
+      "thu": "10am–10:15pm",
+      "tue": "10am–10:15pm",
+      "wed": "7am–10:15pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14 adult peak, £12.50 off-peak",
+     "after": "£14 adult peak, £12.50 off-peak",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://bouldershack.co.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "2a00ff946b7d7aaa",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 70,
+   "class": "update",
+   "id": "seed-864",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14 adult, £12 concession",
+     "after": "£14 adult, £12 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.climbinghut.com/ellesmereport",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "892f1a147816015e",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 71,
+   "class": "update",
+   "id": "seed-865",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14 adult bouldering, £12 concession",
+     "after": "£14 adult bouldering, £12 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.climbinghut.com/shrewsbury",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "a29b8ca5424e765b",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 72,
+   "class": "update",
+   "id": "seed-866",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–7:30pm",
+      "sun": "9am–7:30pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–7:30pm",
+      "sun": "9am–7:30pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£15.25 adult peak, £12.25 off-peak (weekdays 10am–5pm); junior/concession £12.25 peak",
+     "after": "£15.25 adult peak, £12.25 off-peak (weekdays 10am–5pm); junior/concession £12.25 peak",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://spiderclimbing.com/blue-spider/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "eac6057a5b9a4f2d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-review-fills"
+  },
+  {
+   "line": 73,
+   "class": "update",
+   "id": "seed-867",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–6pm",
+      "sun": "10am–6pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–6pm",
+      "sun": "10am–6pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£12.50 adult, £10.50 under 18/concession",
+     "after": "£12.50 adult, £10.50 under 18/concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://creationwall.co.uk/opening-times-prices/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "71cdc4ca2494cf63",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 74,
+   "class": "update",
+   "id": "seed-868",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£15.50 adult peak, £11.50 off-peak",
+     "after": "£15.50 adult peak, £11.50 off-peak",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://londonclimbingcentres.co.uk/centre/croywall/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "7b1f654d1ec0edde",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 75,
+   "class": "update",
+   "id": "seed-869",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£12.50 adult non-member, £10.50 concession",
+     "after": "£12.50 adult non-member, £10.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.edenrockclimbing.com/carlisle-home",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5575d1b4177b3288",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 76,
+   "class": "update",
+   "id": "seed-87",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–9pm",
+      "mon": "9am–9pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "9am–9pm",
+      "tue": "9am–9pm",
+      "wed": "9am–9pm"
+     },
+     "after": {
+      "fri": "9am–9pm",
+      "mon": "9am–9pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "9am–9pm",
+      "tue": "9am–9pm",
+      "wed": "9am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "$20 adult, $15 age 17 and under",
+     "after": "$20 adult, $15 age 17 and under",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.grandvalleyclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "bd7d78d4c8ca6cf9",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 77,
+   "class": "update",
+   "id": "seed-870",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–7pm",
+      "sun": "9am–7pm",
+      "thu": "7am–10pm",
+      "tue": "7am–10pm",
+      "wed": "7am–10pm"
+     },
+     "after": {
+      "fri": "9am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–7pm",
+      "sun": "9am–7pm",
+      "thu": "7am–10pm",
+      "tue": "7am–10pm",
+      "wed": "7am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£16 adult, £14 concession",
+     "after": "£16 adult, £14 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://flashpointbristol.com/prices/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "a697e22ea943abf9",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 78,
+   "class": "update",
+   "id": "seed-872",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "£12.50 adult, £10.50 concession",
+     "after": "£12.50 adult, £10.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.ggclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5c4f09527b81ac82",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 79,
+   "class": "update",
+   "id": "seed-873",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "8am–9pm",
+      "sun": "8am–9pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "8am–9pm",
+      "sun": "8am–9pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£17 adult peak, £13 off-peak",
+     "after": "£17 adult peak, £13 off-peak",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://londonclimbingcentres.co.uk/centre/harrowall/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "b83822531e7afff8",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 80,
+   "class": "update",
+   "id": "seed-874",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "12pm–10pm",
+      "sat": "8am–6pm",
+      "sun": "8am–6pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "12pm–10pm",
+      "sat": "8am–6pm",
+      "sun": "8am–6pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14 adult online (£15 at desk), £12 concession",
+     "after": "£14 adult online (£15 at desk), £12 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://highballnorwich.co.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ec09ebeb238ab14a",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 81,
+   "class": "update",
+   "id": "seed-875",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "£14.50–£15.50 adult (incl. donation), £10–£11 concession",
+     "after": "£14.50–£15.50 adult (incl. donation), £10–£11 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.mileendwall.org.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "333b927d1df31f83",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 82,
+   "class": "update",
+   "id": "seed-876",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£15 adult day pass (all climbing), £9 boulder only",
+     "after": "£15 adult day pass (all climbing), £9 boulder only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.newcastleclimbingcentre.co.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "33644bb7960e191e",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 83,
+   "class": "update",
+   "id": "seed-877",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.nottinghamclimbing.co.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "a6ad40e78074333f",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-review-fills"
+  },
+  {
+   "line": 84,
+   "class": "update",
+   "id": "seed-878",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£12.50 adult, £11.50 concession",
+     "after": "£12.50 adult, £11.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://live-for-today.com/locations/harrogate-climbing-centre",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "06fca5c77f03ebbb",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 85,
+   "class": "update",
+   "id": "seed-88",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–8pm",
+      "mon": "6am–9pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "6am–9pm",
+      "tue": "6am–9pm",
+      "wed": "6am–9pm"
+     },
+     "after": {
+      "fri": "9am–8pm",
+      "mon": "6am–9pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "6am–9pm",
+      "tue": "6am–9pm",
+      "wed": "6am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "$22 adult, $18 youth/student (11-17)",
+     "after": "$22 adult, $18 youth/student (11-17)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.gravitylabclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e1b6f2525e23fb38",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 86,
+   "class": "update",
+   "id": "seed-880",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "9am–7pm",
+      "sun": "9am–7pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "9am–10pm"
+     },
+     "after": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "9am–7pm",
+      "sun": "9am–7pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "9am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£16 adult, £14 junior/concession, £10 youth/student",
+     "after": "£16 adult, £14 junior/concession, £10 youth/student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://parthianclimbing.com/reading/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "97e35e043260054c",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 87,
+   "class": "update",
+   "id": "seed-881",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£16 adult, £14 concession",
+     "after": "£16 adult, £14 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://parthianclimbing.com/southampton/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "6b9b73a7ebe37d44",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 88,
+   "class": "update",
+   "id": "seed-882",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10:30pm",
+      "mon": "6am–10:30pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "6am–10:30pm",
+      "tue": "6am–10:30pm",
+      "wed": "6am–10:30pm"
+     },
+     "after": {
+      "fri": "6am–10:30pm",
+      "mon": "6am–10:30pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "6am–10:30pm",
+      "tue": "6am–10:30pm",
+      "wed": "6am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£17 adult peak, £13 off-peak",
+     "after": "£17 adult peak, £13 off-peak",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://londonclimbingcentres.co.uk/centre/ravenswall/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e74bd23fbc43716e",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 89,
+   "class": "update",
+   "id": "seed-883",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "9am–8pm",
+      "sun": "10am–8pm",
+      "thu": "6:30am–10pm",
+      "tue": "6:30am–10pm",
+      "wed": "6:30am–10pm"
+     },
+     "after": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "9am–8pm",
+      "sun": "10am–8pm",
+      "thu": "6:30am–10pm",
+      "tue": "6:30am–10pm",
+      "wed": "6:30am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.redgoatclimbing.co.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "4f6db5c026c25782",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 90,
+   "class": "update",
+   "id": "seed-884",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£16 adult, £14 concession",
+     "after": "£16 adult, £14 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://redpointbristol.co.uk/prices/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "42809c5ea8c23c27",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 91,
+   "class": "update",
+   "id": "seed-885",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£15.50 adult, £12.50 concession",
+     "after": "£15.50 adult, £12.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://rhinoboulder.co.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c95300e940dffa65",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 92,
+   "class": "update",
+   "id": "seed-889",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "12pm–10pm",
+      "mon": "12pm–10pm",
+      "sat": "9am–6pm",
+      "sun": "9am–6pm",
+      "thu": "12pm–10pm",
+      "tue": "12pm–10pm",
+      "wed": "12pm–10pm"
+     },
+     "after": {
+      "fri": "12pm–10pm",
+      "mon": "12pm–10pm",
+      "sat": "9am–6pm",
+      "sun": "9am–6pm",
+      "thu": "12pm–10pm",
+      "tue": "12pm–10pm",
+      "wed": "12pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14.50 adult peak, £12.50 off-peak",
+     "after": "£14.50 adult peak, £12.50 off-peak",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.theclimbingacademy.com/locations/the-church/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "da7d5e807b758493",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 93,
+   "class": "update",
+   "id": "seed-89",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–9pm",
+      "mon": "9am–9pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "9am–9pm",
+      "tue": "9am–9pm",
+      "wed": "9am–9pm"
+     },
+     "after": {
+      "fri": "9am–9pm",
+      "mon": "9am–9pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "9am–9pm",
+      "tue": "9am–9pm",
+      "wed": "9am–9pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "$24 adult, $20 student, $17 youth",
+     "after": "$24 adult, $20 student, $17 youth",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbingcollective.co/greeley",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "4f400b1178188f84",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 94,
+   "class": "update",
+   "id": "seed-890",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–10pm",
+      "mon": "7am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "7am–10pm",
+      "tue": "7am–10pm",
+      "wed": "7am–10pm"
+     },
+     "after": {
+      "fri": "7am–10pm",
+      "mon": "7am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "7am–10pm",
+      "tue": "7am–10pm",
+      "wed": "7am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14.50 adult peak, £12.50 off-peak",
+     "after": "£14.50 adult peak, £12.50 off-peak",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.theclimbingacademy.com/locations/the-mothership/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "123c2279040b706d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 95,
+   "class": "update",
+   "id": "seed-891",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "2pm–9:30pm",
+      "mon": "2pm–9:30pm",
+      "sat": "10:30am–5:30pm",
+      "sun": "10:30am–5:30pm",
+      "thu": "10am–9:30pm",
+      "tue": "10am–9:30pm",
+      "wed": "2pm–9:30pm"
+     },
+     "after": {
+      "fri": "2pm–9:30pm",
+      "mon": "2pm–9:30pm",
+      "sat": "10:30am–5:30pm",
+      "sun": "10:30am–5:30pm",
+      "thu": "10am–9:30pm",
+      "tue": "10am–9:30pm",
+      "wed": "2pm–9:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14 adult peak, £12 off-peak (weekdays 10am–4pm), £10 ages 7–13",
+     "after": "£14 adult peak, £12 off-peak (weekdays 10am–4pm), £10 ages 7–13",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://theboulderbunker.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cba65d182379ac6a",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-review-fills"
+  },
+  {
+   "line": 96,
+   "class": "update",
+   "id": "seed-892",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–10pm",
+      "mon": "8am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "8am–10pm"
+     },
+     "after": {
+      "fri": "8am–10pm",
+      "mon": "8am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "8am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£18 adult, £12.50 concession",
+     "after": "£18 adult, £12.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.castle-climbing.co.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "18137c199f8c08ed",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4"
+  },
+  {
+   "line": 97,
+   "class": "update",
+   "id": "seed-893",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "1pm–10pm",
+      "tue": "1pm–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "1pm–10pm",
+      "tue": "1pm–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£15 adult, £12 concession",
+     "after": "£15 adult, £12 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://theclimbingexperience.co.uk/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "949265fc8c52124f",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  },
+  {
+   "line": 98,
+   "class": "update",
+   "id": "seed-895",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "12pm–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "12pm–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£11.50 adult (weekend/after 4pm), £10.50 adult midweek before 4pm",
+     "after": "£11.50 adult (weekend/after 4pm), £10.50 adult midweek before 4pm",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.climbingworks.com/times-prices",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cc787a6490e1ab62",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 99,
+   "class": "update",
+   "id": "seed-896",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "£14 adult, £12.50 concession",
+     "after": "£14 adult, £12.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.depotclimbing.co.uk/manchester/depot-climbing-opening-prices/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "7384a56962109102",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 100,
+   "class": "update",
+   "id": "seed-897",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "£11.50 adult, £10.50 concession",
+     "after": "£11.50 adult, £10.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.depotclimbing.co.uk/nottingham",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "71db635c57e992d4",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14"
+  }
+ ]
+}

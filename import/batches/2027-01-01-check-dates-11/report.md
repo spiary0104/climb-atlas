@@ -1,0 +1,192 @@
+# Import dry-run: 2027-01-01-check-dates-11
+
+**Result: READY for review/import** — this report is a dry-run; nothing was written anywhere except this batch directory.
+
+| What would happen | Records |
+|---|---:|
+| Insert as NEW gyms | 0 |
+| Update existing gyms (explicit update records) | 100 |
+| Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
+| Probable duplicates — need a human decision | 0 |
+| Invalid — rejected | 0 |
+| Rejected by a human decision | 0 |
+| **Total records in batch** | 100 |
+
+Index: 4086 known gyms (sha256 81b98d38f0c4…). Plan: 6a2087c952b1…
+
+## Updates to existing gyms (100)
+
+- line 1 `seed-9` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"8am–10pm","mon":"8am–10pm","sat":"8am–8pm","sun":"8am–8pm","thu":"8am–10pm","tue":"8am–10pm","wed":"8am–10pm"}
+    - info_source: (empty) → "https://www.climbfit.com.au/location/climb-fit-macquarie/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 2 `seed-90` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"2pm–9pm","mon":"2pm–9pm","sat":"10am–8pm","sun":"10am–8pm","thu":"2pm–9pm","tue":"2pm–9pm","wed":"2pm–9pm"}
+    - day_pass: confirmed, stays "$20 adult, $16 student/military/industry"
+    - info_source: (empty) → "https://www.gripbouldering.com/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 3 `seed-900` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"4pm–10pm","mon":"4pm–10pm","sat":"9:30am–6:30pm","sun":"10am–5pm","thu":"5:30pm–10pm","tue":"4pm–10pm","wed":"5:30pm–10pm"}
+    - day_pass: confirmed, stays "£12.80 adult, £10 concession"
+    - info_source: (empty) → "https://www.theweedonproject.co.uk/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 4 `seed-901` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–10pm","mon":"9am–10pm","sat":"9am–7pm","sun":"9am–7pm","thu":"9am–10pm","tue":"9am–10pm","wed":"9am–10pm"}
+    - day_pass: confirmed, stays "£17 adult peak, £13 off-peak"
+    - info_source: (empty) → "https://londonclimbingcentres.co.uk/centre/vauxeast/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 5 `seed-902` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6am–11pm","mon":"6am–11pm","sat":"8am–10pm","sun":"8am–10pm","thu":"6am–11pm","tue":"6am–11pm","wed":"6am–11pm"}
+    - day_pass: confirmed, stays "£17 adult peak, £13 off-peak"
+    - info_source: (empty) → "https://londonclimbingcentres.co.uk/centre/vauxwest/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 6 `seed-903` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"8am–7:30pm","sun":"8am–7:30pm","thu":"10am–10pm","tue":"10am–10pm","wed":"10am–10pm"}
+    - day_pass: confirmed, stays "£16 adult peak, £13 off-peak"
+    - info_source: (empty) → "https://spiderclimbing.com/white-spider/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 7 `seed-904` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-4
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"7am–10pm","mon":"7am–10pm","sat":"8am–6pm","sun":"8am–6pm","thu":"7am–10pm","tue":"7am–10pm","wed":"7am–10pm"}
+    - day_pass: confirmed, stays "£15 adult, £12 concession"
+    - info_source: (empty) → "https://www.thisisyonder.com/yonder-climbing"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 8 `seed-906` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"7am–10pm","sat":"10am–8pm","sun":"10am–8pm","thu":"10am–10pm","tue":"10am–10pm","wed":"7am–10pm"}
+    - day_pass: confirmed, stays "£12 adult, £10.50 concession"
+    - info_source: (empty) → "https://citybloc.co.uk/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 9 `seed-907` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6am–10pm","mon":"9am–10pm","sat":"10am–9pm","sun":"10am–9pm","thu":"6am–10pm","tue":"6am–10pm","wed":"6am–10pm"}
+    - day_pass: confirmed, stays "£12.50 adult, £11 concession"
+    - info_source: (empty) → "https://www.climbinglab.co.uk/visit-us"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 10 `seed-908` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6am–10pm","mon":"6am–10pm","sat":"9am–9pm","sun":"9am–9pm","thu":"6am–10pm","tue":"6am–10pm","wed":"6am–10pm"}
+    - day_pass: confirmed, stays "£14 adult, £12.50 concession"
+    - info_source: (empty) → "https://www.depotclimbing.co.uk/leeds-armley/opening-prices/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 11 `seed-909` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–10pm","mon":"9am–10pm","sat":"9am–9pm","sun":"9am–9pm","thu":"9am–10pm","tue":"9am–10pm","wed":"9am–10pm"}
+    - day_pass: confirmed, stays "£11.50 adult, £10.50 concession"
+    - info_source: (empty) → "https://www.depotclimbing.co.uk/leeds/depot-climbing-opening-prices/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 12 `seed-91` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"12pm–10pm","mon":"12pm–10pm","sat":"10am–8pm","sun":"10am–8pm","thu":"12pm–10pm","tue":"12pm–10pm","wed":"12pm–10pm"}
+    - day_pass: confirmed, stays "$25 adult, $37 with gear"
+    - info_source: (empty) → "https://gripstonecs.com/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 13 `seed-910` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–10pm","mon":"9am–10pm","sat":"9am–9pm","sun":"9am–9pm","thu":"9am–10pm","tue":"9am–10pm","wed":"9am–10pm"}
+    - day_pass: confirmed, stays "£14 adult, £12.50 concession"
+    - info_source: (empty) → "https://www.depotclimbing.co.uk/big-depot/prices/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 14 `seed-911` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"10am–6pm","sun":"10am–6pm","thu":"10am–10pm","tue":"10am–10pm","wed":"10am–10pm"}
+    - day_pass: confirmed, stays "£11 adult peak, £9 off-peak (before 4pm Mon-Fri)"
+    - info_source: (empty) → "https://www.foundryclimbing.com/location-opening-times-accessibility"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 15 `seed-912` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"10am–8pm","sun":"10am–8pm","thu":"10am–10pm","tue":"10am–10pm","wed":"10am–10pm"}
+    - info_source: (empty) → "https://awesomewalls.co.uk/sheffield/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 16 `seed-913` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6:30am–9pm","mon":"10am–10pm","sat":"9am–7pm","sun":"9am–7pm","thu":"10am–10pm","tue":"6:30am–10pm","wed":"6:30am–10pm"}
+    - day_pass: confirmed, stays "£16 adult, £13 concession/under 18"
+    - info_source: (empty) → "https://www.theclimbinghangar.com/locations/sheffield"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 17 `seed-914` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6am–10pm","mon":"6am–10pm","sat":"9am–9pm","sun":"9am–9pm","thu":"6am–10pm","tue":"6am–10pm","wed":"6am–10pm"}
+    - day_pass: confirmed, stays "£14 adult, £12.50 concession"
+    - info_source: (empty) → "https://www.depotclimbing.co.uk/sheffield/depot-climbing-opening-prices/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 18 `seed-916` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6am–10pm","mon":"6am–10pm","sat":"9am–9pm","sun":"9am–9pm","thu":"6am–10pm","tue":"6am–10pm","wed":"6am–10pm"}
+    - day_pass: confirmed, stays "£14 adult, £12.50 concession"
+    - info_source: (empty) → "https://www.depotclimbing.co.uk/big-depot-manchester/prices/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 19 `seed-917` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"10am–7pm","sun":"10am–7pm","thu":"6:30am–10pm","tue":"6:30am–10pm","wed":"10am–10pm"}
+    - day_pass: confirmed, stays "£12 adult peak, £9 off-peak"
+    - info_source: (empty) → "https://www.blochausclimbing.com/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 20 `seed-918` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6am–10pm","mon":"6am–10pm","sat":"9am–9pm","sun":"9am–9pm","thu":"6am–10pm","tue":"6am–10pm","wed":"6am–10pm"}
+    - day_pass: confirmed, stays "£14 adult, £12.50 concession, £8.50 under 18"
+    - info_source: (empty) → "https://www.depotclimbing.co.uk/birmingham/depot-climbing-opening-prices/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 21 `seed-919` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6:30am–9pm","mon":"10am–10pm","sat":"9am–7pm","sun":"9am–7pm","thu":"10am–10pm","tue":"6:30am–10pm","wed":"6:30am–10pm"}
+    - day_pass: confirmed, stays "£17 adult, £14 concession/U18"
+    - info_source: (empty) → "https://www.theclimbinghangar.com/locations/liverpool-north"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 22 `seed-92` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6am–10pm","mon":"6am–10pm","sat":"8am–8pm","sun":"8am–8pm","thu":"6am–10pm","tue":"6am–10pm","wed":"6am–10pm"}
+    - day_pass: confirmed, stays "$28 adult, $24 student, $19 youth"
+    - info_source: (empty) → "https://climbingcollective.co/longmont"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 23 `seed-920` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6:30am–9pm","mon":"8am–10pm","sat":"9am–7pm","sun":"9am–7pm","thu":"6:30am–10pm","tue":"8am–10pm","wed":"6:30am–10pm"}
+    - day_pass: confirmed, stays "£17 adult, £14 concession/U18"
+    - info_source: (empty) → "https://www.theclimbinghangar.com/locations/liverpool-south"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 24 `seed-921` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"10am–8pm","sun":"10am–8pm","thu":"10am–10pm","tue":"10am–10pm","wed":"10am–10pm"}
+    - day_pass: confirmed, stays "£12 adult, £11.50 kids/student/over 60 (pay as you go, non-member)"
+    - info_source: (empty) → "https://awesomewalls.co.uk/liverpool/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 25 `seed-922` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-14
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"9am–8pm","sun":"9am–8pm","thu":"10am–10pm","tue":"10am–10pm","wed":"10am–10pm"}
+    - info_source: (empty) → "https://www.nottinghamclimbing.co.uk/basford"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- … and 75 more (see plan.json)
+

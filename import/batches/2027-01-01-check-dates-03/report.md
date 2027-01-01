@@ -1,0 +1,191 @@
+# Import dry-run: 2027-01-01-check-dates-03
+
+**Result: READY for review/import** — this report is a dry-run; nothing was written anywhere except this batch directory.
+
+| What would happen | Records |
+|---|---:|
+| Insert as NEW gyms | 0 |
+| Update existing gyms (explicit update records) | 100 |
+| Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
+| Probable duplicates — need a human decision | 0 |
+| Invalid — rejected | 0 |
+| Rejected by a human decision | 0 |
+| **Total records in batch** | 100 |
+
+Index: 4086 known gyms (sha256 81b98d38f0c4…). Plan: 6c6525b9d35a…
+
+## Updates to existing gyms (100)
+
+- line 1 `g-a32198c132` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"1pm–10pm","mon":"1pm–10pm","sat":"10am–10pm","sun":"10am–10pm","thu":"1pm–10pm","tue":"1pm–10pm","wed":"7am–10pm"}
+    - day_pass: confirmed, stays "230 Kč adult, 190 Kč student/senior"
+    - info_source: (empty) → "https://stenalanovka.cz/cenik-otviracka/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 2 `g-a32602fde0` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–11pm","mon":"10am–11pm","sat":"10am–9pm","sun":"10am–9pm","thu":"10am–11pm","tue":"10am–11pm","wed":"10am–11pm"}
+    - day_pass: confirmed, stays "₽1,400 adult peak, ₽800 off-peak"
+    - info_source: (empty) → "https://lu4.su/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 3 `g-a326286d49` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6:30am–11pm","mon":"6:30am–11pm","sat":"6:30am–11pm","sun":"6:30am–11pm","thu":"6:30am–11pm","tue":"6:30am–11pm","wed":"6:30am–11pm"}
+    - day_pass: confirmed, stays "190 kr adult day pass, 145 kr for up to 90 min"
+    - info_source: (empty) → "https://www.blx.rocks/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 4 `g-a506f5dd99` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–11pm","mon":"10am–11pm","sat":"10am–9pm","sun":"10am–9pm","thu":"10am–11pm","tue":"10am–11pm","wed":"10am–11pm"}
+    - day_pass: confirmed, stays "¥2,150 adult (all day), ¥1,800 adult 2 hours"
+    - info_source: (empty) → "https://www.d-b-c.jp/top/okinawa/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 5 `g-a59db58713` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - day_pass: confirmed, stays "€10 adult, €8 reduced"
+    - info_source: (empty) → "https://geoboulder.es/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 6 `g-a89df4690a` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"11am–7pm","mon":"11am–9pm","sat":"9am–7pm","sun":"9am–7pm","thu":"11am–9pm","tue":"11am–9pm","wed":"11am–9pm"}
+    - day_pass: confirmed, stays "185 kr adult, 125 kr junior"
+    - info_source: (empty) → "https://areklatterhall.se/info-oppettider/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 7 `g-a8e0820931` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–10:30pm","mon":"9am–10:30pm","sat":"9am–8pm","sun":"9am–8pm","thu":"9am–10:30pm","tue":"9am–10:30pm","wed":"9am–10:30pm"}
+    - day_pass: confirmed, stays "CHF 19 adult, CHF 16 age 17-25/AVS"
+    - info_source: (empty) → "https://www.grimper.ch/salles-descalade/lausanne-beaulieu/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 8 `g-aa276e73e9` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–12am","mon":"9am–12am","sat":"9am–12am","sun":"9am–12am","thu":"9am–12am","tue":"9am–12am","wed":"9am–12am"}
+    - day_pass: confirmed, stays "€17 adult single entry (first entry €10)"
+    - info_source: (empty) → "https://arkose.com/toulouse"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 9 `g-ab212b06d9` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"12pm–10pm","mon":"4pm–10pm","sat":"10am–7pm","sun":"10am–7pm","thu":"12pm–10pm","tue":"12pm–10pm","wed":"12pm–10pm"}
+    - day_pass: confirmed, stays "CHF 19 adult, CHF 16 student/apprentice"
+    - info_source: (empty) → "https://hebdi.rocks/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 10 `g-ac48cd40cf` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"11am–11pm","mon":"11am–11pm","sat":"9am–8pm","sun":"9am–8pm","thu":"11am–11pm","tue":"11am–11pm","wed":"11am–11pm"}
+    - day_pass: confirmed, stays "€18 adult, €16 reduced"
+    - info_source: (empty) → "https://www.blockout.fr/evry/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 11 `g-ac8596310d` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"10am–8pm","sun":"10am–8pm","thu":"10am–10pm","tue":"10am–10pm","wed":"10am–10pm"}
+    - day_pass: confirmed, stays "€15 (12 and over), €10 under 12"
+    - info_source: (empty) → "https://www.blocsession.com/salle-escalade/montpellier-nord/tarifs/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 12 `g-acc9aa22f2` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"10am–8pm","sun":"10am–8pm","thu":"10am–10pm","tue":"10am–10pm","wed":"10am–10pm"}
+    - day_pass: confirmed, stays "180 kr adult"
+    - info_source: (empty) → "https://urbanboulders.se/kontakt/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 13 `g-ace906808b` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - day_pass: confirmed, stays "CHF 5 non-members (SAC Bodan members free)"
+    - info_source: (empty) → "https://sac-bodan.ch/kletterhalle/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 14 `g-adaffdabdd` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"8:15am–10:30pm","mon":"8:15am–10:30pm","sat":"9am–10pm","sun":"9am–10pm","thu":"8:15am–10:30pm","tue":"8:15am–10:30pm","wed":"8:15am–10:30pm"}
+    - info_source: (empty) → "https://kraisveta.com/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 15 `g-ae185f6a9d` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"7am–12am","mon":"7am–12am","sat":"9am–9pm","sun":"9am–9pm","thu":"7am–12am","tue":"7am–12am","wed":"7am–12am"}
+    - day_pass: confirmed, stays "€16 adult, €11 child"
+    - info_source: (empty) → "https://sputnikclimbing.com/en/climbing-wall-madrid/alcobendas/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 16 `g-aebb393231` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"1pm–10:30pm","mon":"Closed","sat":"11am–8pm","sun":"11am–7pm","thu":"1pm–10:30pm","tue":"1pm–10:30pm","wed":"1pm–10:30pm"}
+    - day_pass: confirmed, stays "¥2,970 adult member 1 day, ¥3,850 adult visitor"
+    - info_source: (empty) → "https://www.edgeandsofa.jp/gyminfo/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 17 `g-af739d3c4c` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–11pm","mon":"10am–11pm","sat":"10am–11pm","sun":"10am–11pm","thu":"10am–11pm","tue":"10am–11pm","wed":"10am–11pm"}
+    - day_pass: confirmed, stays "1250 ₽ adult peak (weekdays after 4:30pm, weekends), 700 ₽ weekdays before 4:30pm"
+    - info_source: (empty) → "https://bigwallsport.ru/rivera"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 18 `g-b014958766` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"8:30am–10pm","mon":"8:30am–10pm","sat":"9:30am–7pm","sun":"9:30am–7pm","thu":"8:30am–10pm","tue":"8:30am–10pm","wed":"8:30am–10pm"}
+    - day_pass: confirmed, stays "CHF 20 adult, CHF 16 youth 17-20/AHV"
+    - info_source: (empty) → "https://www.kletterhalle-haslital.ch/kontakt/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 19 `g-b083192899` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"8:30am–10pm","mon":"8:30am–10pm","sat":"8:30am–10pm","sun":"8:30am–10pm","thu":"8:30am–10pm","tue":"8:30am–10pm","wed":"8:30am–10pm"}
+    - info_source: (empty) → "https://www.makakarena.cz/cenik"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 20 `g-b0d49dc418` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"1pm–9pm","mon":"1pm–9pm","sat":"10am–6pm","sun":"10am–6pm","thu":"1pm–9pm","tue":"1pm–9pm","wed":"1pm–9pm"}
+    - day_pass: confirmed, stays "¥2,000 adult weekday, ¥2,200 weekends/holidays (all day)"
+    - info_source: (empty) → "https://www.d-b-c.jp/top/sengen-cho/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 21 `g-b4c5c6ca78` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–11pm","mon":"10am–11pm","sat":"9am–10pm","sun":"9am–10pm","thu":"10am–11pm","tue":"10am–11pm","wed":"10am–11pm"}
+    - day_pass: confirmed, stays "€13.90 adult, €11.90 concession"
+    - info_source: (empty) → "https://www.dersteinbock-passau.de/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 22 `g-b6f99d2813` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–11pm","mon":"9am–11pm","sat":"9am–10pm","sun":"9am–10pm","thu":"9am–11pm","tue":"9am–11pm","wed":"9am–11pm"}
+    - day_pass: confirmed, stays "€15.50 adult climbing, €9.50 bouldering"
+    - info_source: (empty) → "https://www.bronxrock.de/grosse-halle/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 23 `g-b7c516ac9f` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"8am–12am","mon":"8am–12am","sat":"8am–12am","sun":"8am–12am","thu":"8am–12am","tue":"8am–12am","wed":"8am–12am"}
+    - day_pass: confirmed, stays "€18 adult (single entry)"
+    - info_source: (empty) → "https://arkose.com/en/pantin"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 24 `g-b887ca86ea` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"6am–9pm","mon":"6am–9pm","sat":"6am–9pm","sun":"7am–9pm","thu":"6am–9pm","tue":"6am–9pm","wed":"6am–9pm"}
+    - day_pass: confirmed, stays "CHF 15 adult, CHF 10 in training (16-25)"
+    - info_source: (empty) → "https://www.granitindoor.ch/bouldern/preise-und-oeffnungszeiten"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 25 `g-bba5dfa0ec` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"12pm–10pm","mon":"12pm–10pm","sat":"2pm–8pm","sun":"2pm–8pm","thu":"12pm–10pm","tue":"12pm–10pm","wed":"12pm–10pm"}
+    - day_pass: confirmed, stays "€15 (12 and over), €10 under 12"
+    - info_source: (empty) → "https://www.blocsession.com/salle-escalade/toulon-centre/tarifs/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- … and 75 more (see plan.json)
+
