@@ -1,0 +1,2694 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2027-01-01-check-dates-05",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "c113914cfcc842718c73d5c257659a3b6d1d493a126b39d25c45e856d2319a5f",
+  "payload_sha256": "4e73fdebd6e6d6a7850dac36479a4cffe067bef2b18bebfedb58f0993b014ae0",
+  "confirm_token": "7f9e53fa6d6ba91a",
+  "live_state_sha256": "ce1bf78baa827482889fb4ca2fe6582cf8be36ec494a8a17f50309b23af95e71",
+  "rows_updated": 0,
+  "approved_before": 4086,
+  "approved_after": 4086,
+  "changes": [],
+  "rows_info_filled": 100,
+  "info_filled": [
+    {
+      "id": "seed-1098",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–11pm",
+          "mon": "11am–11pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "11am–11pm",
+          "tue": "11am–11pm",
+          "wed": "11am–11pm"
+        },
+        "day_pass": "€17 adult, €15 reduced, €11 under 10",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "3b7bbd9d29d7aae8",
+      "after_h": "3b7bbd9d29d7aae8"
+    },
+    {
+      "id": "seed-1099",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–11pm",
+          "mon": "10am–11pm",
+          "sat": "10am–10pm",
+          "sun": "10am–10pm",
+          "thu": "10am–11pm",
+          "tue": "10am–11pm",
+          "wed": "10am–11pm"
+        },
+        "day_pass": "€16 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "1375c43d3983c8a9",
+      "after_h": "1375c43d3983c8a9"
+    },
+    {
+      "id": "seed-1100",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–11pm",
+          "mon": "8am–11pm",
+          "sat": "9am–9pm",
+          "sun": "9am–8pm",
+          "thu": "8am–11pm",
+          "tue": "8am–11pm",
+          "wed": "8am–11pm"
+        },
+        "day_pass": "€14.50 adult, €12.50 reduced",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "cdb2d0f757df37ae",
+      "after_h": "cdb2d0f757df37ae"
+    },
+    {
+      "id": "seed-1101",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "160 kr adult, 90 kr youth (16 and under)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "be1d7b65011f7e13",
+      "after_h": "be1d7b65011f7e13"
+    },
+    {
+      "id": "seed-1102",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "159 kr adult, 95 kr age 7-12",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f7a52e46c4d3e7da",
+      "after_h": "f7a52e46c4d3e7da"
+    },
+    {
+      "id": "seed-1103",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–9pm",
+          "mon": "11am–10pm",
+          "sat": "11am–7pm",
+          "sun": "11am–7pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "day_pass": "155 kr adult, 95 kr junior (under 16)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2a172872b8e5f998",
+      "after_h": "2a172872b8e5f998"
+    },
+    {
+      "id": "seed-1104",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–9pm",
+          "mon": "11am–10pm",
+          "sat": "12pm–7pm",
+          "sun": "12pm–7pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "day_pass": "125 kr adult, 95 kr student/junior under 16",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "a49d0fd748bca078",
+      "after_h": "a49d0fd748bca078"
+    },
+    {
+      "id": "seed-1105",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "12pm–10pm",
+          "tue": "10am–10pm",
+          "wed": "12pm–10pm"
+        },
+        "day_pass": "140 kr adult, 120 kr student",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "4e2b04d08f88a5a7",
+      "after_h": "4e2b04d08f88a5a7"
+    },
+    {
+      "id": "seed-1106",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "190 kr adult, 130 kr youth",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "15b125aad0014d91",
+      "after_h": "15b125aad0014d91"
+    },
+    {
+      "id": "seed-1107",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "Closed",
+          "mon": "6pm–9:30pm",
+          "sat": "1pm–4:30pm",
+          "sun": "1pm–4:30pm",
+          "thu": "6pm–9:30pm",
+          "tue": "6pm–9:30pm",
+          "wed": "6pm–9:30pm"
+        },
+        "day_pass": "80 kr adult, 60 kr student/junior",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "1acc468cbeeda525",
+      "after_h": "1acc468cbeeda525"
+    },
+    {
+      "id": "seed-1109",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–11pm",
+          "mon": "7am–11pm",
+          "sat": "9am–11pm",
+          "sun": "9am–11pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–11pm"
+        },
+        "day_pass": "€14.70 adult with member card, €19.70 first visit",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "ffca7b16c1359d60",
+      "after_h": "ffca7b16c1359d60"
+    },
+    {
+      "id": "seed-111",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "12pm–10pm",
+          "sat": "12pm–10pm",
+          "sun": "12pm–10pm",
+          "thu": "12pm–10pm",
+          "tue": "12pm–10pm",
+          "wed": "12pm–10pm"
+        },
+        "day_pass": "$20 adult (22+), $18 age 21 and under",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "8891a13e6a879338",
+      "after_h": "8891a13e6a879338"
+    },
+    {
+      "id": "seed-1110",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "1pm–11pm",
+          "mon": "1pm–11pm",
+          "sat": "9am–6pm",
+          "sun": "9am–6pm",
+          "thu": "1pm–11pm",
+          "tue": "1pm–11pm",
+          "wed": "1pm–11pm"
+        },
+        "day_pass": "€14.70 adult with member card, €19.70 first visit",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "88188375921a34fa",
+      "after_h": "88188375921a34fa"
+    },
+    {
+      "id": "seed-1111",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14.9 peak, €13.5 off-peak",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "75fb7ebc489d9457",
+      "after_h": "75fb7ebc489d9457"
+    },
+    {
+      "id": "seed-1112",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–11pm",
+          "mon": "10am–11pm",
+          "sat": "9am–7pm",
+          "sun": "9am–9pm",
+          "thu": "10am–11pm",
+          "tue": "10am–11pm",
+          "wed": "10am–11pm"
+        },
+        "day_pass": "€14.50 adult, €13.50 age 18-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "c180943b436bd9d8",
+      "after_h": "c180943b436bd9d8"
+    },
+    {
+      "id": "seed-1113",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–8pm",
+          "sun": "9am–11pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€18.70 adult, €17.70 with member card",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "7ea94e6434ba8c31",
+      "after_h": "7ea94e6434ba8c31"
+    },
+    {
+      "id": "seed-1114",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–12am",
+          "mon": "9am–12am",
+          "sat": "9am–12am",
+          "sun": "9am–12am",
+          "thu": "9am–12am",
+          "tue": "9am–12am",
+          "wed": "9am–12am"
+        },
+        "day_pass": "€14.50 adult (25+), €13.50 age 18-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "019b579e03cdd36c",
+      "after_h": "019b579e03cdd36c"
+    },
+    {
+      "id": "seed-1116",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–11pm",
+          "mon": "7am–11pm",
+          "sat": "9am–11pm",
+          "sun": "9am–11pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–11pm"
+        },
+        "day_pass": "€14.70 adult with member card, €19.70 first visit",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "77ae92732c61b7e2",
+      "after_h": "77ae92732c61b7e2"
+    },
+    {
+      "id": "seed-1117",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "1pm–11pm",
+          "sat": "9am–6pm",
+          "sun": "9am–9pm",
+          "thu": "1pm–11pm",
+          "tue": "1pm–11pm",
+          "wed": "1pm–11pm"
+        },
+        "day_pass": "€14.70 adult with member card, €19.70 first visit",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "6751e13ba8ace474",
+      "after_h": "6751e13ba8ace474"
+    },
+    {
+      "id": "seed-1118",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11:30pm",
+          "mon": "12pm–11:30pm",
+          "sat": "9am–11pm",
+          "sun": "9am–11pm",
+          "thu": "12pm–11:30pm",
+          "tue": "12pm–11:30pm",
+          "wed": "9am–11:30pm"
+        },
+        "day_pass": "€13.75 adult, €12.75 age 19-24, €9.95 student",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "4659f24599bf8085",
+      "after_h": "4659f24599bf8085"
+    },
+    {
+      "id": "seed-1119",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–10pm",
+          "mon": "4pm–10pm",
+          "sat": "9am–7pm",
+          "sun": "9am–9pm",
+          "thu": "1pm–10pm",
+          "tue": "4pm–10pm",
+          "wed": "1pm–10pm"
+        },
+        "day_pass": "€13.75 adult, €12.75 age 19-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "66edf253f8953af1",
+      "after_h": "66edf253f8953af1"
+    },
+    {
+      "id": "seed-112",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "4pm–10pm",
+          "mon": "Closed",
+          "sat": "12pm–8pm",
+          "sun": "12pm–8pm",
+          "thu": "4pm–10pm",
+          "tue": "4pm–10pm",
+          "wed": "4pm–10pm"
+        },
+        "day_pass": "$18 day pass (gear not included)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "860bd0423f4f036a",
+      "after_h": "860bd0423f4f036a"
+    },
+    {
+      "id": "seed-1120",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€13.75 adult, €10.25 age 13-24/student",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "1232079f5f0d7c07",
+      "after_h": "1232079f5f0d7c07"
+    },
+    {
+      "id": "seed-1122",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "1pm–11pm",
+          "sat": "9am–6pm",
+          "sun": "9am–9pm",
+          "thu": "1pm–11pm",
+          "tue": "1pm–11pm",
+          "wed": "1pm–11pm"
+        },
+        "day_pass": "€18.70 adult, €17.70 with member card",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "c224e62bf85fae15",
+      "after_h": "c224e62bf85fae15"
+    },
+    {
+      "id": "seed-1123",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8:30am–11pm",
+          "mon": "8:30am–11pm",
+          "sat": "8:30am–10pm",
+          "sun": "8:30am–10pm",
+          "thu": "8:30am–11pm",
+          "tue": "8:30am–11pm",
+          "wed": "8:30am–11pm"
+        },
+        "day_pass": "€14.50 adult (25+), €13.40 age 18-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "ab878eecfd7fe9db",
+      "after_h": "ab878eecfd7fe9db"
+    },
+    {
+      "id": "seed-1124",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–7pm",
+          "sun": "9am–7pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14 adult (25+), €13 age 19-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "11dd01e451986208",
+      "after_h": "11dd01e451986208"
+    },
+    {
+      "id": "seed-1125",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–12am",
+          "mon": "8am–12am",
+          "sat": "8am–12am",
+          "sun": "8am–12am",
+          "thu": "8am–12am",
+          "tue": "8am–12am",
+          "wed": "8am–12am"
+        },
+        "day_pass": "€14 adult (25+), €13 age 19-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "9c1da1993b1b8950",
+      "after_h": "9c1da1993b1b8950"
+    },
+    {
+      "id": "seed-1126",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8:30am–11pm",
+          "mon": "8:30am–11pm",
+          "sat": "8:30am–10pm",
+          "sun": "8:30am–10pm",
+          "thu": "8:30am–11pm",
+          "tue": "8:30am–11pm",
+          "wed": "8:30am–11pm"
+        },
+        "day_pass": "€14.50 adult (25+), €13.40 age 18-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f3fc6ea0f0cfc0ee",
+      "after_h": "f3fc6ea0f0cfc0ee"
+    },
+    {
+      "id": "seed-1127",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "10am–11pm",
+          "sat": "9am–7pm",
+          "sun": "9am–9pm",
+          "thu": "10am–11pm",
+          "tue": "10am–11pm",
+          "wed": "10am–11pm"
+        },
+        "day_pass": "€14.50 adult bouldering, €17.75 adult climbing",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "91d6222454571b88",
+      "after_h": "91d6222454571b88"
+    },
+    {
+      "id": "seed-1128",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–11pm",
+          "mon": "4pm–11pm",
+          "sat": "10am–5pm",
+          "sun": "10am–5pm",
+          "thu": "7pm–11pm",
+          "tue": "7pm–11pm",
+          "wed": "12pm–11pm"
+        },
+        "day_pass": "€15.25 adult, €14.25 under 25, €12.25 under 12",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "4ba9996424b252e7",
+      "after_h": "4ba9996424b252e7"
+    },
+    {
+      "id": "seed-1129",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–11pm",
+          "sun": "9am–11pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14.70 adult with member card, €19.70 first visit (€11.25 student off-peak)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "393e9d9492fbc603",
+      "after_h": "393e9d9492fbc603"
+    },
+    {
+      "id": "seed-113",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "6e29c2be07afd68c",
+      "after_h": "6e29c2be07afd68c"
+    },
+    {
+      "id": "seed-1130",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "11am–9pm",
+          "sun": "9am–7pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14.50 adult, €13.50 age 18-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "05276bf0c80cd190",
+      "after_h": "05276bf0c80cd190"
+    },
+    {
+      "id": "seed-1131",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "1pm–11pm",
+          "mon": "1pm–11pm",
+          "sat": "9am–6pm",
+          "sun": "9am–6pm",
+          "thu": "1pm–11pm",
+          "tue": "1pm–11pm",
+          "wed": "1pm–11pm"
+        },
+        "day_pass": "€18.70 adult without member card, €17.70 with member card",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "cefcd379bb6c80fa",
+      "after_h": "cefcd379bb6c80fa"
+    },
+    {
+      "id": "seed-1132",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–12am",
+          "mon": "9am–12am",
+          "sat": "9am–12am",
+          "sun": "9am–12am",
+          "thu": "9am–12am",
+          "tue": "9am–12am",
+          "wed": "9am–12am"
+        },
+        "day_pass": "€14.50 adult 25+, €13.50 age 18-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b0fc6ad71a53ad9d",
+      "after_h": "b0fc6ad71a53ad9d"
+    },
+    {
+      "id": "seed-1135",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–11pm",
+          "mon": "8am–11pm",
+          "sat": "9am–8pm",
+          "sun": "10am–7pm",
+          "thu": "8am–11pm",
+          "tue": "8am–11pm",
+          "wed": "8am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f45780c582f08de1",
+      "after_h": "f45780c582f08de1"
+    },
+    {
+      "id": "seed-1136",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€10 single entry",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "5d28a57fef94abff",
+      "after_h": "5d28a57fef94abff"
+    },
+    {
+      "id": "seed-1137",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–11pm",
+          "mon": "8am–11pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "8am–11pm",
+          "tue": "8am–11pm",
+          "wed": "8am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "9176c24f7ef42c22",
+      "after_h": "9176c24f7ef42c22"
+    },
+    {
+      "id": "seed-114",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "9ad638d0c2dab3d7",
+      "after_h": "9ad638d0c2dab3d7"
+    },
+    {
+      "id": "seed-115",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f1fc7508621b2934",
+      "after_h": "f1fc7508621b2934"
+    },
+    {
+      "id": "seed-116",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–9pm",
+          "mon": "12pm–9pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "12pm–9pm",
+          "tue": "12pm–9pm",
+          "wed": "12pm–9pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2adcb2158cc04824",
+      "after_h": "2adcb2158cc04824"
+    },
+    {
+      "id": "seed-117",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$25 adult, $21 student",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "36c5946da8a76d57",
+      "after_h": "36c5946da8a76d57"
+    },
+    {
+      "id": "seed-118",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "9am–8pm",
+          "sun": "9am–8pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$28 adult, $23 student",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "6989b8d3ff689947",
+      "after_h": "6989b8d3ff689947"
+    },
+    {
+      "id": "seed-119",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–10pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "$22 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "df7c1786172b8e88",
+      "after_h": "df7c1786172b8e88"
+    },
+    {
+      "id": "seed-120",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–8pm",
+          "sun": "8am–6pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$28 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "0f3d3967cffa381b",
+      "after_h": "0f3d3967cffa381b"
+    },
+    {
+      "id": "seed-121",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–8pm",
+          "sun": "8am–6pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$28 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "7a03e9b70adbfdb9",
+      "after_h": "7a03e9b70adbfdb9"
+    },
+    {
+      "id": "seed-122",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "12pm–10pm",
+          "sat": "9am–9pm",
+          "sun": "12pm–8pm",
+          "thu": "12pm–10pm",
+          "tue": "12pm–10pm",
+          "wed": "12pm–10pm"
+        },
+        "day_pass": "$17 adult, $15 discounted, $13 kids (12 and under)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "93683a26afae36ce",
+      "after_h": "93683a26afae36ce"
+    },
+    {
+      "id": "seed-1241",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–11pm",
+          "sun": "9am–11pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "084f024ae64dbb3c",
+      "after_h": "084f024ae64dbb3c"
+    },
+    {
+      "id": "seed-1242",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–9pm",
+          "mon": "9am–10:30pm",
+          "sat": "10am–2:30pm",
+          "sun": "Closed",
+          "thu": "9am–10:30pm",
+          "tue": "9am–10:30pm",
+          "wed": "9am–10:30pm"
+        },
+        "day_pass": "€10 adult (from 4:30pm), €8.50 mornings, €6 under 18",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "4866cfc292fb2b39",
+      "after_h": "4866cfc292fb2b39"
+    },
+    {
+      "id": "seed-1244",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10:30pm",
+          "mon": "10am–10:30pm",
+          "sat": "11am–8pm",
+          "sun": "11am–8pm",
+          "thu": "10am–10:30pm",
+          "tue": "10am–10:30pm",
+          "wed": "10am–10:30pm"
+        },
+        "day_pass": "€12 adult, €9.50 weekday mornings before 12:30",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f8599357bc9af5ac",
+      "after_h": "f8599357bc9af5ac"
+    },
+    {
+      "id": "seed-1247",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€10.50 adult full day, €8.50 until 4pm",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "d3e541885b600663",
+      "after_h": "d3e541885b600663"
+    },
+    {
+      "id": "seed-1248",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–8pm",
+          "mon": "12pm–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "12pm–10pm",
+          "tue": "12pm–10pm",
+          "wed": "12pm–10pm"
+        },
+        "day_pass": "€10 adult, €7 child (up to 12)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "3dfa4bd0323f441b",
+      "after_h": "3dfa4bd0323f441b"
+    },
+    {
+      "id": "seed-1250",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€16 adult, €14 reduced (under 18 / students under 25)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "98b02f5d88b3dc53",
+      "after_h": "98b02f5d88b3dc53"
+    },
+    {
+      "id": "seed-1251",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–11pm",
+          "mon": "7am–11pm",
+          "sat": "9am–10pm",
+          "sun": "9am–9pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–11pm"
+        },
+        "day_pass": "€16 adult, €11 child",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "1f41bd6db1624c0d",
+      "after_h": "1f41bd6db1624c0d"
+    },
+    {
+      "id": "seed-1252",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–12am",
+          "mon": "7am–12am",
+          "sat": "9am–10pm",
+          "sun": "9am–9pm",
+          "thu": "7am–12am",
+          "tue": "7am–12am",
+          "wed": "7am–12am"
+        },
+        "day_pass": "€16 adult, €11 child",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "48191d8d6ae7cc04",
+      "after_h": "48191d8d6ae7cc04"
+    },
+    {
+      "id": "seed-1253",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "9:30am–10pm",
+          "sat": "10:30am–8pm",
+          "sun": "10:30am–2:30pm",
+          "thu": "9:30am–10pm",
+          "tue": "9:30am–10pm",
+          "wed": "9:30am–10pm"
+        },
+        "day_pass": "€10 adult, €8 under 18",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "6a7a7a284a0d30a2",
+      "after_h": "6a7a7a284a0d30a2"
+    },
+    {
+      "id": "seed-1256",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–10pm",
+          "mon": "8am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "8am–10pm",
+          "tue": "8am–10pm",
+          "wed": "8am–10pm"
+        },
+        "day_pass": "€15 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "8641702ddc4fff5c",
+      "after_h": "8641702ddc4fff5c"
+    },
+    {
+      "id": "seed-1257",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "day_pass": "€15 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "50f165e2f5b0379f",
+      "after_h": "50f165e2f5b0379f"
+    },
+    {
+      "id": "seed-1258",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€13.90 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "962c90ef4cfd12b6",
+      "after_h": "962c90ef4cfd12b6"
+    },
+    {
+      "id": "seed-126",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–9pm",
+          "sat": "10am–8pm",
+          "sun": "10am–6pm",
+          "thu": "10am–9pm",
+          "tue": "10am–9pm",
+          "wed": "10am–9pm"
+        },
+        "day_pass": "$24 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "cfda01afb2f63727",
+      "after_h": "cfda01afb2f63727"
+    },
+    {
+      "id": "seed-1260",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10pm",
+          "mon": "9am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "9am–10pm",
+          "tue": "9am–10pm",
+          "wed": "9am–10pm"
+        },
+        "day_pass": "€13 adult, €9 weekday morning",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b74867088140ba42",
+      "after_h": "b74867088140ba42"
+    },
+    {
+      "id": "seed-1261",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10pm",
+          "mon": "9am–10pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "9am–10pm",
+          "tue": "9am–10pm",
+          "wed": "9am–10pm"
+        },
+        "day_pass": "€13 adult, €9 weekday morning",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "4adc272c9eb9b1e3",
+      "after_h": "4adc272c9eb9b1e3"
+    },
+    {
+      "id": "seed-1262",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€15 adult, €13 reduced",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "c875857038992a56",
+      "after_h": "c875857038992a56"
+    },
+    {
+      "id": "seed-1263",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€13.50 adult, €11.50 kids/student/65+",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "86497087e3b8d7ad",
+      "after_h": "86497087e3b8d7ad"
+    },
+    {
+      "id": "seed-127",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "$21 adult, $17 child (10 & under)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "a8295eb44a73686b",
+      "after_h": "a8295eb44a73686b"
+    },
+    {
+      "id": "seed-1270",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7:30am–11pm",
+          "mon": "7:30am–11pm",
+          "sat": "7:30am–10pm",
+          "sun": "7:30am–10pm",
+          "thu": "7:30am–11pm",
+          "tue": "7:30am–11pm",
+          "wed": "7:30am–11pm"
+        },
+        "day_pass": "€13.40 adult, €12.40 reduced",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "a2a5d40f21a25e11",
+      "after_h": "a2a5d40f21a25e11"
+    },
+    {
+      "id": "seed-1271",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–10pm",
+          "sun": "9am–10pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14.50 adult, €13.10 student, €12.30 adult weekday to 3pm",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2a93c6996176a46d",
+      "after_h": "2a93c6996176a46d"
+    },
+    {
+      "id": "seed-1272",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–10pm",
+          "sun": "9am–10pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14.50 adult, €13.10 student, €12.30 adult weekday to 3pm",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2911ddc850fe2914",
+      "after_h": "2911ddc850fe2914"
+    },
+    {
+      "id": "seed-1273",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "9am–10pm",
+          "sun": "9am–10pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "€14.50 adult, €13.10 student, €12.30 adult weekday to 3pm",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2b80dfe3a959eb2f",
+      "after_h": "2b80dfe3a959eb2f"
+    },
+    {
+      "id": "seed-1274",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–10pm",
+          "sun": "9am–10pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14.50 adult, €13.10 student, €12.30 adult weekday to 3pm",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "c80be0f945ca6592",
+      "after_h": "c80be0f945ca6592"
+    },
+    {
+      "id": "seed-1275",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–11pm",
+          "sun": "9am–10pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€13.90 adult prime time, €11.90 happy hour (weekdays to 3pm)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "42fa241bbe900df1",
+      "after_h": "42fa241bbe900df1"
+    },
+    {
+      "id": "seed-1276",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–10pm",
+          "mon": "8am–10pm",
+          "sat": "8am–10pm",
+          "sun": "8am–10pm",
+          "thu": "8am–10pm",
+          "tue": "8am–10pm",
+          "wed": "8am–10pm"
+        },
+        "day_pass": "€14.50 adult, €13.50 early/late weekday; €12.50 youth/student/senior",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "68d68f139134d41f",
+      "after_h": "68d68f139134d41f"
+    },
+    {
+      "id": "seed-1277",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–11pm",
+          "mon": "8am–11pm",
+          "sat": "9am–10pm",
+          "sun": "9am–10pm",
+          "thu": "8am–11pm",
+          "tue": "8am–11pm",
+          "wed": "8am–11pm"
+        },
+        "day_pass": "€13 adult, €12 reduced",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "82bf7e45da095d62",
+      "after_h": "82bf7e45da095d62"
+    },
+    {
+      "id": "seed-1279",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10pm",
+          "mon": "9am–10pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "9am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "bc04a0477e5d5d66",
+      "after_h": "bc04a0477e5d5d66"
+    },
+    {
+      "id": "seed-128",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "$20 adult (22+), $18 ages 21 and under",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "d19b0a08cb61f4d3",
+      "after_h": "d19b0a08cb61f4d3"
+    },
+    {
+      "id": "seed-1280",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€12 adult (rope climbing), €9 adult (bouldering)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "1025bab11097e57a",
+      "after_h": "1025bab11097e57a"
+    },
+    {
+      "id": "seed-1281",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–11pm",
+          "sun": "9am–11pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€16.70 adult, €14.50 early (Mon-Fri before 2pm) or evening (from 8:15pm)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "971615884a07f51d",
+      "after_h": "971615884a07f51d"
+    },
+    {
+      "id": "seed-1282",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€11.90 adult (up to 3 hours), €7.90 ÖTK member",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f6fa60157b4ca52a",
+      "after_h": "f6fa60157b4ca52a"
+    },
+    {
+      "id": "seed-1283",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "9am–10pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "day_pass": "€15 adult (€13.40 before 4pm), €13.40 reduced (€12 before 4pm)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "354e65c8dc66098e",
+      "after_h": "354e65c8dc66098e"
+    },
+    {
+      "id": "seed-1284",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10pm",
+          "mon": "9am–10pm",
+          "sat": "9am–10pm",
+          "sun": "9am–10pm",
+          "thu": "9am–10pm",
+          "tue": "9am–10pm",
+          "wed": "9am–10pm"
+        },
+        "day_pass": "€15.90 adult, €14.90 concession, €13.90 early bird (weekdays before 4pm)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2a614843ad7aa70a",
+      "after_h": "2a614843ad7aa70a"
+    },
+    {
+      "id": "seed-1286",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "9:30am–10pm",
+          "sun": "9:30am–10pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "day_pass": "€13.90 adult, €12.90 concession",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "9cfd2d15d284747d",
+      "after_h": "9cfd2d15d284747d"
+    },
+    {
+      "id": "seed-1287",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–10pm",
+          "sun": "9am–10pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "€14.90 adult, €12.90 concession",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "33ef6a36cae16601",
+      "after_h": "33ef6a36cae16601"
+    },
+    {
+      "id": "seed-1288",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€12 adult bouldering, €16.50 adult climbing (reduced €11 / €15.50)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "6fd4af8aad0e1c75",
+      "after_h": "6fd4af8aad0e1c75"
+    },
+    {
+      "id": "seed-1289",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€16 adult, €14 reduced (member or student)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "808b9605a1b67135",
+      "after_h": "808b9605a1b67135"
+    },
+    {
+      "id": "seed-129",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "$24 adult, $20 youth/young adult (ages 4-20)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "98c9fd2301b75a7e",
+      "after_h": "98c9fd2301b75a7e"
+    },
+    {
+      "id": "seed-1290",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "9am–10pm",
+          "sun": "9am–9pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "7am–10pm"
+        },
+        "day_pass": "€13.90 adult, €12.50 student",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2048ff9a2267978e",
+      "after_h": "2048ff9a2267978e"
+    },
+    {
+      "id": "seed-1291",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "€12.70 adult bouldering, €16.90 adult climbing + bouldering",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "ed84cde7251f96f5",
+      "after_h": "ed84cde7251f96f5"
+    },
+    {
+      "id": "seed-1294",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "CHF 22 adult, CHF 18 reduced",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "ca2b87a9656367fd",
+      "after_h": "ca2b87a9656367fd"
+    },
+    {
+      "id": "seed-1295",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10:30pm",
+          "mon": "12pm–10:30pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "12pm–10:30pm",
+          "tue": "12pm–10:30pm",
+          "wed": "12pm–10:30pm"
+        },
+        "day_pass": "CHF 20 adult (Mon-Fri from 4pm, weekends), CHF 16 Mon-Fri 12-4pm",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "3ef12ddc2e1101e4",
+      "after_h": "3ef12ddc2e1101e4"
+    },
+    {
+      "id": "seed-1296",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "day_pass": "CHF 22 adult, CHF 19 reduced",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "816bc3aea3969878",
+      "after_h": "816bc3aea3969878"
+    },
+    {
+      "id": "seed-1297",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10:30pm",
+          "mon": "7am–10:30pm",
+          "sat": "9am–7pm",
+          "sun": "9am–7pm",
+          "thu": "11:30am–10:30pm",
+          "tue": "7am–10:30pm",
+          "wed": "7am–10:30pm"
+        },
+        "day_pass": "CHF 20 adult, CHF 18 reduced",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "d4aeaeb2cff41be8",
+      "after_h": "d4aeaeb2cff41be8"
+    },
+    {
+      "id": "seed-1298",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10:30pm",
+          "mon": "9am–10:30pm",
+          "sat": "9am–7pm",
+          "sun": "9am–7pm",
+          "thu": "9am–10:30pm",
+          "tue": "9am–10:30pm",
+          "wed": "8am–10:30pm"
+        },
+        "day_pass": "CHF 33 adult (full facility), CHF 25 adult bouldering only",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "29f1ac0715fadb03",
+      "after_h": "29f1ac0715fadb03"
+    },
+    {
+      "id": "seed-1299",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "12pm–10pm",
+          "sat": "12pm–6:30pm",
+          "sun": "12pm–6:30pm",
+          "thu": "12pm–10pm",
+          "tue": "12pm–10pm",
+          "wed": "12pm–10pm"
+        },
+        "day_pass": "CHF 20 adult (25+), CHF 15 age 12-24",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "e070db95f35fd98c",
+      "after_h": "e070db95f35fd98c"
+    },
+    {
+      "id": "seed-13",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "1pm–9pm",
+          "mon": "1pm–9pm",
+          "sat": "10am–8pm",
+          "sun": "10am–6pm",
+          "thu": "10am–9pm",
+          "tue": "1pm–9pm",
+          "wed": "10am–9pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "0c11e0fa57e09dfb",
+      "after_h": "0c11e0fa57e09dfb"
+    },
+    {
+      "id": "seed-130",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–10pm",
+          "sun": "8am–10pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$25 adult (21+)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "bed86ca00a2d6f55",
+      "after_h": "bed86ca00a2d6f55"
+    },
+    {
+      "id": "seed-1300",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–11pm",
+          "mon": "9am–11pm",
+          "sat": "8am–10pm",
+          "sun": "8am–10pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–11pm"
+        },
+        "day_pass": "48 zł adult, 43 zł concession",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "ff7a818d370a3d6c",
+      "after_h": "ff7a818d370a3d6c"
+    },
+    {
+      "id": "seed-1301",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–10:30pm",
+          "mon": "8am–11pm",
+          "sat": "9am–10pm",
+          "sun": "9am–10pm",
+          "thu": "8am–11pm",
+          "tue": "8am–11pm",
+          "wed": "8am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "3068c34175a9c202",
+      "after_h": "3068c34175a9c202"
+    },
+    {
+      "id": "seed-1303",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–11pm",
+          "mon": "8am–11pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "8am–11pm",
+          "tue": "8am–11pm",
+          "wed": "8am–11pm"
+        },
+        "day_pass": "44 zł adult Mon–Fri after 3pm, 39 zł weekend, 32 zł before 3pm",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "71583eab38c37b22",
+      "after_h": "71583eab38c37b22"
+    },
+    {
+      "id": "seed-1304",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–11pm",
+          "mon": "7am–11pm",
+          "sat": "7am–11pm",
+          "sun": "7am–11pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–11pm"
+        },
+        "day_pass": "49 zł adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f84259b71123b02e",
+      "after_h": "f84259b71123b02e"
+    },
+    {
+      "id": "seed-1305",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–11pm",
+          "mon": "7am–11pm",
+          "sat": "7am–11pm",
+          "sun": "7am–11pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–11pm"
+        },
+        "day_pass": "49 zł adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "20fd00025102ba66",
+      "after_h": "20fd00025102ba66"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 100,
+    "problems": []
+  },
+  "started_at": "2027-01-01T09:20:18.022Z",
+  "finished_at": "2027-01-01T09:20:46.107Z",
+  "ids": [
+    "seed-1098",
+    "seed-1099",
+    "seed-1100",
+    "seed-1101",
+    "seed-1102",
+    "seed-1103",
+    "seed-1104",
+    "seed-1105",
+    "seed-1106",
+    "seed-1107",
+    "seed-1109",
+    "seed-111",
+    "seed-1110",
+    "seed-1111",
+    "seed-1112",
+    "seed-1113",
+    "seed-1114",
+    "seed-1116",
+    "seed-1117",
+    "seed-1118",
+    "seed-1119",
+    "seed-112",
+    "seed-1120",
+    "seed-1122",
+    "seed-1123",
+    "seed-1124",
+    "seed-1125",
+    "seed-1126",
+    "seed-1127",
+    "seed-1128",
+    "seed-1129",
+    "seed-113",
+    "seed-1130",
+    "seed-1131",
+    "seed-1132",
+    "seed-1135",
+    "seed-1136",
+    "seed-1137",
+    "seed-114",
+    "seed-115",
+    "seed-116",
+    "seed-117",
+    "seed-118",
+    "seed-119",
+    "seed-120",
+    "seed-121",
+    "seed-122",
+    "seed-1241",
+    "seed-1242",
+    "seed-1244",
+    "seed-1247",
+    "seed-1248",
+    "seed-1250",
+    "seed-1251",
+    "seed-1252",
+    "seed-1253",
+    "seed-1256",
+    "seed-1257",
+    "seed-1258",
+    "seed-126",
+    "seed-1260",
+    "seed-1261",
+    "seed-1262",
+    "seed-1263",
+    "seed-127",
+    "seed-1270",
+    "seed-1271",
+    "seed-1272",
+    "seed-1273",
+    "seed-1274",
+    "seed-1275",
+    "seed-1276",
+    "seed-1277",
+    "seed-1279",
+    "seed-128",
+    "seed-1280",
+    "seed-1281",
+    "seed-1282",
+    "seed-1283",
+    "seed-1284",
+    "seed-1286",
+    "seed-1287",
+    "seed-1288",
+    "seed-1289",
+    "seed-129",
+    "seed-1290",
+    "seed-1291",
+    "seed-1294",
+    "seed-1295",
+    "seed-1296",
+    "seed-1297",
+    "seed-1298",
+    "seed-1299",
+    "seed-13",
+    "seed-130",
+    "seed-1300",
+    "seed-1301",
+    "seed-1303",
+    "seed-1304",
+    "seed-1305"
+  ]
+}

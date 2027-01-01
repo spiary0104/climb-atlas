@@ -1,0 +1,2674 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2027-01-01-check-dates-09",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "15fcda66714c6b460fe4737c596d0fe04c0cb581beb69feba9911611685a8bb9",
+  "payload_sha256": "a0a10e8da3dddfb63ba545f5abcd1ddfd4e8402b4cc335be5a6923cf2072b324",
+  "confirm_token": "aff171129a65d766",
+  "live_state_sha256": "ce1bf78baa827482889fb4ca2fe6582cf8be36ec494a8a17f50309b23af95e71",
+  "rows_updated": 0,
+  "approved_before": 4086,
+  "approved_after": 4086,
+  "changes": [],
+  "rows_info_filled": 100,
+  "info_filled": [
+    {
+      "id": "seed-316",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–9pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "10am–9pm",
+          "tue": "10am–9pm",
+          "wed": "10am–9pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "a53829d2a5a2292c",
+      "after_h": "a53829d2a5a2292c"
+    },
+    {
+      "id": "seed-318",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "2pm–9pm",
+          "mon": "2pm–9pm",
+          "sat": "11am–6pm",
+          "sun": "11am–6pm",
+          "thu": "2pm–9pm",
+          "tue": "2pm–9pm",
+          "wed": "2pm–9pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "82aa99220b420f46",
+      "after_h": "82aa99220b420f46"
+    },
+    {
+      "id": "seed-319",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–10pm",
+          "mon": "11am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "eaaee3554c95c968",
+      "after_h": "eaaee3554c95c968"
+    },
+    {
+      "id": "seed-320",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "809a55a8491a2631",
+      "after_h": "809a55a8491a2631"
+    },
+    {
+      "id": "seed-321",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–10pm",
+          "sun": "10am–10pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "$25 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "d6188ecb68e221c7",
+      "after_h": "d6188ecb68e221c7"
+    },
+    {
+      "id": "seed-322",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–10pm",
+          "mon": "11am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–6pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "8e74b36ed720609b",
+      "after_h": "8e74b36ed720609b"
+    },
+    {
+      "id": "seed-323",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–10pm",
+          "mon": "11am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–6pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "a49b5045147389a8",
+      "after_h": "a49b5045147389a8"
+    },
+    {
+      "id": "seed-324",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–10pm",
+          "mon": "11am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–6pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "day_pass": "$25 adult, $20 youth (15 and under)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "587e2ff2e3cfe05a",
+      "after_h": "587e2ff2e3cfe05a"
+    },
+    {
+      "id": "seed-325",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "12pm–10pm",
+          "sat": "8:45am–7:30pm",
+          "sun": "8:45am–7:30pm",
+          "thu": "12pm–10pm",
+          "tue": "12pm–10pm",
+          "wed": "12pm–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "7096fb1d019c3aa7",
+      "after_h": "7096fb1d019c3aa7"
+    },
+    {
+      "id": "seed-327",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6:30am–10pm",
+          "mon": "6:30am–10pm",
+          "sat": "9am–7pm",
+          "sun": "9am–7pm",
+          "thu": "6:30am–10pm",
+          "tue": "6:30am–10pm",
+          "wed": "6:30am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b3e59198b7813d48",
+      "after_h": "b3e59198b7813d48"
+    },
+    {
+      "id": "seed-328",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6:30am–10pm",
+          "mon": "6:30am–10pm",
+          "sat": "8am–7pm",
+          "sun": "8am–7pm",
+          "thu": "6:30am–10pm",
+          "tue": "6:30am–10pm",
+          "wed": "6:30am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "07de485dd90dcf92",
+      "after_h": "07de485dd90dcf92"
+    },
+    {
+      "id": "seed-329",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "9am–6pm",
+          "sun": "9am–6pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "day_pass": "$35 adult (after 3pm), $30 before 3pm Mon-Fri",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2a505940c52facc5",
+      "after_h": "2a505940c52facc5"
+    },
+    {
+      "id": "seed-33",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b43be4412c7cbb4c",
+      "after_h": "b43be4412c7cbb4c"
+    },
+    {
+      "id": "seed-330",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "afd987736c220a1f",
+      "after_h": "afd987736c220a1f"
+    },
+    {
+      "id": "seed-331",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–9pm",
+          "mon": "9am–9pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "9am–9pm",
+          "tue": "9am–9pm",
+          "wed": "9am–9pm"
+        },
+        "day_pass": "$15 adult, $12 child (12 and under)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "e3b59bf9ec69428b",
+      "after_h": "e3b59bf9ec69428b"
+    },
+    {
+      "id": "seed-332",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–10pm",
+          "mon": "8am–10pm",
+          "sat": "8am–7pm",
+          "sun": "8am–7pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "8am–10pm"
+        },
+        "day_pass": "$30 adult, $25 youth (17 and under)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "cf0aa765a2ef6f18",
+      "after_h": "cf0aa765a2ef6f18"
+    },
+    {
+      "id": "seed-333",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "a9f57ba0d25976b7",
+      "after_h": "a9f57ba0d25976b7"
+    },
+    {
+      "id": "seed-334",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "$22 adult, $19 student/service/youth/senior",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "58d58df4a4c3c9b3",
+      "after_h": "58d58df4a4c3c9b3"
+    },
+    {
+      "id": "seed-335",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–10pm",
+          "mon": "11am–10pm",
+          "sat": "11am–10pm",
+          "sun": "12pm–5pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "day_pass": "$25 adult, $22 youth/young adult (21 and under)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "34c199fc0e453f4f",
+      "after_h": "34c199fc0e453f4f"
+    },
+    {
+      "id": "seed-336",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10pm",
+          "mon": "9am–10pm",
+          "sat": "9am–8pm",
+          "sun": "9am–8pm",
+          "thu": "9am–10pm",
+          "tue": "9am–10pm",
+          "wed": "9am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "3b0915df3455bf89",
+      "after_h": "3b0915df3455bf89"
+    },
+    {
+      "id": "seed-337",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "9am–4pm",
+          "sun": "9am–4pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "40ecca3f2ad6deab",
+      "after_h": "40ecca3f2ad6deab"
+    },
+    {
+      "id": "seed-338",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "9am–7pm",
+          "sun": "9am–7pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "644d92e2df95dcec",
+      "after_h": "644d92e2df95dcec"
+    },
+    {
+      "id": "seed-339",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "eef929fb7a0248eb",
+      "after_h": "eef929fb7a0248eb"
+    },
+    {
+      "id": "seed-340",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b15fa31ce9928a16",
+      "after_h": "b15fa31ce9928a16"
+    },
+    {
+      "id": "seed-341",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "42d46823314a4a9a",
+      "after_h": "42d46823314a4a9a"
+    },
+    {
+      "id": "seed-342",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "da24219fa4e252ae",
+      "after_h": "da24219fa4e252ae"
+    },
+    {
+      "id": "seed-343",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "fafb69a301e4f160",
+      "after_h": "fafb69a301e4f160"
+    },
+    {
+      "id": "seed-344",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "8be1900ec8bc3f8d",
+      "after_h": "8be1900ec8bc3f8d"
+    },
+    {
+      "id": "seed-345",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "260442ed55083b12",
+      "after_h": "260442ed55083b12"
+    },
+    {
+      "id": "seed-346",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "5cf270fb4e82080a",
+      "after_h": "5cf270fb4e82080a"
+    },
+    {
+      "id": "seed-347",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "bf561e876efab7d6",
+      "after_h": "bf561e876efab7d6"
+    },
+    {
+      "id": "seed-348",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2e8f4f0194baceb0",
+      "after_h": "2e8f4f0194baceb0"
+    },
+    {
+      "id": "seed-349",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–9pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "4cd49c5d8f09ebc1",
+      "after_h": "4cd49c5d8f09ebc1"
+    },
+    {
+      "id": "seed-35",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "051fbd66d9fc88f0",
+      "after_h": "051fbd66d9fc88f0"
+    },
+    {
+      "id": "seed-350",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6:30am–10pm",
+          "mon": "6:30am–10pm",
+          "sat": "9am–6pm",
+          "sun": "9am–6pm",
+          "thu": "6:30am–10pm",
+          "tue": "6:30am–10pm",
+          "wed": "6:30am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b6aecbee79e5401e",
+      "after_h": "b6aecbee79e5401e"
+    },
+    {
+      "id": "seed-351",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "0d244c8fd972ca17",
+      "after_h": "0d244c8fd972ca17"
+    },
+    {
+      "id": "seed-352",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "61c11826af1a58ac",
+      "after_h": "61c11826af1a58ac"
+    },
+    {
+      "id": "seed-353",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "6a09393c2368cba8",
+      "after_h": "6a09393c2368cba8"
+    },
+    {
+      "id": "seed-354",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f8a11985b064fcda",
+      "after_h": "f8a11985b064fcda"
+    },
+    {
+      "id": "seed-356",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "8am–9pm",
+          "sun": "8am–9pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "5f0c595121f1b5c0",
+      "after_h": "5f0c595121f1b5c0"
+    },
+    {
+      "id": "seed-357",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–9pm",
+          "sun": "8am–9pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "a71faadd4b944115",
+      "after_h": "a71faadd4b944115"
+    },
+    {
+      "id": "seed-358",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "8am–9pm",
+          "sun": "8am–9pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "5d5982fd4b3f9d6b",
+      "after_h": "5d5982fd4b3f9d6b"
+    },
+    {
+      "id": "seed-359",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "5am–10pm",
+          "mon": "5am–10pm",
+          "sat": "9am–6pm",
+          "sun": "9am–6pm",
+          "thu": "5am–10pm",
+          "tue": "5am–10pm",
+          "wed": "5am–10pm"
+        },
+        "day_pass": "$30 adult (after 3pm), $25 before 3pm Mon-Fri",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "8cfc8457bfbeaeb7",
+      "after_h": "8cfc8457bfbeaeb7"
+    },
+    {
+      "id": "seed-36",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "371593d49c379f38",
+      "after_h": "371593d49c379f38"
+    },
+    {
+      "id": "seed-360",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "9am–7pm",
+          "sun": "9am–7pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "dcd5e0dc14801f94",
+      "after_h": "dcd5e0dc14801f94"
+    },
+    {
+      "id": "seed-361",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "1pm–11pm",
+          "mon": "1pm–11pm",
+          "sat": "11am–11pm",
+          "sun": "11am–11pm",
+          "thu": "1pm–11pm",
+          "tue": "1pm–11pm",
+          "wed": "1pm–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "82e77ed70696d1d3",
+      "after_h": "82e77ed70696d1d3"
+    },
+    {
+      "id": "seed-362",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–8pm",
+          "sun": "8am–6pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "1d54adb1caa7d29c",
+      "after_h": "1d54adb1caa7d29c"
+    },
+    {
+      "id": "seed-363",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "8am–8pm",
+          "sun": "8am–6pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "day_pass": "$32 adult, $23 child (under 13), $28 student",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "baea8fff037080bb",
+      "after_h": "baea8fff037080bb"
+    },
+    {
+      "id": "seed-364",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–8pm",
+          "sun": "8am–6pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "bf3f52dbe6bb4083",
+      "after_h": "bf3f52dbe6bb4083"
+    },
+    {
+      "id": "seed-365",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–8pm",
+          "sun": "8am–6pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$35 adult, $30 student (M-F before 5pm), $25 child",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "47504ecc43629d7b",
+      "after_h": "47504ecc43629d7b"
+    },
+    {
+      "id": "seed-366",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–8pm",
+          "sun": "8am–6pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$35 adult, $30 student (M-F before 5pm), $25 child",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "03397c8625685118",
+      "after_h": "03397c8625685118"
+    },
+    {
+      "id": "seed-367",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "3pm–10pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "day_pass": "$27 adult, $18 child (6-11)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "7629b14100d99041",
+      "after_h": "7629b14100d99041"
+    },
+    {
+      "id": "seed-368",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b23f19c44a05c1ef",
+      "after_h": "b23f19c44a05c1ef"
+    },
+    {
+      "id": "seed-369",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–9pm",
+          "mon": "8am–9pm",
+          "sat": "9am–9pm",
+          "sun": "9am–6pm",
+          "thu": "8am–9pm",
+          "tue": "8am–9pm",
+          "wed": "8am–9pm"
+        },
+        "day_pass": "$24 adult, $20 student/military/police/fire/EMS",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "3801d91f5ba3f91c",
+      "after_h": "3801d91f5ba3f91c"
+    },
+    {
+      "id": "seed-37",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "8am–8pm",
+          "sun": "8am–8pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "d038d45f607c43d4",
+      "after_h": "d038d45f607c43d4"
+    },
+    {
+      "id": "seed-370",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "7am–4pm",
+          "sat": "9am–4pm",
+          "sun": "9am–4pm",
+          "thu": "7am–4pm",
+          "tue": "7am–4pm",
+          "wed": "7am–4pm"
+        },
+        "day_pass": "$22 adult, $18 student/military/senior",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "af9b3f5209768ec4",
+      "after_h": "af9b3f5209768ec4"
+    },
+    {
+      "id": "seed-372",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "12pm–10pm",
+          "sat": "10am–4pm",
+          "sun": "10am–4pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "12pm–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "153387b2d096ecae",
+      "after_h": "153387b2d096ecae"
+    },
+    {
+      "id": "seed-373",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "$28 adult with gear, $23 without gear",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "9ef43c68a095b242",
+      "after_h": "9ef43c68a095b242"
+    },
+    {
+      "id": "seed-374",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "9am–6pm",
+          "sun": "9am–6pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "day_pass": "$35 adult after 3pm, $30 before 3pm Mon-Fri",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "903d84b3311efc71",
+      "after_h": "903d84b3311efc71"
+    },
+    {
+      "id": "seed-375",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–7pm",
+          "mon": "9am–7pm",
+          "sat": "9am–7pm",
+          "sun": "9am–7pm",
+          "thu": "9am–7pm",
+          "tue": "9am–7pm",
+          "wed": "9am–7pm"
+        },
+        "day_pass": "$22 adult (19+), $18 student (13-18)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "30a2ccdae22ed2e3",
+      "after_h": "30a2ccdae22ed2e3"
+    },
+    {
+      "id": "seed-376",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–9pm",
+          "mon": "2pm–9pm",
+          "sat": "9am–6pm",
+          "sun": "12pm–6pm",
+          "thu": "8am–9pm",
+          "tue": "8am–9pm",
+          "wed": "8am–9pm"
+        },
+        "day_pass": "$27 adult, $22 student/military/senior",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "5e1da037a9aef618",
+      "after_h": "5e1da037a9aef618"
+    },
+    {
+      "id": "seed-378",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–8pm",
+          "sun": "8am–8pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$34 adult, $29 youth",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f127f06d1c7b9473",
+      "after_h": "f127f06d1c7b9473"
+    },
+    {
+      "id": "seed-379",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–6pm",
+          "sun": "8am–6pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "3801c250a06058bf",
+      "after_h": "3801c250a06058bf"
+    },
+    {
+      "id": "seed-38",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "8am–8pm",
+          "sun": "8am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "8c9f4c0a1c98d37e",
+      "after_h": "8c9f4c0a1c98d37e"
+    },
+    {
+      "id": "seed-380",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–8pm",
+          "sun": "8am–8pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "day_pass": "$34 adult, $29 youth",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "6098b1253939f8e5",
+      "after_h": "6098b1253939f8e5"
+    },
+    {
+      "id": "seed-381",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–10pm",
+          "mon": "8am–10pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "8am–10pm",
+          "tue": "8am–10pm",
+          "wed": "8am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "952dbc092d3f0c52",
+      "after_h": "952dbc092d3f0c52"
+    },
+    {
+      "id": "seed-382",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "12pm–10pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "12pm–10pm",
+          "tue": "12pm–10pm",
+          "wed": "12pm–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b9457cdd19086feb",
+      "after_h": "b9457cdd19086feb"
+    },
+    {
+      "id": "seed-383",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "7am–8pm",
+          "sun": "7am–8pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "day_pass": "$30 adult, $26 student/senior/military/first responder",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "308fff3a6d2ca547",
+      "after_h": "308fff3a6d2ca547"
+    },
+    {
+      "id": "seed-384",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "2pm–9pm",
+          "mon": "2pm–9pm",
+          "sat": "10am–5pm",
+          "sun": "Closed",
+          "thu": "2pm–9pm",
+          "tue": "2pm–9pm",
+          "wed": "2pm–9pm"
+        },
+        "day_pass": "$18 adult, $15 youth/student/military/teacher/first responder",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "ace41bc6b4a182ab",
+      "after_h": "ace41bc6b4a182ab"
+    },
+    {
+      "id": "seed-385",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "627dd97d3c16668f",
+      "after_h": "627dd97d3c16668f"
+    },
+    {
+      "id": "seed-386",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–9pm",
+          "mon": "9am–9pm",
+          "sat": "10am–5pm",
+          "sun": "10am–5pm",
+          "thu": "9am–9pm",
+          "tue": "9am–9pm",
+          "wed": "9am–9pm"
+        },
+        "day_pass": "$18 adult, $15 discount, $12 youth (10 and under)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "cdb100bf5d176fac",
+      "after_h": "cdb100bf5d176fac"
+    },
+    {
+      "id": "seed-387",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–10pm",
+          "mon": "11am–10pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "day_pass": "$33 adult (3pm–10pm), $25 early bird (11am–3pm Mon–Fri), $25 youth (under 18)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "0a2a1357ce8c92f1",
+      "after_h": "0a2a1357ce8c92f1"
+    },
+    {
+      "id": "seed-388",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–10pm",
+          "mon": "8am–10pm",
+          "sat": "8am–6pm",
+          "sun": "8am–6pm",
+          "thu": "8am–10pm",
+          "tue": "8am–10pm",
+          "wed": "8am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "62d1e0eee8552cf2",
+      "after_h": "62d1e0eee8552cf2"
+    },
+    {
+      "id": "seed-389",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "8am–10pm",
+          "mon": "8am–10pm",
+          "sat": "10am–5pm",
+          "sun": "10am–5pm",
+          "thu": "8am–10pm",
+          "tue": "8am–10pm",
+          "wed": "8am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "67214b0b548606f2",
+      "after_h": "67214b0b548606f2"
+    },
+    {
+      "id": "seed-390",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–10pm",
+          "mon": "11am–10pm",
+          "sat": "10am–10pm",
+          "sun": "10am–10pm",
+          "thu": "11am–10pm",
+          "tue": "11am–10pm",
+          "wed": "11am–10pm"
+        },
+        "day_pass": "$27 adult 3pm-10pm, $20 early bird 11am-3pm Mon-Fri",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "cedac6ea7a3b226d",
+      "after_h": "cedac6ea7a3b226d"
+    },
+    {
+      "id": "seed-391",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "12pm–10pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "12pm–10pm",
+          "tue": "12pm–10pm",
+          "wed": "12pm–10pm"
+        },
+        "day_pass": "$30 adult (weekdays after 4pm, weekends), $22.50 early bird",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "088ec94d86c05d1f",
+      "after_h": "088ec94d86c05d1f"
+    },
+    {
+      "id": "seed-392",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–11pm",
+          "sat": "10am–7pm",
+          "sun": "10am–7pm",
+          "thu": "7am–11pm",
+          "tue": "7am–11pm",
+          "wed": "7am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "57d6207bdc0ddd36",
+      "after_h": "57d6207bdc0ddd36"
+    },
+    {
+      "id": "seed-393",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–11pm",
+          "mon": "6am–11pm",
+          "sat": "8am–9pm",
+          "sun": "8am–9pm",
+          "thu": "6am–11pm",
+          "tue": "6am–11pm",
+          "wed": "6am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "3e92f0b0dfcc65b6",
+      "after_h": "3e92f0b0dfcc65b6"
+    },
+    {
+      "id": "seed-394",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–5pm",
+          "sun": "10am–5pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "$30 adult after 3pm, $25 before 3pm M-F, $25 kids 12 and under",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "1cd5dab2e1e330a9",
+      "after_h": "1cd5dab2e1e330a9"
+    },
+    {
+      "id": "seed-395",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "12pm–8pm",
+          "sun": "12pm–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2906b89398dc5414",
+      "after_h": "2906b89398dc5414"
+    },
+    {
+      "id": "seed-396",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–11pm",
+          "mon": "9am–11pm",
+          "sat": "8am–9pm",
+          "sun": "8am–7pm",
+          "thu": "9am–11pm",
+          "tue": "9am–11pm",
+          "wed": "9am–11pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "32aa7a8e4d75c3bd",
+      "after_h": "32aa7a8e4d75c3bd"
+    },
+    {
+      "id": "seed-397",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "7am–10pm",
+          "mon": "7am–10pm",
+          "sat": "10am–6pm",
+          "sun": "10am–6pm",
+          "thu": "7am–10pm",
+          "tue": "7am–10pm",
+          "wed": "7am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "6eede4294d25a35f",
+      "after_h": "6eede4294d25a35f"
+    },
+    {
+      "id": "seed-398",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–6:30pm",
+          "mon": "10am–6:30pm",
+          "sat": "10am–6pm",
+          "sun": "11am–5pm",
+          "thu": "10am–6:30pm",
+          "tue": "10am–6:30pm",
+          "wed": "10am–6:30pm"
+        },
+        "day_pass": "$20 with gear rental, $16 without",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "2d68a772ab3a5d15",
+      "after_h": "2d68a772ab3a5d15"
+    },
+    {
+      "id": "seed-399",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10pm",
+          "mon": "9am–10pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "9am–10pm",
+          "tue": "9am–10pm",
+          "wed": "9am–10pm"
+        },
+        "day_pass": "$25 adult, $23 youth",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "8ab6d99249353db9",
+      "after_h": "8ab6d99249353db9"
+    },
+    {
+      "id": "seed-4",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "8am–9:30pm",
+          "sun": "8am–9:30pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b652b75d37dd3e0c",
+      "after_h": "b652b75d37dd3e0c"
+    },
+    {
+      "id": "seed-40",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "4pm–9:30pm",
+          "mon": "4pm–9:30pm",
+          "sat": "11am–5pm",
+          "sun": "11am–5pm",
+          "thu": "4pm–9:30pm",
+          "tue": "4pm–9:30pm",
+          "wed": "4pm–9:30pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "93ee168f475cc057",
+      "after_h": "93ee168f475cc057"
+    },
+    {
+      "id": "seed-400",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10pm",
+          "mon": "9am–10pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "9am–10pm",
+          "tue": "9am–10pm",
+          "wed": "9am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "82690cc7f3e41ac5",
+      "after_h": "82690cc7f3e41ac5"
+    },
+    {
+      "id": "seed-402",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "9am–10pm",
+          "mon": "9am–10pm",
+          "sat": "9am–9pm",
+          "sun": "9am–9pm",
+          "thu": "9am–10pm",
+          "tue": "9am–10pm",
+          "wed": "9am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "5671da97b2634210",
+      "after_h": "5671da97b2634210"
+    },
+    {
+      "id": "seed-403",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "4pm–8pm",
+          "mon": "4pm–8pm",
+          "sat": "11am–3pm",
+          "sun": "11am–3pm",
+          "thu": "4pm–8pm",
+          "tue": "4pm–8pm",
+          "wed": "4pm–8pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "da32759a52bea601",
+      "after_h": "da32759a52bea601"
+    },
+    {
+      "id": "seed-404",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11:30am–8pm",
+          "mon": "11:30am–8pm",
+          "sat": "11:30am–8pm",
+          "sun": "11:30am–8pm",
+          "thu": "11:30am–8pm",
+          "tue": "11:30am–8pm",
+          "wed": "11:30am–8pm"
+        },
+        "day_pass": "$20 adult",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "58ac3d25f19e4087",
+      "after_h": "58ac3d25f19e4087"
+    },
+    {
+      "id": "seed-405",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11am–9pm",
+          "mon": "11am–9pm",
+          "sat": "11am–9pm",
+          "sun": "11am–9pm",
+          "thu": "11am–9pm",
+          "tue": "11am–9pm",
+          "wed": "11am–9pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "53e432c792cde10d",
+      "after_h": "53e432c792cde10d"
+    },
+    {
+      "id": "seed-41",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "6am–10pm",
+          "mon": "6am–10pm",
+          "sat": "8am–8pm",
+          "sun": "8am–8pm",
+          "thu": "6am–10pm",
+          "tue": "6am–10pm",
+          "wed": "6am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "b3498f5c6ce9e250",
+      "after_h": "b3498f5c6ce9e250"
+    },
+    {
+      "id": "seed-414",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "12pm–10pm",
+          "mon": "12pm–10pm",
+          "sat": "10am–10pm",
+          "sun": "10am–10pm",
+          "thu": "12pm–10pm",
+          "tue": "12pm–10pm",
+          "wed": "12pm–10pm"
+        },
+        "day_pass": "¥2,200 adult, student ¥550 off",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "f5f21934028866eb",
+      "after_h": "f5f21934028866eb"
+    },
+    {
+      "id": "seed-415",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–11pm",
+          "mon": "10am–11pm",
+          "sat": "10am–11pm",
+          "sun": "10am–10pm",
+          "thu": "10am–11pm",
+          "tue": "10am–11pm",
+          "wed": "10am–11pm"
+        },
+        "day_pass": "¥2,100 adult all-day, ¥1,800 for 120 min",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "40f621c575297365",
+      "after_h": "40f621c575297365"
+    },
+    {
+      "id": "seed-416",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "10am–10pm",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "day_pass": "¥2,500 adult all-day, ¥1,900 after 5pm",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "1e80ce5ff6c2ccd8",
+      "after_h": "1e80ce5ff6c2ccd8"
+    },
+    {
+      "id": "seed-417",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–12am",
+          "mon": "2pm–12am",
+          "sat": "12pm–12am",
+          "sun": "12pm–12am",
+          "thu": "10am–12am",
+          "tue": "10am–12am",
+          "wed": "10am–12am"
+        },
+        "day_pass": "¥3,000 adult visitor, ¥2,200 adult member",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "181b5d0d0b321d73",
+      "after_h": "181b5d0d0b321d73"
+    },
+    {
+      "id": "seed-42",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "11:30am–9:30pm",
+          "mon": "11:30am–9:30pm",
+          "sat": "9am–7pm",
+          "sun": "9am–7pm",
+          "thu": "11:30am–9:30pm",
+          "tue": "11:30am–9:30pm",
+          "wed": "11:30am–9:30pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "895cc1143fe933a8",
+      "after_h": "895cc1143fe933a8"
+    },
+    {
+      "id": "seed-421",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "10am–10pm",
+          "mon": "Closed",
+          "sat": "10am–8pm",
+          "sun": "10am–8pm",
+          "thu": "10am–10pm",
+          "tue": "10am–10pm",
+          "wed": "10am–10pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "4af55843e6a96547",
+      "after_h": "4af55843e6a96547"
+    },
+    {
+      "id": "seed-422",
+      "fields": [
+        "hours",
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "2:30pm–11pm",
+          "mon": "6pm–11pm",
+          "sat": "10am–11pm",
+          "sun": "10am–11pm",
+          "thu": "2:30pm–11pm",
+          "tue": "2:30pm–11pm",
+          "wed": "2:30pm–11pm"
+        },
+        "day_pass": "¥2,100 adult daily max (¥800 per 60 min)",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "dfed6e166fc331d6",
+      "after_h": "dfed6e166fc331d6"
+    },
+    {
+      "id": "seed-423",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "¥2,090 adult (member 1 day), ¥2,640 adult visitor",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "a7b09bea32d04553",
+      "after_h": "a7b09bea32d04553"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 100,
+    "problems": []
+  },
+  "started_at": "2027-01-01T09:23:50.575Z",
+  "finished_at": "2027-01-01T09:24:17.814Z",
+  "ids": [
+    "seed-316",
+    "seed-318",
+    "seed-319",
+    "seed-320",
+    "seed-321",
+    "seed-322",
+    "seed-323",
+    "seed-324",
+    "seed-325",
+    "seed-327",
+    "seed-328",
+    "seed-329",
+    "seed-33",
+    "seed-330",
+    "seed-331",
+    "seed-332",
+    "seed-333",
+    "seed-334",
+    "seed-335",
+    "seed-336",
+    "seed-337",
+    "seed-338",
+    "seed-339",
+    "seed-340",
+    "seed-341",
+    "seed-342",
+    "seed-343",
+    "seed-344",
+    "seed-345",
+    "seed-346",
+    "seed-347",
+    "seed-348",
+    "seed-349",
+    "seed-35",
+    "seed-350",
+    "seed-351",
+    "seed-352",
+    "seed-353",
+    "seed-354",
+    "seed-356",
+    "seed-357",
+    "seed-358",
+    "seed-359",
+    "seed-36",
+    "seed-360",
+    "seed-361",
+    "seed-362",
+    "seed-363",
+    "seed-364",
+    "seed-365",
+    "seed-366",
+    "seed-367",
+    "seed-368",
+    "seed-369",
+    "seed-37",
+    "seed-370",
+    "seed-372",
+    "seed-373",
+    "seed-374",
+    "seed-375",
+    "seed-376",
+    "seed-378",
+    "seed-379",
+    "seed-38",
+    "seed-380",
+    "seed-381",
+    "seed-382",
+    "seed-383",
+    "seed-384",
+    "seed-385",
+    "seed-386",
+    "seed-387",
+    "seed-388",
+    "seed-389",
+    "seed-390",
+    "seed-391",
+    "seed-392",
+    "seed-393",
+    "seed-394",
+    "seed-395",
+    "seed-396",
+    "seed-397",
+    "seed-398",
+    "seed-399",
+    "seed-4",
+    "seed-40",
+    "seed-400",
+    "seed-402",
+    "seed-403",
+    "seed-404",
+    "seed-405",
+    "seed-41",
+    "seed-414",
+    "seed-415",
+    "seed-416",
+    "seed-417",
+    "seed-42",
+    "seed-421",
+    "seed-422",
+    "seed-423"
+  ]
+}
