@@ -40,7 +40,7 @@ css/explore.css         Explore: list pane/sheet, rows/cards, chips, search, pin
 css/page.css            Pages (gym, region/city, log, me)
 css/style.css           App layer (shell, map controls, forms, sessions); css/mod.css = /mod; css/passport.css = stamps, passport, sheets
 assets/icons.svg        Phosphor sprite; js/modules/icons.js icon(name)
-assets/boulder.svg      Photo placeholder (contour.svg: passport only)
+assets/art/no-photo.webp  Photo placeholder (contour.svg: passport only); assets/brand/link-preview.jpg = share image
 assets/mascot/, assets/brand/, icons/  Deer head, stamp head, first-run and empty-screen poses, badges, city stamps; antler crest, seals; app icon, favicon
 design/mascot/deer/     The owner's deer renders: source of the character (DESIGN.md sec. 1A, 12)
 design/tools/           Dev-only Python: mascot tracer + seal generator (not part of the app; README)

@@ -16,9 +16,9 @@ module.exports = {
     videoLabel: 'Bouldeer en 25 secondes : cherchez une ville, choisissez une salle, allez grimper.',
     title: 'À propos de Bouldeer',
     metaTitle: 'À propos — Bouldeer',
-    description: 'Bouldeer est une carte gratuite des salles d’escalade en intérieur pour les grimpeurs qui voyagent : plus de 3 600 salles de bloc, de moulinette et de tête dans plus de 80 pays, en 9 langues.',
+    description: 'Bouldeer est une carte gratuite des salles d’escalade en intérieur pour les grimpeurs qui voyagent : plus de 4 000 salles de bloc, de moulinette et de tête dans plus de 80 pays, en 9 langues.',
     body: `
-    <p class="lede t-text-lg">Bouldeer est une carte gratuite des salles d&rsquo;escalade en intérieur pour les grimpeurs qui voyagent. Où que vous atterrissiez, elle affiche les murs de bloc, de moulinette et de tête à proximité&nbsp;: plus de 3&nbsp;600 salles dans plus de 80 pays, chacune avec son adresse, ses types d&rsquo;escalade et l&rsquo;itinéraire pour s&rsquo;y rendre, ainsi que les tarifs de l&rsquo;entrée à la journée et les horaires d&rsquo;ouverture lorsque nous les avons confirmés.</p>
+    <p class="lede t-text-lg">Bouldeer est une carte gratuite des salles d&rsquo;escalade en intérieur pour les grimpeurs qui voyagent. Où que vous atterrissiez, elle affiche les murs de bloc, de moulinette et de tête à proximité&nbsp;: plus de 4&nbsp;000 salles dans plus de 80 pays, chacune avec son adresse, ses types d&rsquo;escalade et l&rsquo;itinéraire pour s&rsquo;y rendre, ainsi que les tarifs de l&rsquo;entrée à la journée et les horaires d&rsquo;ouverture lorsque nous les avons confirmés.</p>
 
     <h2>Pensé pour grimper en voyage</h2>
     <ul>
@@ -37,7 +37,7 @@ module.exports = {
 `,
     faqTitle: 'Questions',
     faq: [
-      ['Qu’est-ce que Bouldeer ?', 'Bouldeer est un site web et une application web gratuits qui cartographient les salles d’escalade en intérieur dans le monde entier, conçus pour les grimpeurs qui voyagent. Il recense plus de 3 600 salles de bloc, de moulinette et de tête dans plus de 80 pays.'],
+      ['Qu’est-ce que Bouldeer ?', 'Bouldeer est un site web et une application web gratuits qui cartographient les salles d’escalade en intérieur dans le monde entier, conçus pour les grimpeurs qui voyagent. Il recense plus de 4 000 salles de bloc, de moulinette et de tête dans plus de 80 pays.'],
       ['Comment trouver une salle de bloc en voyage ?', 'Ouvrez www.bouldeer.com, cherchez la ville que vous visitez (en anglais ou dans l’écriture locale) ou utilisez votre position, puis filtrez par bloc. Chaque page de salle indique l’adresse, l’itinéraire et, lorsqu’ils sont confirmés, les tarifs de l’entrée à la journée et les horaires d’ouverture.'],
       ['Bouldeer est-il gratuit ?', 'Oui. Bouldeer est gratuit, n’affiche aucune publicité et ne nécessite aucun compte pour utiliser la carte. Un compte n’est utile que pour enregistrer des salles, s’enregistrer sur place et tenir un carnet.'],
       ['Quels pays Bouldeer couvre-t-il ?', 'Plus de 80 pays sur tous les continents, avec le plus grand nombre de salles aux États-Unis, en Chine, au Japon, en Allemagne, en France, au Royaume-Uni, en Corée du Sud, au Canada, en Espagne et en Australie.'],

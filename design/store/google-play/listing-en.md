@@ -18,7 +18,7 @@ Find bouldering, top rope and lead climbing gyms in 80+ countries on the go.
 Bouldeer is a map of indoor climbing gyms for climbers who travel. Landing in a new city and want to climb? Search it, see the gyms nearby and get directions.
 
 WHAT'S IN IT
-• More than 3,600 bouldering, top rope and lead climbing gyms in over 80 countries
+• More than 4,000 bouldering, top rope and lead climbing gyms in over 80 countries
 • Address, climbing types and directions for every gym
 • Day-pass prices, opening hours and facilities where the gym has confirmed them
 • Search by city, country or gym name, in English or the local script (東京, 成都, 서울)
