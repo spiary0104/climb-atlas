@@ -22,8 +22,8 @@ function joined(checkins, spotById){
     .sort((a, b) => String(a.c.checked_at).localeCompare(String(b.c.checked_at)));
 }
 
-// "JP:tokyo" for a gym inside a metro (metros.js), else '': picks the illustrated stamp (brand.js cityStamp).
-const metroSlug = g => { const m = metroOf(g); return m ? m.country + ':' + m.slug : ''; };
+// "JP:tokyo" for a gym inside a metro (metros.js), "HK:hong-kong" for all of Hong Kong (a city-state, so no metro), else '': picks the illustrated stamp (brand.js cityStamp).
+const metroSlug = g => { const m = metroOf(g); return m ? m.country + ':' + m.slug : g.country === 'HK' ? 'HK:hong-kong' : ''; };
 // Bronze, silver and gold badges for 5+, 25+ and 50+ gyms.
 const gymsBadge = n => n >= 50 ? 'gyms-gold' : n >= 25 ? 'gyms-silver' : 'gyms-bronze';
 

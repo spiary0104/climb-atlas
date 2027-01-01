@@ -67,7 +67,8 @@ EXTRAS = {
 # character; otherwise it snaps to cream and traces as a cream ellipse. Only the bottom 14% of the image is affected, so cream
 # shading inside the figure can never be taken for the shadow.
 GROUND = []
-for name in (sys.argv[7].split(',') if len(sys.argv) > 7 and sys.argv[7] else []):
+STRAIGHT = len(sys.argv) > 7 and 'straight' in sys.argv[7].split(',')   # opt-in: long edges stay straight, corners stay sharp
+for name in ([n for n in sys.argv[7].split(',') if n != 'straight'] if len(sys.argv) > 7 and sys.argv[7] else []):
     if name in ('ground', 'ground-high'): GROUND = [h2c(c) for c in ('#DBC8AE', '#DDC9B0', '#D9C8AC', '#DAC6AD', '#E2D2B8', '#D2BFA4')]
     else: BRAND = BRAND + EXTRAS[name]
 GROUND_ROW = int(SIZE * (0.82 if 'ground-high' in (sys.argv[7].split(',') if len(sys.argv) > 7 else []) else 0.86))
@@ -186,6 +187,12 @@ def smooth_path(loop, eps):
     k = max(range(n), key=lambda i: (loop[i][0]-loop[0][0])**2 + (loop[i][1]-loop[0][1])**2)
     pts = dp(loop[:k+1], eps)[:-1] + dp(loop[k:] + [loop[0]], eps)[:-1]
     if len(pts) < 3: return ''
+    if STRAIGHT:
+        q = []
+        for (ax, ay), (bx, by) in zip(pts, pts[1:] + pts[:1]):
+            q.append((ax, ay)); L = math.hypot(bx-ax, by-ay)
+            if L > 16: q += [(ax + (bx-ax)*2/L, ay + (by-ay)*2/L), (bx - (bx-ax)*2/L, by - (by-ay)*2/L)]
+        pts = q
     m = len(pts)
     mids = [((pts[i][0]+pts[(i+1) % m][0])/2, (pts[i][1]+pts[(i+1) % m][1])/2) for i in range(m)]
     d = 'M%d %d' % (round(mids[-1][0]*SCALE), round(mids[-1][1]*SCALE))

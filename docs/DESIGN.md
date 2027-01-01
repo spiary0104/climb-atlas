@@ -674,13 +674,13 @@ New table `checkins (id uuid pk, user_id uuid fk, spot_id text fk, checked_at ti
 
 ### 11.3 Passport (`/me/passport`)
 
-A paper page with a subtle contour background (the one permitted surface texture, because this page *is* the passport). The passport itself is drawn as in the source art: a forest cover with the mustard antler crest. Header: "Passport" (display-lg), a stat line "11 gyms · 4 cities · 2 countries". Body: **Stamps** — a grid of city stamps (one per distinct city, most recent first), each a circular ink stamp with the city name arched, the gym count and the first date (illustrated in seven metros, §11.4); **Recent check-ins** — dense rows (gym, city, date, note snippet). Tapping a city stamp filters the rows. The traveller pose (96px) appears only when there are zero check-ins, with "Your first stamp is one check-in away."
+A paper page with a subtle contour background (the one permitted surface texture, because this page *is* the passport). The passport itself is drawn as in the source art: a forest cover with the mustard antler crest. Header: "Passport" (display-lg), a stat line "11 gyms · 4 cities · 2 countries". Body: **Stamps** — a grid of city stamps (one per distinct city, most recent first), each a circular ink stamp with the city name arched, the gym count and the first date (illustrated in thirteen cities, §11.4); **Recent check-ins** — dense rows (gym, city, date, note snippet). Tapping a city stamp filters the rows. The traveller pose (96px) appears only when there are zero check-ins, with "Your first stamp is one check-in away."
 
 ### 11.4 Stamp visual
 
 An SVG component, single ink (`stamp.ink`, forest, on cream; the mustard `stamp.emblem` only for the antler crest): two dashed concentric rings, the gym or city name arched at the top in Fraunces 600 SOFT 100 caps with 3px tracking, the date in Inter 600 caps at the bottom, and the stamp head (`assets/mascot/stamp-head.svg`) in the centre. It shares its geometry with the mono BOULDEER seal. Rendered slightly rotated (−8° to +8°, seeded by the gym id so it is stable). The stamp is the only component allowed to use uppercase display text.
 
-**Illustrated city stamps (2026-12-24):** in the passport grid, a city inside the Berlin, London, New York, Seoul, Shanghai, Sydney or Tokyo metro (`metros.js`) uses that city's art, with the gym's own suburb name and first date set into its blank band (`brand.js cityStamp`, `stamp-html.js cityStampSvg`; same tilt and label). Every other city, the check-in landing and the share card keep the ink stamp. To add a city: trace the art, add one row to `CITY_STAMPS`.
+**Illustrated city stamps (2026-12-24):** in the passport grid, a city inside the Beijing, Berlin, Chengdu, Guangzhou, London, New York, Paris, Seoul, Shanghai, Shenzhen, Sydney or Tokyo metro (`metros.js`), or anywhere in Hong Kong (`passport.js`), uses that city's art, with the gym's own suburb name and first date set into its blank band (`brand.js cityStamp`, `stamp-html.js cityStampSvg`; same tilt and label). Every other city, the check-in landing and the share card keep the ink stamp. To add a city: trace the art, add one row to `CITY_STAMPS`.
 
 ### 11.5 Share card
 
@@ -715,7 +715,7 @@ The deer is the brand's character (§1A). **Source of truth:** the owner's rende
 | Field notes | `assets/mascot/field-notes.svg` | first-run /me Saved (nothing saved or climbed yet) | done (2026-10-03) |
 | Traveller with passport | `assets/mascot/traveller-passport.svg` | empty passport (not the check-in sheet: the stamp head arrives with the stamp, one character per screen) | done |
 | Milestone badges (8) | `assets/mascot/badge-*.svg` | milestone sheet (§12.3); `badge-first-contribution` on the /me high-five card | done (2026-12-24) |
-| City stamps (7) | `assets/mascot/stamp-<city>.svg` | passport grid (§11.4) | done (2026-12-24) |
+| City stamps (13) | `assets/mascot/stamp-<city>.svg` | passport grid (§11.4) | done (7 on 2026-12-24, 6 on 2026-12-31) |
 | Empty screens (4) | `assets/mascot/empty-*.svg` | no results, no gyms in view, offline banner, not found (§12.2 tier 4b) | done (2026-12-24) |
 | Topped-out (flag) | `assets/mascot/topped-out-flag.svg` | was the first-stamp milestone until 2026-12-24 | not in use |
 | Fresh stamp | `assets/mascot/fresh-stamp.svg` | was the travel milestones until 2026-12-24 | not in use |

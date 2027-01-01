@@ -56,7 +56,7 @@ export function milestoneArt(pose){
   return `<img class="mascot mascot--milestone milestone-art" src="assets/mascot/${file}.svg" alt="" width="160" height="160">`;
 }
 
-// Illustrated city stamps (sec. 11.4, 2026-12-24): passport art for seven metros, keyed country:metro slug (metros.js). The art
+// Illustrated city stamps (sec. 11.4, 2026-12-24): passport art for thirteen cities, keyed country:metro slug (metros.js; Hong Kong, a city-state without a metro, by passport.js). The art
 // has a blank band; name and date are set into it. Units are the art's 1024 artboard: view = the file's viewBox,
 // nameY / dateY = baselines, width / dateWidth = the room for each line.
 const CITY_STAMPS = {
@@ -67,6 +67,12 @@ const CITY_STAMPS = {
   'CN:shanghai': { file: 'stamp-shanghai', view: [56, 0, 910, 1024],   nameY: 775, dateY: 817, width: 680, dateWidth: 640 },
   'AU:sydney':   { file: 'stamp-sydney',   view: [8, 114, 1000, 828],  nameY: 768, dateY: 858, width: 690, dateWidth: 390 },
   'JP:tokyo':    { file: 'stamp-tokyo',    view: [8, 10, 1002, 996],   nameY: 846, dateY: 898, width: 500, dateWidth: 400 },
+  'CN:beijing':    { file: 'stamp-beijing', view: [12, 14, 992, 1002], nameY: 834, dateY: 888, width: 540, dateWidth: 360 },
+  'CN:guangzhou':  { file: 'stamp-guangzhou', view: [18, 18, 986, 990], nameY: 850, dateY: 906, width: 520, dateWidth: 380 },
+  'CN:shenzhen':   { file: 'stamp-shenzhen', view: [98, 16, 826, 1004], nameY: 838, dateY: 900, width: 620, dateWidth: 500 },
+  'CN:chengdu':    { file: 'stamp-chengdu', view: [8, 10, 1002, 996], nameY: 832, dateY: 884, width: 490, dateWidth: 330 },
+  'HK:hong-kong':  { file: 'stamp-hong-kong', view: [12, 14, 994, 1002], nameY: 864, dateY: 914, width: 480, dateWidth: 300 },
+  'FR:paris':      { file: 'stamp-paris', view: [114, 14, 792, 996], nameY: 888, dateY: 938, width: 600, dateWidth: 480 },
 };
 export const cityStamp = key => Object.hasOwn(CITY_STAMPS, key) ? CITY_STAMPS[key] : null;
 
