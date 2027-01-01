@@ -12,7 +12,7 @@
 | Rejected by a human decision | 0 |
 | **Total records in batch** | 100 |
 
-Index: 4086 known gyms (sha256 81b98d38f0c4…). Plan: 03719f5105ae…
+Index: 4086 known gyms (sha256 f6a92dff3f15…). Plan: 20b48545314e…
 
 ## Updates to existing gyms (100)
 

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2027-01-01-check-dates-12",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "01d3cc2b8b8aebca12742d71b10dc5a8d816993cea2c84a236680edffbe0b8fe",
+  "payload_sha256": "10809cdd23d1888ebe61b0b782813b17f9ff500a2052f0f7324c35c4cb87787b",
+  "confirm_token": "8dedfc46528178a1",
+  "live_state_sha256": "ce1bf78baa827482889fb4ca2fe6582cf8be36ec494a8a17f50309b23af95e71",
+  "rows_updated": 0,
+  "approved_before": 4086,
+  "approved_after": 4086,
+  "changes": [],
+  "rows_info_filled": 2,
+  "info_filled": [
+    {
+      "id": "seed-998",
+      "fields": [
+        "day_pass",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "day_pass": "€15 adult guest, €11.50 DAV member, €8 Hersbruck section member",
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "e240db1ffe376c78",
+      "after_h": "e240db1ffe376c78"
+    },
+    {
+      "id": "seed-999",
+      "fields": [
+        "hours",
+        "info_source",
+        "info_source_kind",
+        "info_checked_on"
+      ],
+      "replaced": {
+        "hours": {
+          "fri": "2pm–10:30pm",
+          "mon": "2pm–10:30pm",
+          "sat": "10am–9pm",
+          "sun": "10am–9pm",
+          "thu": "2pm–10:30pm",
+          "tue": "2pm–10:30pm",
+          "wed": "2pm–10:30pm"
+        },
+        "info_source": null,
+        "info_source_kind": null,
+        "info_checked_on": null
+      },
+      "expect_h": "42a57e800bd07203",
+      "after_h": "42a57e800bd07203"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 2,
+    "problems": []
+  },
+  "started_at": "2027-01-01T09:26:27.525Z",
+  "finished_at": "2027-01-01T09:26:31.970Z",
+  "ids": [
+    "seed-998",
+    "seed-999"
+  ]
+}
