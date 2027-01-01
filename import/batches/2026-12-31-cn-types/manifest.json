@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "updater_version": 1,
+  "kind": "update",
+  "batch_id": "2026-12-31-cn-types",
+  "status": "updated",
+  "target": {
+    "kind": "production",
+    "host": "thayxaampaelvntoaido.supabase.co"
+  },
+  "coverage": "FULL",
+  "plan_sha256": "4b27e967dc658d1831642218ba5cc89d62b80233f09943d9e0c9feafa84c1f33",
+  "payload_sha256": "4e049ce1955bdcca9a796226e86bad74208c0a03594c7204bfe146bb14d4bad1",
+  "confirm_token": "50518ffb8a7ee845",
+  "live_state_sha256": "560601ba86caf39d99f34a1e55942cc6a27b3ac3a5bc2ca9f2857edf497c6898",
+  "rows_updated": 0,
+  "approved_before": 4086,
+  "approved_after": 4086,
+  "changes": [],
+  "rows_identity_changed": 1,
+  "identity_changed": [
+    {
+      "id": "g-272caf2d6f",
+      "fields": [
+        "types"
+      ],
+      "expect_h": "6de09936187c33c0",
+      "after_h": "71a0c80e472478d7"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checked": 1,
+    "problems": []
+  },
+  "started_at": "2026-12-31T11:38:36.490Z",
+  "finished_at": "2026-12-31T11:38:39.982Z",
+  "ids": [
+    "g-272caf2d6f"
+  ]
+}
