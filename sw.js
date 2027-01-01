@@ -63,7 +63,8 @@
 // v88: a quiet climbing wall beside Regions, Log and Me on wide screens (page.css, router.js, assets/art/side-wall.svg).
 // v89: the no-photo placeholder is a picture of a climbing wall (explore.css, list-html.js, assets/art/no-photo.webp).
 // v90: six more city stamps in the passport (brand.js, passport.js).
-const CACHE_VERSION = 'v90';
+// v91: the badges on the passport page, earned or as outlines (passport.js, passport-page.js, stamp-html.js, brand.js, passport.css, i18n).
+const CACHE_VERSION = 'v91';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;

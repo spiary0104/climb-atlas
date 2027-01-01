@@ -4,6 +4,7 @@
 //   passportLine    the one sentence under a new stamp: "Your 11th visit here" / "Your first gym in Tokyo"
 //   milestonesFor   first check-in, every 5th distinct gym, first gym in a new country (sec. 12.3)
 //   newTopGrade     a new highest sent grade in the log, within one grade system
+//   badges          the eight badges of the passport page, earned or not, worked out from the same data (sec. 11.3)
 // A check-in row: {id, spot_id, checked_at, note}. spotById: Map id -> gym {id, name, suburb, state, country}.
 
 import { t, tOrdinal } from './i18n.js';
@@ -25,6 +26,7 @@ function joined(checkins, spotById){
 // "JP:tokyo" for a gym inside a metro (metros.js), "HK:hong-kong" for all of Hong Kong (a city-state, so no metro), else '': picks the illustrated stamp (brand.js cityStamp).
 const metroSlug = g => { const m = metroOf(g); return m ? m.country + ':' + m.slug : g.country === 'HK' ? 'HK:hong-kong' : ''; };
 // Bronze, silver and gold badges for 5+, 25+ and 50+ gyms.
+const COUNTRY_BADGE = 3;   // the globe badge needs a third country; the second earns the travelling one (so the sheet and the passport agree)
 const gymsBadge = n => n >= 50 ? 'gyms-gold' : n >= 25 ? 'gyms-silver' : 'gyms-bronze';
 
 // One stamp per city: {key, city, metro, state, country, gyms (distinct), visits, first, last, seed}; most recent first.
@@ -81,8 +83,9 @@ export function milestonesFor(all, newest, spotById, { home = '', countryName = 
   const out = [];
   if(!before.some(x => x.g.country === g.country) && before.length && (!home || g.country !== home)){
     const abroadBefore = home ? before.some(x => x.g.country !== home) : true;
+    const countries = new Set([...before.map(x => x.g.country), g.country]).size;
     out.push(abroadBefore || !home
-      ? { kind: 'country', title: t('ms.countryTitle', { country: countryName(g.country) }), sentence: t('ms.countriesIn', { count: new Set([...before.map(x => x.g.country), g.country]).size }), pose: 'country' }
+      ? { kind: 'country', title: t('ms.countryTitle', { country: countryName(g.country) }), sentence: t('ms.countriesIn', { count: countries }), pose: countries >= COUNTRY_BADGE ? 'country' : 'abroad' }
       : { kind: 'abroad', title: t('ms.abroadTitle'), sentence: t('ms.abroadSentence', { name: g.name, country: countryName(g.country) }), pose: 'abroad' });
   }
   const gymsBefore = new Set(before.map(x => x.g.id)), gymsNow = new Set([...gymsBefore, g.id]).size;
@@ -123,6 +126,40 @@ export function newTopGrade(prev, next){
     if(!best || now - before > best.gain) best = { gain: now - before, system, grade: String(climb.grade).trim() };
   }
   return best && { kind: 'grade', title: t('ms.gradeTitle', { grade: best.grade }), sentence: t('ms.gradeSentence'), pose: 'grade' };
+}
+
+// Was there ever a new top grade (newTopGrade, replayed over the log in the order it was written)?
+function everNewTopGrade(sessions){
+  const best = {};
+  for(const s of [...sessions].sort((a, b) => String(a.created_at || a.session_date).localeCompare(String(b.created_at || b.session_date)))){
+    for(const system of ['v-scale', 'yds']){
+      const ranks = (s.session_climbs || []).filter(c => c.sent !== false && c.grade_system === system).map(c => gradeRank(c.grade, system)).filter(r => r !== null);
+      if(!ranks.length) continue;
+      const top = Math.max(...ranks);
+      if(best[system] !== undefined && top > best[system]) return true;
+      best[system] = Math.max(top, best[system] ?? -Infinity);
+    }
+  }
+  return false;
+}
+
+// The passport's badges: [{kind, earned, name, how, done, total}] (done/total only where progress is countable).
+// sessions: the log with its climbs, contributions: approved gyms + edits; null = could not be read, and that badge is
+// left out rather than shown as not earned.
+export function badges(checkins, spotById, { sessions = null, contributions = null } = {}){
+  const { gyms, countries } = passportStats(checkins, spotById);
+  const counted = (kind, name, n, total) => ({ kind, earned: n >= total, name, how: '', done: Math.min(n, total), total });
+  const out = [
+    { kind: 'first', earned: gyms > 0, name: t('ms.firstTitle'), how: t('badge.howFirst') },
+    { kind: 'abroad', earned: countries >= 2, name: t('ms.abroadTitle'), how: t('badge.howAbroad') },
+    counted('country', t('regions.countryCount', { count: COUNTRY_BADGE }), countries, COUNTRY_BADGE),
+    counted('gyms-bronze', t('common.gymCount', { count: 5 }), gyms, 5),
+    counted('gyms-silver', t('common.gymCount', { count: 25 }), gyms, 25),
+    counted('gyms-gold', t('common.gymCount', { count: 50 }), gyms, 50),
+  ];
+  if(sessions) out.push({ kind: 'grade', earned: everNewTopGrade(sessions), name: t('badge.grade'), how: t('badge.howGrade') });
+  if(contributions !== null) out.push({ kind: 'contribution', earned: contributions > 0, name: t('badge.contribution'), how: t('badge.howContribution') });
+  return out;
 }
 
 // The person's home country for "abroad": the region of the browser locale (en-AU -> AU), else ''.

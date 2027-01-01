@@ -1,7 +1,7 @@
 // Stamp, passport, check-in and milestone markup (DESIGN.md sec. 11, 12.3). Pure: no DOM, no appState; unit-tested with
 // hostile data in tests/render-html.test.js. Every gym or city name comes from rows anyone can propose, so every
 // interpolated value is escaped; buttons carry only fixed action names or the escaped city key.
-import { cityStamp, firstRunArt, milestoneArt } from './brand.js';
+import { badgeArt, cityStamp, firstRunArt, milestoneArt } from './brand.js';
 import { escapeHtml } from './html-safe.js';
 import { currentLocale, formatDate, t, th } from './i18n.js';
 import { icon } from './icons.js';
@@ -69,6 +69,14 @@ function stampCellHtml(st, filter){
     + cityStampSvg({ title: st.city, date: st.first, seed: st.seed, label: t('stamp.cityLabel'), metro: st.metro })
     + `<span class="stamp-caption"><span class="stamp-city">${escapeHtml(st.city)}</span><span class="stamp-count tnum">${th('common.gymCount', { count: st.gyms })}</span></span></button></li>`;
 }
+// The badges (sec. 11.3): earned in colour, the rest as outlines with what it takes. Not buttons: there is nothing to open.
+function badgesHtml(list){
+  if(!list || !list.length) return '';
+  const cell = b => `<li class="badge-cell">${badgeArt(b.kind, b.earned)}<span class="badge-name">${escapeHtml(b.name)}</span><span class="badge-state tnum${b.earned ? ' badge-state--earned' : ''}">`
+    + (b.earned ? icon('check', { size: 'sm' }) + th('badge.earned') : b.total ? th('badge.tally', { done: b.done, total: b.total }) : escapeHtml(b.how)) + '</span></li>';
+  return `<section class="page-section" aria-labelledby="badgesTitle"><h2 class="section-title" id="badgesTitle">${th('badge.title')}</h2>`
+    + `<p class="badge-summary tnum">${th('badge.summary', { done: list.filter(b => b.earned).length, total: list.length })}</p><ul class="badge-grid">${list.map(cell).join('')}</ul></section>`;
+}
 // One recent check-in: the dense row (gym, city · date, note snippet) linking to the gym page.
 function checkinRowHtml(r){
   return `<a class="page-row checkin-row" href="${escapeHtml(r.ctx.href)}" data-link>` + thumbHtml(r.g, 'row')
@@ -76,7 +84,7 @@ function checkinRowHtml(r){
     + (r.ctx.note ? `<span class="checkin-note">${escapeHtml(r.ctx.note)}</span>` : '') + '</span></a>';
 }
 // p: {signedIn, stats (text), stamps: [{key, city, metro, gyms, first, last, seed}], rows: [{g, ctx:{href, city, date, note}}],
-//     filter: city key or '', filterLabel}
+//     filter: city key or '', filterLabel, badges: passport.js badges()}
 export function passportPageHtml(p){
   const head = `<header class="place-header"><nav class="breadcrumb" aria-label="${th('nav.breadcrumb')}"><ol><li><a href="/me" data-link>${th('me.title')}</a></li><li aria-current="page">${th('me.passport')}</li></ol></nav>`
     + `<h1 class="page-title">${th('me.passport')}</h1>`;
@@ -87,13 +95,13 @@ export function passportPageHtml(p){
   if(!p.stamps.length){
     return `<article class="page passport-page">${head}</header><div class="empty-state passport-empty">` + firstRunArt('passport')
       + `<p class="empty-title">${th('passport.emptyTitle')}</p><p>${th('passport.emptyBody')}</p>`
-      + `<p><a class="btn btn-secondary" href="/" data-link>${th('passport.find')}</a></p></div></article>`;
+      + `<p><a class="btn btn-secondary" href="/" data-link>${th('passport.find')}</a></p></div>${badgesHtml(p.badges)}</article>`;
   }
   const grid = '<ul class="stamp-grid">' + p.stamps.map(st => stampCellHtml(st, p.filter)).join('') + '</ul>';
   const filterNote = p.filter ? `<p class="passport-filter">${th('passport.showing', { city: p.filterLabel || '' })} · <button type="button" class="link" data-passport-city="">${th('passport.showAll')}</button></p>` : '';
   const rows = p.rows.map(checkinRowHtml).join('');
   return `<article class="page passport-page">${head}<p class="place-meta tnum">${escapeHtml(p.stats)}</p></header>`
-    + `<section class="page-section" aria-labelledby="stampsTitle"><h2 class="section-title" id="stampsTitle">${th('passport.stamps')}</h2>${grid}</section>`
+    + `<section class="page-section" aria-labelledby="stampsTitle"><h2 class="section-title" id="stampsTitle">${th('passport.stamps')}</h2>${grid}</section>${badgesHtml(p.badges)}`
     + `<section class="page-section" aria-labelledby="recentTitle"><h2 class="section-title" id="recentTitle">${th('passport.recent')}</h2>${filterNote}<div class="page-list">${rows}</div></section></article>`;
 }
 

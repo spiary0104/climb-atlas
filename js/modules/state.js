@@ -38,6 +38,7 @@ export const appState = {
   searchIndex: null,   // search-index.js index, rebuilt when spots change
   bySlug: new Map(),   // gym slug -> spot (gym pages)
   sessionsLoaded: false, // the signed-in user's sessions have been fetched (gym page "Your history here")
+  sessionsReady: false,  // ...and the read succeeded (sessionsLoaded is also set while loading and after a failure)
   contributorCounts: new Map(), // spot id -> distinct contributors (only gyms with 2+), for provenance marks
   provenanceCache: new Map(),   // spot id -> spot_provenance() row (or null), gym page line
   myEditCache: new Map(),       // spot id -> the signed-in user's latest proposal for it (or null)
