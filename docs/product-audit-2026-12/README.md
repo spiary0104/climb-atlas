@@ -198,7 +198,7 @@ people can judge how fresh a fact is. *Size:* S. *Depends on:* nothing. *Risks:*
 
 **P1-2 Backfill 1,177 dates.** *Problem:* sourced facts look unsourced. *Solution:* a reviewed import batch from existing records.
 *Benefit:* dated gyms go from about 20% to 49%. *Size:* M. *Depends on:* owner approval of a production write, and confirming the
-true reading date of each source. *Risks:* a wrong date is worse than none, so exclude any gym whose live value differs. *Success:* about 2,000 dated gyms.
+true reading date of each source. *Risks:* a wrong date is worse than none, so exclude any gym whose live value differs. *Success:* about 2,000 dated gyms. **Prepared 2027-01-01** (1,102 gyms in 12 batches, `import/batches/2027-01-01-check-dates-*`); not applied yet.
 
 **P1-3 Say when a date is missing or old.** *Problem:* undated facts look confirmed. *Solution:* the Undated and Ageing lines above.
 *Benefit:* honest expectations. *Size:* S, in 9 languages. *Depends on:* best after P1-2, so it shows on about 100 gyms, not 1,273.

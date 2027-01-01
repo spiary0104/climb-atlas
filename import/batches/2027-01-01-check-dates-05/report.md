@@ -1,0 +1,193 @@
+# Import dry-run: 2027-01-01-check-dates-05
+
+**Result: READY for review/import** — this report is a dry-run; nothing was written anywhere except this batch directory.
+
+| What would happen | Records |
+|---|---:|
+| Insert as NEW gyms | 0 |
+| Update existing gyms (explicit update records) | 100 |
+| Already exist — no action (identical content: 0; content differs, NOT applied: 0) | 0 |
+| Probable duplicates — need a human decision | 0 |
+| Invalid — rejected | 0 |
+| Rejected by a human decision | 0 |
+| **Total records in batch** | 100 |
+
+Index: 4086 known gyms (sha256 81b98d38f0c4…). Plan: ac3f126b5b12…
+
+## Updates to existing gyms (100)
+
+- line 1 `seed-1098` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"11am–11pm","mon":"11am–11pm","sat":"9am–9pm","sun":"9am–9pm","thu":"11am–11pm","tue":"11am–11pm","wed":"11am–11pm"}
+    - day_pass: confirmed, stays "€17 adult, €15 reduced, €11 under 10"
+    - info_source: (empty) → "https://www.blockout.fr/toulouse/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 2 `seed-1099` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–11pm","mon":"10am–11pm","sat":"10am–10pm","sun":"10am–10pm","thu":"10am–11pm","tue":"10am–11pm","wed":"10am–11pm"}
+    - day_pass: confirmed, stays "€16 adult"
+    - info_source: (empty) → "https://www.soloescalade.fr/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 3 `seed-1100` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"8am–11pm","mon":"8am–11pm","sat":"9am–9pm","sun":"9am–8pm","thu":"8am–11pm","tue":"8am–11pm","wed":"8am–11pm"}
+    - day_pass: confirmed, stays "€14.50 adult, €12.50 reduced"
+    - info_source: (empty) → "https://toulouse.theroof.fr/infos-pratiques.html"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 4 `seed-1101` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"10am–7pm","sun":"10am–7pm","thu":"10am–10pm","tue":"10am–10pm","wed":"10am–10pm"}
+    - day_pass: confirmed, stays "160 kr adult, 90 kr youth (16 and under)"
+    - info_source: (empty) → "https://www.backaboulder.se/oppettider"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 5 `seed-1102` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - day_pass: confirmed, stays "159 kr adult, 95 kr age 7-12"
+    - info_source: (empty) → "https://fysiken.nu/sv/klatterlabbet/engangsentre/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 6 `seed-1103` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"11am–9pm","mon":"11am–10pm","sat":"11am–7pm","sun":"11am–7pm","thu":"11am–10pm","tue":"11am–10pm","wed":"11am–10pm"}
+    - day_pass: confirmed, stays "155 kr adult, 95 kr junior (under 16)"
+    - info_source: (empty) → "https://klatterdomen.se/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 7 `seed-1104` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"11am–9pm","mon":"11am–10pm","sat":"12pm–7pm","sun":"12pm–7pm","thu":"11am–10pm","tue":"11am–10pm","wed":"11am–10pm"}
+    - day_pass: confirmed, stays "125 kr adult, 95 kr student/junior under 16"
+    - info_source: (empty) → "https://highsport.se/info/klatterfabriken/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 8 `seed-1105` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"12pm–10pm","mon":"10am–10pm","sat":"10am–8pm","sun":"10am–8pm","thu":"12pm–10pm","tue":"10am–10pm","wed":"12pm–10pm"}
+    - day_pass: confirmed, stays "140 kr adult, 120 kr student"
+    - info_source: (empty) → "https://boulderingstockholm.se/oppettider-kontakt/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 9 `seed-1106` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–10pm","mon":"10am–10pm","sat":"10am–8pm","sun":"10am–8pm","thu":"7am–10pm","tue":"7am–10pm","wed":"10am–10pm"}
+    - day_pass: confirmed, stays "190 kr adult, 130 kr youth"
+    - info_source: (empty) → "https://klatterverket.se/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 10 `seed-1107` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"Closed","mon":"6pm–9:30pm","sat":"1pm–4:30pm","sun":"1pm–4:30pm","thu":"6pm–9:30pm","tue":"6pm–9:30pm","wed":"6pm–9:30pm"}
+    - day_pass: confirmed, stays "80 kr adult, 60 kr student/junior"
+    - info_source: (empty) → "https://malmoklatterklubb.se/oppettider/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 11 `seed-1109` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"7am–11pm","mon":"7am–11pm","sat":"9am–11pm","sun":"9am–11pm","thu":"7am–11pm","tue":"7am–11pm","wed":"7am–11pm"}
+    - day_pass: confirmed, stays "€14.70 adult with member card, €19.70 first visit"
+    - info_source: (empty) → "https://beestboulders.com/vestigingen/beest-boulders-amsterdam/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 12 `seed-111` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"12pm–10pm","mon":"12pm–10pm","sat":"12pm–10pm","sun":"12pm–10pm","thu":"12pm–10pm","tue":"12pm–10pm","wed":"12pm–10pm"}
+    - day_pass: confirmed, stays "$20 adult (22+), $18 age 21 and under"
+    - info_source: (empty) → "https://www.urbanaboulders.com/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 13 `seed-1110` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"1pm–11pm","mon":"1pm–11pm","sat":"9am–6pm","sun":"9am–6pm","thu":"1pm–11pm","tue":"1pm–11pm","wed":"1pm–11pm"}
+    - day_pass: confirmed, stays "€14.70 adult with member card, €19.70 first visit"
+    - info_source: (empty) → "https://beestboulders.com/vestigingen/het-lab-amsterdam/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 14 `seed-1111` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–11pm","mon":"9am–11pm","sat":"9am–9pm","sun":"9am–9pm","thu":"9am–11pm","tue":"9am–11pm","wed":"9am–11pm"}
+    - day_pass: confirmed, stays "€14.9 peak, €13.5 off-peak"
+    - info_source: (empty) → "https://betaboulders.nl/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 15 `seed-1112` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"10am–11pm","mon":"10am–11pm","sat":"9am–7pm","sun":"9am–9pm","thu":"10am–11pm","tue":"10am–11pm","wed":"10am–11pm"}
+    - day_pass: confirmed, stays "€14.50 adult, €13.50 age 18-24"
+    - info_source: (empty) → "https://boulderneoliet.nl/en/amsterdam/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 16 `seed-1113` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–11pm","mon":"9am–11pm","sat":"9am–8pm","sun":"9am–11pm","thu":"9am–11pm","tue":"9am–11pm","wed":"9am–11pm"}
+    - day_pass: confirmed, stays "€18.70 adult, €17.70 with member card"
+    - info_source: (empty) → "https://www.deklimmuur.nl/klimmen/klimmuur-centraal/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 17 `seed-1114` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–12am","mon":"9am–12am","sat":"9am–12am","sun":"9am–12am","thu":"9am–12am","tue":"9am–12am","wed":"9am–12am"}
+    - day_pass: confirmed, stays "€14.50 adult (25+), €13.50 age 18-24"
+    - info_source: (empty) → "https://monk.nl/amsterdam/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 18 `seed-1116` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"7am–11pm","mon":"7am–11pm","sat":"9am–11pm","sun":"9am–11pm","thu":"7am–11pm","tue":"7am–11pm","wed":"7am–11pm"}
+    - day_pass: confirmed, stays "€14.70 adult with member card, €19.70 first visit"
+    - info_source: (empty) → "https://beestboulders.com/vestigingen/beest-boulders-den-haag-centrum/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 19 `seed-1117` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–11pm","mon":"1pm–11pm","sat":"9am–6pm","sun":"9am–9pm","thu":"1pm–11pm","tue":"1pm–11pm","wed":"1pm–11pm"}
+    - day_pass: confirmed, stays "€14.70 adult with member card, €19.70 first visit"
+    - info_source: (empty) → "https://beestboulders.com/vestigingen/beest-boulders-den-haag/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 20 `seed-1118` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–11:30pm","mon":"12pm–11:30pm","sat":"9am–11pm","sun":"9am–11pm","thu":"12pm–11:30pm","tue":"12pm–11:30pm","wed":"9am–11:30pm"}
+    - day_pass: confirmed, stays "€13.75 adult, €12.75 age 19-24, €9.95 student"
+    - info_source: (empty) → "https://www.boulderhaldecampus.nl/nl"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 21 `seed-1119` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"11am–10pm","mon":"4pm–10pm","sat":"9am–7pm","sun":"9am–9pm","thu":"1pm–10pm","tue":"4pm–10pm","wed":"1pm–10pm"}
+    - day_pass: confirmed, stays "€13.75 adult, €12.75 age 19-24"
+    - info_source: (empty) → "https://www.boulderhalnirvana.nl/nl"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 22 `seed-112` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"4pm–10pm","mon":"Closed","sat":"12pm–8pm","sun":"12pm–8pm","thu":"4pm–10pm","tue":"4pm–10pm","wed":"4pm–10pm"}
+    - day_pass: confirmed, stays "$18 day pass (gear not included)"
+    - info_source: (empty) → "https://www.climbonrockgym.com/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 23 `seed-1120` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - day_pass: confirmed, stays "€13.75 adult, €10.25 age 13-24/student"
+    - info_source: (empty) → "https://www.boulderhalwalhalla.nl/nl"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 24 `seed-1122` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"9am–11pm","mon":"1pm–11pm","sat":"9am–6pm","sun":"9am–9pm","thu":"1pm–11pm","tue":"1pm–11pm","wed":"1pm–11pm"}
+    - day_pass: confirmed, stays "€18.70 adult, €17.70 with member card"
+    - info_source: (empty) → "https://www.deklimmuur.nl/klimmen/klimmuur-hollandsspoor/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- line 25 `seed-1123` — Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9
+  - CORRECTS gym information (only while production holds exactly the old values):
+    - hours: confirmed, stays {"fri":"8:30am–11pm","mon":"8:30am–11pm","sat":"8:30am–10pm","sun":"8:30am–10pm","thu":"8:30am–11pm","tue":"8:30am–11pm","wed":"8:30am–11pm"}
+    - day_pass: confirmed, stays "€14.50 adult (25+), €13.40 age 18-24"
+    - info_source: (empty) → "https://www.boulderhalenergiehaven.nl/"
+    - info_source_kind: (empty) → "official-site"
+    - info_checked_on: (empty) → "2026-10-04"
+- … and 75 more (see plan.json)
+

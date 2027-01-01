@@ -1,0 +1,5157 @@
+{
+ "plan_version": 1,
+ "batch_id": "2027-01-01-check-dates-04",
+ "index": {
+  "sha256": "81b98d38f0c46d7504a6c7355355b27e581679cb1ceb66836cb78dca01647d2f",
+  "count": 4086,
+  "meta_matches": true
+ },
+ "staged_batches_compared": [],
+ "counts": {
+  "records": 100,
+  "new": 0,
+  "existing": 0,
+  "update": 100,
+  "probable-duplicate": 0,
+  "invalid": 0,
+  "rejected": 0,
+  "existing_identical": 0,
+  "existing_content_differs": 0,
+  "new_id_not_frozen": 0,
+  "warnings": 0
+ },
+ "importable": true,
+ "blockers": [],
+ "unused_decisions": [],
+ "plan_sha256": "18921c1382b8e0726d33c3d89939ec98ceb3cba3e4728c210727282a35ecb154",
+ "records": [
+  {
+   "line": 1,
+   "class": "update",
+   "id": "g-fcab43fa8c",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "CHF 16 adult, CHF 13 student",
+     "after": "CHF 16 adult, CHF 13 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.alphaboulder.ch/en/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "8c7c987bb47c492c",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-15"
+  },
+  {
+   "line": 2,
+   "class": "update",
+   "id": "g-fddd9062bb",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€11.30 adult, €8 weekdays 10am–5pm",
+     "after": "€11.30 adult, €8 weekdays 10am–5pm",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbat.com/centro/zaragoza/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "2c1c5e8c5d1e8449",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-16"
+  },
+  {
+   "line": 3,
+   "class": "update",
+   "id": "g-fec3a85643",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "700 ₽ adult weekdays 3pm-8pm, 800 ₽ weekends and holidays",
+     "after": "700 ₽ adult weekdays 3pm-8pm, 800 ₽ weekends and holidays",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.rock-climbing.ru/climbing-gym/schedule/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "3674c5818f7beb30",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-9"
+  },
+  {
+   "line": 4,
+   "class": "update",
+   "id": "g-feec19078c",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "9am–10pm"
+     },
+     "after": {
+      "fri": "9am–10pm",
+      "mon": "9am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "9am–10pm",
+      "tue": "9am–10pm",
+      "wed": "9am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "190 kr adult, 135 kr adult weekdays before 4pm",
+     "after": "190 kr adult, 135 kr adult weekdays before 4pm",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.klattercentret.se/solna/engangsbesok/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "d16102a6cec96577",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-10"
+  },
+  {
+   "line": 5,
+   "class": "update",
+   "id": "seed-0",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–9pm",
+      "sun": "8am–9pm",
+      "thu": "10am–10pm",
+      "tue": "4pm–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–9pm",
+      "sun": "8am–9pm",
+      "thu": "10am–10pm",
+      "tue": "4pm–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://9degrees.com.au/locations",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "d540b13d7eafeb81",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 6,
+   "class": "update",
+   "id": "seed-1",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "4pm–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "4pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://9degrees.com.au/locations",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ce3e3d25efb213d7",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 7,
+   "class": "update",
+   "id": "seed-10",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.climbfit.com.au/location/climbfit-kirrawee/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "96637217af9c9d4d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-1"
+  },
+  {
+   "line": 8,
+   "class": "update",
+   "id": "seed-100",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "$19.50 adult, $13 youth (10-17)",
+     "after": "$19.50 adult, $13 youth (10-17)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://steamboatclimbingcollective.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "218e83adb0b96692",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 9,
+   "class": "update",
+   "id": "seed-1000",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.kletterzentrum-regensburg.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ce9f02a380548c9a",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 10,
+   "class": "update",
+   "id": "seed-1002",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–11pm",
+      "tue": "7am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–11pm",
+      "tue": "7am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€14.90 adult, €12.90 reduced",
+     "after": "€14.90 adult, €12.90 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.dersteinbock-nuernberg.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "83bd2d62f0900949",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 11,
+   "class": "update",
+   "id": "seed-1003",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "2pm–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "2pm–11pm",
+      "tue": "2pm–11pm",
+      "wed": "2pm–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "2pm–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "2pm–11pm",
+      "tue": "2pm–11pm",
+      "wed": "2pm–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€13.90 adult, €11.90 reduced",
+     "after": "€13.90 adult, €11.90 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.dersteinbock-zirndorf.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "7cc5045201cec78b",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 12,
+   "class": "update",
+   "id": "seed-1004",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "3pm–10pm",
+      "mon": "Closed",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "3pm–10pm"
+     },
+     "after": {
+      "fri": "3pm–10pm",
+      "mon": "Closed",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "3pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€11 adult, €9 reduced",
+     "after": "€11 adult, €9 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.diegaemse.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "03c07d7318fcf8bb",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 13,
+   "class": "update",
+   "id": "seed-1005",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "2pm–10pm",
+      "mon": "2pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–11pm",
+      "tue": "2pm–11pm",
+      "wed": "2pm–10pm"
+     },
+     "after": {
+      "fri": "2pm–10pm",
+      "mon": "2pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–11pm",
+      "tue": "2pm–11pm",
+      "wed": "2pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€11.50 adult, €9.50 reduced",
+     "after": "€11.50 adult, €9.50 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.dolomiti-boulderbox.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "3951f55d18d00f21",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 14,
+   "class": "update",
+   "id": "seed-1006",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11:30pm",
+      "mon": "3pm–11:30pm",
+      "sat": "9am–11:30pm",
+      "sun": "8:15am–9:30pm",
+      "thu": "8:15am–11:30pm",
+      "tue": "8:15am–11:30pm",
+      "wed": "9am–11:30pm"
+     },
+     "after": {
+      "fri": "9am–11:30pm",
+      "mon": "3pm–11:30pm",
+      "sat": "9am–11:30pm",
+      "sun": "8:15am–9:30pm",
+      "thu": "8:15am–11:30pm",
+      "tue": "8:15am–11:30pm",
+      "wed": "9am–11:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€14 adult, €12 reduced",
+     "after": "€14 adult, €12 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://dynochrom.com/preise-und-oeffnungszeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "2a2c95343df5f9c2",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 15,
+   "class": "update",
+   "id": "seed-1007",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "11am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "11am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€13 adult, €11.50 concession",
+     "after": "€13 adult, €11.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.eifelblock.de/infometternich/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "fe78003e6d564e1b",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 16,
+   "class": "update",
+   "id": "seed-1008",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "after": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€15.50 adult, €12.90 reduced",
+     "after": "€15.50 adult, €12.90 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://muenchen.einstein-boulder.com/preisezeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "dffd3b82223f4534",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 17,
+   "class": "update",
+   "id": "seed-1009",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€15.50 adult, €12.90 concession",
+     "after": "€15.50 adult, €12.90 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://ulm.einstein-boulder.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ba2279f782a23307",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 18,
+   "class": "update",
+   "id": "seed-101",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "$20 guest pass (with a member, or during volunteer hours Mon-Fri 6-8pm)",
+     "after": "$20 guest pass (with a member, or during volunteer hours Mon-Fri 6-8pm)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.summitclimbing.org/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "da431408b08125a6",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 19,
+   "class": "update",
+   "id": "seed-1010",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "3pm–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "3pm–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16 adult at the desk (€15 online), €13 reduced",
+     "after": "€16 adult at the desk (€15 online), €13 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://kassel.element-boulders.de/preise-oeffnungszeiten.html",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e63fc9dc29dbe2f3",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 20,
+   "class": "update",
+   "id": "seed-1012",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "12pm–10pm",
+      "mon": "12pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "12pm–10pm",
+      "tue": "12pm–10pm",
+      "wed": "12pm–10pm"
+     },
+     "after": {
+      "fri": "12pm–10pm",
+      "mon": "12pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "12pm–10pm",
+      "tue": "12pm–10pm",
+      "wed": "12pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.felshelden.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "a9b59ffcf608e250",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 21,
+   "class": "update",
+   "id": "seed-1013",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16 adult climbing & bouldering, €14 concession, €9 kids/teens 6-17; bouldering only €11 adult",
+     "after": "€16 adult climbing & bouldering, €14 concession, €9 kids/teens 6-17; bouldering only €11 adult",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://felswerk-landau.de/preise-2026/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5026549e20ca8bac",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-review-fills"
+  },
+  {
+   "line": 22,
+   "class": "update",
+   "id": "seed-1014",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€15.90 adult, €11.90 early bird (Mo-Fr before 4pm)",
+     "after": "€15.90 adult, €11.90 early bird (Mo-Fr before 4pm)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.flashh.de/oeffnungszeiten",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f21c58e702a16f36",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 23,
+   "class": "update",
+   "id": "seed-1015",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "12pm–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "12pm–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "12pm–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "12pm–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€15 adult, €11 concession",
+     "after": "€15 adult, €11 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.flensbloc.de/zeiten-preise/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "152cfb143f6bcea3",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 24,
+   "class": "update",
+   "id": "seed-1017",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "12pm–11pm",
+      "mon": "12pm–11pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "12pm–11pm",
+      "tue": "12pm–11pm",
+      "wed": "12pm–11pm"
+     },
+     "after": {
+      "fri": "12pm–11pm",
+      "mon": "12pm–11pm",
+      "sat": "9am–9pm",
+      "sun": "9am–9pm",
+      "thu": "12pm–11pm",
+      "tue": "12pm–11pm",
+      "wed": "12pm–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult climbing (incl. bouldering), €11 bouldering",
+     "after": "€18 adult climbing (incl. bouldering), €11 bouldering",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.griffwerk-klettern.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "33fc87665f052f89",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 25,
+   "class": "update",
+   "id": "seed-1018",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–9pm",
+      "mon": "1pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "1pm–10pm",
+      "tue": "1pm–10pm",
+      "wed": "1pm–10pm"
+     },
+     "after": {
+      "fri": "10am–9pm",
+      "mon": "1pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "1pm–10pm",
+      "tue": "1pm–10pm",
+      "wed": "1pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€13 adult, €11 reduced",
+     "after": "€13 adult, €11 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://grips-boulderhalle.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "730491a801589b9d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 26,
+   "class": "update",
+   "id": "seed-1019",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "5pm–10pm",
+      "mon": "Closed",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "5pm–10pm",
+      "tue": "5pm–10pm",
+      "wed": "5pm–10pm"
+     },
+     "after": {
+      "fri": "5pm–10pm",
+      "mon": "Closed",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "5pm–10pm",
+      "tue": "5pm–10pm",
+      "wed": "5pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.hotzenblock.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c534b49f046203bc",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 27,
+   "class": "update",
+   "id": "seed-102",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–11pm",
+      "mon": "8am–11pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–11pm",
+      "tue": "8am–11pm",
+      "wed": "8am–11pm"
+     },
+     "after": {
+      "fri": "8am–11pm",
+      "mon": "8am–11pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–11pm",
+      "tue": "8am–11pm",
+      "wed": "8am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.thespotgym.com/locations/boulder/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "a8f7c8a138d271ce",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 28,
+   "class": "update",
+   "id": "seed-1021",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.kba-saar.de/preise-zeiten",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "173649633f54f907",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 29,
+   "class": "update",
+   "id": "seed-1022",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–10:30pm",
+      "mon": "9am–10:30pm",
+      "sat": "9am–9:30pm",
+      "sun": "9am–9:30pm",
+      "thu": "9am–10:30pm",
+      "tue": "9am–10:30pm",
+      "wed": "9am–10:30pm"
+     },
+     "after": {
+      "fri": "9am–10:30pm",
+      "mon": "9am–10:30pm",
+      "sat": "9am–9:30pm",
+      "sun": "9am–9:30pm",
+      "thu": "9am–10:30pm",
+      "tue": "9am–10:30pm",
+      "wed": "9am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16.50 adult climbing (bouldering incl.), €13 bouldering only",
+     "after": "€16.50 adult climbing (bouldering incl.), €13 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://kletterhalle-rosenheim.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "4c6692057cc956f3",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 30,
+   "class": "update",
+   "id": "seed-1023",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "3pm–10pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "3pm–10pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€12.50 adult, €9.90 student/Azubi",
+     "after": "€12.50 adult, €9.90 student/Azubi",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://kletterarena-dresden.de/bouldern/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "50c54cd7ff16fd2f",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 31,
+   "class": "update",
+   "id": "seed-1024",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult climbing & bouldering, €10.50 bouldering only",
+     "after": "€17 adult climbing & bouldering, €10.50 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://kletterbar-hannover.de/oeffnungszeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "289d433b5ada92e8",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 32,
+   "class": "update",
+   "id": "seed-1025",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €16 reduced",
+     "after": "€18 adult, €16 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://kletterbar-offenbach.de/oeffnungszeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "736f3bd5963633a7",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 33,
+   "class": "update",
+   "id": "seed-1026",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "5:30pm–10:30pm",
+      "mon": "5:30pm–10:30pm",
+      "sat": "12pm–8pm",
+      "sun": "10am–9pm",
+      "thu": "5:30pm–10:30pm",
+      "tue": "5:30pm–10:30pm",
+      "wed": "5:30pm–10:30pm"
+     },
+     "after": {
+      "fri": "5:30pm–10:30pm",
+      "mon": "5:30pm–10:30pm",
+      "sat": "12pm–8pm",
+      "sun": "10am–9pm",
+      "thu": "5:30pm–10:30pm",
+      "tue": "5:30pm–10:30pm",
+      "wed": "5:30pm–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16 adult (non-member), €13 members of other DAV sections",
+     "after": "€16 adult (non-member), €13 members of other DAV sections",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.kletterbox.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "437ec837f2bffecf",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 34,
+   "class": "update",
+   "id": "seed-1028",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€15.50 adult climbing, €8 adult bouldering only",
+     "after": "€15.50 adult climbing, €8 adult bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://high-east.de/wp-content/uploads/2025/12/Preisliste2026-1-pdf.jpg",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "57d084c0b6172d9d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 35,
+   "class": "update",
+   "id": "seed-103",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–11pm",
+      "mon": "8am–11pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–11pm",
+      "tue": "8am–11pm",
+      "wed": "8am–11pm"
+     },
+     "after": {
+      "fri": "8am–11pm",
+      "mon": "8am–11pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–11pm",
+      "tue": "8am–11pm",
+      "wed": "8am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.thespotgym.com/locations/denver/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "dbe82269acaabacc",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 36,
+   "class": "update",
+   "id": "seed-1030",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "2pm–6pm",
+      "mon": "Closed",
+      "sat": "10am–7pm",
+      "sun": "9am–6pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "2pm–6pm"
+     },
+     "after": {
+      "fri": "2pm–6pm",
+      "mon": "Closed",
+      "sat": "10am–7pm",
+      "sun": "9am–6pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "2pm–6pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€11 climbing incl. bouldering, €7 bouldering only",
+     "after": "€11 climbing incl. bouldering, €7 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://kletterhalle-willingen.de/Preise",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "58073a8a1d66de0f",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 37,
+   "class": "update",
+   "id": "seed-1031",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€8.50 adult, €6 concession (up to 4 hours)",
+     "after": "€8.50 adult, €6 concession (up to 4 hours)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.kletterwelt-erzgebirge.de/tarife",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cd20795cf36dcaca",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 38,
+   "class": "update",
+   "id": "seed-1033",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9:30am–11pm",
+      "mon": "9:30am–11pm",
+      "sat": "9:30am–9pm",
+      "sun": "9:30am–9pm",
+      "thu": "9:30am–11pm",
+      "tue": "9:30am–11pm",
+      "wed": "2pm–11pm"
+     },
+     "after": {
+      "fri": "9:30am–11pm",
+      "mon": "9:30am–11pm",
+      "sat": "9:30am–9pm",
+      "sun": "9:30am–9pm",
+      "thu": "9:30am–11pm",
+      "tue": "9:30am–11pm",
+      "wed": "2pm–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult, €15.50 reduced",
+     "after": "€17 adult, €15.50 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.kletterz.de/preise",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5b942a356a44cd36",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 39,
+   "class": "update",
+   "id": "seed-1034",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "3pm–10:30pm",
+      "mon": "3pm–10:30pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "3pm–10:30pm"
+     },
+     "after": {
+      "fri": "3pm–10:30pm",
+      "mon": "3pm–10:30pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "3pm–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€14 adult, €12 concession",
+     "after": "€14 adult, €12 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.kletter-zentrum.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "a5f515499285f059",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 40,
+   "class": "update",
+   "id": "seed-1035",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€15 adult climbing, €9 bouldering",
+     "after": "€15 adult climbing, €9 bouldering",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://kletterzentrum.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "2f7d1ae7277b682b",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 41,
+   "class": "update",
+   "id": "seed-1037",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10:45pm",
+      "mon": "1pm–10:45pm",
+      "sat": "10am–9:45pm",
+      "sun": "10am–9:45pm",
+      "thu": "10am–10:45pm",
+      "tue": "10am–10:45pm",
+      "wed": "1pm–10:45pm"
+     },
+     "after": {
+      "fri": "10am–10:45pm",
+      "mon": "1pm–10:45pm",
+      "sat": "10am–9:45pm",
+      "sun": "10am–9:45pm",
+      "thu": "10am–10:45pm",
+      "tue": "10am–10:45pm",
+      "wed": "1pm–10:45pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult climbing & bouldering, €13 bouldering only",
+     "after": "€17 adult climbing & bouldering, €13 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.kletterzentrum-nordhessen.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "3fe4ef20953f10a3",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 42,
+   "class": "update",
+   "id": "seed-1039",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€13.50 adult, €12 reduced",
+     "after": "€13.50 adult, €12 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.kluntje-aurich.de/Preise.html",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c3b6255071006289",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 43,
+   "class": "update",
+   "id": "seed-104",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–10pm",
+      "mon": "8am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "8am–10pm"
+     },
+     "after": {
+      "fri": "8am–10pm",
+      "mon": "8am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "8am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.thespotgym.com/locations/golden/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "fe2e4e7cd87034cc",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 44,
+   "class": "update",
+   "id": "seed-1040",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://kosmos-bouldern.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "44a201d47b0aa501",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 45,
+   "class": "update",
+   "id": "seed-1041",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€15.90 adult, €12.90 concession, €9.90 child (Tageskarte)",
+     "after": "€15.90 adult, €12.90 concession, €9.90 child (Tageskarte)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.urbanapes.de/lueneburg/preise-zeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "354733ebb473d1b8",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-review-fills"
+  },
+  {
+   "line": 46,
+   "class": "update",
+   "id": "seed-1042",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10:30pm",
+      "mon": "2pm–10:30pm",
+      "sat": "10am–10:30pm",
+      "sun": "10am–9pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "after": {
+      "fri": "10am–10:30pm",
+      "mon": "2pm–10:30pm",
+      "sat": "10am–10:30pm",
+      "sun": "10am–9pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€12.90 adult, €10.90 reduced",
+     "after": "€12.90 adult, €10.90 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://levelacht.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "1b7ba4328e6a50b7",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 47,
+   "class": "update",
+   "id": "seed-1043",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€13 adult, €9.50 reduced",
+     "after": "€13 adult, €9.50 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.linie7.com/linie7_cms/oeffnungszeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "7c0a4a7d089c2605",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 48,
+   "class": "update",
+   "id": "seed-1045",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11:30pm",
+      "mon": "10am–11:30pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11:30pm",
+      "tue": "10am–11:30pm",
+      "wed": "10am–11:30pm"
+     },
+     "after": {
+      "fri": "9am–11:30pm",
+      "mon": "10am–11:30pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11:30pm",
+      "tue": "10am–11:30pm",
+      "wed": "10am–11:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€20 adult, €15 reduced",
+     "after": "€20 adult, €15 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.magicmountain.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "091920c251d354d5",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 49,
+   "class": "update",
+   "id": "seed-1047",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€13.90 adult, €11.90 youth 14-17",
+     "after": "€13.90 adult, €11.90 youth 14-17",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://monkeyspot.de/startseite-duisburg/informationen/preise-und-oeffnungszeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "18e4c8fdac879a15",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 50,
+   "class": "update",
+   "id": "seed-1048",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€13.90 adult, €11.90 reduced (14-17)",
+     "after": "€13.90 adult, €11.90 reduced (14-17)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://monkeyspot.de/startseite-duesseldorf/informationen/preise-und-oeffnungszeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "133bdff1c9f1f3e4",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 51,
+   "class": "update",
+   "id": "seed-1049",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€12.50 adult, €11 concession",
+     "after": "€12.50 adult, €11 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://monolith-boulderhalle.de/preise-zeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5665a2a1984b9214",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 52,
+   "class": "update",
+   "id": "seed-105",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "after": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.thespotgym.com/locations/louisville/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "3a5614bb4d9d3ca4",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 53,
+   "class": "update",
+   "id": "seed-1050",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16.90 adult, €13.90 concession, €9.90 child (Tageskarte)",
+     "after": "€16.90 adult, €13.90 concession, €9.90 child (Tageskarte)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.urbanapes.de/kiel/preise-zeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ca849ac594e80baf",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-review-fills"
+  },
+  {
+   "line": 54,
+   "class": "update",
+   "id": "seed-1051",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "2pm–10pm",
+      "sat": "2pm–10pm",
+      "sun": "2pm–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "2pm–10pm",
+      "sat": "2pm–10pm",
+      "sun": "2pm–10pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€14.50 adult, €13 reduced",
+     "after": "€14.50 adult, €13 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.oldenbloc.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "9c6e2899c0c40bdc",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 55,
+   "class": "update",
+   "id": "seed-1052",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.ostbloc.de/infos/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "12fb0d6ab23b69f9",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 56,
+   "class": "update",
+   "id": "seed-1053",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–11pm",
+      "sun": "10am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–11pm",
+      "sun": "10am–11pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€14 adult, €12 concession",
+     "after": "€14 adult, €12 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://planb-jena.de/zeiten-preise/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "98b4f7b5fd2627cd",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 57,
+   "class": "update",
+   "id": "seed-1054",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "2pm–11pm",
+      "tue": "2pm–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "2pm–11pm",
+      "tue": "2pm–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16.50 adult climbing & bouldering, €13.50 bouldering only",
+     "after": "€16.50 adult climbing & bouldering, €13.50 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.roccadion.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ba63820b1d443420",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 58,
+   "class": "update",
+   "id": "seed-1055",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "1pm–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "1pm–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "1pm–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "1pm–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16 adult guest climbing & bouldering, €15 bouldering only",
+     "after": "€16 adult guest climbing & bouldering, €15 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://rockerei-stuttgart.de/infos/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cbf3e3aa63e88177",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 59,
+   "class": "update",
+   "id": "seed-1057",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–9:30pm",
+      "sun": "10am–9:30pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–9:30pm",
+      "sun": "10am–9:30pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€15 climbing, €10.50 bouldering (external adult)",
+     "after": "€15 climbing, €10.50 bouldering (external adult)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://my.sport.uni-goettingen.de/roxx/das-roxx/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "120636ffb5bbec73",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 60,
+   "class": "update",
+   "id": "seed-1058",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "3pm–10pm",
+      "mon": "3pm–12am",
+      "sat": "4pm–10pm",
+      "sun": "12pm–10pm",
+      "thu": "3pm–12am",
+      "tue": "3pm–12am",
+      "wed": "3pm–12am"
+     },
+     "after": {
+      "fri": "3pm–10pm",
+      "mon": "3pm–12am",
+      "sat": "4pm–10pm",
+      "sun": "12pm–10pm",
+      "thu": "3pm–12am",
+      "tue": "3pm–12am",
+      "wed": "3pm–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€11.90 adult, €10.50 reduced",
+     "after": "€11.90 adult, €10.50 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.salondubloc.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5e2a2e9314315501",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 61,
+   "class": "update",
+   "id": "seed-1059",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–10pm",
+      "mon": "8am–10pm",
+      "sat": "9:30am–8pm",
+      "sun": "9:30am–8pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "8am–10pm"
+     },
+     "after": {
+      "fri": "8am–10pm",
+      "mon": "8am–10pm",
+      "sat": "9:30am–8pm",
+      "sun": "9:30am–8pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "8am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€14.90 adult (prime time), €13.90 student; happy hour €12.90",
+     "after": "€14.90 adult (prime time), €13.90 student; happy hour €12.90",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.sport-sheds.de/boulder-sheds/boulder-hallen-infos/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "a8198d60d4ebeae6",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 62,
+   "class": "update",
+   "id": "seed-106",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.thespotgym.com/locations/thornton/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "8d5d852f2e914109",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 63,
+   "class": "update",
+   "id": "seed-1061",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.xn--sdbloc-3ya.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "356b0f8dbd4234f1",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-5"
+  },
+  {
+   "line": 64,
+   "class": "update",
+   "id": "seed-1062",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "11am–10:30pm",
+      "mon": "11am–10:30pm",
+      "sat": "9am–10:30pm",
+      "sun": "9am–9pm",
+      "thu": "11am–10:30pm",
+      "tue": "11am–10:30pm",
+      "wed": "11am–10:30pm"
+     },
+     "after": {
+      "fri": "11am–10:30pm",
+      "mon": "11am–10:30pm",
+      "sat": "9am–10:30pm",
+      "sun": "9am–9pm",
+      "thu": "11am–10:30pm",
+      "tue": "11am–10:30pm",
+      "wed": "11am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18.50 adult (non-member), €15.50 concession",
+     "after": "€18.50 adult (non-member), €15.50 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.dav-kempten.de/swoboda-alpin/oeffnungszeiten-preise-formulare",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "09e85501cd6406c0",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 65,
+   "class": "update",
+   "id": "seed-1063",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10:30pm",
+      "mon": "10am–10:30pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "after": {
+      "fri": "10am–10:30pm",
+      "mon": "10am–10:30pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.alpenverein-bremen.de/kletterzentrum",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5c4214acba8664b0",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 66,
+   "class": "update",
+   "id": "seed-1064",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "3pm–10pm",
+      "mon": "3pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "3pm–10pm"
+     },
+     "after": {
+      "fri": "3pm–10pm",
+      "mon": "3pm–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "3pm–10pm",
+      "tue": "3pm–10pm",
+      "wed": "3pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult climbing, €14 bouldering only",
+     "after": "€18 adult climbing, €14 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.up-kletterzentrum.de/oeffnungszeiten-preise",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "687a7aa3fb6cad57",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 67,
+   "class": "update",
+   "id": "seed-1065",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10:30pm",
+      "mon": "6am–10pm",
+      "sat": "9am–10pm",
+      "sun": "9am–9pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10:30pm",
+      "mon": "6am–10pm",
+      "sat": "9am–10pm",
+      "sun": "9am–9pm",
+      "thu": "8am–10pm",
+      "tue": "8am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€11.50 adult, €10 student",
+     "after": "€11.50 adult, €10 student",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://upjoy.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "a300752b483cb1e1",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 68,
+   "class": "update",
+   "id": "seed-1067",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "2:30pm–10:30pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "2:30pm–10:30pm",
+      "tue": "2:30pm–10:30pm",
+      "wed": "2:30pm–10:30pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "2:30pm–10:30pm",
+      "sat": "10am–10pm",
+      "sun": "10am–10pm",
+      "thu": "2:30pm–10:30pm",
+      "tue": "2:30pm–10:30pm",
+      "wed": "2:30pm–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16.90 adult, €12.90 concession",
+     "after": "€16.90 adult, €12.90 concession",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.urbanapes.de/luebeck/preise-zeiten/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "555512b8f42d8f45",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-17"
+  },
+  {
+   "line": 69,
+   "class": "update",
+   "id": "seed-1068",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–10pm",
+      "sun": "9am–10pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult climbing + bouldering, €13 bouldering only",
+     "after": "€17 adult climbing + bouldering, €13 bouldering only",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://wiesbadener-nordwand.de/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "f2084cef1bb044ef",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 70,
+   "class": "update",
+   "id": "seed-1069",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "after": {
+      "fri": "10am–10pm",
+      "mon": "10am–10pm",
+      "sat": "10am–9pm",
+      "sun": "10am–9pm",
+      "thu": "10am–10pm",
+      "tue": "10am–10pm",
+      "wed": "10am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17.50 adult climbing, €13.50 bouldering",
+     "after": "€17.50 adult climbing, €13.50 bouldering",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.yoyo-kletterhalle.de/preisezeiten/zeiten/zeiten.html",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "dac1fc772be1256c",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 71,
+   "class": "update",
+   "id": "seed-107",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "8am–8pm",
+      "sun": "8am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://ugclimbing.com/castle-rock/hours-location/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "9ea9ee09141d3487",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 72,
+   "class": "update",
+   "id": "seed-1070",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6pm–11pm",
+      "mon": "Closed",
+      "sat": "6pm–11pm",
+      "sun": "6pm–11pm",
+      "thu": "6pm–11pm",
+      "tue": "6pm–11pm",
+      "wed": "6pm–11pm"
+     },
+     "after": {
+      "fri": "6pm–11pm",
+      "mon": "Closed",
+      "sat": "6pm–11pm",
+      "sun": "6pm–11pm",
+      "thu": "6pm–11pm",
+      "tue": "6pm–11pm",
+      "wed": "6pm–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€8 adult (climbing and bouldering), €7 reduced",
+     "after": "€8 adult (climbing and bouldering), €7 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://cityrock.de/oeffnungszeiten-preise/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "9aa48303519eac37",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 73,
+   "class": "update",
+   "id": "seed-1071",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "after": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult (single entry)",
+     "after": "€18 adult (single entry)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://arkose.com/en/chevaleret",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e3d9d3d7b8234be3",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 74,
+   "class": "update",
+   "id": "seed-1072",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "after": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult (single entry)",
+     "after": "€18 adult (single entry)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://arkose.com/en/didot",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "9fb4c52b0d38e95a",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 75,
+   "class": "update",
+   "id": "seed-1073",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "after": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult (single entry)",
+     "after": "€18 adult (single entry)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://arkose.com/en/montmartre",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "261adb45f3bbbd3d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 76,
+   "class": "update",
+   "id": "seed-1074",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "after": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult (single entry)",
+     "after": "€18 adult (single entry)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://arkose.com/en/nation",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "0e19b9524ac95640",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 77,
+   "class": "update",
+   "id": "seed-1075",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "after": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult (single entry)",
+     "after": "€18 adult (single entry)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://arkose.com/en/strasbourg-st-denis",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5f91b05c42941082",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-6"
+  },
+  {
+   "line": 78,
+   "class": "update",
+   "id": "seed-1076",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €15 age 4-24",
+     "after": "€18 adult, €15 age 4-24",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbingdistrict.com/salle-escalade/paris-11-bastille/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "4ff066e6456c5bd0",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 79,
+   "class": "update",
+   "id": "seed-1077",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €15 age 4-24",
+     "after": "€18 adult, €15 age 4-24",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbingdistrict.com/salle-escalade/paris-17-batignolles/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e1c6c306278391c7",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 80,
+   "class": "update",
+   "id": "seed-1078",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €15 age 4-24",
+     "after": "€18 adult, €15 age 4-24",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbingdistrict.com/salle-escalade/paris-19-buttes-chaumont/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "64a3b24068a657fd",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 81,
+   "class": "update",
+   "id": "seed-1079",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €15 age 4-24",
+     "after": "€18 adult, €15 age 4-24",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbingdistrict.com/salle-escalade/paris-8-saint-lazare/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "7ccbb15cf689d7d1",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 82,
+   "class": "update",
+   "id": "seed-108",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "after": {
+      "fri": "6am–10pm",
+      "mon": "6am–10pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "6am–10pm",
+      "tue": "6am–10pm",
+      "wed": "6am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "$26 adult, $22 student/teacher/military",
+     "after": "$26 adult, $22 student/teacher/military",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://whetstoneclimbing.com/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "1aa4cb7d73ae9f27",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-13"
+  },
+  {
+   "line": 83,
+   "class": "update",
+   "id": "seed-1080",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "after": {
+      "fri": "7am–11pm",
+      "mon": "7am–11pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "7am–11pm",
+      "tue": "7am–11pm",
+      "wed": "7am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €15 age 4-24",
+     "after": "€18 adult, €15 age 4-24",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://climbingdistrict.com/salle-escalade/paris-15-sevres-lecourbe/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "cebb82105f4883f5",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 84,
+   "class": "update",
+   "id": "seed-1081",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8am–11:30pm",
+      "mon": "8am–11:30pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "8am–11:30pm",
+      "tue": "8am–11:30pm",
+      "wed": "8am–11:30pm"
+     },
+     "after": {
+      "fri": "8am–11:30pm",
+      "mon": "8am–11:30pm",
+      "sat": "8am–11pm",
+      "sun": "8am–11pm",
+      "thu": "8am–11:30pm",
+      "tue": "8am–11:30pm",
+      "wed": "8am–11:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €16 reduced",
+     "after": "€18 adult, €16 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://paris-portedItalie.climb-up.fr/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "009ebc07079f0c35",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 85,
+   "class": "update",
+   "id": "seed-1083",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "after": {
+      "fri": "9am–11pm",
+      "mon": "9am–11pm",
+      "sat": "9am–11pm",
+      "sun": "9am–11pm",
+      "thu": "9am–11pm",
+      "tue": "9am–11pm",
+      "wed": "9am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult, €15 reduced",
+     "after": "€17 adult, €15 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.letriangle.net/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "141695366a4080c4",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 86,
+   "class": "update",
+   "id": "seed-1084",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–10:30pm",
+      "mon": "10am–10:30pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "after": {
+      "fri": "10am–10:30pm",
+      "mon": "10am–10:30pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–10:30pm",
+      "tue": "10am–10:30pm",
+      "wed": "10am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €16 reduced",
+     "after": "€18 adult, €16 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://lyon-confluence.climb-up.fr/acces-contact/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "19762ee8dd0c829e",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 87,
+   "class": "update",
+   "id": "seed-1085",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "8:30am–12am",
+      "mon": "8:30am–12am",
+      "sat": "8:30am–10:30pm",
+      "sun": "8:30am–10:30pm",
+      "thu": "8:30am–12am",
+      "tue": "8:30am–12am",
+      "wed": "8:30am–12am"
+     },
+     "after": {
+      "fri": "8:30am–12am",
+      "mon": "8:30am–12am",
+      "sat": "8:30am–10:30pm",
+      "sun": "8:30am–10:30pm",
+      "thu": "8:30am–12am",
+      "tue": "8:30am–12am",
+      "wed": "8:30am–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €16 reduced",
+     "after": "€18 adult, €16 reduced",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://lyon-gerland.climb-up.fr/acces-contact/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "e2a5fe77979d8518",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 88,
+   "class": "update",
+   "id": "seed-1086",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€16 per 1-hour climbing session",
+     "after": "€16 per 1-hour climbing session",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://hapik.fr/centres-tarifs/lyon-part-dieu",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "940edf7db4afe9fc",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 89,
+   "class": "update",
+   "id": "seed-1087",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "12pm–10pm",
+      "mon": "12pm–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "12pm–10pm",
+      "tue": "12pm–10pm",
+      "wed": "12pm–10pm"
+     },
+     "after": {
+      "fri": "12pm–10pm",
+      "mon": "12pm–10pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "12pm–10pm",
+      "tue": "12pm–10pm",
+      "wed": "12pm–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€15 adult, €14 reduced, €10 child under 12",
+     "after": "€15 adult, €14 reduced, €10 child under 12",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.holdup-escalade.fr/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "5287c52b82580c55",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 90,
+   "class": "update",
+   "id": "seed-1088",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "after": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€18 adult, €16 reduced, €10 child under 12",
+     "after": "€18 adult, €16 reduced, €10 child under 12",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://partdieu.mroc.fr/infos-pratiques/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "4cb2386982c3904a",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 91,
+   "class": "update",
+   "id": "seed-1089",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10:30am–10:30pm",
+      "mon": "10:30am–10:30pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "10:30am–10:30pm",
+      "tue": "10:30am–10:30pm",
+      "wed": "10:30am–10:30pm"
+     },
+     "after": {
+      "fri": "10:30am–10:30pm",
+      "mon": "10:30am–10:30pm",
+      "sat": "10am–7pm",
+      "sun": "10am–7pm",
+      "thu": "10:30am–10:30pm",
+      "tue": "10:30am–10:30pm",
+      "wed": "10:30am–10:30pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult, €15 student, €13 child (under 12)",
+     "after": "€17 adult, €15 student, €13 child (under 12)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://marseille.altissimo.fr/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "7a913f29dd1b9396",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 92,
+   "class": "update",
+   "id": "seed-109",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "after": {
+      "fri": "6am–11pm",
+      "mon": "6am–11pm",
+      "sat": "8am–10pm",
+      "sun": "8am–10pm",
+      "thu": "6am–11pm",
+      "tue": "6am–11pm",
+      "wed": "6am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://boulderingproject.com/location/somerville/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "65b94ddce6f77b40",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-2"
+  },
+  {
+   "line": 93,
+   "class": "update",
+   "id": "seed-1090",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "after": {
+      "fri": "7am–12am",
+      "mon": "7am–12am",
+      "sat": "8am–12am",
+      "sun": "8am–12am",
+      "thu": "7am–12am",
+      "tue": "7am–12am",
+      "wed": "7am–12am"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult single entry (first entry €10)",
+     "after": "€17 adult single entry (first entry €10)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://arkose.com/en/prado",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "ca72f24f9025ed30",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 94,
+   "class": "update",
+   "id": "seed-1091",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "11am–10pm",
+      "mon": "11am–10pm",
+      "sat": "10:30am–8pm",
+      "sun": "10:30am–8pm",
+      "thu": "11am–10pm",
+      "tue": "11am–10pm",
+      "wed": "11am–10pm"
+     },
+     "after": {
+      "fri": "11am–10pm",
+      "mon": "11am–10pm",
+      "sat": "10:30am–8pm",
+      "sun": "10:30am–8pm",
+      "thu": "11am–10pm",
+      "tue": "11am–10pm",
+      "wed": "11am–10pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16 adult (day pass), €10 child under 12",
+     "after": "€16 adult (day pass), €10 child under 12",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.blocsession.com/salle-escalade/marseille-centre/tarifs/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "58650af97c746ba5",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 95,
+   "class": "update",
+   "id": "seed-1092",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€14 adult, €12 reduced, €8.50 child under 10",
+     "after": "€14 adult, €12 reduced, €8.50 child under 10",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://boiteagrimpe.wixstudio.com/labag",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "2d7045ee089a8a26",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 96,
+   "class": "update",
+   "id": "seed-1093",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "12pm–11pm",
+      "mon": "12pm–11pm",
+      "sat": "9:30am–9pm",
+      "sun": "9:30am–9pm",
+      "thu": "10:30am–11pm",
+      "tue": "10:30am–11pm",
+      "wed": "9:30am–11pm"
+     },
+     "after": {
+      "fri": "12pm–11pm",
+      "mon": "12pm–11pm",
+      "sat": "9:30am–9pm",
+      "sun": "9:30am–9pm",
+      "thu": "10:30am–11pm",
+      "tue": "10:30am–11pm",
+      "wed": "9:30am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€16 adult, €13 student, €11 child",
+     "after": "€16 adult, €13 student, €11 child",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://marseille-lavalentine.climb-up.fr/acces-contact/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "2c88187fb9bc1f1c",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 97,
+   "class": "update",
+   "id": "seed-1094",
+   "changes": [
+    {
+     "field": "day_pass",
+     "before": "€14 single entry (otherwise SMUC membership €130/season)",
+     "after": "€14 single entry (otherwise SMUC membership €130/season)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://www.smucescalade.com/le-mur-de-luminy",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "934b421a276f939f",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 98,
+   "class": "update",
+   "id": "seed-1095",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult, €15 student, €13 child (under 12)",
+     "after": "€17 adult, €15 student, €13 child (under 12)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://toulouse-montaudran.altissimo.fr/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "c15c05cf935b3046",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 99,
+   "class": "update",
+   "id": "seed-1096",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "9am–8pm",
+      "sun": "9am–8pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult, €15 student, €13 child (under 12)",
+     "after": "€17 adult, €15 student, €13 child (under 12)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://toulouse-portet.altissimo.fr/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "8e8bcc851df335a6",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  },
+  {
+   "line": 100,
+   "class": "update",
+   "id": "seed-1097",
+   "changes": [
+    {
+     "field": "hours",
+     "before": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "after": {
+      "fri": "10am–11pm",
+      "mon": "10am–11pm",
+      "sat": "10am–8pm",
+      "sun": "10am–8pm",
+      "thu": "10am–11pm",
+      "tue": "10am–11pm",
+      "wed": "10am–11pm"
+     },
+     "corrects": true
+    },
+    {
+     "field": "day_pass",
+     "before": "€17 adult, €15 student, €13 child (under 12)",
+     "after": "€17 adult, €15 student, €13 child (under 12)",
+     "corrects": true
+    },
+    {
+     "field": "info_source",
+     "before": null,
+     "after": "https://toulouse-saint-martin.altissimo.fr/",
+     "corrects": true
+    },
+    {
+     "field": "info_source_kind",
+     "before": null,
+     "after": "official-site",
+     "corrects": true
+    },
+    {
+     "field": "info_checked_on",
+     "before": null,
+     "after": "2026-10-04",
+     "corrects": true
+    }
+   ],
+   "expect_h": "bc8a03e4fc13148d",
+   "update_reason": "Record the source and check date (2026-10-04) of the stored hours / price; values unchanged, from 2026-10-04-gym-info-7"
+  }
+ ]
+}
