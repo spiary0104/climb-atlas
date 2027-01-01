@@ -15,6 +15,7 @@ import { escapeHtml, showToast } from './utils.js';
 // --- logbook: private per-user climbing diary (sessions + the climbs logged within each) ---
 export async function loadSessions(){
   appState.sessions = [];
+  appState.sessionsReady = false;
   const user = window.auth.user;
   if(!user || !window.sb) return;
   try{
@@ -25,6 +26,7 @@ export async function loadSessions(){
     if(error) throw error;
     appState.sessions = data || [];
     appState.sessionsLoaded = true;
+    appState.sessionsReady = true;
   }catch(err){
     console.error('Failed to load sessions', err);
   }

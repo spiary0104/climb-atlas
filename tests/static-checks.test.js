@@ -103,6 +103,8 @@ const SAFE_EXPR = [
   /^emptyArt\('(offline|error)'(, \d+)?\)$/,                                    // brand.js empty-screen deer: fixed files, no data
   /^Number\((size|small)\.toFixed\(1\)\)$/,                                      // stamp-html cityStampSvg: font sizes
   /^art\.file$/,                                                               // stamp-html cityStampSvg: a file name from the fixed CITY_STAMPS table
+  // stamp-html badgesHtml: badgeArt builds only fixed file names (brand.js BADGES); the cells escape their own text (tests/badges.test.js)
+  /^badgeArt\(b\.kind, b\.earned\)$/, /^badgesHtml\(p\.badges\)$/, /^list\.map\(cell\)\.join\(''\)$/,
   /^link\(c\.href, c\.label\)$/, /^pinSvg\(\{ types \}\)$/, /^thumbHtml\(g, '(card|row)'\)$/,
   /^ctx\.nearby\.map\(n => page(?:Card|Row)Html\(n\.g, n\.ctx\)\)\.join\(''\)$/,
   // page-html.js region builders: the tile template escapes href/label/count; the rest compose reviewed builders

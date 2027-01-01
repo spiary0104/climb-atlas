@@ -99,6 +99,7 @@ async function init(){
   // auth.init() keeps going, and the listener below hears the person when it answers.
   await Promise.race([window.auth.init(), new Promise(resolve => setTimeout(resolve, 3000))]);
   window.auth.onChange(async (user)=>{
+    appState.sessionsReady = false;
     appState.sessionsLoaded = false;   // the gym page refetches the logbook for whoever is signed in now
     appState.checkinsLoaded = false; appState.checkins = [];   // and the passport / check-in state
     appState.myEditCache.clear();

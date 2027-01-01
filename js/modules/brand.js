@@ -56,6 +56,15 @@ export function milestoneArt(pose){
   return `<img class="mascot mascot--milestone milestone-art" src="assets/mascot/${file}.svg" alt="" width="160" height="160">`;
 }
 
+// The passport's badges (sec. 11.3, 12.2 tier 3c): the milestone art once earned, its outline (badge-locked-*) until then.
+// Decorative: the name and "Earned" or what it takes stand beside it. Unknown kinds render nothing.
+const BADGES = { ...MILESTONE, contribution: 'badge-first-contribution' };
+export function badgeArt(kind, earned){
+  if(!Object.hasOwn(BADGES, kind)) return '';
+  const file = earned ? BADGES[kind] : BADGES[kind].replace('badge-', 'badge-locked-');
+  return `<img class="badge-art" src="assets/mascot/${file}.svg" alt="" width="96" height="96" loading="lazy">`;
+}
+
 // Illustrated city stamps (sec. 11.4, 2026-12-24): passport art for thirteen cities, keyed country:metro slug (metros.js; Hong Kong, a city-state without a metro, by passport.js). The art
 // has a blank band; name and date are set into it. Units are the art's 1024 artboard: view = the file's viewBox,
 // nameY / dateY = baselines, width / dateWidth = the room for each line.

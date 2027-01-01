@@ -21,6 +21,7 @@ One exception adds an opt-in sample group (7th argument), so groups never change
 | `high-five`, `rest-day` (2026-11-28) | none | no ground shadow in the source |
 | `pin-drop` (2026-11-28) | `granite,ground,ground-high` | grey rock (granite) and a ground shadow that starts higher (above row 82%) than the usual 86% cut, so it must be set aside too (`ground-high` lowers the cut to 82%) |
 | `badge-*`, `empty-*`, `stamp-<city>` (2026-12-24) | none; `granite` for `badge-gyms-silver` and `empty-offline` | sources in `design/mascot/badges-stamps/` (512px, flattened on white); `stamp-shanghai` uses eps 0.95 instead of 1.1; `stamp-guangzhou` (2026-12-31) adds `straight` (7th argument), or its long edges bend |
+| `badge-locked-*` (2027-01-01) | `outline` | line art: one line colour (#C9A26A) on cream, or each line breaks into two or three browns; sources are the outline set of `design/variations-2026-12-31/4-badges` flattened on white |
 
 Background is only what is connected to the image edge: enclosed white inside the character (eye whites and highlights,
 chalk, socks, a map pin's hole) is traced as white. Real gaps between limbs are listed in `POCKETS` in the script as a

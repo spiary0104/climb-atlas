@@ -68,9 +68,12 @@ EXTRAS = {
 # shading inside the figure can never be taken for the shadow.
 GROUND = []
 STRAIGHT = len(sys.argv) > 7 and 'straight' in sys.argv[7].split(',')   # opt-in: long edges stay straight, corners stay sharp
-for name in ([n for n in sys.argv[7].split(',') if n != 'straight'] if len(sys.argv) > 7 and sys.argv[7] else []):
+for name in ([n for n in sys.argv[7].split(',') if n not in ('straight', 'outline')] if len(sys.argv) > 7 and sys.argv[7] else []):
     if name in ('ground', 'ground-high'): GROUND = [h2c(c) for c in ('#DBC8AE', '#DDC9B0', '#D9C8AC', '#DAC6AD', '#E2D2B8', '#D2BFA4')]
     else: BRAND = BRAND + EXTRAS[name]
+# 'outline' (opt-in, 2027-01-01: badge-locked-*): line art in one line colour on one fill, so a line never breaks between two browns.
+if len(sys.argv) > 7 and 'outline' in sys.argv[7].split(','):
+    BRAND = [('#C99A64', '#C9A26A'), ('#C6945B', '#C9A26A'), ('#FDF2D7', '#FAE9C7'), ('#FFFFFF', '#FAE9C7'), ('#FFFDF8', '#FFFDF8')]
 GROUND_ROW = int(SIZE * (0.82 if 'ground-high' in (sys.argv[7].split(',') if len(sys.argv) > 7 else []) else 0.86))
 BG = -1
 if NCOL == 0:
