@@ -55,6 +55,6 @@ Entry format: `### title` / Status / What / Notes. Move finished items out
 - Phase 4: publish-then-review for edits, photos and confirm points are not built.
 ### Map performance: lazy map live (PR #77). Next if needed: Fraunces (118 KB) competes with the list on slow phones.
 ### Website rework with the promo video and new mascot art: About video, milestone badges, 13 city stamps, empty screens built 2026-12-24 (DESIGN.md 11.4, 12.2, 13B); passport badges, earned or outlined, built 2027-01-01 (11.3)
-- Left: the video shows the old photo-card search (re-record when next edited); original art and video masters (`design/mascot/generated-2026-11-30/`, `design/store/promo-video/`) are not backed up. New top grade (sheet and badge) reads V-scale and YDS only, but the French form suggests Font grades ("6A").
+- Left: the video shows the old photo-card search (re-record when next edited); original art and video masters (`design/mascot/generated-2026-11-30/`, `design/store/promo-video/`) are backed up by the owner (2027-01-02). New top grade reads V-scale, Font, YDS and French; not Japanese kyu grades ("3級").
 
 ## Blocked: none

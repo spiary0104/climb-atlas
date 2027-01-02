@@ -92,3 +92,28 @@ test('helpers: ordinals and the home country from the browser locale', async () 
   assert.equal(homeFromLocale('en'), '');
   assert.equal(homeFromLocale(undefined), '');
 });
+
+test('grades: Font and French rank, are told apart from V-scale and YDS by what was typed, and old logs count', async () => {
+  const { gradeRank, gradeSystem, newTopGrade, badges } = await mod;
+  for (const system of ['font', 'french']) {
+    const order = ['3', '4', '4+', '5', '5+', '6A', '6A+', '6B', '6B+', '6C', '6C+', '7A', '7A+', '8C+', '9A'].map(g => gradeRank(g, system));
+    order.forEach((r, i) => assert.ok(r !== null && (i === 0 || r > order[i - 1]), `${system} #${i}`));
+    for (const bad of ['6', '8+', '6D', '10a', '5.10a', 'V6', '6A/B', '3級', '', null]) assert.equal(gradeRank(bad, system), null, String(bad));
+  }
+  assert.equal(gradeRank('Fb 6a+', 'font'), gradeRank('6A+', 'font'));
+  const B = 'indoor-bouldering';
+  assert.deepEqual(['V4', 'vb', '6A', '7c+', 'blue', '6'].map(g => gradeSystem(g, B)), ['v-scale', 'v-scale', 'font', 'font', 'v-scale', 'v-scale']);
+  assert.deepEqual(['5.11a', '6b+', 'blue'].map(g => gradeSystem(g, 'top-rope')), ['yds', 'french', 'yds']);
+  assert.equal(gradeSystem('7a', 'lead-climbing'), 'french');
+  const c = (grade, grade_system, sent = true) => ({ grade, grade_system, sent });
+  assert.equal(newTopGrade([c('6A', 'font')], [c('6B', 'font')]).title, 'First 6B');
+  assert.equal(newTopGrade([c('6A', 'v-scale')], [c('6A+', 'font')]).title, 'First 6A+', 'a log saved as V-scale before the fix');
+  assert.equal(newTopGrade([c('6a', 'yds')], [c('6b', 'french')]).title, 'First 6b');
+  assert.equal(newTopGrade([c('V3', 'v-scale')], [c('7A', 'font')]), null, 'a first Font grade does not beat a V grade');
+  assert.equal(newTopGrade([c('6a', 'french')], [c('6B', 'font')]), null, 'nor a boulder a rope climb');
+  assert.equal(newTopGrade([c('6A', 'font')], [c('6C', 'font', false)]), null, 'sends only');
+  const log = (...gs) => gs.map((g, i) => ({ created_at: `2026-0${i + 1}-01`, session_climbs: [c(g, 'v-scale')] }));
+  const earned = sessions => badges([], new Map(), { sessions }).find(b => b.kind === 'grade').earned;
+  assert.equal(earned(log('6A', '6B')), true);
+  assert.equal(earned(log('6B', '6A')), false);
+});

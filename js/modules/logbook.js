@@ -1,7 +1,7 @@
 // Personal logbook: loading sessions, the session list markup for the /log page (log-page.js), and the "Log a session"
 // dialog (opened from /log and from START).
 import { showMilestones } from './milestone-sheet.js';
-import { newTopGrade } from './passport.js';
+import { gradeSystem, newTopGrade } from './passport.js';
 import { firstRunArt } from './brand.js';
 import { MOODS, TYPE_LABELS } from './constants.js';
 import { buildPickerIndex, gymsInCountry, pickerBrowseHtml, pickerCurrentHtml, pickerGymsHtml, pickerResultsHtml, queryGyms } from './gym-picker.js';
@@ -256,7 +256,7 @@ export function initLogbook(){
           session_id: session.id,
           climb_type: c.climb_type,
           grade: c.grade.trim(),
-          grade_system: c.climb_type === 'indoor-bouldering' ? 'v-scale' : 'yds',
+          grade_system: gradeSystem(c.grade, c.climb_type),
           attempts: c.attempts,
           sent: c.sent
         })));
@@ -268,7 +268,7 @@ export function initLogbook(){
       await loadSessions();
       refreshPage();
       // A new highest sent grade (sec. 12.3): the dyno milestone, once per session like every milestone.
-      const top = newTopGrade(before, climbRows.map(c => ({ grade: c.grade.trim(), grade_system: c.climb_type === 'indoor-bouldering' ? 'v-scale' : 'yds', sent: c.sent })));
+      const top = newTopGrade(before, climbRows.map(c => ({ grade: c.grade.trim(), grade_system: gradeSystem(c.grade, c.climb_type), sent: c.sent })));
       if(top) showMilestones([top], { title: top.title, place: t('log.cardPlace'), date: new Date().toISOString(), seed: top.title });
     }catch(err){
       showToast(t('log.saveFailed'));

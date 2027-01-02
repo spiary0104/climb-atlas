@@ -64,7 +64,8 @@
 // v89: the no-photo placeholder is a picture of a climbing wall (explore.css, list-html.js, assets/art/no-photo.webp).
 // v90: six more city stamps in the passport (brand.js, passport.js).
 // v91: the badges on the passport page, earned or as outlines (passport.js, passport-page.js, stamp-html.js, brand.js, passport.css, i18n).
-const CACHE_VERSION = 'v91';
+// v92: Font and French grades count towards a new top grade (passport.js, logbook.js).
+const CACHE_VERSION = 'v92';
 const SHELL_CACHE = 'climbatlas-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'climbatlas-runtime-' + CACHE_VERSION;
 const TILE_CACHE = 'climbatlas-tiles-' + CACHE_VERSION;

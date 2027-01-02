@@ -98,6 +98,8 @@ export function milestonesFor(all, newest, spotById, { home = '', countryName = 
 
 // ----- grades -----
 // Comparable rank within one system, or null. V-scale: VB, V0..V17 (a trailing +/- nudges). YDS: 5.5..5.15d.
+// Font and French: 3..9 with a letter A-C and an optional +/- ("6A+", "F7a", "Fb 6C"). 3, 4 and 5 may stand alone (the middle
+// of their letters); a bare 6 or higher may be a V grade without its V, so it does not rank.
 export function gradeRank(grade, system){
   const s = String(grade || '').trim().toUpperCase().replace(/\s+/g, '');
   if(system === 'v-scale'){
@@ -112,18 +114,41 @@ export function gradeRank(grade, system){
     const letter = m[2] ? 'ABCD'.indexOf(m[2]) * 0.25 : 0.375;
     return Number(m[1]) + letter + (m[3] === '+' ? 0.1 : m[3] === '-' ? -0.1 : 0);
   }
+  if(system === 'font' || system === 'french'){
+    const m = /^(?:F|FB|FONT)?([3-9])([ABC])?([+-])?$/.exec(s);
+    if(!m || (!m[2] && Number(m[1]) > 5)) return null;
+    return Number(m[1]) + (m[2] ? 'ABC'.indexOf(m[2]) * 0.25 : 0.25) + (m[3] === '+' ? 0.1 : m[3] === '-' ? -0.1 : 0);
+  }
   return null;
+}
+
+// The system a typed grade belongs to: a boulder is V-scale or Font, a rope climb YDS or French. Text that fits neither
+// keeps the first of the pair, as before. Logs from before 2027-01-02 store every boulder as V-scale and every rope climb
+// as YDS, whatever was typed, so reading goes by the text too.
+export function gradeSystem(grade, climbType){
+  const pair = climbType === 'indoor-bouldering' ? ['v-scale', 'font'] : ['yds', 'french'];
+  return pair.find(system => gradeRank(grade, system) !== null) || pair[0];
+}
+const systemOf = c => gradeSystem(c.grade, ['yds', 'french'].includes(c.grade_system) ? 'rope' : 'indoor-bouldering');
+
+// The best sent climb per system: {system: {rank, grade}}.
+function topSends(climbs){
+  const best = {};
+  for(const c of climbs || []){
+    if(c.sent === false) continue;
+    const system = systemOf(c), rank = gradeRank(c.grade, system);
+    if(rank !== null && !(best[system]?.rank >= rank)) best[system] = { rank, grade: String(c.grade).trim() };
+  }
+  return best;
 }
 
 // A new highest SENT grade in a system the person has logged before. prev/next: [{grade, grade_system, sent}].
 export function newTopGrade(prev, next){
+  const before = topSends(prev);
   let best = null;
-  for(const system of ['v-scale', 'yds']){
-    const top = list => Math.max(-Infinity, ...list.filter(c => c.sent !== false && c.grade_system === system).map(c => gradeRank(c.grade, system)).filter(r => r !== null));
-    const before = top(prev || []), now = top(next || []);
-    if(before === -Infinity || now <= before) continue;
-    const climb = (next || []).find(c => c.sent !== false && c.grade_system === system && gradeRank(c.grade, system) === now);
-    if(!best || now - before > best.gain) best = { gain: now - before, system, grade: String(climb.grade).trim() };
+  for(const [system, top] of Object.entries(topSends(next))){
+    const gain = before[system] ? top.rank - before[system].rank : 0;
+    if(gain > 0 && (!best || gain > best.gain)) best = { gain, grade: top.grade };
   }
   return best && { kind: 'grade', title: t('ms.gradeTitle', { grade: best.grade }), sentence: t('ms.gradeSentence'), pose: 'grade' };
 }
@@ -132,12 +157,9 @@ export function newTopGrade(prev, next){
 function everNewTopGrade(sessions){
   const best = {};
   for(const s of [...sessions].sort((a, b) => String(a.created_at || a.session_date).localeCompare(String(b.created_at || b.session_date)))){
-    for(const system of ['v-scale', 'yds']){
-      const ranks = (s.session_climbs || []).filter(c => c.sent !== false && c.grade_system === system).map(c => gradeRank(c.grade, system)).filter(r => r !== null);
-      if(!ranks.length) continue;
-      const top = Math.max(...ranks);
-      if(best[system] !== undefined && top > best[system]) return true;
-      best[system] = Math.max(top, best[system] ?? -Infinity);
+    for(const [system, { rank }] of Object.entries(topSends(s.session_climbs))){
+      if(best[system] !== undefined && rank > best[system]) return true;
+      best[system] = Math.max(rank, best[system] ?? -Infinity);
     }
   }
   return false;
